@@ -37,7 +37,7 @@ Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 count
 | operators.count | plain number for sorting, or `null` if the count is a range or unknown |
 | operators.text | the count as text, with who counted it, the year, and what it counts (employer establishments, all businesses, listings). Start with "unknown" if no credible figure exists. |
 | operators.source_url | link to the page that states the count, or `null` if there is no number |
-| operators.label | `verified` or `estimate` only when the source text itself says so; `unlabeled` when there is a sourced figure but certainty was not recorded; `unknown` when there is no credible figure |
+| operators.label | `verified` only when the count was checked on the cited source and is not a modeled or secondary figure; a source page using the word "verified" is not enough. `estimate` only when the source text itself says estimate. `unlabeled` when there is a sourced figure but certainty was not established. `unknown` when there is no credible figure |
 | incumbent_software | software products operators actually use in that region, as written, with prices where known |
 | pain_signals | list of `{text, urls, flags}`: a real owner complaint, forum thread, manual workaround, or 1–3 star software review. `urls` is a list of the pages cited; use more than one link when the text cites several threads |
 | buyer | who pays for software in this niche in that region, e.g. "owner-operators". Empty if not known. |
@@ -47,7 +47,7 @@ Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 count
 
 Pain flags: `paraphrase`, `old`, `vendor-seeded`, `customer-side`, `no-operator-complaint`, `mostly-positive`.
 
-Do not copy a figure, software list or pain signal from one region into another. If you only researched one region, add only that region key.
+Do not copy a figure, software list or pain signal from one region into another. If software or pain evidence was recorded without a country, put it at the top level and add a region `note` saying it is not confirmed for that region. If you only researched one region, add only that region key.
 
 ## Boring test
 A boring business is an old, unglamorous service business that customers pay for out of need, with steady demand, run by operators. Check a niche against five points:
@@ -83,7 +83,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 ## Procedure
 1. **Dedupe.** Search `data/index.csv` and `data/niches/` for the niche name and its synonyms (e.g. movers, moving, removals), including aliases. If it is already there, do not add a file. Report the existing entry instead. If the niche exists but the requested region is missing, add that region to the existing file rather than creating a second file. If it is a sub-type of an existing entry, say so, and add it only if it is a distinct operator type.
 2. **Define the niche and apply the boring test.** Write down what the operator does and which region the sources describe. Score the five checks. Only a Boring verdict is added by default: if it is Borderline or Not boring, do not add it unless the requester asks for it anyway; report the verdict and the checks it fails.
-3. **Count.** Find a credible operator count for that region. Record the source, year and definition. Label it verified or estimate only if the source text itself says so; otherwise use unlabeled when there is a figure, or unknown when there is not. If sources disagree, give the range and say why.
+3. **Count.** Find a credible operator count for that region. Record the source, year and definition. Use `verified` only if the count was checked on the cited source and is not a modeled or secondary figure. Use `estimate` only if the source text itself says estimate. Otherwise use `unlabeled` when there is a figure, or `unknown` when there is not. If sources disagree, give the range and say why.
 4. **Software.** Find the products operators use in that region, from vendor pages, comparison pages or owner threads.
 5. **Pain.** Find an owner complaint, a workaround, or a bad software review. Prefer owner voice over vendor copy. Open the linked page and copy the quote exactly if you can. If the note cites several threads, record every link in `urls`.
 6. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.

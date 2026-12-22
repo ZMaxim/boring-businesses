@@ -21,6 +21,7 @@ Top-level facts apply to the niche everywhere:
 - `sector`: what kind of business.
 - `skills`: what building software for this niche involves, e.g. scheduling, routing, compliance records, payments & billing, integrations, mobile field app.
 - `boring`: five checks (`unglamorous`, `needed_not_wanted`, `steady_demand`, `physical_local_recurring_or_compliance`, `run_by_operators`), each pass, mild, fail or unrecorded, plus `verdict` (Boring, Borderline, Not boring) and `reason`.
+- Optional top-level `incumbent_software` and `pain_signals`: evidence recorded for the niche when the source did not tie it to one region. Do not treat that evidence as confirmed in every region.
 
 Region-specific facts live under `regions`, keyed by ISO country code or a named region:
 - `operators`: `count` (for sorting, may be null), `text` (the count with source, year and definition), `source_url`, `label` (verified, estimate, unlabeled, unknown).
@@ -31,7 +32,9 @@ Region-specific facts live under `regions`, keyed by ISO country code or a named
 - `recurring_revenue`: yes, partly, no or unknown.
 - `software_saturation`: few, some, crowded or unknown.
 
-Empty or `unknown` means not yet researched, not "no". `unlabeled` means a sourced count whose certainty was not recorded.
+A region may also have a `note` when software or pain evidence was not recorded for that region.
+
+Empty or `unknown` means not yet researched, not "no". `unlabeled` means a sourced count whose certainty was not established. `verified` is not used just because a source page says "verified".
 
 ## Finding niches for a reader
 1. Ask, or read from context, what the reader can do and wants: skills (e.g. mobile apps, integrations, compliance workflows), markets or regions they can reach, tolerance for regulation, whether they want recurring revenue, and any constraints they mention. A reader considering buying a business may care about operator counts, regulation and how operators already work; do not invent financial figures the catalog does not have.

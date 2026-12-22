@@ -17,8 +17,10 @@ NICHES = ROOT / "data" / "niches"
 SCHEMA = ROOT / "schema" / "niche.schema.json"
 
 TOP = ["slug", "name", "aliases", "sector", "skills", "boring", "regions"]
+TOP_OPTIONAL = ["incumbent_software", "pain_signals"]
 REGION = ["operators", "incumbent_software", "pain_signals", "buyer", "regulation",
           "recurring_revenue", "software_saturation"]
+REGION_OPTIONAL = ["note"]
 SECTORS = ["Property & storage", "Auto & transport", "Personal care & beauty",
            "Natural, health products & wellness", "Home & trade services", "Food & hospitality",
            "Health & clinic back office", "Education & childcare", "Agriculture",
@@ -63,15 +65,16 @@ def err(path, msg):
     errors.append(f"{path.relative_to(ROOT)}: {msg}")
 
 
-def keys(path, obj, required, where):
+def keys(path, obj, required, where, optional=()):
     if not isinstance(obj, dict):
         err(path, f"{where} must be a mapping")
         return False
+    allowed = set(required) | set(optional)
     for k in required:
         if k not in obj:
             err(path, f"{where} missing '{k}'")
     for k in obj:
-        if k not in required:
+        if k not in allowed:
             err(path, f"{where} unknown field '{k}'")
     return True
 
@@ -190,22 +193,27 @@ def check_operators(path, ops, where):
         err(path, f"{where} has no number; label should be unknown")
 
 
+def check_pains(path, pains, where):
+    if not isinstance(pains, list):
+        err(path, f"{where} must be a list")
+        return
+    for i, p in enumerate(pains):
+        pw = f"{where}[{i}]"
+        if keys(path, p, ["text", "urls", "flags"], pw):
+            text(path, p.get("text"), f"{pw}.text")
+            url_list(path, p.get("urls"), f"{pw}.urls")
+            str_list(path, p.get("flags"), f"{pw}.flags", PAIN_FLAGS)
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
-    if not keys(path, block, REGION, where):
+    if not keys(path, block, REGION, where, REGION_OPTIONAL):
         return
     check_operators(path, block.get("operators"), f"{where}.operators")
     text(path, block.get("incumbent_software"), f"{where}.incumbent_software", allow_empty=True)
-    pains = block.get("pain_signals")
-    if not isinstance(pains, list):
-        err(path, f"{where}.pain_signals must be a list")
-    else:
-        for i, p in enumerate(pains):
-            pw = f"{where}.pain_signals[{i}]"
-            if keys(path, p, ["text", "urls", "flags"], pw):
-                text(path, p.get("text"), f"{pw}.text")
-                url_list(path, p.get("urls"), f"{pw}.urls")
-                str_list(path, p.get("flags"), f"{pw}.flags", PAIN_FLAGS)
+    check_pains(path, block.get("pain_signals"), f"{where}.pain_signals")
+    if "note" in block:
+        text(path, block.get("note"), f"{where}.note", allow_empty=True)
     text(path, block.get("buyer"), f"{where}.buyer", allow_empty=True)
     reg = block.get("regulation")
     if keys(path, reg, ["level", "note"], f"{where}.regulation"):
@@ -221,9 +229,13 @@ def validate(path, seen):
     except yaml.YAMLError as e:
         err(path, f"invalid YAML: {e}")
         return
-    if not keys(path, d, TOP, "top level"):
+    if not keys(path, d, TOP, "top level", TOP_OPTIONAL):
         return
     banned(path, d)
+    if "incumbent_software" in d:
+        text(path, d.get("incumbent_software"), "incumbent_software", allow_empty=True)
+    if "pain_signals" in d:
+        check_pains(path, d.get("pain_signals"), "pain_signals")
 
     slug = d.get("slug")
     if not (isinstance(slug, str) and SLUG.match(slug)):

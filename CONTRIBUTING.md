@@ -19,7 +19,8 @@ Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (
 - Every number needs a source link in the same file.
 - Quotes are verbatim and linked. If the text is not a verbatim quote, add the `paraphrase` flag. Also mark threads older than about two years, vendor-seeded or vendor-authored threads, and customer-side complaints in `flags`.
 - A pain signal may cite several pages; put every link in `urls`.
-- Label counts `verified` or `estimate` only when the source text itself supports that word. Use `unlabeled` when there is a sourced figure but certainty was not recorded. Use `unknown` when there is no credible figure.
+- Label a count `verified` only when it was checked on the cited source and is not a modeled or secondary figure. A source page using the word "verified" is not enough. Label a count `estimate` only when the source text itself says estimate. Use `unlabeled` when there is a sourced figure but certainty was not established. Use `unknown` when there is no credible figure.
+- If software or pain evidence was not recorded for a specific region, keep it at the top level and say so in the region `note`. Do not copy it into each region.
 - Do not invent numbers, software names, quotes or links. Use `unknown`, `null` or an empty value.
 - Use free public sources, read by hand. No bulk scraping, sign-ups, paid sources or contacting people.
 
