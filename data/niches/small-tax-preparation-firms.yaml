@@ -1,0 +1,44 @@
+slug: small-tax-preparation-firms
+name: Small tax preparation firms
+aliases: []
+sector: Professional services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: tax filing compliance, annual'
+regions:
+  US:
+    operators:
+      count: 19464
+      text: 19,464 employer tax preparation firms (Census SUSB 2022) plus 106,403 self-employed tax preparation businesses (Census 2024), via Christoph Olivier Consulting; IBISWorld counts 128,169 businesses (2026)
+      source_url: https://christopholivierconsulting.com/tax-preparation-industry-statistics/
+      label: unlabeled
+    incumbent_software: TaxDome, Canopy, Drake Portals
+    pain_signals:
+    - text: 'Paraphrase: in a Jan 2026 r/taxpros thread, a commenter says TaxDome takes a very long time to set up and that support had ghosted them for 3 weeks'
+      urls:
+      - https://www.reddit.com/r/taxpros/comments/1qjdrjv/proscons_tax_dome_vs_canopy/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: tax filing compliance, annual
+    recurring_revenue: unknown
+    software_saturation: unknown

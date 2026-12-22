@@ -1,0 +1,47 @@
+slug: oilfield-service-contractors
+name: Oilfield service contractors (well services)
+aliases:
+- well services
+sector: Energy & oilfield services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: well services for producers, physical, operator-run'
+regions:
+  US:
+    operators:
+      count: 9627
+      text: 9,627 employer establishments (Census CBP 2023, NAICS 213112, via naicscodes.org; down 8.7% since 2018); 79% have fewer than 20 employees
+      source_url: https://naicscodes.org/code/213112-support-activities-for-oil-and-gas-operations/
+      label: unlabeled
+    incumbent_software: Spira ORP, FieldCap, Enverus
+    pain_signals:
+    - text: No clear owner complaint found; Spira ORP reviews on Capterra (10 reviews, 4.6) are mostly positive
+      urls:
+      - https://www.capterra.com/p/144491/Spira-Field-Intelligence/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+      - mostly-positive
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

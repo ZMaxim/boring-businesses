@@ -1,0 +1,45 @@
+slug: uniform-linen-mat-and-restroom-supply-rental
+name: Uniform, linen, mat & restroom-supply rental (industrial launderers & linen supply)
+aliases: []
+sector: Waste & environmental
+skills:
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: hygiene supplies for businesses, recurring'
+regions:
+  US:
+    operators:
+      count: 2326
+      text: '2,326 employer establishments (Census CBP 2023, via naicscodes.org): 1,421 industrial launderers (NAICS 812332, down 7.3% since 2018) plus 905 linen supply (NAICS 812331, up 5.4%). Average 47 and 61 employees per location'
+      source_url: https://naicscodes.org/code/812332-industrial-launderers/
+      label: unlabeled
+    incumbent_software: RouteManager (Textile Technologies / WorkWave), Raute, LinenTech, RouteStar
+    pain_signals:
+    - text: 'Paraphrase: RouteManager reviews on Software Advice cite limited reporting, exports that are unclear, and having to contact support to add drivers or territories; reviewers are mostly from other route industries. No linen or uniform rental operator complaint verified'
+      urls:
+      - https://www.softwareadvice.com/fleet-management/viamente-profile/reviews/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

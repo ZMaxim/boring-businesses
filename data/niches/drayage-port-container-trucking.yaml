@@ -1,0 +1,48 @@
+slug: drayage-port-container-trucking
+name: Drayage / port container trucking
+aliases:
+- port container trucking
+- container trucking
+sector: Auto & transport
+skills:
+- scheduling
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: port freight is a necessity, operator-run'
+regions:
+  US:
+    operators:
+      count: 81525
+      text: 'estimate: 81,525 active US carriers declare intermodal containers on their MCS-150 (Carrier Vetting Report, FMCSA census as of 2026-12-12); 60% have 1 power unit and 87% have 5 or fewer. Self-declared cargo type, so it overstates dedicated drayage firms'
+      source_url: https://carriervettingreport.com/cargo/intermodal/
+      label: estimate
+    incumbent_software: PortPro, CargoWise (Trinium), tmsez; Profit Tools, Compcare (legacy)
+    pain_signals:
+    - text: 'In r/drayage "What TMS system is everyone using?" (Nov 2025): "Port Pro - nice dispatch system, but falls down and doesn''t live up to the marketing and hype everywhere else"; another operator says PortPro "is literally 10x the price of tmsez per truck. Portpro requires annual commitment". A drayage TMS company employee (vendor voice) says customers lose lanes "due to BCO EDI requirements they couldn’t meet with their existing TMS". Thread has vendor comments'
+      urls:
+      - https://www.reddit.com/r/drayage/comments/1or38k1/what_tms_system_is_everyone_using/
+      flags:
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

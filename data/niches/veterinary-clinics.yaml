@@ -1,0 +1,44 @@
+slug: veterinary-clinics
+name: Veterinary clinics
+aliases: []
+sector: Health & clinic back office
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: animal health care, must-pay'
+regions:
+  US:
+    operators:
+      count: 34000
+      text: 34,000 practices in 2022 (AVMA)
+      source_url: https://ebusiness.avma.org/files/productdownloads/002_AVMA_SotPReport25_NoPasswordPRO.pdf
+      label: unlabeled
+    incumbent_software: Cornerstone, ezyVet
+    pain_signals:
+    - text: Owners cite rigid workflows and hard data export in Cornerstone
+      urls:
+      - https://www.reddit.com/r/Veterinary/comments/1krzlm0/considering_switching_from_cornerstone_need_pms/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

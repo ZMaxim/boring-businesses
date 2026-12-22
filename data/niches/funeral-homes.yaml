@@ -1,0 +1,44 @@
+slug: funeral-homes
+name: Funeral homes
+aliases: []
+sector: Professional services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: death, must-pay'
+regions:
+  US:
+    operators:
+      count: 15401
+      text: 15,401 funeral homes (NFDA)
+      source_url: https://content.nfda.org/news/statistics
+      label: unlabeled
+    incumbent_software: Passare, Halcyon, Parting Pro
+    pain_signals:
+    - text: Owners call software fragmented, expensive and poorly supported; Parting Pro criticised for fees
+      urls:
+      - https://www.capterra.com/p/179534/Parting-Pro/reviews/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

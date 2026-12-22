@@ -1,0 +1,46 @@
+slug: small-farms-csa-direct-sales
+name: Small farms / CSA / direct sales
+aliases:
+- CSA
+- community supported agriculture
+sector: Agriculture
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: mild
+      reason: some small farms are lifestyle choices
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (1): some small farms are lifestyle choices'
+regions:
+  US:
+    operators:
+      count: 116617
+      text: 116,617 farms sold directly to consumers (USDA 2022)
+      source_url: https://data.nass.usda.gov/Newsroom/printable/2024/02-13-2024.pdf
+      label: unlabeled
+    incumbent_software: JCT, ProvenFarm, Shopify with Appstle
+    pain_signals:
+    - text: A 30-family CSA says subscription tools are overpriced and missing features
+      urls:
+      - https://www.reddit.com/r/smallfarms/comments/1kwg3os/what_tools_do_you_use_to_manage_csa_subscriptions/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

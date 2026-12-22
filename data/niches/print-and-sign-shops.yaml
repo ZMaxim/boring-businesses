@@ -1,0 +1,45 @@
+slug: print-and-sign-shops
+name: Print & sign shops
+aliases: []
+sector: Light manufacturing & print
+skills:
+- estimates & quotes
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: print and sign production for businesses'
+regions:
+  US:
+    operators:
+      count: 15140
+      text: 15,140 commercial printers + 5,895 sign makers (Census 2023)
+      source_url: https://data.census.gov/profile/323111_-_Commercial_Printing_%28except_Screen_and_Books%29?codeset=naics%7E323111&g=010XX00US
+      label: unlabeled
+    incumbent_software: PACE, PrintSmith Vision, My Print Shop MIS
+    pain_signals:
+    - text: Owners call estimating software costly, complex and poorly suited to mixed services
+      urls:
+      - https://www.reddit.com/r/CommercialPrinting/comments/1jhgx3z/mis_software_gripes_wishlists_etc/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

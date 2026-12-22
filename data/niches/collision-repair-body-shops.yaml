@@ -1,0 +1,46 @@
+slug: collision-repair-body-shops
+name: Collision repair / body shops
+aliases:
+- body shops
+- auto body shops
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: accident repair, insurance-driven'
+regions:
+  US:
+    operators:
+      count: 30000
+      text: ~30,000 shops (Focus Advisors 2025); NAICS 811121 shows ~35,000
+      source_url: https://www.repairerdrivennews.com/2025/09/10/focus-advisors-mid-year-review-consolidation-continues-with-private-equity-firms-most-aggressive/
+      label: unlabeled
+    incumbent_software: CCC ONE, Mitchell RepairCenter
+    pain_signals:
+    - text: Owners call CCC ONE expensive, laggy, dated and restrictive about data access
+      urls:
+      - https://www.reddit.com/r/Autobody/comments/13ryuzo/ccc_one_monopoly/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

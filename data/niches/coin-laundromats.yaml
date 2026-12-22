@@ -1,0 +1,46 @@
+slug: coin-laundromats
+name: Coin laundromats
+aliases:
+- laundromats
+sector: Property & storage
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: hygiene, recurring, operator-run'
+regions:
+  US:
+    operators:
+      count: 29500
+      text: ~29,500 coin laundries (CLA); Census counts 10,890 with paid staff
+      source_url: https://laundryassociation.org/for-investors/industry-overview/
+      label: unlabeled
+    incumbent_software: Cents, CleanCloud, Curbside; card systems LaundryCard, Fascard
+    pain_signals:
+    - text: Owners cite Bluetooth connectivity failures and a poor drop-off workflow in Cents; card-reader escrow and chargeback problems
+      urls:
+      - https://www.reddit.com/r/Laundromats/comments/1lfe9kv/cents_vs_washdryfold_pos/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

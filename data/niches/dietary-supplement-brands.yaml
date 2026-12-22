@@ -1,0 +1,46 @@
+slug: dietary-supplement-brands
+name: Dietary supplement brands
+aliases: []
+sector: Natural, health products & wellness
+skills:
+- compliance records
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: wanted wellness products
+    steady_demand:
+      result: fail
+      reason: trend-driven
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: fail
+      reason: brand founders
+  verdict: Not boring
+  reason: Fails (2) wanted wellness products, (3) trend-driven, and (5) brand founders
+regions:
+  US:
+    operators:
+      count: null
+      text: No official count; ~7,000 FDA-known facilities (2016 FDA official, via WholeFoods Magazine)
+      source_url: https://www.wholefoodsmagazine.com/articles/7830-fda-official-comments-on-new-dietary-supplements-office-at-crn-summit
+      label: unlabeled
+    incumbent_software: BatchBuddy
+    pain_signals:
+    - text: No owner complaint verified; only vendor material on cGMP records
+      urls: []
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

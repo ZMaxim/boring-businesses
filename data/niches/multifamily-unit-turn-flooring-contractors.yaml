@@ -1,0 +1,45 @@
+slug: multifamily-unit-turn-flooring-contractors
+name: Multifamily unit-turn flooring contractors (LVP & carpet replacement for apartment communities)
+aliases: []
+sector: Home & trade services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: unit-turn flooring between tenants is needed upkeep, trade work'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown for multifamily specialists: no public count isolates flooring contractors that serve apartment turns. Parent industry: 17,989 employer establishments in NAICS 238330 Flooring Contractors (Census CBP 2023, via naicscodes.org), up 9.4% since 2018; 96% have fewer than 20 employees'
+      source_url: https://naicscodes.org/code/238330-flooring-contractors/
+      label: unknown
+    incumbent_software: Comp-U-Floor (multi-family module), QFloors (multi-family dealers), Turn One; VendoPlanner
+    pain_signals:
+    - text: 'No multifamily-specific complaint found. General flooring businesses: flooring business in r/Flooring (Apr 2026) on QFloors: "it was the worst decision we ever made for our company." and on onboarding "Getting an email response from them was absolutely impossible"'
+      urls:
+      - https://www.reddit.com/r/Flooring/comments/1srtuag/qfloors_software/
+      flags:
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

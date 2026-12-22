@@ -1,0 +1,44 @@
+slug: self-storage
+name: Self storage (independent owners)
+aliases: []
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: storage is a must, recurring and operator-run'
+regions:
+  US:
+    operators:
+      count: 68421
+      text: 68,421 facilities (TractIQ, Nov 2026); independents hold 66.4% of facilities
+      source_url: https://tractiq.com/self-storage-market-data/
+      label: unlabeled
+    incumbent_software: Storable (SiteLink, storEDGE), Tenant Inc., OpenUnit
+    pain_signals:
+    - text: Owners say SiteLink prices rise every year while value falls; UX takes 5–6 clicks; one owner says prices doubled and processing was mandated after a merger
+      urls:
+      - https://www.reddit.com/r/selfstorage/comments/1hwu3f7/software_question/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

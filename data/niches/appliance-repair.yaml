@@ -1,0 +1,44 @@
+slug: appliance-repair
+name: Appliance repair
+aliases: []
+sector: Home & trade services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: breakdown repair, must-pay'
+regions:
+  US:
+    operators:
+      count: 37453
+      text: 37,453 businesses (IBISWorld 2026)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/appliance-repair/1710/
+      label: unlabeled
+    incumbent_software: Workiz, ServiceWorks, Rossware
+    pain_signals:
+    - text: Owners call ServiceWorks expensive and hard to onboard; Rossware costly and hard to learn
+      urls:
+      - https://www.reddit.com/r/ApplianceTechTalk/comments/1rhp57n/any_opinions_on_service_works/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,44 @@
+slug: freight-brokers
+name: Freight brokers (small)
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: mild
+      reason: office-based brokerage, but recurring and compliance-bound
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (4): office-based brokerage, but recurring and compliance-bound'
+regions:
+  US:
+    operators:
+      count: 25074
+      text: 25,074 active broker authorities (FMCSA, May 2026)
+      source_url: https://ai.fmcsa.dot.gov/RegistrationStatistics
+      label: unlabeled
+    incumbent_software: Rose Rocket, Turvo, Revenova
+    pain_signals:
+    - text: Small brokers call TMS tools complex, buggy and slow to add features; Rose Rocket criticised for per-record pricing
+      urls:
+      - https://www.reddit.com/r/FreightBrokers/comments/1ik8j2x/anyone_use_rocket_rocket_platform_that_launched/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: office-based brokerage, but recurring and compliance-bound
+    recurring_revenue: 'yes'
+    software_saturation: unknown

@@ -1,0 +1,45 @@
+slug: medical-waste-haulers
+name: Medical waste haulers
+aliases: []
+sector: Waste & environmental
+skills:
+- routing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: regulated medical waste, recurring'
+regions:
+  US:
+    operators:
+      count: 887
+      text: 887 medical waste disposal businesses (IBISWorld 2026, +6.6% a year 2021–2026)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/medical-waste-disposal-services/4182/
+      label: unlabeled
+    incumbent_software: RouteStar, Smart Service, Routeware
+    pain_signals:
+    - text: 'RouteStar admin review on Capterra (Oct 2018, old): "We consistently have to re-route the data base which can be frustrating at times, especially on busy mornings"; a 2018 IT admin says the route map does not work and some features cost extra. Reviewers'' industry not stated'
+      urls:
+      - https://www.capterra.com/p/172813/RouteStar-Solutions/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: regulated medical waste, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown

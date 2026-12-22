@@ -1,0 +1,46 @@
+slug: short-term-rental-managers
+name: Short-term rental managers
+aliases: []
+sector: Property & storage
+skills:
+- payments & billing
+- accounting sync
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: vacation stays are leisure, paid for fun
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): vacation stays are leisure, paid for fun'
+regions:
+  US:
+    operators:
+      count: 25000
+      text: ~25,000 vacation-rental management companies (Hostfully 2021 stats; older)
+      source_url: https://www.hostfully.com/wp-content/uploads/2022/09/Hostfully-2021-VR-Industry-Stats-1.pdf
+      label: unlabeled
+    incumbent_software: OwnerRez, Hostaway, Guesty
+    pain_signals:
+    - text: Hostaway users report steep price increases and billing confusion; OwnerRez users report weak accounting and duplicate imports
+      urls:
+      - https://www.reddit.com/r/ShortTermRentals/comments/1tgzgx0/a_30_increase_in_my_hostaway_subscription/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

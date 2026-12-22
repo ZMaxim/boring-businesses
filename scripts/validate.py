@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""Validate data/niches/*.yaml against schema/niche.schema.json plus repo rules.
+
+Checks: required fields, no unknown fields, allowed values, slug equals file name,
+unique slugs, names and aliases, a source link for every number, pain links are URLs,
+boring verdict consistent with the five checks, region keys, and no suitability-rating fields.
+Needs PyYAML and jsonschema.
+"""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+NICHES = ROOT / "data" / "niches"
+SCHEMA = ROOT / "schema" / "niche.schema.json"
+
+TOP = ["slug", "name", "aliases", "sector", "skills", "boring", "regions"]
+TOP_OPTIONAL = ["incumbent_software", "pain_signals"]
+REGION = ["operators", "incumbent_software", "pain_signals", "buyer", "regulation",
+          "recurring_revenue", "software_saturation"]
+REGION_OPTIONAL = ["note"]
+SECTORS = ["Property & storage", "Auto & transport", "Personal care & beauty",
+           "Natural, health products & wellness", "Home & trade services", "Food & hospitality",
+           "Health & clinic back office", "Education & childcare", "Agriculture",
+           "Waste & environmental", "Professional services", "Events", "Pets",
+           "Light manufacturing & print", "Payments & cash services", "Energy & oilfield services"]
+SKILLS = ["scheduling", "routing", "dispatch", "compliance records", "payments & billing",
+          "accounting sync", "integrations", "mobile field app", "inventory", "estimates & quotes",
+          "CRM", "POS", "reporting", "documents & paperwork", "AI / voice agent", "hardware & devices"]
+PAIN_FLAGS = ["paraphrase", "old", "vendor-seeded", "customer-side", "no-operator-complaint", "mostly-positive"]
+CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
+          "physical_local_recurring_or_compliance", "run_by_operators"]
+RESULTS = ["pass", "mild", "fail", "unrecorded"]
+VERDICTS = ["Boring", "Borderline", "Not boring"]
+LABELS = ["verified", "estimate", "unlabeled", "unknown"]
+BANNED_KEYS = {"fit", "fit_reason", "score", "rating", "rank", "priority", "suitability"}
+SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+URL = re.compile(r"^https?://\S+$")
+ISO_REGIONS = {
+    "AD", "AE", "AF", "AG", "AI", "AL", "AM", "AO", "AQ", "AR", "AS", "AT", "AU", "AW", "AX", "AZ",
+    "BA", "BB", "BD", "BE", "BF", "BG", "BH", "BI", "BJ", "BL", "BM", "BN", "BO", "BQ", "BR", "BS",
+    "BT", "BV", "BW", "BY", "BZ", "CA", "CC", "CD", "CF", "CG", "CH", "CI", "CK", "CL", "CM", "CN",
+    "CO", "CR", "CU", "CV", "CW", "CX", "CY", "CZ", "DE", "DJ", "DK", "DM", "DO", "DZ", "EC", "EE",
+    "EG", "EH", "ER", "ES", "ET", "FI", "FJ", "FK", "FM", "FO", "FR", "GA", "GB", "GD", "GE", "GF",
+    "GG", "GH", "GI", "GL", "GM", "GN", "GP", "GQ", "GR", "GS", "GT", "GU", "GW", "GY", "HK", "HM",
+    "HN", "HR", "HT", "HU", "ID", "IE", "IL", "IM", "IN", "IO", "IQ", "IR", "IS", "IT", "JE", "JM",
+    "JO", "JP", "KE", "KG", "KH", "KI", "KM", "KN", "KP", "KR", "KW", "KY", "KZ", "LA", "LB", "LC",
+    "LI", "LK", "LR", "LS", "LT", "LU", "LV", "LY", "MA", "MC", "MD", "ME", "MF", "MG", "MH", "MK",
+    "ML", "MM", "MN", "MO", "MP", "MQ", "MR", "MS", "MT", "MU", "MV", "MW", "MX", "MY", "MZ", "NA",
+    "NC", "NE", "NF", "NG", "NI", "NL", "NO", "NP", "NR", "NU", "NZ", "OM", "PA", "PE", "PF", "PG",
+    "PH", "PK", "PL", "PM", "PN", "PR", "PS", "PT", "PW", "PY", "QA", "RE", "RO", "RS", "RU", "RW",
+    "SA", "SB", "SC", "SD", "SE", "SG", "SH", "SI", "SJ", "SK", "SL", "SM", "SN", "SO", "SR", "SS",
+    "ST", "SV", "SX", "SY", "SZ", "TC", "TD", "TF", "TG", "TH", "TJ", "TK", "TL", "TM", "TN", "TO",
+    "TR", "TT", "TV", "TW", "TZ", "UA", "UG", "UM", "US", "UY", "UZ", "VA", "VC", "VE", "VG", "VI",
+    "VN", "VU", "WF", "WS", "YE", "YT", "ZA", "ZM", "ZW",
+}
+NAMED_REGIONS = {"North America"}
+
+errors = []
+
+
+def err(path, msg):
+    errors.append(f"{path.relative_to(ROOT)}: {msg}")
+
+
+def keys(path, obj, required, where, optional=()):
+    if not isinstance(obj, dict):
+        err(path, f"{where} must be a mapping")
+        return False
+    allowed = set(required) | set(optional)
+    for k in required:
+        if k not in obj:
+            err(path, f"{where} missing '{k}'")
+    for k in obj:
+        if k not in allowed:
+            err(path, f"{where} unknown field '{k}'")
+    return True
+
+
+def one_of(path, value, allowed, where):
+    if value not in allowed:
+        err(path, f"{where} is {value!r}, allowed: {', '.join(allowed)}")
+
+
+def text(path, value, where, allow_empty=False):
+    if not isinstance(value, str) or (not allow_empty and not value.strip()):
+        err(path, f"{where} must be {'a string' if allow_empty else 'a non-empty string'}")
+        return False
+    return True
+
+
+def url_or_none(path, value, where):
+    if value is not None and not (isinstance(value, str) and URL.match(value)):
+        err(path, f"{where} must be an http(s) link or null")
+
+
+def url_list(path, value, where):
+    if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
+        err(path, f"{where} must be a list of http(s) links")
+        return
+    if len(set(value)) != len(value):
+        err(path, f"{where} has duplicates")
+    for i, v in enumerate(value):
+        if not URL.match(v):
+            err(path, f"{where}[{i}] must be an http(s) link")
+
+
+def str_list(path, value, where, allowed=None):
+    if not isinstance(value, list) or not all(isinstance(v, str) for v in value):
+        err(path, f"{where} must be a list of strings")
+        return []
+    if len(set(value)) != len(value):
+        err(path, f"{where} has duplicates")
+    if allowed is not None:
+        for v in value:
+            one_of(path, v, allowed, f"{where} item")
+    return value
+
+
+def banned(path, obj, where=""):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if str(k).lower() in BANNED_KEYS:
+                err(path, f"suitability field '{where}{k}' is not allowed; keep entries neutral")
+            banned(path, v, f"{where}{k}.")
+    elif isinstance(obj, list):
+        for v in obj:
+            banned(path, v, where)
+
+
+def check_boring(path, b):
+    if not keys(path, b, ["checks", "verdict", "reason"], "boring"):
+        return
+    text(path, b.get("reason"), "boring.reason")
+    verdict = b.get("verdict")
+    one_of(path, verdict, VERDICTS, "boring.verdict")
+    checks = b.get("checks")
+    if not keys(path, checks, CHECKS, "boring.checks"):
+        return
+    results = []
+    for c in CHECKS:
+        item = checks.get(c)
+        if keys(path, item, ["result", "reason"], f"boring.checks.{c}"):
+            one_of(path, item.get("result"), RESULTS, f"boring.checks.{c}.result")
+            text(path, item.get("reason"), f"boring.checks.{c}.reason", allow_empty=True)
+            results.append(item.get("result"))
+    if len(results) != 5:
+        return
+    possible = possible_verdicts(results)
+    if verdict in VERDICTS and verdict not in possible:
+        err(path, f"boring.verdict is {verdict} but the recorded checks allow {', '.join(sorted(possible))}")
+
+
+def verdict_from_counts(fails, milds):
+    if fails >= 2:
+        return "Not boring"
+    if fails == 1 or milds >= 2:
+        return "Borderline"
+    return "Boring"
+
+
+def possible_verdicts(results):
+    """Verdicts still possible if each unrecorded check is later pass, mild or fail."""
+    from itertools import product
+    recorded = [r for r in results if r != "unrecorded"]
+    missing = results.count("unrecorded")
+    if missing == 0:
+        return {verdict_from_counts(recorded.count("fail"), recorded.count("mild"))}
+    possible = set()
+    base_fails, base_milds = recorded.count("fail"), recorded.count("mild")
+    for fill in product(["pass", "mild", "fail"], repeat=missing):
+        possible.add(verdict_from_counts(base_fails + fill.count("fail"), base_milds + fill.count("mild")))
+    return possible
+
+
+def check_operators(path, ops, where):
+    if not keys(path, ops, ["count", "text", "source_url", "label"], where):
+        return
+    count = ops.get("count")
+    if count is not None and (not isinstance(count, int) or isinstance(count, bool) or count < 0):
+        err(path, f"{where}.count must be a non-negative integer or null")
+    text(path, ops.get("text"), f"{where}.text")
+    url_or_none(path, ops.get("source_url"), f"{where}.source_url")
+    one_of(path, ops.get("label"), LABELS, f"{where}.label")
+    has_number = count is not None or (isinstance(ops.get("text"), str) and re.search(r"\d", ops["text"]))
+    if has_number and not ops.get("source_url"):
+        err(path, f"{where} has a number but no source_url")
+    if ops.get("label") == "unknown" and count is not None:
+        err(path, f"{where}.label is unknown but {where}.count is set")
+    if ops.get("label") != "unknown" and count is None and not has_number:
+        err(path, f"{where} has no number; label should be unknown")
+
+
+def check_pains(path, pains, where):
+    if not isinstance(pains, list):
+        err(path, f"{where} must be a list")
+        return
+    for i, p in enumerate(pains):
+        pw = f"{where}[{i}]"
+        if keys(path, p, ["text", "urls", "flags"], pw):
+            text(path, p.get("text"), f"{pw}.text")
+            url_list(path, p.get("urls"), f"{pw}.urls")
+            str_list(path, p.get("flags"), f"{pw}.flags", PAIN_FLAGS)
+
+
+def check_region(path, region, block):
+    where = f"regions.{region}"
+    if not keys(path, block, REGION, where, REGION_OPTIONAL):
+        return
+    check_operators(path, block.get("operators"), f"{where}.operators")
+    text(path, block.get("incumbent_software"), f"{where}.incumbent_software", allow_empty=True)
+    check_pains(path, block.get("pain_signals"), f"{where}.pain_signals")
+    if "note" in block:
+        text(path, block.get("note"), f"{where}.note", allow_empty=True)
+    text(path, block.get("buyer"), f"{where}.buyer", allow_empty=True)
+    reg = block.get("regulation")
+    if keys(path, reg, ["level", "note"], f"{where}.regulation"):
+        one_of(path, reg.get("level"), ["light", "moderate", "heavy", "unknown"], f"{where}.regulation.level")
+        text(path, reg.get("note"), f"{where}.regulation.note", allow_empty=True)
+    one_of(path, block.get("recurring_revenue"), ["yes", "partly", "no", "unknown"], f"{where}.recurring_revenue")
+    one_of(path, block.get("software_saturation"), ["few", "some", "crowded", "unknown"], f"{where}.software_saturation")
+
+
+def validate(path, seen):
+    try:
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        err(path, f"invalid YAML: {e}")
+        return
+    if not keys(path, d, TOP, "top level", TOP_OPTIONAL):
+        return
+    banned(path, d)
+    if "incumbent_software" in d:
+        text(path, d.get("incumbent_software"), "incumbent_software", allow_empty=True)
+    if "pain_signals" in d:
+        check_pains(path, d.get("pain_signals"), "pain_signals")
+
+    slug = d.get("slug")
+    if not (isinstance(slug, str) and SLUG.match(slug)):
+        err(path, f"slug {slug!r} must be lowercase words joined by hyphens")
+    elif slug != path.stem:
+        err(path, f"slug '{slug}' does not match file name '{path.stem}'")
+
+    name = d.get("name")
+    text(path, name, "name")
+    aliases = str_list(path, d.get("aliases"), "aliases")
+    for label, value in [("slug", slug), ("name", name)] + [("alias", a) for a in aliases]:
+        if not isinstance(value, str):
+            continue
+        key = value.strip().lower()
+        if key in seen and seen[key][0] != path:
+            err(path, f"{label} '{value}' duplicates {seen[key][1]} in {seen[key][0].name}")
+        elif key in seen and label != "slug" and seen[key][1] != "slug":
+            err(path, f"{label} '{value}' repeats {seen[key][1]} in the same file")
+        else:
+            seen[key] = (path, label)
+
+    one_of(path, d.get("sector"), SECTORS, "sector")
+    str_list(path, d.get("skills"), "skills", SKILLS)
+    check_boring(path, d.get("boring"))
+
+    regions = d.get("regions")
+    if not isinstance(regions, dict) or not regions:
+        err(path, "regions must be a non-empty mapping")
+        return d
+    for region, block in regions.items():
+        if not (isinstance(region, str) and (region in ISO_REGIONS or region in NAMED_REGIONS)):
+            err(path, f"region key {region!r} must be an ISO 3166-1 alpha-2 country code or an allowed named region")
+            continue
+        check_region(path, region, block)
+    return d
+
+
+def jsonschema_pass(docs):
+    try:
+        import json
+        import jsonschema
+    except ImportError:
+        errors.append("jsonschema is required: pip install -r requirements.txt")
+        return
+    schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
+    v = jsonschema.Draft202012Validator(schema)
+    for path, d in docs:
+        for e in v.iter_errors(d):
+            err(path, "schema: " + e.message)
+
+
+def main():
+    files = sorted(NICHES.glob("*.yaml"))
+    if not files:
+        print("no niche files in data/niches")
+        return 1
+    stray = [p.name for p in NICHES.iterdir() if p.suffix != ".yaml"]
+    if stray:
+        errors.append("data/niches: non-YAML files: " + ", ".join(sorted(stray)))
+    seen, docs = {}, []
+    for path in files:
+        d = validate(path, seen)
+        if d is not None:
+            docs.append((path, d))
+    jsonschema_pass(docs)
+    if errors:
+        print("\n".join(errors))
+        print(f"{len(errors)} error(s) in {len(files)} niche files")
+        return 1
+    print(f"ok: {len(files)} niche files valid")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

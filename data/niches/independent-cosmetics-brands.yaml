@@ -1,0 +1,44 @@
+slug: independent-cosmetics-brands
+name: Independent cosmetics brands (MoCRA)
+aliases: []
+sector: Personal care & beauty
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: beauty and image products
+    needed_not_wanted:
+      result: fail
+      reason: wanted
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: fail
+      reason: brand founders rather than operators
+  verdict: Not boring
+  reason: Fails (1) beauty and image products, (2) wanted, and (5) brand founders rather than operators
+regions:
+  US:
+    operators:
+      count: 21000
+      text: FDA reports 21,000+ active cosmetic facility registrations
+      source_url: https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products
+      label: unlabeled
+    incumbent_software: Chemdex (safety assessment)
+    pain_signals:
+    - text: No owner complaint found; small firms under $1M average sales are largely exempt from registration
+      urls: []
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

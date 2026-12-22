@@ -1,0 +1,44 @@
+slug: electrical-contractors
+name: Electrical contractors
+aliases: []
+sector: Home & trade services
+skills:
+- estimates & quotes
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: electrical repairs and code work, must-pay'
+regions:
+  US:
+    operators:
+      count: 83342
+      text: 83,342 employer establishments (Census CBP 2023, NAICS 238210, via Optracs); 76.9% have fewer than 10 employees
+      source_url: https://optracs.com/research/
+      label: unlabeled
+    incumbent_software: ServiceTitan, Jobber, Housecall Pro; estimating Accubid, Bluebeam
+    pain_signals:
+    - text: 'Electrical contractor on r/electricians (about May 2026): "We tried ServiceTitan, but for the cost we were extremely disappointed with the support and the workflow just really did not work for us."'
+      urls:
+      - https://www.reddit.com/r/electricians/comments/1tglzkr/software_recommendations/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

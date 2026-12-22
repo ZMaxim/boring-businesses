@@ -1,0 +1,45 @@
+slug: phone-and-electronics-repair-shops
+name: Phone & electronics repair shops
+aliases: []
+sector: Auto & transport
+skills:
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: broken devices, must-pay repair'
+regions:
+  US:
+    operators:
+      count: 1447
+      text: 1,447 cell phone repair businesses (IBISWorld 2025, down 1.8% a year 2020–2025; IBISWorld expects the market to decline over the next five years)
+      source_url: https://www.ibisworld.com/united-states/industry/cell-phone-repair/5802/
+      label: unlabeled
+    incumbent_software: RepairDesk, RepairShopr, RepairQ
+    pain_signals:
+    - text: 'Repair shop poster on r/iPhoneTechs, "RepairDesk Sucks" (about Oct 2024, roughly two years old): "From their so called integrations to their outdated help center to the awful layout and poor tech stack."'
+      urls:
+      - https://www.reddit.com/r/iPhoneTechs/comments/1g7ogny/repairdesk_sucks/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

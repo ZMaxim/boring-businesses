@@ -1,0 +1,45 @@
+slug: nail-salons
+name: Nail salons
+aliases: []
+sector: Personal care & beauty
+skills:
+- scheduling
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: nail care is appearance, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): nail care is appearance, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 34914
+      text: 34,914 employer salons (BLS QCEW Q2 2026, via neur.co)
+      source_url: https://www.neur.co/data/nail-salons
+      label: unlabeled
+    incumbent_software: Square Appointments, Booksy, GlossGenius
+    pain_signals:
+    - text: Owners say tools suit solo techs, not walk-ins or multi-service salons
+      urls:
+      - https://www.reddit.com/r/hairstylist/comments/1c6fbxp/online_booking_for_salons/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,44 @@
+slug: land-surveying-firms
+name: Land surveying firms
+aliases: []
+sector: Professional services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: needed for property deals and permits, compliance'
+regions:
+  US:
+    operators:
+      count: 6927
+      text: 6,927 firms (SUSB 2022, via surveyorhires)
+      source_url: https://www.surveyorhires.com/research/how-many-land-surveying-companies-are-there/
+      label: unlabeled
+    incumbent_software: Kudurru Stone
+    pain_signals:
+    - text: One owner found onboarding and templates weaker than expected
+      urls:
+      - https://www.reddit.com/r/Surveying/comments/18nktb6/kudurru_stone_is_not_worth_the_hassle/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: needed for property deals and permits, compliance
+    recurring_revenue: unknown
+    software_saturation: unknown

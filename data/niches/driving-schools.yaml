@@ -1,0 +1,44 @@
+slug: driving-schools
+name: Driving schools
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: licensing requirement, local'
+regions:
+  US:
+    operators:
+      count: 2648
+      text: 2,648 employer establishments (Census 2023)
+      source_url: https://naicscodes.org/code/611692-automobile-driving-schools/
+      label: unlabeled
+    incumbent_software: DaySmart, DrivingSchool.Software, Zutobi
+    pain_signals:
+    - text: Owners report DaySmart support slow and software dated
+      urls:
+      - https://www.reddit.com/r/smallbusiness/comments/1e6rxwd/alternative_to_daysmart/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: licensing requirement, local
+    recurring_revenue: unknown
+    software_saturation: unknown

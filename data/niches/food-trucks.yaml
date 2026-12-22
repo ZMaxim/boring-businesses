@@ -1,0 +1,44 @@
+slug: food-trucks
+name: Food trucks
+aliases: []
+sector: Food & hospitality
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: lifestyle and passion business
+    needed_not_wanted:
+      result: fail
+      reason: food bought for fun
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Not boring
+  reason: Fails (1) lifestyle and passion business and (2) food bought for fun
+regions:
+  US:
+    operators:
+      count: 88353
+      text: 88,353 businesses (IBISWorld 2026)
+      source_url: https://www.ibisworld.com/united-states/industry/food-trucks/4322/
+      label: unlabeled
+    incumbent_software: Square, Clover, TruckPortal
+    pain_signals:
+    - text: Owners report Square outages and Clover's weak restaurant features
+      urls:
+      - https://www.reddit.com/r/foodtrucks/comments/1frcj6m/what_are_the_pros_and_cons_of_your_pos_system/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

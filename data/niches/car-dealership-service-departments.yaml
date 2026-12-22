@@ -1,0 +1,48 @@
+slug: car-dealership-service-departments
+name: Car dealership service departments (AI service advisor)
+aliases: []
+sector: Auto & transport
+skills:
+- AI / voice agent
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: vehicle repair and maintenance, must-pay'
+regions:
+  US:
+    operators:
+      count: 16990
+      text: 16,990 franchised light-vehicle dealerships (NADA Data 2025), which wrote more than 276 million repair orders; 90.5% of owners run 1–5 dealerships
+      source_url: https://www.nada.org/nada/newsdata/nada-data
+      label: unlabeled
+    incumbent_software: Numa, STELLA Automotive AI, Impel, myKaarma (prices not published); Kimoby Voice ($600/month add-on, kimoby.com/pricing); AutoService AI ($499–$1,299 per rooftop/month, vendor comparison page); Botcadence ($299/month)
+    pain_signals:
+    - text: 'Service advisor in r/serviceadvisors "Phones phones phones" (Sep 2024, about two years old): "When I was hired here all I could hear was how bad we were with call backs, and it feels like my other advisors are actively avoiding it." CDK Global survey article (Feb 2025, vendor-authored, customer-side): "Forty percent of Service customers had this experience" of holds, transfers, callbacks or unanswered calls'
+      urls:
+      - https://www.reddit.com/r/serviceadvisors/comments/1fnk0fg/phones_phones_phones/
+      - https://www.cdkglobal.com/insights/how-unanswered-calls-hurt-service-department-satisfaction
+      flags:
+      - old
+      - vendor-seeded
+      - customer-side
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

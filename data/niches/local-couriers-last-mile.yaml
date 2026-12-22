@@ -1,0 +1,47 @@
+slug: local-couriers-last-mile
+name: Local couriers / last-mile
+aliases:
+- last-mile delivery
+- courier services
+sector: Auto & transport
+skills:
+- routing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: delivery work for businesses, recurring'
+regions:
+  US:
+    operators:
+      count: 2542243
+      text: 2,542,243 courier businesses (IBISWorld 2026; mostly one-person)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/couriers-local-delivery-services/1950/
+      label: unlabeled
+    incumbent_software: Pigee, Mile1
+    pain_signals:
+    - text: Owners say route planners are expensive, especially per-driver pricing
+      urls:
+      - https://www.reddit.com/r/couriersofreddit/comments/1dvmjuh/too_expensive_route_planners/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

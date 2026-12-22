@@ -1,0 +1,49 @@
+slug: independent-natural-health-food-stores
+name: Independent natural / health food stores
+aliases:
+- health food stores
+- natural food stores
+sector: Natural, health products & wellness
+skills:
+- inventory
+- POS
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: natural and health foods are a lifestyle choice, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): natural and health foods are a lifestyle choice, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 5513
+      text: 5,513 independent natural retailers and co-ops (Retail Insights 2026)
+      source_url: https://www.wholefoodsmagazine.com/articles/17901-retail-insights-2026-retail-universe-for-us-premium-natural-organic-foods-supplements-and-personal-care
+      label: unlabeled
+    incumbent_software: Markt POS, Vori, Keystroke
+    pain_signals:
+    - text: Owners cite complex inventory and slow POS (older thread)
+      urls:
+      - https://www.reddit.com/r/smallbusiness/comments/rq80p/point_of_sale_systems_which_do_you_use_and_why/
+      flags:
+      - paraphrase
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

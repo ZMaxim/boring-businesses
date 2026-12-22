@@ -1,0 +1,45 @@
+slug: plant-nurseries-and-greenhouses
+name: Plant nurseries & greenhouses
+aliases: []
+sector: Agriculture
+skills:
+- inventory
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: garden plants are partly wanted
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): garden plants are partly wanted'
+regions:
+  US:
+    operators:
+      count: 6437
+      text: 6,437 nursery-stock operations (USDA 2024)
+      source_url: https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Census_of_Horticulture_Specialties/HORTIC.txt
+      label: unlabeled
+    incumbent_software: Silver Fern, Agriware 365
+    pain_signals:
+    - text: Small nurseries build spreadsheets because inventory tools are inadequate
+      urls:
+      - https://www.reddit.com/r/Horticulture/comments/1pktu0b/plant_stores_and_small_nurseries_inventory/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

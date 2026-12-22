@@ -1,0 +1,46 @@
+slug: pet-grooming-boarding-and-daycare
+name: Pet grooming, boarding & daycare
+aliases: []
+sector: Pets
+skills:
+- scheduling
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: grooming is partly appearance, but boarding and daycare are needed
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): grooming is partly appearance, but boarding and daycare are needed'
+regions:
+  US:
+    operators:
+      count: 199510
+      text: 199,510 businesses (IBISWorld 2026, +4.6%)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/pet-grooming-boarding/1735/
+      label: unlabeled
+    incumbent_software: Gingr, PetExec, MoeGo
+    pain_signals:
+    - text: Owners report Gingr checkout/reporting bugs, weak support and grooming-scheduling pain
+      urls:
+      - https://www.reddit.com/r/DogDayCare/comments/1vizi5y/i_need_a_gingr_sherpa/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

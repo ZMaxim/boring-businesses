@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Regenerate data/index.csv and data/index.json from data/niches/*.yaml.
+
+One row per niche-region, so a reader can filter by country or named region.
+
+Usage: python3 scripts/build_index.py          rewrite the index files
+       python3 scripts/build_index.py --check  exit 1 if they are out of date
+"""
+import csv
+import io
+import json
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+NICHES = ROOT / "data" / "niches"
+CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
+          "physical_local_recurring_or_compliance", "run_by_operators"]
+COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
+           "operator_label", "skills", "buyer", "regulation", "recurring_revenue",
+           "software_saturation", "boring_verdict"] + [f"check_{c}" for c in CHECKS] + ["file"]
+
+
+def load_niches():
+    docs = []
+    for path in sorted(NICHES.glob("*.yaml")):
+        docs.append(yaml.safe_load(path.read_text(encoding="utf-8")))
+    return sorted(docs, key=lambda d: d["slug"])
+
+
+def flatten(d, region, block):
+    ops = block["operators"]
+    row = {
+        "slug": d["slug"],
+        "name": d["name"],
+        "aliases": "; ".join(d["aliases"]),
+        "sector": d["sector"],
+        "region": region,
+        "operator_count": "" if ops["count"] is None else ops["count"],
+        "operator_label": ops["label"],
+        "skills": "; ".join(d["skills"]),
+        "buyer": block["buyer"],
+        "regulation": block["regulation"]["level"],
+        "recurring_revenue": block["recurring_revenue"],
+        "software_saturation": block["software_saturation"],
+        "boring_verdict": d["boring"]["verdict"],
+        "file": f"data/niches/{d['slug']}.yaml",
+    }
+    for c in CHECKS:
+        row[f"check_{c}"] = d["boring"]["checks"][c]["result"]
+    return row
+
+
+def render(docs):
+    rows = []
+    for d in docs:
+        for region in sorted(d["regions"]):
+            rows.append(flatten(d, region, d["regions"][region]))
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=COLUMNS, lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
+    return buf.getvalue(), json.dumps(rows, indent=2, ensure_ascii=False) + "\n"
+
+
+def main():
+    csv_text, json_text = render(load_niches())
+    targets = {ROOT / "data" / "index.csv": csv_text, ROOT / "data" / "index.json": json_text}
+    if "--check" in sys.argv:
+        stale = [p.name for p, text in targets.items()
+                 if not p.exists() or p.read_text(encoding="utf-8") != text]
+        if stale:
+            print("out of date: " + ", ".join(stale) + ". Run: python3 scripts/build_index.py")
+            return 1
+        print("index up to date")
+        return 0
+    for p, text in targets.items():
+        p.write_text(text, encoding="utf-8")
+    print(f"wrote data/index.csv and data/index.json ({csv_text.count(chr(10)) - 1} niche-region rows)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

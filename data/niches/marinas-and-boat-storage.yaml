@@ -1,0 +1,44 @@
+slug: marinas-and-boat-storage
+name: Marinas & boat storage
+aliases: []
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: boats are leisure; slips and storage serve a hobby
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): boats are leisure; slips and storage serve a hobby'
+regions:
+  US:
+    operators:
+      count: null
+      text: ~10,000–12,000 marinas under a broad definition (Marina World)
+      source_url: https://www.marinaworld.com/news/the-worlds-biggest-domestic-marina-market
+      label: unlabeled
+    incumbent_software: Dockwa, DockMaster
+    pain_signals:
+    - text: Operators call legacy DockMaster clunky, behind on features, and buggy after updates
+      urls:
+      - https://www.reddit.com/r/boating/comments/1oqyoqt/what_sucks_in_the_marina_management_software_that/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

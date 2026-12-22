@@ -1,0 +1,45 @@
+slug: rv-parks-and-campgrounds
+name: RV parks & campgrounds
+aliases: []
+sector: Property & storage
+skills:
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: campground stays are leisure, paid for fun rather than need
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): campground stays are leisure, paid for fun rather than need'
+regions:
+  US:
+    operators:
+      count: 27409
+      text: 27,409 campgrounds, 20,467 with RV sites (RVIA); IBISWorld counts 16,992 businesses
+      source_url: https://www.rvia.org/system/files/media/file/RVIA%20Campground%20Industry%20Market%20Analysis.pdf
+      label: unlabeled
+    incumbent_software: Campspot, RoverPass, Bonfire
+    pain_signals:
+    - text: Owners report Bonfire dropping guest data, weak mobile, and lock-out after processor changes
+      urls:
+      - https://www.capterra.com/p/171000/Bonfire/reviews/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

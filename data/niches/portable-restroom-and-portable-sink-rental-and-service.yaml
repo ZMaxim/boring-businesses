@@ -1,0 +1,46 @@
+slug: portable-restroom-and-portable-sink-rental-and-service
+name: Portable restroom & portable sink rental and service
+aliases: []
+sector: Waste & environmental
+skills:
+- accounting sync
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: sanitation at sites without plumbing, regulation'
+regions:
+  US:
+    operators:
+      count: 3489
+      text: 3,489 portable toilet rental businesses (IBISWorld 2025, +3.6% a year 2020–2025); PSAI says about 1,200 US businesses focus mainly on portable sanitation
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/portable-toilet-rental/4716/
+      label: unlabeled
+    incumbent_software: ServiceCore, The Service Program
+    pain_signals:
+    - text: 'Old reviews: office manager (Jan 2021) says ServiceCore''s QuickBooks sync "dumps everything into the parent account not the subs which has made our quickbooks a complete mess"; another (Jan 2021) cites "No rental minimums available"'
+      urls:
+      - https://www.capterra.com/p/158918/ServiceCore/reviews/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: sanitation at sites without plumbing, regulation
+    recurring_revenue: unknown
+    software_saturation: unknown

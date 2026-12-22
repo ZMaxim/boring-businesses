@@ -1,0 +1,37 @@
+# Contributing
+
+Contributions are welcome: new niches, better sources, corrections, extra regions, and filling in fields marked `unknown`.
+
+## How to contribute
+1. Fork the repo and create a branch.
+2. Make your change in `data/niches/`. One file per niche, named `<slug>.yaml`.
+3. Install the tools: `pip install -r requirements.txt`.
+4. Regenerate the index: `python3 scripts/build_index.py`.
+5. Check: `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`.
+6. Open a pull request and fill in the template.
+
+To add a niche, follow `skills/add-business/SKILL.md`. Agents can use it directly. Other skills, if added later, live in `skills/<skill-name>/SKILL.md`.
+
+## Regions
+Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list or pain signal from one region into another.
+
+## Evidence rules
+- Every number needs a source link in the same file.
+- Quotes are verbatim and linked. If the text is not a verbatim quote, add the `paraphrase` flag. Also mark threads older than about two years, vendor-seeded or vendor-authored threads, and customer-side complaints in `flags`.
+- A pain signal may cite several pages; put every link in `urls`.
+- Label a count `verified` only when it was checked on the cited source and is not a modeled or secondary figure. A source page using the word "verified" is not enough. Label a count `estimate` only when the source text itself says estimate. Use `unlabeled` when there is a sourced figure but certainty was not established. Use `unknown` when there is no credible figure.
+- If software or pain evidence was not recorded for a specific region, keep it at the top level and say so in the region `note`. Do not copy it into each region.
+- Do not invent numbers, software names, quotes or links. Use `unknown`, `null` or an empty value.
+- Use free public sources, read by hand. No bulk scraping, sign-ups, paid sources or contacting people.
+
+## Neutral entries
+Entries describe the niche, not whether it suits anyone in particular. Do not add suitability scores, rankings or personal judgments. Fill `skills`, and each region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation`, only from evidence.
+
+## Boring or not
+Record all five boring checks. Borderline and Not boring niches may be listed too, with the checks they fail, so readers can judge for themselves. Leave a check `unrecorded` rather than inventing a reason.
+
+## Generated files
+`data/index.csv` and `data/index.json` are generated. Never edit them by hand; regenerate them. If two pull requests conflict in the index, regenerate it after merging the YAML changes.
+
+## License
+By contributing, you agree that your data contributions are licensed under CC BY 4.0 (`LICENSE-DATA`) and code contributions under MIT (`LICENSE`). Quoted third-party text and cited figures remain under their original owners' rights and are not relicensed by this repo.

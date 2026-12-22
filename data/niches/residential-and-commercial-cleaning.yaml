@@ -1,0 +1,44 @@
+slug: residential-and-commercial-cleaning
+name: Residential & commercial cleaning
+aliases: []
+sector: Home & trade services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: hygiene, recurring'
+regions:
+  US:
+    operators:
+      count: 83452
+      text: 83,452 employer businesses (BLS Q2 2026, via neur.co)
+      source_url: https://www.neur.co/data/cleaning-services
+      label: unlabeled
+    incumbent_software: Jobber, ZenMaid, Housecall Pro
+    pain_signals:
+    - text: Owners say Jobber nickel-and-dimes for reminders and reviews
+      urls:
+      - https://www.reddit.com/r/cleaningbusiness/comments/1uqh7kc/why_jobber/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

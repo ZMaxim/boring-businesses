@@ -1,0 +1,45 @@
+slug: chiropractic-and-physical-therapy
+name: Chiropractic & physical therapy
+aliases: []
+sector: Health & clinic back office
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: some chiropractic care is elective wellness
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): some chiropractic care is elective wellness'
+regions:
+  US:
+    operators:
+      count: 40179
+      text: 40,179 chiropractic offices (Census 2022); ~45,771 PT practices listed
+      source_url: https://data.census.gov/table/CBP2022.CB2200CBP?n=62131
+      label: unlabeled
+    incumbent_software: WebPT, Emerge, Prompt Health
+    pain_signals:
+    - text: PT owners report WebPT billing delays, outages and slow support
+      urls:
+      - https://www.reddit.com/r/physicaltherapy/comments/1bn37ui/webpt_billingreviews/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

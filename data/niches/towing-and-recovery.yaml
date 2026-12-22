@@ -1,0 +1,44 @@
+slug: towing-and-recovery
+name: Towing & recovery
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: breakdowns and impounds, must-pay'
+regions:
+  US:
+    operators:
+      count: 40065
+      text: ~40,065 businesses (IBISWorld 2026); trade body says 35,000+
+      source_url: https://www.ibisworld.com/united-states/industry/automobile-towing/1206/
+      label: unlabeled
+    incumbent_software: Towbook, Traxero, VortechPro
+    pain_signals:
+    - text: Owners report Towbook crashes, vanishing impound vehicles and error messages; others are happy with it
+      urls:
+      - https://www.reddit.com/r/Hookit/comments/13e1ugw/towbook/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

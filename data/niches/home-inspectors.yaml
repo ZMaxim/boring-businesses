@@ -1,0 +1,45 @@
+slug: home-inspectors
+name: Home inspectors
+aliases: []
+sector: Home & trade services
+skills:
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: needed for home sales, local'
+regions:
+  US:
+    operators:
+      count: null
+      text: No official count; estimates of 20,000–30,000 active inspectors
+      source_url: https://homeinspectormarketing.co/home-inspection-industry-statistics/
+      label: estimate
+    incumbent_software: Spectora, HomeGauge, Palmtech
+    pain_signals:
+    - text: Spectora users report bugs, laggy mobile and client-facing ads
+      urls:
+      - https://www.reddit.com/r/HomeInspections/comments/1s90jwg/fucking_spectora/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,48 @@
+slug: hoa-community-associations
+name: HOA / community associations
+aliases:
+- community associations
+- HOA management
+sector: Property & storage
+skills:
+- payments & billing
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: association compliance and dues, recurring'
+regions:
+  US:
+    operators:
+      count: 373000
+      text: 373,000 community associations (CAI Foundation, end 2025; includes condos and co-ops)
+      source_url: https://foundation.caionline.org/publications/factbook/statistical-review/
+      label: unlabeled
+    incumbent_software: PayHOA, TOPS (Enumerate), Vantaca (management firms)
+    pain_signals:
+    - text: PayHOA liked for billing but users report glitches, bank-sync delays and slow support; TOPS pricier with support complaints
+      urls:
+      - https://www.reddit.com/r/HOA/comments/18hz6ll/payhoa/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: association compliance and dues, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown

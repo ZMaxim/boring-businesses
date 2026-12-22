@@ -1,0 +1,44 @@
+slug: party-and-event-rental
+name: Party & event rental
+aliases: []
+sector: Events
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: party and event gear serves celebrations, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): party and event gear serves celebrations, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 22349
+      text: ~22,349 businesses (Reservety, Sept 2026)
+      source_url: https://reservety.com/research/rental-business-census-2026/party-rental.html
+      label: unlabeled
+    incumbent_software: Goodshuffle Pro, Booqable, Inventro
+    pain_signals:
+    - text: Owners say Booqable lacks delivery-fee tools and promo flexibility
+      urls:
+      - https://www.reddit.com/r/booqable/comments/1bcrqm1/most_annoying_booqable_bugfeature/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

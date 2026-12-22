@@ -1,0 +1,47 @@
+slug: non-emergency-medical-transport
+name: Non-emergency medical transport (NEMT)
+aliases:
+- NEMT
+sector: Auto & transport
+skills:
+- payments & billing
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: medical need, recurring, payer compliance'
+regions:
+  US:
+    operators:
+      count: 29167
+      text: 29,167 organisations list a NEMT van taxonomy (NPI, Sept 2026)
+      source_url: https://nemtguide.com/guides/how-many-nemt-companies/
+      label: unlabeled
+    incumbent_software: Bambi, Duet, RouteGenie
+    pain_signals:
+    - text: Operators say RouteGenie took months to learn; Bambi billing reports force manual re-keying and uncollectible claims
+      urls:
+      - https://www.reddit.com/r/NEMToperators/comments/1vih479/which_of_bambi_duet_and_routegenie_is_the_best/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: medical need, recurring, payer compliance
+    recurring_revenue: 'yes'
+    software_saturation: unknown

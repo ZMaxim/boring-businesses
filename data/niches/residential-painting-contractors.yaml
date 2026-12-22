@@ -1,0 +1,48 @@
+slug: residential-painting-contractors
+name: Residential painting contractors
+aliases: []
+sector: Home & trade services
+skills:
+- scheduling
+- estimates & quotes
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: some repainting is cosmetic
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): some repainting is cosmetic'
+regions:
+  US:
+    operators:
+      count: 38280
+      text: 38,280 employer establishments (Census CBP 2023, NAICS 238320 Painting and Wall Covering Contractors, via naicscodes.org; +4.8% since 2018); 75% have fewer than 5 employees. The code also includes commercial, industrial and bridge painting
+      source_url: https://naicscodes.org/code/238320-painting-and-wall-covering-contractors/
+      label: unlabeled
+    incumbent_software: PaintScout, Jobber, Housecall Pro; CompanyCam
+    pain_signals:
+    - text: 'Solo painting business owner on r/tradepainters (about May 2026): "I''ve tried Paintscout, CompanyCam, Sherwin''s Bid calculator and just using my own spreadsheets." and "Paying hundreds of dollars each month for some of these isn''t making a lot of sense for me right now." Paraphrase: a small residential painting crew says PaintScout is solid for estimates but scheduling gets tangled (r/EntrepreneurRideAlong, about May 2026; the post mentions fieldcamp, so it may be vendor-seeded)'
+      urls:
+      - https://www.reddit.com/r/tradepainters/comments/1tr2v46/business_owners/
+      - https://www.reddit.com/r/EntrepreneurRideAlong/comments/1t5arz4/paintscout_handles_estimating_well_but_scheduling/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,47 @@
+slug: cold-storage-warehouses
+name: Cold storage warehouses (independent / public refrigerated)
+aliases: []
+sector: Property & storage
+skills:
+- payments & billing
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: food storage and cold-chain compliance'
+regions:
+  US:
+    operators:
+      count: 1376
+      text: 1,376 employer establishments in NAICS 493120 Refrigerated Warehousing and Storage (Census CBP 2023, via naicscodes.org), down 4.3% since 2018; 52% have fewer than 20 employees, average 48 employees per location
+      source_url: https://naicscodes.org/code/493120-refrigerated-warehousing-and-storage/
+      label: unlabeled
+    incumbent_software: Extensiv, Datex, Made4net; Korber, Infor
+    pain_signals:
+    - text: 'Paraphrase (industry explainer, not operator voice): very small cold stores still use spreadsheets or basic software but struggle with lot traceability, billing accuracy and customer reporting. No operator complaint found'
+      urls:
+      - https://www.howindustrieswork.com/cold-chain/relationships/cold-chain-software-regional-cold-storage-operators
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: food storage and cold-chain compliance
+    recurring_revenue: unknown
+    software_saturation: unknown

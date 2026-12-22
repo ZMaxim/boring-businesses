@@ -1,0 +1,45 @@
+slug: pool-service-routes
+name: Pool service routes
+aliases: []
+sector: Home & trade services
+skills:
+- routing
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: pools are a leisure amenity, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): pools are a leisure amenity, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 78817
+      text: 78,817 businesses (IBISWorld 2025)
+      source_url: https://www.ibisworld.com/united-states/industry/swimming-pool-cleaning-services/4832/
+      label: unlabeled
+    incumbent_software: Skimmer, Tadpole, Paythepoolman
+    pain_signals:
+    - text: Skimmer users must assign stops then hand-optimise routes; thread was seeded by a competing vendor
+      urls:
+      - https://www.reddit.com/r/PoolPros/comments/1q3gwhy/pool_pros_who_use_skimmer_pro_what_still/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown
