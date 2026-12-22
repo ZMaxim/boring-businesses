@@ -4,7 +4,7 @@
 Checks: required fields, no unknown fields, allowed values, slug equals file name,
 unique slugs, names and aliases, a source link for every number, pain links are URLs,
 boring verdict consistent with the five checks, region keys, and no suitability-rating fields.
-Needs PyYAML. Uses jsonschema too if it is installed.
+Needs PyYAML and jsonschema.
 """
 import re
 import sys
@@ -36,7 +36,25 @@ LABELS = ["verified", "estimate", "unlabeled", "unknown"]
 BANNED_KEYS = {"fit", "fit_reason", "score", "rating", "rank", "priority", "suitability"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 URL = re.compile(r"^https?://\S+$")
-REGION_KEY = re.compile(r"^(?:[A-Z]{2}|[A-Za-z][A-Za-z0-9 ,.&/-]{0,60})$")
+ISO_REGIONS = {
+    "AD", "AE", "AF", "AG", "AI", "AL", "AM", "AO", "AQ", "AR", "AS", "AT", "AU", "AW", "AX", "AZ",
+    "BA", "BB", "BD", "BE", "BF", "BG", "BH", "BI", "BJ", "BL", "BM", "BN", "BO", "BQ", "BR", "BS",
+    "BT", "BV", "BW", "BY", "BZ", "CA", "CC", "CD", "CF", "CG", "CH", "CI", "CK", "CL", "CM", "CN",
+    "CO", "CR", "CU", "CV", "CW", "CX", "CY", "CZ", "DE", "DJ", "DK", "DM", "DO", "DZ", "EC", "EE",
+    "EG", "EH", "ER", "ES", "ET", "FI", "FJ", "FK", "FM", "FO", "FR", "GA", "GB", "GD", "GE", "GF",
+    "GG", "GH", "GI", "GL", "GM", "GN", "GP", "GQ", "GR", "GS", "GT", "GU", "GW", "GY", "HK", "HM",
+    "HN", "HR", "HT", "HU", "ID", "IE", "IL", "IM", "IN", "IO", "IQ", "IR", "IS", "IT", "JE", "JM",
+    "JO", "JP", "KE", "KG", "KH", "KI", "KM", "KN", "KP", "KR", "KW", "KY", "KZ", "LA", "LB", "LC",
+    "LI", "LK", "LR", "LS", "LT", "LU", "LV", "LY", "MA", "MC", "MD", "ME", "MF", "MG", "MH", "MK",
+    "ML", "MM", "MN", "MO", "MP", "MQ", "MR", "MS", "MT", "MU", "MV", "MW", "MX", "MY", "MZ", "NA",
+    "NC", "NE", "NF", "NG", "NI", "NL", "NO", "NP", "NR", "NU", "NZ", "OM", "PA", "PE", "PF", "PG",
+    "PH", "PK", "PL", "PM", "PN", "PR", "PS", "PT", "PW", "PY", "QA", "RE", "RO", "RS", "RU", "RW",
+    "SA", "SB", "SC", "SD", "SE", "SG", "SH", "SI", "SJ", "SK", "SL", "SM", "SN", "SO", "SR", "SS",
+    "ST", "SV", "SX", "SY", "SZ", "TC", "TD", "TF", "TG", "TH", "TJ", "TK", "TL", "TM", "TN", "TO",
+    "TR", "TT", "TV", "TW", "TZ", "UA", "UG", "UM", "US", "UY", "UZ", "VA", "VC", "VE", "VG", "VI",
+    "VN", "VU", "WF", "WS", "YE", "YT", "ZA", "ZM", "ZW",
+}
+NAMED_REGIONS = {"North America"}
 
 errors = []
 
@@ -125,12 +143,33 @@ def check_boring(path, b):
             one_of(path, item.get("result"), RESULTS, f"boring.checks.{c}.result")
             text(path, item.get("reason"), f"boring.checks.{c}.reason", allow_empty=True)
             results.append(item.get("result"))
-    if "unrecorded" in results or len(results) != 5:
+    if len(results) != 5:
         return
-    fails, milds = results.count("fail"), results.count("mild")
-    expected = "Not boring" if fails >= 2 else "Borderline" if fails == 1 or milds >= 2 else "Boring"
-    if verdict in VERDICTS and verdict != expected:
-        err(path, f"boring.verdict is {verdict} but the checks give {expected}")
+    possible = possible_verdicts(results)
+    if verdict in VERDICTS and verdict not in possible:
+        err(path, f"boring.verdict is {verdict} but the recorded checks allow {', '.join(sorted(possible))}")
+
+
+def verdict_from_counts(fails, milds):
+    if fails >= 2:
+        return "Not boring"
+    if fails == 1 or milds >= 2:
+        return "Borderline"
+    return "Boring"
+
+
+def possible_verdicts(results):
+    """Verdicts still possible if each unrecorded check is later pass, mild or fail."""
+    from itertools import product
+    recorded = [r for r in results if r != "unrecorded"]
+    missing = results.count("unrecorded")
+    if missing == 0:
+        return {verdict_from_counts(recorded.count("fail"), recorded.count("mild"))}
+    possible = set()
+    base_fails, base_milds = recorded.count("fail"), recorded.count("mild")
+    for fill in product(["pass", "mild", "fail"], repeat=missing):
+        possible.add(verdict_from_counts(base_fails + fill.count("fail"), base_milds + fill.count("mild")))
+    return possible
 
 
 def check_operators(path, ops, where):
@@ -215,8 +254,8 @@ def validate(path, seen):
         err(path, "regions must be a non-empty mapping")
         return d
     for region, block in regions.items():
-        if not (isinstance(region, str) and REGION_KEY.match(region)):
-            err(path, f"region key {region!r} must be an ISO country code or a named region")
+        if not (isinstance(region, str) and (region in ISO_REGIONS or region in NAMED_REGIONS)):
+            err(path, f"region key {region!r} must be an ISO 3166-1 alpha-2 country code or an allowed named region")
             continue
         check_region(path, region, block)
     return d
@@ -227,6 +266,7 @@ def jsonschema_pass(docs):
         import json
         import jsonschema
     except ImportError:
+        errors.append("jsonschema is required: pip install -r requirements.txt")
         return
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     v = jsonschema.Draft202012Validator(schema)

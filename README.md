@@ -5,7 +5,7 @@ A sourced, agent-readable catalog of boring service businesses. Entries are file
 ## What it is
 A catalog of old, unglamorous service businesses, with the evidence for each one: how many operators there are, which software they already use, what operators complain about, and why the business counts as boring. Every number links to its source.
 
-Entries are neutral. There are no suitability scores. Each entry describes what building software for the niche involves (for example scheduling, routing, compliance records, payments or integrations), who pays, how regulated it is, and how crowded the software market is, so any reader can match niches against their own criteria.
+Entries are neutral. There are no suitability scores. Each entry can describe what building software for the niche involves (for example scheduling, routing, compliance records, payments or integrations), who pays, how regulated it is, and how crowded the software market is, so any reader can match niches against their own criteria. In the current catalog those last fields are mostly still `unknown` or empty: `buyer` is empty in every entry, `regulation.level` is `unknown` in every entry, and `software_saturation` is `unknown` in almost every entry. Empty or `unknown` means not yet researched.
 
 The catalog does not include revenue, margins, valuations or purchase multiples.
 
@@ -38,15 +38,17 @@ I care about: <e.g. recurring revenue, light regulation, my country>. Show the e
 - `skills/`: procedures an agent can follow. Each skill lives in its own folder, starting with `skills/add-business/SKILL.md`. More skills may be added later.
 - `AGENTS.md`: how an agent should read, filter and extend the catalog.
 
-Facts that are true of the niche everywhere, such as the name, sector, skills and boring checks, sit at the top of the file. Facts that vary by country, such as operator counts, sources, incumbent software, pain signals, regulation, buyer, recurring revenue and software saturation, live under `regions`. Region keys are ISO country codes (`US`, `GB`) or a named region (`North America`). Most current counts describe the United States. Other regions are added only when there is sourced evidence for them.
+Facts that are true of the niche everywhere, such as the name, sector, skills and boring checks, sit at the top of the file. Facts that vary by country, such as operator counts, sources, incumbent software, pain signals, regulation, buyer, recurring revenue and software saturation, live under `regions`. Region keys are ISO country codes (`US`, `GB`) or a named region (`North America`). Most current counts describe the United States. Other regions are added only when there is sourced evidence for them. Furniture lifting is recorded under `IL`, `DE`, `GB` and `US` because the source described those markets together; the same software and pain notes are stored under each of those keys, and no separate operator count was found.
 
-An empty field or `unknown` means "not yet researched", not "no". An operator count labeled `unlabeled` has a source, but the original notes did not record whether the figure was verified or estimated.
+An empty field or `unknown` means "not yet researched", not "no". An operator count labeled `unlabeled` has a source, but the original notes did not record whether the figure was verified or estimated. `verified` and `estimate` are used only when the source text itself uses that word. Operator counts are not comparable across entries: definitions mix employer establishments, all businesses, directory listings and association members, and `operator_count` in the index drops that context. Read `operators.text` before sorting.
+
+Most entries currently have one pain signal, often a single anecdote, and many of those links are Reddit threads. A pain signal may list several URLs when more than one page was recorded.
 
 ## Contributing
 Open a pull request with sources, following the evidence rules in [CONTRIBUTING.md](CONTRIBUTING.md). To add a niche, use [skills/add-business/SKILL.md](skills/add-business/SKILL.md). Every pull request is checked automatically: required fields, allowed values, a source link for every number, no duplicates, and an up-to-date index.
 
 ## License
-Data is licensed under [CC BY 4.0](LICENSE-DATA), so others can reuse it with credit. Code is licensed under [MIT](LICENSE).
+The catalog compilation is licensed under [CC BY 4.0](LICENSE-DATA), so others can reuse it with credit. Code is licensed under [MIT](LICENSE). Quoted third-party posts, reviews and published figures remain under their original rights; the catalog license does not relicense that source material.
 
 ## Limits
-Research notes, not business advice. Counts describe the region named on the entry; most current figures are for the United States. Sources were read at the time each entry was written and may change.
+Research notes, not business advice. Counts describe the region named on the entry; most current figures are for the United States. Sources were read at the time each entry was written and may change. The catalog does not record a research date for each entry.

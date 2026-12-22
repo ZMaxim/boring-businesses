@@ -27,10 +27,10 @@ boring:
   verdict: Boring
   reason: 'Passes all five: physical trade service for moves and deliveries'
 regions:
-  Israel, Germany, UK, US:
+  DE:
     operators:
       count: null
-      text: 'unknown: no public count found for the US, UK, Germany or Israel. Geography: common specialist trade in Israel (מנוף הרמה), Germany (Möbellift/Umzugslift) and the UK (furniture hoist hire); in the US it is mostly a service inside moving or crane companies, not a standalone trade.'
+      text: 'unknown: no public count found. Common specialist trade in Germany (Möbellift/Umzugslift).'
       source_url: null
       label: unknown
     incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules crew and external lift together), Visual Dispatch (crane dispatch)
@@ -39,6 +39,73 @@ regions:
       urls:
       - https://www.huren.nl/m7264/verhuislift-nl
       flags:
+      - paraphrase
+      - old
+      - customer-side
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown
+  GB:
+    operators:
+      count: null
+      text: 'unknown: no public count found. Common specialist trade in the UK (furniture hoist hire).'
+      source_url: null
+      label: unknown
+    incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules crew and external lift together), Visual Dispatch (crane dispatch)
+    pain_signals:
+    - text: No operator complaint or software review found. Customer reviews of a Dutch lift service (2019, old) report the wrong lift arriving and a no-show; a piano-mover scheduling vendor describes hoisting jobs where crew and external lift must be booked together
+      urls:
+      - https://www.huren.nl/m7264/verhuislift-nl
+      flags:
+      - paraphrase
+      - old
+      - customer-side
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown
+  IL:
+    operators:
+      count: null
+      text: 'unknown: no public count found. Common specialist trade in Israel (מנוף הרמה).'
+      source_url: null
+      label: unknown
+    incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules crew and external lift together), Visual Dispatch (crane dispatch)
+    pain_signals:
+    - text: No operator complaint or software review found. Customer reviews of a Dutch lift service (2019, old) report the wrong lift arriving and a no-show; a piano-mover scheduling vendor describes hoisting jobs where crew and external lift must be booked together
+      urls:
+      - https://www.huren.nl/m7264/verhuislift-nl
+      flags:
+      - paraphrase
+      - old
+      - customer-side
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown
+  US:
+    operators:
+      count: null
+      text: 'unknown: no public count found. In the US it is mostly a service inside moving or crane companies, not a standalone trade.'
+      source_url: null
+      label: unknown
+    incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules crew and external lift together), Visual Dispatch (crane dispatch)
+    pain_signals:
+    - text: No operator complaint or software review found. Customer reviews of a Dutch lift service (2019, old) report the wrong lift arriving and a no-show; a piano-mover scheduling vendor describes hoisting jobs where crew and external lift must be booked together
+      urls:
+      - https://www.huren.nl/m7264/verhuislift-nl
+      flags:
+      - paraphrase
       - old
       - customer-side
       - no-operator-complaint

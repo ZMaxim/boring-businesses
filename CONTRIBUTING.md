@@ -17,7 +17,7 @@ Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (
 
 ## Evidence rules
 - Every number needs a source link in the same file.
-- Quotes are verbatim and linked. Mark paraphrases, threads older than about two years, vendor-seeded or vendor-authored threads, and customer-side complaints in `flags`.
+- Quotes are verbatim and linked. If the text is not a verbatim quote, add the `paraphrase` flag. Also mark threads older than about two years, vendor-seeded or vendor-authored threads, and customer-side complaints in `flags`.
 - A pain signal may cite several pages; put every link in `urls`.
 - Label counts `verified` or `estimate` only when the source text itself supports that word. Use `unlabeled` when there is a sourced figure but certainty was not recorded. Use `unknown` when there is no credible figure.
 - Do not invent numbers, software names, quotes or links. Use `unknown`, `null` or an empty value.

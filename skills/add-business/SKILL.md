@@ -30,7 +30,7 @@ Copy an existing file as a template. Top-level fields apply to the niche everywh
 | boring.verdict | `Boring`, `Borderline` or `Not boring` |
 | boring.reason | one short line naming which checks fail or are mild |
 
-Facts that vary by country go under `regions`, keyed by ISO country code (`US`, `GB`, `DE`) or a named region (`North America`) when the source covers that named area:
+Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 country code (`US`, `GB`, `DE`) or a named region (`North America`) when the source covers that named area. Do not use a combined key such as `UK` or a list of countries:
 
 | field | what goes in it |
 |---|---|
@@ -61,7 +61,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 
 ## Evidence rules
 - Every number needs a source link in the same file. No link, no number.
-- Complaints should be real, verbatim quotes with a link where you can read the page. If you only saw a summary, write a paraphrase and add the `paraphrase` flag.
+- Complaints should be real, verbatim quotes with a link where you can read the page. If the text is not a verbatim quote, add the `paraphrase` flag.
 - Flag a thread `vendor-seeded` if the poster or a commenter promotes their own product, or the text is vendor-authored. Flag it `old` if it is more than about two years old, and give its date in the text.
 - Customer complaints are not operator complaints. If you use one, add the `customer-side` flag.
 - Never invent numbers, software names, quotes or links. Leave the field empty, `null` or `unknown`.
