@@ -34,4 +34,4 @@ Record all five boring checks. Borderline and Not boring niches may be listed to
 `data/index.csv` and `data/index.json` are generated. Never edit them by hand; regenerate them. If two pull requests conflict in the index, regenerate it after merging the YAML changes.
 
 ## License
-By contributing, you agree that your data contributions are licensed under CC BY 4.0 (`LICENSE-DATA`) and code contributions under MIT (`LICENSE`).
+By contributing, you agree that your data contributions are licensed under CC BY 4.0 (`LICENSE-DATA`) and code contributions under MIT (`LICENSE`). Quoted third-party text and cited figures remain under their original owners' rights and are not relicensed by this repo.

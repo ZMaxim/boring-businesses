@@ -24,7 +24,7 @@ Top-level facts apply to the niche everywhere:
 - Optional top-level `incumbent_software` and `pain_signals`: evidence recorded for the niche when the source did not tie it to one region. Do not treat that evidence as confirmed in every region.
 
 Region-specific facts live under `regions`, keyed by ISO country code or a named region:
-- `operators`: `count` (for sorting, may be null), `text` (the count with source, year and definition), `source_url`, `label` (verified, estimate, unlabeled, unknown).
+- `operators`: `count` (a plain number when the source gives one figure, otherwise null), `text` (the count with source, year and definition), `source_url`, `label` (verified, estimate, unlabeled, unknown). Counts are not comparable across entries; read `text` rather than sorting on `count`.
 - `incumbent_software`: software operators already use in that region.
 - `pain_signals`: operator complaints or workarounds, with `urls` (a list) and `flags` (paraphrase, old, vendor-seeded, customer-side, no-operator-complaint, mostly-positive). Weigh flagged signals lower.
 - `buyer`: who pays for software in this niche in that region.

@@ -90,7 +90,7 @@
           "additionalProperties": false,
           "required": ["count", "text", "source_url", "label"],
           "properties": {
-            "count": { "type": ["integer", "null"], "minimum": 0, "description": "Plain number for sorting only. null if the count is a range or unknown." },
+            "count": { "type": ["integer", "null"], "minimum": 0, "description": "Plain number when the source gives one figure. null if the count is a range or unknown. Not comparable across entries." },
             "text": { "type": "string", "minLength": 1, "description": "The count as text, with who counted it, the year, and what it counts." },
             "source_url": { "type": ["string", "null"], "pattern": "^https?://" },
             "label": { "enum": ["verified", "estimate", "unlabeled", "unknown"], "description": "verified only when the count was checked on the cited source and is not a modeled or secondary figure. A source page using the word verified is not enough. estimate only when the source text itself says estimate. unlabeled: a sourced figure whose certainty was not recorded. unknown: no credible figure." }

@@ -34,7 +34,7 @@ Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 count
 
 | field | what goes in it |
 |---|---|
-| operators.count | plain number for sorting, or `null` if the count is a range or unknown |
+| operators.count | plain number when the source gives one figure, or `null` if the count is a range or unknown. Do not treat this number as comparable across niches. |
 | operators.text | the count as text, with who counted it, the year, and what it counts (employer establishments, all businesses, listings). Start with "unknown" if no credible figure exists. |
 | operators.source_url | link to the page that states the count, or `null` if there is no number |
 | operators.label | `verified` only when the count was checked on the cited source and is not a modeled or secondary figure; a source page using the word "verified" is not enough. `estimate` only when the source text itself says estimate. `unlabeled` when there is a sourced figure but certainty was not established. `unknown` when there is no credible figure |
