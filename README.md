@@ -3,7 +3,7 @@
 A sourced, agent-readable catalog of boring service businesses. Entries are files in this repo, not a database.
 
 ## What it is
-A catalog of old, unglamorous service businesses, with the evidence for each one: how many operators there are, which software they already use, what operators complain about, and why the business counts as boring. Every number links to its source.
+A catalog of old, unglamorous service businesses, with the evidence for each one: how many operators there are, which software they already use, what operators complain about, and why the business counts as boring. Every operator-count figure links to its source. Prices in incumbent software and numbers inside pain-signal text do not each have a separate source link.
 
 Entries are neutral. There are no suitability scores. Each entry can describe what building software for the niche involves (for example scheduling, routing, compliance records, payments or integrations), who pays, how regulated it is, and how crowded the software market is, so any reader can match niches against their own criteria. In the current catalog those last fields are mostly still `unknown` or empty: `buyer` is empty in every entry, `regulation.level` is `unknown` in every entry, and `software_saturation` is `unknown` in almost every entry. Empty or `unknown` means not yet researched.
 
