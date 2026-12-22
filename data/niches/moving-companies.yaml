@@ -1,0 +1,46 @@
+slug: moving-companies
+name: Moving companies
+aliases:
+- movers
+sector: Auto & transport
+skills:
+- inventory
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: moving is a must when it happens'
+regions:
+  US:
+    operators:
+      count: 9436
+      text: 9,436 employer moving companies (Census 2023, via sales.co)
+      source_url: https://sales.co/how-many-moving-companies-are-in-the-us
+      label: unlabeled
+    incumbent_software: SmartMoving, Supermove, MoveitPro
+    pain_signals:
+    - text: SmartMoving called expensive with clunky inventory entry; Supermove criticised for cost and weak reporting/payroll
+      urls:
+      - https://www.capterra.com/p/180048/SmartMoving-Software/reviews/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

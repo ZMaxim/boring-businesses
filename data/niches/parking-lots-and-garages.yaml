@@ -1,0 +1,45 @@
+slug: parking-lots-and-garages
+name: Parking lots & garages
+aliases: []
+sector: Property & storage
+skills:
+- scheduling
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: parking is a local necessity'
+regions:
+  US:
+    operators:
+      count: 5007
+      text: 5,007 businesses (IBISWorld 2026, down 1.4%)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/parking-lots-garages/1739/
+      label: unlabeled
+    incumbent_software: Lotably, Parkulo, Parking Breeze
+    pain_signals:
+    - text: Operators cite unreliable payment apps, rigid booking rules and vendor lock-in
+      urls:
+      - https://www.reddit.com/r/Workplace_Management/comments/1t2j8vj/flowbird_alternatives_the_app_reliability_is/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

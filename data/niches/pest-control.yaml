@@ -1,0 +1,45 @@
+slug: pest-control
+name: Pest control
+aliases: []
+sector: Home & trade services
+skills:
+- routing
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: hygiene and safety, recurring'
+regions:
+  US:
+    operators:
+      count: 16565
+      text: 16,565 structural pest control companies (NPMA 2025); Census counted 16,535 employer establishments in NAICS 561710 Exterminating and Pest Control Services (CBP 2023, via naicscodes.org), up 12.4% since 2018, 88% with fewer than 20 employees
+      source_url: https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/
+      label: unlabeled
+    incumbent_software: FieldRoutes (not published; Capterra lists from $350/month), PestPac (quote-based), GorillaDesk ($49/$99/$149 per route per month)
+    pain_signals:
+    - text: Owners report FieldRoutes payment fees, buggy rollouts and support loops
+      urls:
+      - https://www.reddit.com/r/PestControlIndustry/comments/1i3qodt/any_fieldroutes_users_out_there/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

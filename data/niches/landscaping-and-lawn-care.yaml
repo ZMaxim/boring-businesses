@@ -1,0 +1,45 @@
+slug: landscaping-and-lawn-care
+name: Landscaping & lawn care
+aliases:
+- lawn care
+sector: Home & trade services
+skills:
+- routing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: some lawn work is curb appeal, but recurring upkeep dominates
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): some lawn work is curb appeal, but recurring upkeep dominates'
+regions:
+  US:
+    operators:
+      count: 556238
+      text: 556,238 businesses (IBISWorld 2026)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/landscaping-services/1497/
+      label: unlabeled
+    incumbent_software: Jobber, LawnPro, TurfHop
+    pain_signals:
+    - text: Owners report Jobber add-on costs, hard routing and hard-to-reach support
+      urls:
+      - https://www.reddit.com/r/sweatystartup/comments/1bfw00i/not_happy_with_jobber_beware/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

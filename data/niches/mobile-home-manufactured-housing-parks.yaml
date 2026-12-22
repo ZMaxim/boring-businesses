@@ -1,0 +1,45 @@
+slug: mobile-home-manufactured-housing-parks
+name: Mobile home / manufactured housing parks
+aliases:
+- manufactured housing parks
+- MHP
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: housing, recurring lot rent, operator-run'
+regions:
+  US:
+    operators:
+      count: 44000
+      text: ~44,000 communities, ~4.3M homesites (MHI); ~75% held by small private owners (Callan)
+      source_url: https://www.manufacturedhousing.org/wp-content/uploads/2025/09/US-fact-Sheet.pdf
+      label: unlabeled
+    incumbent_software: Rent Manager, ManageAmerica, Renter Insight
+    pain_signals:
+    - text: A 200-pad operator calls Rent Manager's UI slow and 'windows 98'; small parks say it is $75+/user/month and run spreadsheets instead
+      urls:
+      - https://www.reddit.com/r/PropertyManagement/comments/1olqd4c/appfolio_for_mhp_mobile_home_park/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

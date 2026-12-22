@@ -1,0 +1,47 @@
+slug: backflow-testing
+name: Backflow testing (annual certified testing)
+aliases:
+- backflow prevention testing
+sector: Home & trade services
+skills:
+- compliance records
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: annual compliance testing required by utilities'
+regions:
+  US:
+    operators:
+      count: 4131
+      text: 'estimate: BackflowNear lists 4,131 testing businesses and 20,805 certified testers from state rosters and utility approved lists across 34 states and DC (read late 2026), so it is a partial national count; many testers are plumbers or fire contractors doing testing as a side service'
+      source_url: https://backflownear.com/
+      label: estimate
+    incumbent_software: Syncta, BSI Online (utility filing portal), Inspect Point, Clevra
+    pain_signals:
+    - text: 'Owner/tester on Syncta, Capterra (Jan 2023, old, 1 star): "Syncta has lost data, botched 1000''s of test dates, has crashed for days at a time, is clumsy and at times very slow." Owner on Syncta (Nov 2021, old): "If you do not have cell service, you have no access to database in any way. I have to always have paper and a pen"'
+      urls:
+      - https://www.capterra.com/p/208106/Syncta/reviews/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: annual compliance testing required by utilities
+    recurring_revenue: unknown
+    software_saturation: unknown

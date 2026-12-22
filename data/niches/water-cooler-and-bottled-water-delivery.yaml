@@ -1,0 +1,44 @@
+slug: water-cooler-and-bottled-water-delivery
+name: Water cooler & bottled water delivery
+aliases: []
+sector: Waste & environmental
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: drinking water delivery, recurring route'
+regions:
+  US:
+    operators:
+      count: 712
+      text: 712 water delivery businesses (IBISWorld 2024, down 0.9% a year 2019–2024); operators deliver bottled water and water cooler tanks
+      source_url: https://www.ibisworld.com/united-states/industry/water-delivery-services/6571/
+      label: unlabeled
+    incumbent_software: Advantage Route, RouteStar
+    pain_signals:
+    - text: 'Paraphrase: search summary of Advantage Route reviews reports complaints of slow or clunky software, limited automation and costly support; reviews read on the Capterra page were mostly from other industries'
+      urls:
+      - https://www.capterra.com/p/1293/ServQuest/reviews/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

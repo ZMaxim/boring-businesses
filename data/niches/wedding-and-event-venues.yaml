@@ -1,0 +1,43 @@
+slug: wedding-and-event-venues
+name: Wedding & event venues
+aliases: []
+sector: Events
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: weddings are aspirational
+    needed_not_wanted:
+      result: fail
+      reason: celebrations are wanted
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Not boring
+  reason: Fails (1) weddings are aspirational and (2) celebrations are wanted
+regions:
+  US:
+    operators:
+      count: null
+      text: Estimates range from ~21,600 to 45,000+ depending on definition
+      source_url: https://myvenuehq.com/wedding-venues-per-wedding-by-state
+      label: estimate
+    incumbent_software: Tripleseat, Toast Events
+    pain_signals:
+    - text: Small venues say Tripleseat is expensive and built for larger venues
+      urls:
+      - https://www.reddit.com/r/EventVenueBusiness/comments/1shsheu/looking_for_simple_crm_for_wedding_venue_business/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

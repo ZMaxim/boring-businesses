@@ -1,0 +1,43 @@
+slug: scrap-yards-and-recyclers
+name: Scrap yards & recyclers
+aliases: []
+sector: Waste & environmental
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: scrap handling, physical, operator-run'
+regions:
+  US:
+    operators:
+      count: 12000
+      text: 12,000+ recycling facilities (ISRI 2021)
+      source_url: https://www.recycledmaterials.org/2021-economic-impact-study-shows-immense-value-of-recycling-industry/
+      label: unlabeled
+    incumbent_software: ScrapIT, ScrapRight, ScrapDragon
+    pain_signals:
+    - text: Yard owners report ScrapRight support issues and camera failures
+      urls:
+      - https://www.reddit.com/r/ScrapMetal/comments/1ikgo0l/scrapright_exposed_shon_duty_bought_their_good/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

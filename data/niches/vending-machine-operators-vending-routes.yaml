@@ -1,0 +1,45 @@
+slug: vending-machine-operators-vending-routes
+name: Vending machine operators / vending routes
+aliases:
+- vending routes
+sector: Food & hospitality
+skills:
+- inventory
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: snacks are wanted, but the route is a steady operator business
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on (2): snacks are wanted, but the route is a steady operator business'
+regions:
+  US:
+    operators:
+      count: 2564
+      text: 2,564 vending machine operator businesses (IBISWorld 2026, down 1.3% a year 2021–2026; employer businesses, so one-person operators are not counted); Census counts 3,227 employer establishments (NAICS 454210, 2023, via search summary)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/vending-machine-operators/1113/
+      label: unlabeled
+    incumbent_software: VendSoft, Nayax, Cantaloupe; PARlevel
+    pain_signals:
+    - text: 'Vending operator on r/vending (Jul 2024): Nayax is "lacking in so many other areas. For instance, there is no warehouse inventory management component, so we are continuing to do all of that work manually via Excel."'
+      urls:
+      - https://www.reddit.com/r/vending/comments/1dthxmo/inventory_management_solutions/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

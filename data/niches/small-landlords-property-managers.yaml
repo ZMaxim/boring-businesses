@@ -1,0 +1,43 @@
+slug: small-landlords-property-managers
+name: Small landlords / property managers
+aliases: []
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: housing management, recurring rent'
+regions:
+  US:
+    operators:
+      count: 340403
+      text: 340,403 property management businesses (IBISWorld 2026)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/property-management/1356/
+      label: unlabeled
+    incumbent_software: Buildium, AppFolio, TenantCloud
+    pain_signals:
+    - text: Buildium/AppFolio called overpriced and complex for small portfolios; free tiers (Innago, Avail) already exist
+      urls:
+      - https://www.reddit.com/r/PropertyManagement/comments/1l3lnpj/how_do_you_organize_multiple_rental_properties/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: crowded

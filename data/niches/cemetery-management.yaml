@@ -1,0 +1,45 @@
+slug: cemetery-management
+name: Cemetery management
+aliases: []
+sector: Professional services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: burial, records and grounds, operator-run'
+regions:
+  US:
+    operators:
+      count: 5049
+      text: 5,049 employer establishments (Census CBP 2023, NAICS 812220 Cemeteries and Crematories, via naicscodes.org; down 1.7% since 2018); 42% are nonprofits. Directory counts of 160,000+ cemeteries include tiny family and historic plots
+      source_url: https://naicscodes.org/code/812220-cemeteries-and-crematories/
+      label: unlabeled
+    incumbent_software: PlotBox, CemSites, CIMS, Pontem
+    pain_signals:
+    - text: 'City clerk on CemSites, Capterra (Feb 2024, about 2.8 years old, 1 star): "We attempted to transition to CemSites for a year and finally gave up. The ultimate product that they provided was unusable and contained a copious amount of errors." A church cemetery superintendent (Apr 2022) said it replaced "a spreadsheet and paper based approach". PlotBox reviews are mostly positive'
+      urls:
+      - https://www.capterra.com/p/176057/CemSites/
+      flags:
+      - old
+      - mostly-positive
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

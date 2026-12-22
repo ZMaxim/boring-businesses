@@ -1,0 +1,51 @@
+# AGENTS.md
+
+Read this first. It tells an AI agent how this catalog is laid out, how to find niches that match the reader's own skills or goals, and how to add a niche.
+
+## What this is
+A catalog of boring businesses: old, unglamorous service businesses, with sourced evidence for each one. Entries are neutral and descriptive. There are no suitability scores, because every reader brings different skills, time and goals. Match niches against what the reader tells you about themselves. The catalog can be used by solo developers, entrepreneurs, and people considering buying into a business. It does not contain revenue, margins, valuations or purchase multiples.
+
+## Layout
+| path | what it is |
+|---|---|
+| `data/niches/<slug>.yaml` | one file per niche; the source of truth |
+| `data/index.csv`, `data/index.json` | one flat row per niche and region, for quick filtering; generated, never hand-edited |
+| `schema/niche.schema.json` | fields and allowed values |
+| `scripts/validate.py` | checks all niche files |
+| `scripts/build_index.py` | regenerates the index (`--check` verifies it is current) |
+| `skills/<skill-name>/SKILL.md` | one folder per skill; `skills/add-business/` is the procedure for adding a niche |
+| `CONTRIBUTING.md` | rules for pull requests |
+
+## Fields
+Top-level facts apply to the niche everywhere:
+- `sector`: what kind of business.
+- `skills`: what building software for this niche involves, e.g. scheduling, routing, compliance records, payments & billing, integrations, mobile field app.
+- `boring`: five checks (`unglamorous`, `needed_not_wanted`, `steady_demand`, `physical_local_recurring_or_compliance`, `run_by_operators`), each pass, mild, fail or unrecorded, plus `verdict` (Boring, Borderline, Not boring) and `reason`.
+
+Region-specific facts live under `regions`, keyed by ISO country code or a named region:
+- `operators`: `count` (for sorting, may be null), `text` (the count with source, year and definition), `source_url`, `label` (verified, estimate, unlabeled, unknown).
+- `incumbent_software`: software operators already use in that region.
+- `pain_signals`: operator complaints or workarounds, with `urls` (a list) and `flags` (paraphrase, old, vendor-seeded, customer-side, no-operator-complaint, mostly-positive). Weigh flagged signals lower.
+- `buyer`: who pays for software in this niche in that region.
+- `regulation.level`: light, moderate, heavy or unknown, with a `note`.
+- `recurring_revenue`: yes, partly, no or unknown.
+- `software_saturation`: few, some, crowded or unknown.
+
+Empty or `unknown` means not yet researched, not "no". `unlabeled` means a sourced count whose certainty was not recorded.
+
+## Finding niches for a reader
+1. Ask, or read from context, what the reader can do and wants: skills (e.g. mobile apps, integrations, compliance workflows), markets or regions they can reach, tolerance for regulation, whether they want recurring revenue, and any constraints they mention. A reader considering buying a business may care about operator counts, regulation and how operators already work; do not invent financial figures the catalog does not have.
+2. Start from `data/index.csv` to filter: `region`, `boring_verdict`, `sector`, `skills`, `regulation`, `recurring_revenue`, `software_saturation`, `operator_count`.
+3. Open the YAML files of the candidates and read the evidence for the relevant region: operator count and its label, incumbent software, pain signals and their flags, and the boring checks.
+4. Match niches to the reader's own criteria, and say which evidence supports each match. Do not present a match as objective; it depends on the reader.
+5. Cite the source links from the entries. Say when a field is unknown, a count is an estimate, or a count is unlabeled.
+
+## Adding a niche
+Follow `skills/add-business/SKILL.md`. In short: dedupe against names and aliases, apply the boring test, gather sourced evidence for the region you researched, write one file in `data/niches/`, run `python3 scripts/build_index.py`, then `python3 scripts/validate.py`. Contribute through a pull request.
+
+## Rules
+- Never invent numbers, software names, quotes or links.
+- Do not add suitability ratings or personal judgments.
+- Do not copy a figure from one region into another.
+- Do not edit `data/index.csv` or `data/index.json` by hand.
+- Use free public sources only, read by hand. No scraping, sign-ups or contacting people.

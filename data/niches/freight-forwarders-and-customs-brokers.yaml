@@ -1,0 +1,46 @@
+slug: freight-forwarders-and-customs-brokers
+name: Freight forwarders & customs brokers (international; incl. NVOCCs)
+aliases:
+- customs brokers
+- NVOCCs
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: trade paperwork and customs compliance, operator-run'
+regions:
+  US:
+    operators:
+      count: 21873
+      text: 21,873 employer establishments in NAICS 488510 Freight Transportation Arrangement (Census CBP 2023, via naicscodes.org), up 3.3% since 2018; 85% have fewer than 20 employees. The code also covers marine shipping agents and truck freight brokers. FindAForwarder's directory lists 14,916 freight forwarders and 9,854 ocean freight forwarders and NVOCCs from the FMC (verified on its page)
+      source_url: https://naicscodes.org/code/488510-freight-transportation-arrangement/
+      label: verified
+    incumbent_software: 'CargoWise, Magaya, Descartes; customs entry: NetCHB, CBCC, EZ ABI'
+    pain_signals:
+    - text: 'Forwarder in r/freightforwarding (May 2025): "Avoid Magaya at all costs, unless you are a larger company. They have repeatedly pulled the rug out on empty promises and features." In r/freightforwarding "What TMS do you use?" (Jan 2023, old): "Almost everyone I’ve met that uses Cargowise hates it." and on Magaya: "the price keeps going up." Customs broker in r/CustomsBroker (May 2026): NetCHB "have had a lot of issues recently with errors and downtime. Also, their support is the worst."'
+      urls:
+      - https://www.reddit.com/r/freightforwarding/comments/1kic5sb/is_there_anything_that_works_as_good_as_cargowise/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: trade paperwork and customs compliance, operator-run
+    recurring_revenue: unknown
+    software_saturation: unknown

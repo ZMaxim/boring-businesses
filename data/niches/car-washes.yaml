@@ -1,0 +1,44 @@
+slug: car-washes
+name: Car washes
+aliases: []
+sector: Auto & transport
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: routine car upkeep, local, recurring'
+regions:
+  US:
+    operators:
+      count: 19807
+      text: 19,807 employer establishments (Census 2023); ~62,750 total locations (industry estimate)
+      source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E811192
+      label: estimate
+    incumbent_software: WashCentral, Rinsed, FlexWash; Everwash, DRB
+    pain_signals:
+    - text: Owners report ~10% membership fees plus card fees, contract lock-in and card-reader downtime
+      urls:
+      - https://www.carwashforum.com/threads/everwash.20303/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

@@ -1,9 +1,52 @@
 # boring-businesses
-- **what it is:** a catalog of old, unglamorous service businesses whose operators already pay for software, with the evidence for each one.
-- **who it's for:** solo devs, and the AI agents they use to explore it.
-- **what "boring" means:** the five-point test, spelled out (see 3).
-- **how to use it with an agent:** a short prompt people can paste, like "read AGENTS.md, then rank niches for my skills: …".
-- **the data format:** where the files live and what each field means.
-- **how to contribute:** open a PR with sources, following the evidence rules.
-- **license:** data under CC BY 4.0, so others can reuse it with credit, and code under MIT.
-- **limits:** research notes, not business advice. counts are US-focused unless a row says otherwise.
+
+A sourced, agent-readable catalog of boring service businesses. Entries are files in this repo, not a database.
+
+## What it is
+A catalog of old, unglamorous service businesses, with the evidence for each one: how many operators there are, which software they already use, what operators complain about, and why the business counts as boring. Every number links to its source.
+
+Entries are neutral. There are no suitability scores. Each entry describes what building software for the niche involves (for example scheduling, routing, compliance records, payments or integrations), who pays, how regulated it is, and how crowded the software market is, so any reader can match niches against their own criteria.
+
+The catalog does not include revenue, margins, valuations or purchase multiples.
+
+## Who it's for
+Solo developers, entrepreneurs, people considering buying into a business, and the AI agents they use to explore ideas. The same neutral entries can be read for software, for starting an operating business, or for understanding a trade before a purchase. Readers bring their own goals; the catalog does not say which niche is right for anyone.
+
+## What "boring" means
+A boring business is an old, unglamorous service business that customers pay for out of need, with steady demand, run by operators. Each entry is checked against five points:
+
+1. **Unglamorous**: nobody dreams of doing it; not lifestyle, creative or status work.
+2. **Needed rather than wanted**: people pay because they must (breakdown, regulation, hygiene, safety, death, storage), not for fun or image.
+3. **Steady demand**: does not follow trends or hype. Seasonal is fine; fad-driven is not.
+4. **Physical, local, recurring or compliance-driven** (usually).
+5. **Run by tradespeople or operators**, not tech or creative founders.
+
+**Boring** passes all five, or is only mildly short on one. **Borderline** fails one clearly. **Not boring** fails two or more.
+
+## How to use it with an agent
+Point your agent at this repo and tell it what you care about:
+
+```
+Read AGENTS.md, then match niches to my skills: <your skills, e.g. mobile apps, integrations, compliance workflows>.
+I care about: <e.g. recurring revenue, light regulation, my country>. Show the evidence and sources for each pick.
+```
+
+## Data format
+- `data/niches/<slug>.yaml`: one file per niche. The source of truth.
+- `data/index.csv` and `data/index.json`: one flat row per niche and region, for quick filtering. Generated from the YAML files; do not edit by hand.
+- `schema/niche.schema.json`: every field and its allowed values.
+- `skills/`: procedures an agent can follow. Each skill lives in its own folder, starting with `skills/add-business/SKILL.md`. More skills may be added later.
+- `AGENTS.md`: how an agent should read, filter and extend the catalog.
+
+Facts that are true of the niche everywhere, such as the name, sector, skills and boring checks, sit at the top of the file. Facts that vary by country, such as operator counts, sources, incumbent software, pain signals, regulation, buyer, recurring revenue and software saturation, live under `regions`. Region keys are ISO country codes (`US`, `GB`) or a named region (`North America`). Most current counts describe the United States. Other regions are added only when there is sourced evidence for them.
+
+An empty field or `unknown` means "not yet researched", not "no". An operator count labeled `unlabeled` has a source, but the original notes did not record whether the figure was verified or estimated.
+
+## Contributing
+Open a pull request with sources, following the evidence rules in [CONTRIBUTING.md](CONTRIBUTING.md). To add a niche, use [skills/add-business/SKILL.md](skills/add-business/SKILL.md). Every pull request is checked automatically: required fields, allowed values, a source link for every number, no duplicates, and an up-to-date index.
+
+## License
+Data is licensed under [CC BY 4.0](LICENSE-DATA), so others can reuse it with credit. Code is licensed under [MIT](LICENSE).
+
+## Limits
+Research notes, not business advice. Counts describe the region named on the entry; most current figures are for the United States. Sources were read at the time each entry was written and may change.

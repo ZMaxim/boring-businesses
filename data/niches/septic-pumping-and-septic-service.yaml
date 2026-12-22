@@ -1,0 +1,43 @@
+slug: septic-pumping-and-septic-service
+name: Septic pumping & septic service
+aliases: []
+sector: Waste & environmental
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: sanitation, regulation, recurring'
+regions:
+  US:
+    operators:
+      count: 4054
+      text: 4,054 employer establishments (Census CBP 2023, NAICS 562991, via naicscodes.org; the code also includes portable toilet rental and servicing); +12.2% since 2018; 91% have fewer than 20 employees. Directory counts run 10,584–11,997 listings
+      source_url: https://naicscodes.org/code/562991-septic-tank-and-related-services/
+      label: unlabeled
+    incumbent_software: ServiceCore, Housecall Pro, Jobber
+    pain_signals:
+    - text: 'Pumping business on r/septictanks (Oct 2025): the previous owner''s basic software prints a due-customer report, then "the labels are put onto reminder cards manually which are then sent out"; tank locations are kept as hand drawings on file cards'
+      urls:
+      - https://www.reddit.com/r/septictanks/comments/1o0bwm4/septic_service_business_looking_for_a/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: sanitation, regulation, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown

@@ -1,0 +1,46 @@
+slug: fire-protection-inspection
+name: Fire protection inspection (NFPA)
+aliases: []
+sector: Home & trade services
+skills:
+- compliance records
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: safety regulation, annual compliance'
+regions:
+  US:
+    operators:
+      count: 7223
+      text: ~7,223 sprinkler and ~6,552 alarm inspection companies (US Fire Registry directory)
+      source_url: https://usfireregistry.com/
+      label: unlabeled
+    incumbent_software: Inspect Point, KomplyOS
+    pain_signals:
+    - text: Inspect Point mostly praised; gaps are compliance-engine and AHJ integrations
+      urls:
+      - https://www.reddit.com/r/FireSprinklers/comments/1j9whuq/software/
+      flags:
+      - mostly-positive
+    buyer: ''
+    regulation:
+      level: unknown
+      note: safety regulation, annual compliance
+    recurring_revenue: unknown
+    software_saturation: unknown

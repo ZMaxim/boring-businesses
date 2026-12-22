@@ -1,0 +1,48 @@
+slug: used-cooking-oil-collection
+name: Used cooking oil collection (restaurant UCO pickup)
+aliases:
+- UCO collection
+- grease collection
+sector: Waste & environmental
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: regulated waste pickup, recurring route'
+regions:
+  US:
+    operators:
+      count: 78
+      text: 78 cooking oil recycling businesses (IBISWorld 2026, down 3.0% a year 2021–2026), covering collectors and processors of yellow and brown grease; IBISWorld's definition also lists grease trap pumping. Reiter (Jan 2024, a UCO software vendor) says consolidation cut independent collectors in half
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/cooking-oil-recycling/5810/
+      label: unlabeled
+    incumbent_software: Route Simplified (Reiter), GreasePro USA, DynoRoute
+    pain_signals:
+    - text: 'Reiter Software founder, trade article (Jan 2022, old, vendor-authored): UCO collectors were "forcing them to adapt various programs like Excel and Google Maps that aren''t designed for their business to suit their needs"; a case-study collector "was paper-based, using spreadsheets". No independent collector complaint found'
+      urls:
+      - https://www.biobased-diesel.com/post/erp-software-a-necessity-in-the-uco-collection-business
+      flags:
+      - old
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: regulated waste pickup, recurring route
+    recurring_revenue: 'yes'
+    software_saturation: unknown

@@ -1,0 +1,44 @@
+slug: caterers
+name: Caterers
+aliases: []
+sector: Food & hospitality
+skills:
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: catering serves parties and events, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): catering serves parties and events, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 13658
+      text: 13,658 businesses (IBISWorld 2026)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/caterers/1682/
+      label: unlabeled
+    incumbent_software: Caterease, Better Cater, CatererIQ
+    pain_signals:
+    - text: Caterease reviewed as clunky, slow and weak on mobile
+      urls:
+      - https://www.capterra.com/p/2280/Caterease/reviews/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

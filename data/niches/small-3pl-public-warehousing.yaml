@@ -1,0 +1,46 @@
+slug: small-3pl-public-warehousing
+name: Small 3PL / public warehousing
+aliases:
+- public warehousing
+- 3PL
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: storage and fulfilment for businesses, recurring'
+regions:
+  US:
+    operators:
+      count: 16753
+      text: 16,753 employer establishments in NAICS 493110 General Warehousing and Storage (Census CBP 2023, via naicscodes.org), up 36.4% since 2018; 60% have fewer than 20 employees, average 90 employees per location. Includes large operators' warehouses, not only small 3PLs
+      source_url: https://naicscodes.org/code/493110-general-warehousing-and-storage/
+      label: unlabeled
+    incumbent_software: Extensiv, ShipHero, Datex; Logiwa, Deposco
+    pain_signals:
+    - text: '3PL worker in r/Warehousing (Sep 2025, vendor-heavy thread): "I work at a 3PL in Pennsylvania. In an AGM and I fuckin hate extensve. There is so much useless information on the Home Screen." In r/3PL (Oct 2026, started by a 3PL owner who built a TMS, vendor-adjacent): a small task "can''t be logged", extras are tracked in an online form, and "We have to manually key them in"'
+      urls:
+      - https://www.reddit.com/r/Warehousing/comments/1njec4i/another_3pl_software_package_question/
+      flags:
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

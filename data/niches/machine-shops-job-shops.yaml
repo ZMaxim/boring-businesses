@@ -1,0 +1,44 @@
+slug: machine-shops-job-shops
+name: Machine shops / job shops
+aliases:
+- job shops
+sector: Light manufacturing & print
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: manufacturing trade, operator-run'
+regions:
+  US:
+    operators:
+      count: 17156
+      text: 17,156 employer shops (Census 2023)
+      source_url: https://data.census.gov/profile/332710_-_Machine_shops?codeset=naics%7E332710
+      label: unlabeled
+    incumbent_software: JobBoss2, ProShop ERP, TaktWare
+    pain_signals:
+    - text: Owners call ERP/MRP expensive, clunky and forcing workflows to fit the software
+      urls:
+      - https://www.reddit.com/r/Machinists/comments/1mea70j/looking_for_new_erp_software_for_machine_shop/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

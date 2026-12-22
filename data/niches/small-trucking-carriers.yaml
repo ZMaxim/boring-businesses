@@ -1,0 +1,44 @@
+slug: small-trucking-carriers
+name: Small trucking carriers
+aliases: []
+sector: Auto & transport
+skills:
+- accounting sync
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: freight is a necessity, operator-run'
+regions:
+  US:
+    operators:
+      count: 436000
+      text: ~436,000 carriers with 10 or fewer trucks (92.4% of 471,933; secondary source citing FMCSA census)
+      source_url: https://s4l.io/research/truck-driver-shortage-statistics
+      label: unlabeled
+    incumbent_software: TruckingOffice, AscendTMS, Tailwind
+    pain_signals:
+    - text: AscendTMS has slow multi-screen load entry and weak accounting; Tailwind users report slowness and poor support
+      urls:
+      - https://www.capterra.com/p/122488/AscendTMS-Logistics-Software/reviews/?page=3
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

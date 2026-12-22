@@ -1,0 +1,43 @@
+slug: horse-boarding-stables
+name: Horse boarding stables
+aliases: []
+sector: Agriculture
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: horse boarding serves a hobby, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): horse boarding serves a hobby, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: null
+      text: ~10,000 per listing databases (unofficial)
+      source_url: https://push.data2salesai.com/how-many/horse-boarding-stable-in-united-states
+      label: unlabeled
+    incumbent_software: BarnManager, Stable Secretary, OnStride
+    pain_signals:
+    - text: Users say BarnManager has cumbersome navigation after a redesign
+      urls:
+      - https://barnbeacon.com/barnmanager-redesign-problems
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

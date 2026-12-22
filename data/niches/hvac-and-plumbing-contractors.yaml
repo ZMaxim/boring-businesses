@@ -1,0 +1,43 @@
+slug: hvac-and-plumbing-contractors
+name: HVAC & plumbing contractors
+aliases: []
+sector: Home & trade services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: breakdowns and repairs, must-pay trades'
+regions:
+  US:
+    operators:
+      count: 111207
+      text: 111,207 employer establishments (Census 2023, NAICS 238220)
+      source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E238220
+      label: unlabeled
+    incumbent_software: ServiceTitan, Housecall Pro, Jobber
+    pain_signals:
+    - text: Owners call ServiceTitan expensive, complex and poorly supported
+      urls:
+      - https://www.reddit.com/r/HVAC/comments/1ekl6ch/im_so_fn_done_with_service_titan_and_their_lack/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,44 @@
+slug: hair-salons-and-barbershops
+name: Hair salons & barbershops
+aliases: []
+sector: Personal care & beauty
+skills:
+- scheduling
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: haircuts are partly grooming and image, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): haircuts are partly grooming and image, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: 91965
+      text: 84,176 salons + 7,789 barbershops with staff (Census 2023)
+      source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E812112&g=010XX00US
+      label: unlabeled
+    incumbent_software: Vagaro, Square Appointments, GlossGenius
+    pain_signals:
+    - text: Owners say Vagaro's useful features are paid add-ons and new booking fees hurt promotions
+      urls:
+      - https://www.reddit.com/r/hairstylist/comments/1tpicaw/booking_systems/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,46 @@
+slug: pallet-recycling-and-pallet-manufacturing
+name: Pallet recycling & pallet manufacturing (small yards)
+aliases: []
+sector: Light manufacturing & print
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: pallet supply for logistics, physical yard work'
+regions:
+  US:
+    operators:
+      count: 2793
+      text: 2,793 employer establishments in NAICS 321920 Wood Container and Pallet Manufacturing (Census CBP 2023, via naicscodes.org), up 4.4% since 2018; 68% have fewer than 20 employees
+      source_url: https://naicscodes.org/code/321920-wood-container-and-pallet-manufacturing/
+      label: unlabeled
+    incumbent_software: PalletRight (ScrapRight team), PalletFlow (UK), Pallet Insights (Helioz)
+    pain_signals:
+    - text: 'Paraphrase (vendor copy): PalletFlow says spreadsheets, dockets and an experienced yard manager carry a pallet business until it outgrows them. No operator complaint found'
+      urls:
+      - https://palletflow.co.uk/
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

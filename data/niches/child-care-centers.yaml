@@ -1,0 +1,44 @@
+slug: child-care-centers
+name: Child care centers
+aliases: []
+sector: Education & childcare
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: working parents need it, recurring'
+regions:
+  US:
+    operators:
+      count: 120837
+      text: 120,837 licensed centers (HHS ASPE, Sept 2024)
+      source_url: https://aspe.hhs.gov/sites/default/files/documents/70599722d07e3af8c73864069de2b67f/Head%20Start%20and%20State%20Licensing_Final.pdf
+      label: unlabeled
+    incumbent_software: Brightwheel, Procare, Playground
+    pain_signals:
+    - text: Owners report Procare outages and billing/support issues; Brightwheel pushy sales and painful migration
+      urls:
+      - https://www.reddit.com/r/ECEProfessionals/comments/1km1len/procare_to_brightwheel/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

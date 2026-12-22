@@ -1,0 +1,44 @@
+slug: small-staffing-agencies
+name: Small staffing agencies
+aliases: []
+sector: Professional services
+skills:
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: staffing for businesses, recurring'
+regions:
+  US:
+    operators:
+      count: 27000
+      text: ~27,000 staffing and recruiting companies (ASA, 2021)
+      source_url: https://americanstaffing.net/research/fact-sheets-analysis-staffing-industry-trends/staffing-industry-statistics/
+      label: unlabeled
+    incumbent_software: Bullhorn, StaffFlow
+    pain_signals:
+    - text: Owners call Bullhorn laggy with unreliable integrations
+      urls:
+      - https://www.reddit.com/r/RecruitmentAgencies/comments/1si0p0v/crm_hell_with_bullhorn/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

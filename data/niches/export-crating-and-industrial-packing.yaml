@@ -1,0 +1,45 @@
+slug: export-crating-and-industrial-packing
+name: Export crating & industrial packing
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: packing for shipping, trade service'
+regions:
+  US:
+    operators:
+      count: 1572
+      text: 1,572 employer establishments in NAICS 488991 Packing and Crating (Census CBP 2023, via naicscodes.org), up 18.1% since 2018; 88% have fewer than 20 employees
+      source_url: https://naicscodes.org/code/488991-packing-and-crating/
+      label: unlabeled
+    incumbent_software: Crate Pro, Easy Crate Software
+    pain_signals:
+    - text: No operator complaint or workaround found; only crate design and costing software vendor pages
+      urls:
+      - https://cratepro.com/
+      flags:
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

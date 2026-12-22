@@ -1,0 +1,105 @@
+---
+name: add-business
+description: Use when asked to add a boring business (an old, unglamorous service trade such as storage, laundromats, movers or furniture lifting) to this catalog, or to check whether one is already listed. Produces one evidence-backed file in data/niches/ and a regenerated index.
+---
+
+# Add a business to the catalog
+
+## Purpose
+Add one boring-business niche to the catalog, in the same shape and with the same evidence standard as the entries already there. The catalog helps people find old service businesses and see the evidence about each one: how many operators there are, which software they use, and what operators complain about. Keep every entry neutral and descriptive. Do not rate how suitable a niche is for any particular person; readers match niches against their own skills or goals.
+
+## Where things live
+- `data/niches/<slug>.yaml`: one file per niche. This is the source of truth.
+- `data/index.csv`, `data/index.json`: generated from the YAML files. Never edit them by hand.
+- `schema/niche.schema.json`: the field definitions and allowed values.
+- `scripts/validate.py`: checks every niche file.
+- `scripts/build_index.py`: regenerates the index. `--check` fails if the index is out of date.
+- Other skills, if present, live in `skills/<skill-name>/SKILL.md`.
+
+## Entry format
+Copy an existing file as a template. Top-level fields apply to the niche everywhere:
+
+| field | what goes in it |
+|---|---|
+| slug | lowercase words joined by hyphens; must equal the file name |
+| name | short name of the business, e.g. "Moving companies" |
+| aliases | other names people use, e.g. "movers"; `[]` if none |
+| sector | one value from the sector list in the schema |
+| skills | what building software for this niche involves, from the schema list (scheduling, routing, compliance records, payments & billing, integrations, mobile field app, ...). Only tags the evidence shows. `[]` if not known. |
+| boring.checks | the five checks below, each `{result: pass \| mild \| fail \| unrecorded, reason}` |
+| boring.verdict | `Boring`, `Borderline` or `Not boring` |
+| boring.reason | one short line naming which checks fail or are mild |
+
+Facts that vary by country go under `regions`, keyed by ISO country code (`US`, `GB`, `DE`) or a named region (`North America`) when the source covers that named area:
+
+| field | what goes in it |
+|---|---|
+| operators.count | plain number for sorting, or `null` if the count is a range or unknown |
+| operators.text | the count as text, with who counted it, the year, and what it counts (employer establishments, all businesses, listings). Start with "unknown" if no credible figure exists. |
+| operators.source_url | link to the page that states the count, or `null` if there is no number |
+| operators.label | `verified` or `estimate` only when the source text itself says so; `unlabeled` when there is a sourced figure but certainty was not recorded; `unknown` when there is no credible figure |
+| incumbent_software | software products operators actually use in that region, as written, with prices where known |
+| pain_signals | list of `{text, urls, flags}`: a real owner complaint, forum thread, manual workaround, or 1–3 star software review. `urls` is a list of the pages cited; use more than one link when the text cites several threads |
+| buyer | who pays for software in this niche in that region, e.g. "owner-operators". Empty if not known. |
+| regulation | `{level: light \| moderate \| heavy \| unknown, note}` |
+| recurring_revenue | `yes`, `partly`, `no` or `unknown`: whether operators earn recurring revenue |
+| software_saturation | `few`, `some`, `crowded` or `unknown`: how many established products serve the niche |
+
+Pain flags: `paraphrase`, `old`, `vendor-seeded`, `customer-side`, `no-operator-complaint`, `mostly-positive`.
+
+Do not copy a figure, software list or pain signal from one region into another. If you only researched one region, add only that region key.
+
+## Boring test
+A boring business is an old, unglamorous service business that customers pay for out of need, with steady demand, run by operators. Check a niche against five points:
+1. **unglamorous**: nobody dreams of doing it; not lifestyle, creative or status work.
+2. **needed_not_wanted**: people pay because they must (breakdown, regulation, hygiene, safety, death, storage), not for fun or image.
+3. **steady_demand**: does not follow trends or hype. Seasonal is fine; fad-driven is not.
+4. **physical_local_recurring_or_compliance**: usually physical, local, recurring or compliance-driven.
+5. **run_by_operators**: run by tradespeople or operators, not tech or creative founders.
+
+Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderline** fails one clearly, or is mildly short on two or more. **Not boring** fails two or more.
+
+## Evidence rules
+- Every number needs a source link in the same file. No link, no number.
+- Complaints should be real, verbatim quotes with a link where you can read the page. If you only saw a summary, write a paraphrase and add the `paraphrase` flag.
+- Flag a thread `vendor-seeded` if the poster or a commenter promotes their own product, or the text is vendor-authored. Flag it `old` if it is more than about two years old, and give its date in the text.
+- Customer complaints are not operator complaints. If you use one, add the `customer-side` flag.
+- Never invent numbers, software names, quotes or links. Leave the field empty, `null` or `unknown`.
+- Neutral fields (`skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation`) are filled only when the evidence in the entry supports them.
+
+## Allowed sources
+- Free public pages, read one at a time like a person.
+- Official statistics and trade-association pages for counts, for the region being recorded.
+- Owner subreddits and trade forums.
+- Capterra, G2, Software Advice and app store pages, read by hand.
+- Apple's public review feed.
+
+## Forbidden methods
+- Sign-ups, accounts, paid credits or trials, API keys.
+- Bulk scraping, crawlers, or automated pulls of many pages.
+- Messaging, posting, or contacting people.
+- Getting around a site's terms that ban automated access. Reading a page by hand is fine.
+
+## Procedure
+1. **Dedupe.** Search `data/index.csv` and `data/niches/` for the niche name and its synonyms (e.g. movers, moving, removals), including aliases. If it is already there, do not add a file. Report the existing entry instead. If the niche exists but the requested region is missing, add that region to the existing file rather than creating a second file. If it is a sub-type of an existing entry, say so, and add it only if it is a distinct operator type.
+2. **Define the niche and apply the boring test.** Write down what the operator does and which region the sources describe. Score the five checks. Only a Boring verdict is added by default: if it is Borderline or Not boring, do not add it unless the requester asks for it anyway; report the verdict and the checks it fails.
+3. **Count.** Find a credible operator count for that region. Record the source, year and definition. Label it verified or estimate only if the source text itself says so; otherwise use unlabeled when there is a figure, or unknown when there is not. If sources disagree, give the range and say why.
+4. **Software.** Find the products operators use in that region, from vendor pages, comparison pages or owner threads.
+5. **Pain.** Find an owner complaint, a workaround, or a bad software review. Prefer owner voice over vendor copy. Open the linked page and copy the quote exactly if you can. If the note cites several threads, record every link in `urls`.
+6. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.
+7. **Write one file** `data/niches/<slug>.yaml` using the format above. Do not change existing files unless the requester asks, or you are adding a region to an existing niche.
+8. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
+9. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
+
+## Final checklist
+- [ ] Checked the catalog for the niche and its synonyms first.
+- [ ] Slug equals the file name; sector is from the allowed list.
+- [ ] Region-specific facts sit under the region the sources describe.
+- [ ] Count has a source link, year and definition, or says unknown; labelled verified, estimate, unlabeled or unknown.
+- [ ] Real software names only.
+- [ ] Pain signals list every cited page in `urls`; quotes are verbatim; paraphrases, old threads, vendor-seeded threads and customer reviews are flagged.
+- [ ] All five boring checks recorded; verdict matches the checks; `boring.reason` names any failed or mild checks.
+- [ ] Neutral fields filled only from evidence; nothing invented.
+- [ ] No suitability rating or personal judgment in the entry.
+- [ ] Only free public pages read by hand; no sign-ups, paid credits, bulk scraping or contacting people.
+- [ ] Index regenerated; validator passes; existing files unchanged except for an added region when that was the task.

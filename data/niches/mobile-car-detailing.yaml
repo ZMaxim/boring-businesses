@@ -1,0 +1,44 @@
+slug: mobile-car-detailing
+name: Mobile car detailing
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: detailing is appearance, wanted rather than must
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): detailing is appearance, wanted rather than must'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no federal count isolates mobile detailers. Census counted 19,807 car wash and detailing employer locations (NAICS 811192, 2023), which includes fixed car washes (via mobiledetailingcost.com)'
+      source_url: https://mobiledetailingcost.com/articles/is-mobile-detailing-oversaturated
+      label: unknown
+    incumbent_software: Urable, Jobber, Square Appointments; Acuity, Fieldd
+    pain_signals:
+    - text: 'Detailing business on Google Play, reviewing the Urable app (Nov 2026): "Way to many updates and everytime after and update I have trouble logging in and have to reset my password." Paraphrase: a Feb 2026 r/MobileDetailers post says Acuity buffers cut a mobile detailer to 2 jobs a day instead of 3–4'
+      urls:
+      - https://play.google.com/store/apps/details?hl=en_US&id=com.abenssolutions.urable
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

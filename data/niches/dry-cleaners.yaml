@@ -1,0 +1,44 @@
+slug: dry-cleaners
+name: Dry cleaners
+aliases: []
+sector: Food & hospitality
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: garment care, local, recurring'
+regions:
+  US:
+    operators:
+      count: 10000
+      text: DLI says it represents 10,000+ retail dry cleaners; ~25,000 establishments in a newer statement
+      source_url: https://ncalc.org/join-us
+      label: unlabeled
+    incumbent_software: CleanCloud, SPOT, CompassMax
+    pain_signals:
+    - text: Owners cite SPOT's touch-heavy workflow and barcode errors (older thread)
+      urls:
+      - https://www.reddit.com/r/drycleaning/comments/cwphbt/need_help_from_spot_and_compassmax_users/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown

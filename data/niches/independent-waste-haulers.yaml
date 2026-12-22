@@ -1,0 +1,48 @@
+slug: independent-waste-haulers
+name: Independent waste haulers (residential & commercial routes)
+aliases:
+- trash haulers
+- waste collection
+sector: Waste & environmental
+skills:
+- routing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: waste collection, recurring, compliance'
+regions:
+  US:
+    operators:
+      count: 10982
+      text: 10,982 employer establishments (Census CBP 2023, NAICS 562111 solid waste collection, via naicscodes.org; includes transfer stations and some dumpster haulers)
+      source_url: https://naicscodes.org/code/562111-solid-waste-collection/
+      label: unlabeled
+    incumbent_software: Trash Flow, CurbWaste, Docket
+    pain_signals:
+    - text: 'Mostly happy users: Trash Flow averages 5.0 on Capterra; one dispatcher (Mar 2018, old) asks that "routes automatically upload each day, instead of having to manually upload"'
+      urls:
+      - https://www.capterra.com/p/116609/Trash-Flow/reviews/
+      flags:
+      - old
+      - mostly-positive
+    buyer: ''
+    regulation:
+      level: unknown
+      note: waste collection, recurring, compliance
+    recurring_revenue: 'yes'
+    software_saturation: unknown

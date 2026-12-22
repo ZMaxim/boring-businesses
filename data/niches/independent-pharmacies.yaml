@@ -1,0 +1,44 @@
+slug: independent-pharmacies
+name: Independent pharmacies
+aliases: []
+sector: Health & clinic back office
+skills:
+- inventory
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: prescriptions, regulation, recurring'
+regions:
+  US:
+    operators:
+      count: 18988
+      text: 18,988 (NCPA 2026)
+      source_url: https://ncpa.org/newsroom/news-releases/2026/10/04/ncpa-releases-2026-digest-report
+      label: unlabeled
+    incumbent_software: PioneerRx, Datascan, Liberty
+    pain_signals:
+    - text: Owners cite crashes, inventory errors and near-absent support
+      urls:
+      - https://www.reddit.com/r/pharmacy/comments/1dlnx96/best_independent_pharmacy_software/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: prescriptions, regulation, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown

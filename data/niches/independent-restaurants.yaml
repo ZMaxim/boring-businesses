@@ -1,0 +1,44 @@
+slug: independent-restaurants
+name: Independent restaurants
+aliases: []
+sector: Food & hospitality
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: restaurants are a common dream and passion business
+    needed_not_wanted:
+      result: unrecorded
+      reason: ''
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (1): restaurants are a common dream and passion business'
+regions:
+  US:
+    operators:
+      count: 412498
+      text: 412,498 independent locations (Technomic via NRN, end 2025, shrinking)
+      source_url: https://www.nrn.com/independent-restaurants/the-independent-restaurant-sector-shrunk-by-2-3-in-2025
+      label: unlabeled
+    incumbent_software: Toast, 7shifts, MarginOps
+    pain_signals:
+    - text: Owners report Toast raising processing rates and charging early-termination fees
+      urls:
+      - https://www.reddit.com/r/ToastPOS/comments/1en5jl3/toast_is_screwing_me_buyer_beware/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,44 @@
+slug: limo-and-chauffeur-operators
+name: Limo & chauffeur operators
+aliases: []
+sector: Auto & transport
+skills:
+- scheduling
+boring:
+  checks:
+    unglamorous:
+      result: unrecorded
+      reason: ''
+    needed_not_wanted:
+      result: fail
+      reason: limo and chauffeur rides are mostly for events and image
+    steady_demand:
+      result: unrecorded
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Borderline
+  reason: 'Fails (2): limo and chauffeur rides are mostly for events and image'
+regions:
+  US:
+    operators:
+      count: 196000
+      text: ~196,000 limousine and town-car businesses (IBISWorld 2026; many are sole operators)
+      source_url: https://www.ibisworld.com/united-states/industry/limousine-town-car-services/5622/
+      label: unlabeled
+    incumbent_software: Limo Anywhere, LimoFlow, Ridez
+    pain_signals:
+    - text: Limo Anywhere users report an outdated interface, unresolved bugs and dispatch errors
+      urls:
+      - https://www.softwareadvice.com/fleet-management/limo-anywhere-profile/reviews/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

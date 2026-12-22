@@ -1,0 +1,43 @@
+slug: med-spas
+name: Med spas
+aliases: []
+sector: Personal care & beauty
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: status and image work
+    needed_not_wanted:
+      result: fail
+      reason: wanted aesthetics
+    steady_demand:
+      result: fail
+      reason: trend-driven treatments
+    physical_local_recurring_or_compliance:
+      result: unrecorded
+      reason: ''
+    run_by_operators:
+      result: unrecorded
+      reason: ''
+  verdict: Not boring
+  reason: Fails (1) status and image work, (2) wanted aesthetics, and (3) trend-driven treatments
+regions:
+  US:
+    operators:
+      count: 22000
+      text: ~22,000 locations (AmSpa 2026)
+      source_url: https://www.americanmedspa.org/news/amspas-2026-medical-spa-state-of-the-industry-report-is-live/
+      label: unlabeled
+    incumbent_software: Zenoti, Mangomint, PatientNow
+    pain_signals:
+    - text: Owners call Zenoti slow to support and click-heavy
+      urls:
+      - https://www.reddit.com/r/MedSpa/comments/1o0mm4p/switching_from_zenoti_talk_me_out_of_it_or_tell/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

@@ -1,0 +1,43 @@
+slug: equipment-rental-shops
+name: Equipment rental shops
+aliases: []
+sector: Property & storage
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: tools and equipment for jobs, local'
+regions:
+  US:
+    operators:
+      count: 13749
+      text: 13,749 tool and equipment rental businesses (IBISWorld 2025)
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/tool-equipment-rental/1376/
+      label: unlabeled
+    incumbent_software: Booqable, EZRentOut, VQ Rental
+    pain_signals:
+    - text: Rentman reported to have bugs, pricing and export problems; AV/lighting rental owners call tools a 'software nightmare'
+      urls:
+      - https://www.reddit.com/r/livesound/comments/1m6pmcy/software_nightmare/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

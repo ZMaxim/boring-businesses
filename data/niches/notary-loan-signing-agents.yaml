@@ -1,0 +1,43 @@
+slug: notary-loan-signing-agents
+name: Notary loan signing agents
+aliases: []
+sector: Professional services
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: loan closings require a notary, compliance'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no credible count of loan signing agents found. NNA counted 4.44 million commissioned notaries in the US (2022), most of whom do not do loan signings'
+      source_url: https://www.nationalnotary.org/notary-bulletin/blog/2022/08/2022-nna-notary-census-part-2-4-4-million-u-s-notaries-are-adapting-to-serve-the-nation-today
+      label: unknown
+    incumbent_software: Snapdocs, SigningOrder, NotaryDash; Rocket Close, EXOS signing apps
+    pain_signals:
+    - text: 'Signing agents report unpaid assignments: 157 of 236 Notary Watch reports tied to SigningOrder, Snapdocs or NotaryDash (Mar–Sep 2026) were reported completely unpaid. A Rocket Close app reviewer (Sep 2026): "The new app still logs you out for no reason... By the time you log in the signing has been accepted."'
+      urls:
+      - https://www.notarycoalition.org/news/industry-watch-q2
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: loan closings require a notary, compliance
+    recurring_revenue: unknown
+    software_saturation: unknown

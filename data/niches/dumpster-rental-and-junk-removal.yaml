@@ -1,0 +1,44 @@
+slug: dumpster-rental-and-junk-removal
+name: Dumpster rental & junk removal
+aliases: []
+sector: Waste & environmental
+skills:
+- payments & billing
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: waste removal, must-pay'
+regions:
+  US:
+    operators:
+      count: null
+      text: Estimates vary from 2,101 to 10,277 dumpster businesses
+      source_url: https://rentechdigital.com/smartscraper/business-report-details/list-of-dumpster-rental-services-in-united-states
+      label: estimate
+    incumbent_software: Dumpster Rental Systems, Docket, TrashLab
+    pain_signals:
+    - text: Owners warn of hidden per-driver costs and billing problems
+      urls:
+      - https://www.reddit.com/r/smallbusiness/comments/1c7vxj2/helppp_bindumpster_rental_software/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

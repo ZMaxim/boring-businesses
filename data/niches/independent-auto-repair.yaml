@@ -1,0 +1,46 @@
+slug: independent-auto-repair
+name: Independent auto repair
+aliases: []
+sector: Auto & transport
+skills:
+- accounting sync
+- integrations
+- reporting
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: breakdown and maintenance, must-pay'
+regions:
+  US:
+    operators:
+      count: 270300
+      text: ~270,300 independent shops (AAPEX 2025); NFIB says 282,000
+      source_url: https://www.aapexshow.com/blog/automotive-aftermarket-economy/
+      label: unlabeled
+    incumbent_software: Shopmonkey, Tekmetric, AutoLeap
+    pain_signals:
+    - text: Owners report Shopmonkey 2.0 QuickBooks sync, tax and reporting problems; Tekmetric add-on costs
+      urls:
+      - https://www.reddit.com/r/mechanics/comments/1cc7gp3/anyone_regret_getting_shopmonkey_or_like_software/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: ''
+    recurring_revenue: unknown
+    software_saturation: unknown

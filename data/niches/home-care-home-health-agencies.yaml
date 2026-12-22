@@ -1,0 +1,46 @@
+slug: home-care-home-health-agencies
+name: Home care / home health agencies
+aliases:
+- home health agencies
+sector: Health & clinic back office
+skills:
+- compliance records
+- integrations
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: care need, regulation, recurring'
+regions:
+  US:
+    operators:
+      count: 12409
+      text: 12,409 Medicare-certified agencies (CMS, Sept 2026); private-duty not counted
+      source_url: https://data.cms.gov/provider-data/dataset/6jpm-sxkc
+      label: unlabeled
+    incumbent_software: AxisCare, HHAeXchange, Alora
+    pain_signals:
+    - text: 'Owners say EVV tools are unreliable: GPS clock-in failures and poor sync'
+      urls:
+      - https://www.reddit.com/r/HHA/comments/1c1w05b/hhaexchange_for_ehr/
+      flags: []
+    buyer: ''
+    regulation:
+      level: unknown
+      note: care need, regulation, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown

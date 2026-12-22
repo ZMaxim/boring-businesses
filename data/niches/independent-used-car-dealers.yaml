@@ -1,0 +1,44 @@
+slug: independent-used-car-dealers
+name: Independent used-car dealers
+aliases: []
+sector: Auto & transport
+skills: []
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: used cars are a transport necessity; state title compliance'
+regions:
+  US:
+    operators:
+      count: 51965
+      text: ~51,965 active independent dealers (NIADA 2025, via secondary article)
+      source_url: https://www.useflai.com/blog/how-many-car-dealerships-in-the-us
+      label: unlabeled
+    incumbent_software: DealerCenter, Frazer, DealersCloud
+    pain_signals:
+    - text: DealerCenter called expensive, slow and clunky (older 2017 thread); Frazer cheaper but with recent complaints
+      urls:
+      - https://www.reddit.com/r/askcarsales/comments/6284nx/dealer_management_software_recommendations/
+      flags:
+      - old
+    buyer: ''
+    regulation:
+      level: unknown
+      note: used cars are a transport necessity; state title compliance
+    recurring_revenue: unknown
+    software_saturation: unknown
