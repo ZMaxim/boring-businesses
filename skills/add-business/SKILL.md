@@ -29,6 +29,7 @@ Copy an existing file as a template. Top-level fields apply to the niche everywh
 | boring.checks | the five checks below, each `{result: pass \| mild \| fail \| unrecorded, reason}` |
 | boring.verdict | `Boring`, `Borderline` or `Not boring` |
 | boring.reason | one short line naming which checks fail or are mild |
+| subreddits | list of `{name, url, audience, note}`: verified Reddit communities, operator communities first; `audience` is operators, mixed, customers or unknown; `[]` if none exists |
 
 Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 country code (`US`, `GB`, `DE`) or a named region (`North America`) when the source covers that named area. Do not use a combined key such as `UK` or a list of countries:
 
@@ -89,8 +90,8 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 6. **Subreddits.** Find the subreddit(s) where operators of this business actually talk, verifying each exists; label `audience` honestly (operators, mixed, customers, unknown) and note caveats. No subscriber counts. Leave empty if none exists rather than inventing one.
 7. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.
 8. **Write one file** `data/niches/<slug>.yaml` using the format above. Do not change existing files unless the requester asks, or you are adding a region to an existing niche.
-8. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
-9. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
+9. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
+10. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
 
 ## Final checklist
 - [ ] Checked the catalog for the niche and its synonyms first.
