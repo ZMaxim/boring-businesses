@@ -42,3 +42,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://weddingvenueshq.com/canada/
+      text: 'unknown: no official Canadian wedding/event venue operator count found; venues sit inside
+        hotels, restaurants, banquet halls, wineries and estates. Proxy only: WeddingVenuesHQ lists 937
+        wedding venues in Canada (directory listings, owners can submit/claim), not a census of operators.'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      text: No Canadian wedding/event venue operator complaint found; customer-side vendor-ghosting material
+        found was not used as operator pain.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial liquor licensing (e.g. Ontario AGCO liquor sales licence or Special Occasion Permit
+        for weddings, Smart Serve; BC Serving It Right), municipal zoning/occupancy, fire code, food-service/public-health
+        rules where catering is in-house, and provincial marriage-licence rules for ceremonies.
+    recurring_revenue: 'no'
+    software_saturation: unknown

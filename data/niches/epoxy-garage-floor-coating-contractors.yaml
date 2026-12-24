@@ -27,12 +27,18 @@ regions:
   US:
     operators:
       count: 5983
-      text: 'estimate: 5,983 epoxy and garage floor coating contractor listings on EpoxyMatch (Oct 2026), collected from Google Maps and brand location pages; EpoxyMatch says large states are likely undercounted. Other directory counts run 1,523–3,076. No federal count isolates coating contractors (parent code 238330 Flooring Contractors)'
+      text: 'estimate: 5,983 epoxy and garage floor coating contractor listings on EpoxyMatch (Oct 2026),
+        collected from Google Maps and brand location pages; EpoxyMatch says large states are likely undercounted.
+        Other directory counts run 1,523–3,076. No federal count isolates coating contractors (parent
+        code 238330 Flooring Contractors)'
       source_url: https://epoxymatch.com/reports/epoxy-contractors-by-state-2026/
       label: estimate
-    incumbent_software: Jobber, DripJobs, QuoteIQ; coating-specific CoatingOS, Poxy, Coating Business Manager
+    incumbent_software: Jobber, DripJobs, QuoteIQ; coating-specific CoatingOS, Poxy, Coating Business
+      Manager
     pain_signals:
-    - text: 'Paraphrase (vendor page): a polyaspartic floor coating company owner who built CoatingOS says the generic CRMs his company used did not understand multi-day jobs, material math or crew capacity.'
+    - text: 'Paraphrase (vendor page): a polyaspartic floor coating company owner who built CoatingOS
+        says the generic CRMs his company used did not understand multi-day jobs, material math or crew
+        capacity.'
       urls:
       - https://www.coatingos.com/blog/best-crm-coating-contractors-2026
       flags:
@@ -43,4 +49,30 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.bprotek.com/from-garage-to-national-leader-how-we-became-canadas-1-concrete-resurfacing-franchise/
+      text: 'unknown: no Canada-wide count of epoxy-garage-floor-only contractors found in Statistics
+        Canada/IBISWorld public pages; niche exists in Canada mainly as concrete-resurfacing/garage-coating
+        firms and franchises, e.g. B.Protek/Béton Surface serving Quebec, Ontario, New Brunswick, Manitoba
+        and Alberta in 2025, but that franchise footprint is not an operator census'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - paraphrase
+      text: No Canadian epoxy-garage-floor operator complaint/forum signal found in free public search;
+        evidence found was franchisor/marketing material only.
+      urls:
+      - https://www.bprotek.com/from-garage-to-national-leader-how-we-became-canadas-1-concrete-resurfacing-franchise/
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal epoxy-floor trade licence found; generally provincial/municipal business licensing,
+        insurance and workers' compensation, with Quebec construction work potentially requiring RBQ licensing
+        depending on scope.
+    recurring_revenue: 'no'
     software_saturation: unknown

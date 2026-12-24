@@ -43,3 +43,30 @@ regions:
       note: prescriptions, regulation, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.napra.ca/resources/national-statistics/
+      text: 'unknown: no independent-only count found. Proxy: NAPRA counted 10,152 community pharmacies
+        in its licensed/accredited total as of Jan 1, 2026, but Quebec pharmacies are excluded from that
+        total and chains/banners/independents are not split, so this broader community-pharmacy count
+        is not promoted.'
+    incumbent_software: Kroll (TELUS Health), marketed in Canada to independent pharmacies and pharmacy
+      groups
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: In the College of Pharmacy of Newfoundland and Labrador 2024 survey, 82% of respondents
+        reported a staff shortage at their pharmacy and 81% had turned away or not provided a professional
+        service due to staffing or time constraints.'
+      urls:
+      - https://cpnl.ca/the-impact-of-pharmacy-professionals-wellness-and-working-conditions-on-quality-and-safety-of-patient-care/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial/territorial pharmacy regulators license pharmacists, technicians and, in most jurisdictions,
+        pharmacies; federal drug, controlled-substance and privacy rules also apply; scope of practice
+        and public drug-plan billing vary by province.
+    recurring_revenue: partly
+    software_saturation: some

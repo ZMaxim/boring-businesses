@@ -42,3 +42,37 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 29100
+      label: unlabeled
+      source_url: https://marvelmarketing.ca/blog/home-service-marketing-statistics/
+      text: 'Statistics Canada Canadian Business Counts, June 2025, as reported on opened Canadian page:
+        more than 29,100 plumbing, heating and air-conditioning contractors in Canada on the business
+        register, with or without reported staff; count field uses 29,100 as the stated lower-bound figure.'
+    incumbent_software: Jobber, Housecall Pro, FieldEdge, ServiceFusion, ServiceTitan (evidenced for Canadian
+      HVAC/plumbing operators; Jobber is Edmonton-built)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Canadian HVAC software comparison frames pain as USD billing/FX exposure, tax handling, dispatch/reporting
+        limits and ServiceTitan cost being impractical for under-10-truck Canadian operations; affiliate/vendor
+        comparison, not a direct operator quote.
+      urls:
+      - https://compare.buildbench.ca/comparisons/servicetitan-alternatives-canadian-hvac-2026/
+    - flags:
+      - paraphrase
+      text: 'Broader Canadian construction labour pain: KPMG/CCA 2025 survey of 265 companies found 78%
+        experiencing skilled-worker shortage.'
+      urls:
+      - https://building.ca/construction-sector-ramping-up-tech-investments-to-address-labour-gap-kpmg-survey/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Provincial compulsory-trade and safety regulation: e.g. Ontario plumber and refrigeration/air-conditioning
+        mechanics are compulsory trades, gas work requires TSSA-registered contractor and certified gas
+        technicians, refrigerant handling and municipal permits/inspections apply; Quebec requires RBQ
+        and trade competency rules.'
+    recurring_revenue: partly
+    software_saturation: crowded

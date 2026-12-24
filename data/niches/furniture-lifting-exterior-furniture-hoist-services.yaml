@@ -7,9 +7,12 @@ aliases:
 sector: Auto & transport
 skills:
 - scheduling
-incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules crew and external lift together), Visual Dispatch (crane dispatch)
+incumbent_software: Anolla (moving software that books lifts and hoisting equipment), Vorlyo (schedules
+  crew and external lift together), Visual Dispatch (crane dispatch)
 pain_signals:
-- text: No operator complaint or software review found. Customer reviews of a Dutch lift service (2019, old) report the wrong lift arriving and a no-show; a piano-mover scheduling vendor describes hoisting jobs where crew and external lift must be booked together
+- text: No operator complaint or software review found. Customer reviews of a Dutch lift service (2019,
+    old) report the wrong lift arriving and a no-show; a piano-mover scheduling vendor describes hoisting
+    jobs where crew and external lift must be booked together
   urls:
   - https://www.huren.nl/m7264/verhuislift-nl
   - https://vorlyo.com/solutions/piano-transport/scheduling-software/
@@ -39,7 +42,8 @@ boring:
   reason: 'Passes all five: physical trade service for moves and deliveries'
 regions:
   DE:
-    note: Software and pain evidence for this niche was recorded without a country. It is stored at the top level and is not confirmed for Germany.
+    note: Software and pain evidence for this niche was recorded without a country. It is stored at the
+      top level and is not confirmed for Germany.
     operators:
       count: null
       text: 'unknown: no public count found. Common specialist trade in Germany (Möbellift/Umzugslift).'
@@ -54,7 +58,8 @@ regions:
     recurring_revenue: unknown
     software_saturation: unknown
   GB:
-    note: Software and pain evidence for this niche was recorded without a country. It is stored at the top level and is not confirmed for the UK.
+    note: Software and pain evidence for this niche was recorded without a country. It is stored at the
+      top level and is not confirmed for the UK.
     operators:
       count: null
       text: 'unknown: no public count found. Common specialist trade in the UK (furniture hoist hire).'
@@ -69,7 +74,8 @@ regions:
     recurring_revenue: unknown
     software_saturation: unknown
   IL:
-    note: Software and pain evidence for this niche was recorded without a country. It is stored at the top level and is not confirmed for Israel.
+    note: Software and pain evidence for this niche was recorded without a country. It is stored at the
+      top level and is not confirmed for Israel.
     operators:
       count: null
       text: 'unknown: no public count found. Common specialist trade in Israel (מנוף הרמה).'
@@ -84,10 +90,12 @@ regions:
     recurring_revenue: unknown
     software_saturation: unknown
   US:
-    note: Software and pain evidence for this niche was recorded without a country. It is stored at the top level and is not confirmed for the US.
+    note: Software and pain evidence for this niche was recorded without a country. It is stored at the
+      top level and is not confirmed for the US.
     operators:
       count: null
-      text: 'unknown: no public count found. In the US it is mostly a service inside moving or crane companies, not a standalone trade.'
+      text: 'unknown: no public count found. In the US it is mostly a service inside moving or crane companies,
+        not a standalone trade.'
       source_url: null
       label: unknown
     incumbent_software: ''
@@ -97,4 +105,29 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://simplexmoving.ca/en/services/specialty-moving/crane-moving/
+      text: 'unknown: niche does not appear to exist in Canada mainly as a standalone counted industry;
+        evidence shows hoisting/crane lifting as an add-on specialty service of moving companies, e.g.
+        Montreal crane moving for sofas/pianos through balconies/windows, so no operator count promoted'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - paraphrase
+      text: No Canadian operator complaint specific to exterior furniture hoisting was found; public pages
+        found were mover marketing describing permits, weather limits and per-job quoting
+      urls:
+      - https://simplexmoving.ca/en/services/specialty-moving/crane-moving/
+    buyer: ''
+    regulation:
+      level: light
+      note: No standalone federal/provincial furniture-hoist licence identified; work sits inside moving/carrier,
+        workplace-safety, insurance and municipal rules, e.g. Montreal borough temporary occupation permits
+        when a crane stands on street/sidewalk
+    recurring_revenue: 'no'
     software_saturation: unknown

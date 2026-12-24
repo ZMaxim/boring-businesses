@@ -57,3 +57,29 @@ regions:
         NJ, NC, OK, OR, TX, VA); a few cities add local licensing and most states have none. https://lockcommand.com/tools/locksmith-license
     recurring_revenue: partly
     software_saturation: crowded
+  CA:
+    operators:
+      count: 1010
+      label: unlabeled
+      source_url: https://siccode.com/naics-code/561622/locksmiths
+      text: 'SICCODE.com business directory, page opened 2026-12-24 (no directory date stated on page):
+        1,010 Canadian companies classified NAICS 561622 Locksmiths, by province/territory; commercial
+        directory count, not Statistics Canada, and key-cutting-only retail counters may be classified
+        elsewhere.'
+    incumbent_software: Jobber, Workiz, FieldPulse, Housecall Pro (named in a Canadian locksmith software
+      guide)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian operator complaint/forum signal found in free public search; Canadian sources
+        found were software/licensing guides and customer-side hiring advice.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial patchwork: Alberta licences individual locksmiths/journeypersons and businesses
+        under the Security Services and Investigators Act; BC requires security worker/business licences
+        under the Security Services Act; Quebec routes through the Bureau de la sécurité privée; Ontario
+        does not require a private-security licence for locksmiths.'
+    recurring_revenue: partly
+    software_saturation: some

@@ -35,7 +35,10 @@ regions:
       label: unlabeled
     incumbent_software: ArboStar, SingleOps, Arborgold; Jobber
     pain_signals:
-    - text: 'Tree service administrator on ArboStar, Capterra (Dec 2025, 3 stars): "customer support was impatient, hard to understand. the learning curve was so steep we ended up abandoning it after a couple months. it messed up our quickbooks invoices." A Nov 2023 r/arborists post says the business still uses "carbon copy estimates" and bills through QuickBooks'
+    - text: 'Tree service administrator on ArboStar, Capterra (Dec 2025, 3 stars): "customer support was
+        impatient, hard to understand. the learning curve was so steep we ended up abandoning it after
+        a couple months. it messed up our quickbooks invoices." A Nov 2023 r/arborists post says the business
+        still uses "carbon copy estimates" and bills through QuickBooks'
       urls:
       - https://www.capterra.com/p/198069/ArboStar/reviews/
       - https://www.reddit.com/r/arborists/comments/1863j68/business_software_questions/
@@ -47,3 +50,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/landscaping-services/1497/
+      text: 'unknown: arborist/tree-service-only count not found; proxy IBISWorld Canada 2026 counts 26,581
+        landscaping-services businesses (NAICS 56173CA), including lawn, garden, planting and landscape
+        construction, so much broader than tree service'
+    incumbent_software: ArboStar, SingleOps, Arborgold, Jobber
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Canadian tree-service cost guidance describes payroll remittances falling due before client
+        payment, winter-reduced billable hours, and equipment/insurance overhead squeezing cash flow
+      urls:
+      - https://arboristpruningwork.com/pricing-pruning-work-canadian-dollars-rate-benchmarks
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No single national tree-service licence; ISA certification is voluntary, Ontario arborist
+        trade is non-compulsory, provincial workers' compensation/OHS and utility-line rules apply, and
+        many municipalities require permits/arborist reports for protected-tree removal or injury (e.g.
+        Toronto private trees 30cm+)
+    recurring_revenue: partly
+    software_saturation: some

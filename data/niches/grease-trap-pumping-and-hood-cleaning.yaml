@@ -30,12 +30,18 @@ regions:
   US:
     operators:
       count: 1910
-      text: 'estimate: Grease Trap Locator lists 1,910+ grease trap contractors across 50 US states and 8 Canadian provinces, so the US figure is lower. Hood cleaning has no separate count; directories list about 200–1,500 hood cleaners, and IKECA has about 250 member companies (search summary)'
+      text: 'estimate: Grease Trap Locator lists 1,910+ grease trap contractors across 50 US states and
+        8 Canadian provinces, so the US figure is lower. Hood cleaning has no separate count; directories
+        list about 200–1,500 hood cleaners, and IKECA has about 250 member companies (search summary)'
       source_url: https://greasetraplocator.com/
       label: estimate
-    incumbent_software: 'Grease trap: ServiceCore, RouteHouse, Tank Track. Hood cleaning: ServiceTrade, HoodOps, MyHoodClean'
+    incumbent_software: 'Grease trap: ServiceCore, RouteHouse, Tank Track. Hood cleaning: ServiceTrade,
+      HoodOps, MyHoodClean'
     pain_signals:
-    - text: 'Grease trap pumping company on r/Airtable (2023, old thread): "We currently schedule by manually creating routes for technicians on a spreadsheet. The routes are scheduled through an access database"; customer records split across three Access databases and QuickBooks Desktop, and "our systems are stuck in the 90''s".'
+    - text: 'Grease trap pumping company on r/Airtable (2023, old thread): "We currently schedule by manually
+        creating routes for technicians on a spreadsheet. The routes are scheduled through an access database";
+        customer records split across three Access databases and QuickBooks Desktop, and "our systems
+        are stuck in the 90''s".'
       urls:
       - https://www.reddit.com/r/Airtable/comments/1cdog9v/airtable_to_replace_access_database_for_scheduling/
       flags:
@@ -48,3 +54,31 @@ regions:
       note: FOG and fire-code compliance, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: combined niche does not map to one Canadian category; grease pumping sits in liquid/other
+        waste services and hood cleaning in janitorial/fire-protection services, so broader waste/janitorial
+        counts are proxies only and not promoted'
+    incumbent_software: ServiceCore (states trusted by liquid-waste companies across U.S. and Canada,
+      grease-trap scheduling/manifests); Clevra (Canadian GST/HST/PST and CAD handling for grease-trap
+      companies)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      - paraphrase
+      text: No Canadian operator complaint found; located material was customer-side municipal FOG/fire-code
+        compliance guidance and vendor software pages
+      urls:
+      - https://greasetraplocator.com/grease-trap-compliance-canada/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Mostly provincial plumbing/building/fire codes plus municipal sewer bylaws: e.g. Toronto
+        Sewers By-law Ch. 681 service/record rules, Metro Vancouver Bylaw 365 90-day/25% rule; Ontario
+        Fire Code O. Reg. 213/07 adopts NFPA 96 inspection/cleaning intervals for kitchen exhaust'
+    recurring_revenue: 'yes'
+    software_saturation: some

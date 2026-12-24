@@ -42,3 +42,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/8121
+      text: 'unknown: no Canada med-spa-only official count found; proxy ISED Canadian Industry Statistics
+        2025 counted 73,291 establishments in NAICS 8121 personal care services (hair, esthetic, massage,
+        diet counselling, ear piercing etc.), far broader than med spas'
+    incumbent_software: Jane App, Fresha, Vagaro, Aesthetic Record
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian med-spa operator complaint found on free public pages searched; sources found
+        were legal/vendor guides on controlled acts, deposits and privacy, not operator complaints
+      urls: []
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial health-profession colleges govern controlled acts such as injectables (e.g. Ontario
+        physician/NP authorization/delegation), provincial privacy laws (PHIPA/PIPA/HIA, Quebec Law 25,
+        federal PIPEDA), Health Canada product rules, plus municipal/personal-service-setting inspection
+        where applicable
+    recurring_revenue: partly
+    software_saturation: crowded

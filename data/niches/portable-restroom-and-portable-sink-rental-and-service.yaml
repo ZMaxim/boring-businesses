@@ -28,12 +28,15 @@ regions:
   US:
     operators:
       count: 3489
-      text: 3,489 portable toilet rental businesses (IBISWorld 2025, +3.6% a year 2020–2025); PSAI says about 1,200 US businesses focus mainly on portable sanitation
+      text: 3,489 portable toilet rental businesses (IBISWorld 2025, +3.6% a year 2020–2025); PSAI says
+        about 1,200 US businesses focus mainly on portable sanitation
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/portable-toilet-rental/4716/
       label: unlabeled
     incumbent_software: ServiceCore, The Service Program
     pain_signals:
-    - text: 'Old reviews: office manager (Jan 2021) says ServiceCore''s QuickBooks sync "dumps everything into the parent account not the subs which has made our quickbooks a complete mess"; another (Jan 2021) cites "No rental minimums available"'
+    - text: 'Old reviews: office manager (Jan 2021) says ServiceCore''s QuickBooks sync "dumps everything
+        into the parent account not the subs which has made our quickbooks a complete mess"; another (Jan
+        2021) cites "No rental minimums available"'
       urls:
       - https://www.capterra.com/p/158918/ServiceCore/reviews/
       flags:
@@ -44,3 +47,32 @@ regions:
       note: sanitation at sites without plumbing, regulation
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 400
+      label: estimate
+      source_url: https://www.operatorsfund.ca/perspectives/portable-sanitation-and-washroom-trailers
+      text: Operators Fund (2026, opened page) estimates about 400 Canadian portable-sanitation operators,
+        modeled from ISED Canadian Industry Statistics NAICS 5629/56299 (1,251 employers, 2025) with portable
+        share estimated within it; estimate, not a registry count
+    incumbent_software: Cadence (Quebec-built route/rental software, live with a Quebec operator); Rivet
+      (Toronto-area operator-built, pre-launch/founding operators); ServiceCore and PRO Software Solutions
+      (state Canadian customers/market)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: 'Ontario compliance gap paraphrased: constructors may wrongly assume portable-toilet provider
+        service reports alone satisfy new washroom cleaning/servicing record duties, creating documentation
+        risk'
+      urls:
+      - https://vericlean.ai/blog/bill-190-for-construction-sites-requirements-most-contractors-miss
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial OHS/construction hygiene rules plus septage-hauling/disposal rules: Ontario O.
+        Reg. 213/91 toilet/clean-up facilities, menstrual products at 20+ workers/3+ months from 2025,
+        OHSA cleaning records and O. Reg. 480/24/482/24 six-month construction servicing records from
+        2026; Alberta/BC flush-unit thresholds differ'
+    recurring_revenue: 'yes'
+    software_saturation: some

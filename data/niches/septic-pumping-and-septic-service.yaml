@@ -26,12 +26,16 @@ regions:
   US:
     operators:
       count: 4054
-      text: 4,054 employer establishments (Census CBP 2023, NAICS 562991, via naicscodes.org; the code also includes portable toilet rental and servicing); +12.2% since 2018; 91% have fewer than 20 employees. Directory counts run 10,584–11,997 listings
+      text: 4,054 employer establishments (Census CBP 2023, NAICS 562991, via naicscodes.org; the code
+        also includes portable toilet rental and servicing); +12.2% since 2018; 91% have fewer than 20
+        employees. Directory counts run 10,584–11,997 listings
       source_url: https://naicscodes.org/code/562991-septic-tank-and-related-services/
       label: unlabeled
     incumbent_software: ServiceCore, Housecall Pro, Jobber
     pain_signals:
-    - text: 'Pumping business on r/septictanks (Oct 2025): the previous owner''s basic software prints a due-customer report, then "the labels are put onto reminder cards manually which are then sent out"; tank locations are kept as hand drawings on file cards'
+    - text: 'Pumping business on r/septictanks (Oct 2025): the previous owner''s basic software prints
+        a due-customer report, then "the labels are put onto reminder cards manually which are then sent
+        out"; tank locations are kept as hand drawings on file cards'
       urls:
       - https://www.reddit.com/r/septictanks/comments/1o0bwm4/septic_service_business_looking_for_a/
       flags: []
@@ -40,4 +44,28 @@ regions:
       level: unknown
       note: sanitation, regulation, recurring
     recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/56299
+      text: 'unknown: ISED Canadian Industry Statistics NAICS 56299 (all other waste management) lists
+        septic tank cleaning alongside cesspool cleaning, portable-toilet rental/pumping and sewer cleaning,
+        and states no business-count information is available at that level; broader proxy not promoted
+        to a septic-only count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian septic operator complaint/forum signal found on free public pages searched; customer-side
+        and vendor pages only
+      urls: []
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Provincial, e.g. Ontario: approved septage disposal site or municipal plant approval, DZ/AZ
+        licence, pollution insurance, CVOR and MECP Environmental Compliance Approval, and records of
+        quantity/type and addresses pumped (Ontario Onsite Wastewater Association guidance)'
+    recurring_revenue: partly
     software_saturation: unknown

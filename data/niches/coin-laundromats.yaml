@@ -33,7 +33,8 @@ regions:
       label: unlabeled
     incumbent_software: Cents, CleanCloud, Curbside; card systems LaundryCard, Fascard
     pain_signals:
-    - text: Owners cite Bluetooth connectivity failures and a poor drop-off workflow in Cents; card-reader escrow and chargeback problems
+    - text: Owners cite Bluetooth connectivity failures and a poor drop-off workflow in Cents; card-reader
+        escrow and chargeback problems
       urls:
       - https://www.reddit.com/r/Laundromats/comments/1lfe9kv/cents_vs_washdryfold_pos/
       flags:
@@ -44,3 +45,30 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.statcan.gc.ca/o1/en/plus/2177-sort-out-these-stats-doing-your-laundry-laundromat-or-home
+      text: 'unknown: no coin-laundromat-only count found. Proxy: Statistics Canada counted 1,092 business
+        locations in June 2022 in the coin-operated laundries and dry cleaners industry, which combines
+        laundromats with coin-operated dry cleaners, so this broader industry count is not promoted.'
+    incumbent_software: PayRange app payment (evidenced at a Toronto laundromat); many stores remain coin/card/change-machine
+      based
+    pain_signals:
+    - flags:
+      - paraphrase
+      - no-operator-complaint
+      text: No direct Canadian operator complaint found; an Ontario buyer guide instead identifies lease
+        term, water/gas utility bills and washer/dryer age as the factors deciding laundromat profitability,
+        with coin-only revenue verification a diligence problem.
+      urls:
+      - https://businessforsaleinontario.ca/guides/buying-a-laundromat-in-ontario
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal business/laundry licensing, zoning, building, fire, plumbing, gas and electrical
+        codes; provincial consumer, employment and tax rules; no sector-specific federal or provincial
+        operator licence.
+    recurring_revenue: partly
+    software_saturation: few

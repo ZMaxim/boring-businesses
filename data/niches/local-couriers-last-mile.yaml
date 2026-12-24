@@ -45,3 +45,27 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/couriers-local-delivery-services/1950/
+      text: 'unknown: IBISWorld Canada 2025 counts 38,277 Couriers & Local Delivery Services businesses,
+        a broader proxy combining inter-urban courier networks (largest Canada Post) with local messengers,
+        not local/last-mile couriers alone'
+    incumbent_software: Routific (Vancouver-based route optimization/delivery management serving couriers)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian local-courier operator complaint found; employee reviews for large carriers (Canada
+        Post/Purolator) are not independent operator pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: light
+      note: No general federal courier licence for small vans; provincial carrier safety rules bite by
+        weight, e.g. Ontario CVOR for trucks over 4,500kg registered gross weight, commercial auto/cargo
+        insurance, municipal business licences; federal dangerous-goods rules for some medical/specimen
+        work
+    recurring_revenue: 'yes'
+    software_saturation: crowded

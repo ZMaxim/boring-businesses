@@ -29,12 +29,17 @@ regions:
   US:
     operators:
       count: 4131
-      text: 'estimate: BackflowNear lists 4,131 testing businesses and 20,805 certified testers from state rosters and utility approved lists across 34 states and DC (read late 2026), so it is a partial national count; many testers are plumbers or fire contractors doing testing as a side service'
+      text: 'estimate: BackflowNear lists 4,131 testing businesses and 20,805 certified testers from state
+        rosters and utility approved lists across 34 states and DC (read late 2026), so it is a partial
+        national count; many testers are plumbers or fire contractors doing testing as a side service'
       source_url: https://backflownear.com/
       label: estimate
     incumbent_software: Syncta, BSI Online (utility filing portal), Inspect Point, Clevra
     pain_signals:
-    - text: 'Owner/tester on Syncta, Capterra (Jan 2023, old, 1 star): "Syncta has lost data, botched 1000''s of test dates, has crashed for days at a time, is clumsy and at times very slow." Owner on Syncta (Nov 2021, old): "If you do not have cell service, you have no access to database in any way. I have to always have paper and a pen"'
+    - text: 'Owner/tester on Syncta, Capterra (Jan 2023, old, 1 star): "Syncta has lost data, botched
+        1000''s of test dates, has crashed for days at a time, is clumsy and at times very slow." Owner
+        on Syncta (Nov 2021, old): "If you do not have cell service, you have no access to database in
+        any way. I have to always have paper and a pen"'
       urls:
       - https://www.capterra.com/p/208106/Syncta/reviews/
       flags:
@@ -45,3 +50,31 @@ regions:
       note: annual compliance testing required by utilities
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://fourpointfire.com/blog/backflow-certification-requirements/
+      text: 'unknown: no Statistics Canada/IBISWorld Canada count for backflow-testing businesses found;
+        work is typically a service line of plumbing, fire-protection and cross-connection firms, so any
+        plumbing-industry total would be a broader proxy and is not promoted to count. Niche exists in
+        Canada as certified-tester service under municipal/utility programs'
+    incumbent_software: BSI Online and SwiftComply (municipal/utility filing portals evidenced in Ontario;
+      not operator job software)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Ontario filing is fragmented across purveyors, with confirmed programs split
+        among online portals, email and paper and differing deadlines, implying per-municipality filing
+        burden for testers'
+      urls:
+      - https://getprobatus.com/backflow-purveyors/ontario
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'No federal tester licence; province/municipality/water utility sets credential, schedule
+        and reporting. Examples: BCWWA in BC, OWWA in Ontario (not provincially regulated there), RBQ
+        annual verification in Quebec, stricter tester licence in New Brunswick; CSA B64.10/B64.10.1 standards,
+        usually annual testing'
+    recurring_revenue: 'yes'
+    software_saturation: some

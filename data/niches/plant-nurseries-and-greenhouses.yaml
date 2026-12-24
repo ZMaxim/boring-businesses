@@ -43,3 +43,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://hub.claight.com/statistics/plant-and-flower-growing-in-canada
+      text: 'unknown: no clean nurseries-plus-greenhouses-only count promoted; proxy Claight citing StatCan
+        Canadian Business Counts gave 2,338 businesses in 2025 for NAICS 11142 plant/flower growing including
+        sod and field cut flowers, and citing AAFC 2024 gave 1,794 nurseries and 1,544 greenhouse flower
+        operations within 3,800 ornamental operations'
+    incumbent_software: Priva, Ridder, Hoogendoorn, Argus Control Systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: Ontario nursery growers described a cost crunch from weather, heating, labour, freight, fuel/plastics
+        and currency, with margins under extreme pressure
+      urls:
+      - https://landscapeontario.com/growers-fighting-to-survive-perfect-storm-of-costs-and-weather/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal CFIA Plant Protection Act/phytosanitary certification for nursery stock movement and
+        Health Canada PMRA pesticide registration; provincial pesticide, water-taking, nutrient/effluent
+        and environmental rules, plus temporary foreign worker program compliance for many growers
+    recurring_revenue: partly
+    software_saturation: some

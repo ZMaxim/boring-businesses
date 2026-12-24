@@ -47,3 +47,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://hub.claight.com/statistics/health-food-and-supplement-stores-in-canada
+      text: 'unknown: Claight/StatCan-based figure of 8,038 businesses in 2025 for broader Health Food
+        and Supplement Stores (NAICS 456191, incl. chains, franchises and online platforms) does not isolate
+        independents; proxy not promoted to count'
+    incumbent_software: Auto-Star Star-Lite/Star-Plus/Star-Link POS, Shopify, WooCommerce
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: IHR Magazine (2026, promoting its plugin) says single-location Canadian health retailers lose
+        sales when customers cannot find a product in-store/online and buy from Amazon, DTC brands or
+        distant competitors, lacking chain-scale catalogue/fulfilment infrastructure.
+      urls:
+      - https://ihrmagazine.com/independent-health-retailer-website-fix-no-coding/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Retailers generally need no NHP site licence unless importing/manufacturing/packaging/labelling,
+        but may only sell NPN-licensed NHPs; federal CFIA organic/food rules, provincial retail, tax (GST/HST/PST/QST),
+        employment and municipal licensing apply.
+    recurring_revenue: partly
+    software_saturation: some

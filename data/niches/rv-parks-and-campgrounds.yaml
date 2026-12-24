@@ -43,3 +43,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 2920
+      label: verified
+      source_url: https://www.statcan.gc.ca/o1/en/plus/6142-parks-and-recreational-vehicles
+      text: 'Statistics Canada business counts, December 2023: 2,920 RV parks and campgrounds across Canada
+        (business locations offering serviced/unserviced sites)'
+    incumbent_software: Campspot (Canadian campground platform with CAD/Canadian tax support), Grondia
+      (Canada campground/RV-park pages)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: Canadian Camping and RV Association pre-budget submission said most private campgrounds are
+        seasonal/family-run, an estimated 75-80% employ fewer than five full-time employees year-round,
+        and annually proving active-business status to CRA for the small business deduction is ambiguous/arduous
+        under the specified-investment-business rules
+      urls:
+      - https://ccrva.ca/written-submission-for-the-pre-budget-consultations-in-advance-of-the-2022-budget/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal tax treatment is a key issue (active vs specified-investment business/small business
+        deduction for seasonal campgrounds), plus provincial/municipal zoning, health/septic/water, fire,
+        liquor/retail and accommodation-tax rules that vary by province/municipality
+    recurring_revenue: partly
+    software_saturation: some

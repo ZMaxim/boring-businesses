@@ -28,12 +28,16 @@ regions:
   US:
     operators:
       count: 41611
-      text: 41,611 carpet cleaning businesses (IBISWorld 2026, +2.6% a year 2021–2026); includes rug and upholstery cleaning
+      text: 41,611 carpet cleaning businesses (IBISWorld 2026, +2.6% a year 2021–2026); includes rug and
+        upholstery cleaning
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/carpet-cleaning/1498/
       label: unlabeled
     incumbent_software: ServiceMonster, Markate, Housecall Pro; Jobber
     pain_signals:
-    - text: 'Carpet cleaner on The Cleaning Standard forum, customer for about 20 years (Dec 2025): "It very outdated and clunky anyways." Same thread: ServiceMonster "still no online booking", plus a $25/month increase and a "payment gateway fee$49"; another cleaner schedules in Google Calendar on the phone'
+    - text: 'Carpet cleaner on The Cleaning Standard forum, customer for about 20 years (Dec 2025): "It
+        very outdated and clunky anyways." Same thread: ServiceMonster "still no online booking", plus
+        a $25/month increase and a "payment gateway fee$49"; another cleaner schedules in Google Calendar
+        on the phone'
       urls:
       - https://thecleaningstandard.com/forum/threads/service-monster-updates.304990/
       flags: []
@@ -43,3 +47,25 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 530
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/56174
+      text: Opened page reports 530 Canadian establishments with employees in NAICS 56174/561740 carpet
+        and upholstery cleaning services, year not stated on page; excludes sole operators with no payroll
+    incumbent_software: Jobber, ServiceM8 (general cleaning/field-service tools evidenced for Canadian/CAD
+      use; ServiceM8 positioned for carpet/specialty cleaning in Canada-focused comparison)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian carpet-cleaning operator complaint was found in free public search; general cleaning
+        scheduling complaints were not treated as niche pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: light
+      note: No provincial carpet-cleaning trade licence in Canada; municipal business licensing varies
+        by city, IICRC Carpet Cleaning Technician is a voluntary commercial credential
+    recurring_revenue: partly
+    software_saturation: some

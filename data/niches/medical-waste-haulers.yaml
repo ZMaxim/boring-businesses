@@ -32,7 +32,9 @@ regions:
       label: unlabeled
     incumbent_software: RouteStar, Smart Service, Routeware
     pain_signals:
-    - text: 'RouteStar admin review on Capterra (Oct 2018, old): "We consistently have to re-route the data base which can be frustrating at times, especially on busy mornings"; a 2018 IT admin says the route map does not work and some features cost extra. Reviewers'' industry not stated'
+    - text: 'RouteStar admin review on Capterra (Oct 2018, old): "We consistently have to re-route the
+        data base which can be frustrating at times, especially on busy mornings"; a 2018 IT admin says
+        the route map does not work and some features cost extra. Reviewers'' industry not stated'
       urls:
       - https://www.capterra.com/p/172813/RouteStar-Solutions/
       flags:
@@ -41,5 +43,31 @@ regions:
     regulation:
       level: unknown
       note: regulated medical waste, recurring
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: no Canada-specific medical/biomedical waste hauler count found; niche exists but
+        is concentrated/contract-led (e.g. Stericycle ULC, Daniels Health and other hazardous-waste firms
+        on federal supply arrangements) and is a subset of hazardous waste collection, so no proxy promoted'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Canadian broker/operator dispute paraphrased: GIC Medical Disposal litigated alleged solicitation/confidentiality
+        breaches by Stericycle ULC over clients GIC placed with it, showing channel/contract dependence
+        for smaller intermediaries'
+      urls:
+      - https://app-canadianlawyermag-eastus.azurewebsites.net/cl-plus/cases/13157
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Provincial, no single federal biomedical-waste statute: Ontario Reg. 347/Guideline C-4 and
+        ECA still required for biomedical waste systems (not moved to registration-first under O. Reg.
+        119/25), BC Health Care Waste Management Regulation, Quebec Regulation respecting biomedical waste
+        Q-2 r.12; segregation, labelled leak-proof packaging, refrigeration, manifests and licensed carriers/treatment'
     recurring_revenue: 'yes'
     software_saturation: unknown

@@ -53,3 +53,29 @@ regions:
       note: Installer licensing not verified on an opened official source.
     recurring_revenue: 'no'
     software_saturation: some
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ikea.com/ca/en/customer-service/knowledge/articles/e904d87a-7e06-4d05-900a-9154bacbaafc.html
+      text: 'unknown: no Canada-wide count of standalone furniture-assembly businesses found; in Canada
+        the evidenced form is largely platform/tasker work, e.g. IKEA Canada assembly fulfilled through
+        Taskrabbit, rather than a separately counted contractor industry'
+    incumbent_software: Taskrabbit (IKEA Canada assembly booking platform)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      - paraphrase
+      text: No Canadian furniture-assembly operator complaint/forum signal found in free public search;
+        evidence found was IKEA/Taskrabbit customer booking information only.
+      urls:
+      - https://www.ikea.com/ca/en/customer-service/knowledge/articles/e904d87a-7e06-4d05-900a-9154bacbaafc.html
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal/provincial furniture-assembly trade licence found; general business/consumer rules
+        apply, and electrical/plumbing or structural work falls under regulated trades. Quebec construction
+        licensing may apply if work exceeds simple assembly.
+    recurring_revenue: 'no'
+    software_saturation: some

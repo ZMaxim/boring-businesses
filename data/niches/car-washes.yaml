@@ -43,3 +43,31 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 3399
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/industry/car-wash-auto-detailing/1695/
+      text: 'IBISWorld Canada, September 2026 publication: 3,399 Car Wash & Auto Detailing businesses
+        in Canada in 2026; scope includes conveyor, in-bay automatic, self-service washes and detailing/hand
+        washing, so broader than wash-only sites.'
+    incumbent_software: Hamilton Manufacturing pay-station/RFID membership technology (evidenced at Dreams
+      Eco Xpress, Calgary)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - mostly-positive
+      - no-operator-complaint
+      text: 'Paraphrase: Canadian Carwash Association-linked coverage presents memberships/RFID/LPR mainly
+        positively as steady operator income, with tech/POS investment required; no operator complaint
+        found.'
+      urls:
+      - https://ccentral.ca/membership-has-its-benefits
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No national car-wash licence found; municipal sewer-use bylaws, wastewater/oil-water separator
+        and discharge rules, provincial environmental/water-taking approvals where applicable, zoning
+        and business licences. Federal Fisheries Act can apply to deleterious discharges.
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -32,7 +32,8 @@ regions:
       label: unlabeled
     incumbent_software: Skimmer, Tadpole, Paythepoolman
     pain_signals:
-    - text: Skimmer users must assign stops then hand-optimise routes; thread was seeded by a competing vendor
+    - text: Skimmer users must assign stops then hand-optimise routes; thread was seeded by a competing
+        vendor
       urls:
       - https://www.reddit.com/r/PoolPros/comments/1q3gwhy/pool_pros_who_use_skimmer_pro_what_still/
       flags:
@@ -43,3 +44,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://prismdb.ca/blog/how-many-contractors-in-canada
+      text: 'unknown: no Canadian count found for pool service routes specifically; Canadian pool work
+        is highly seasonal (openings/closings plus short weekly season) rather than year-round routes
+        in most provinces. Proxy only: PrismDB counted about 1,500 pool-and-spa contractor businesses
+        in Canada in December 2026, including installers/service/retail-adjacent firms, not route operators.'
+    incumbent_software: Skimmer, Pool Brain, Jobber, PoolPros (Skimmer markets include Canada; PoolPros
+      has a Canadian pool-service page)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian pool-service vendor page describes a compressed season — May opening
+        surge, June-September weekly routes, October closing surge — where late openings/closings create
+        customer and freeze-damage problems and operators risk rebuilding their list each year.'
+      urls:
+      - https://www.poolproscrm.com/pool-service-crm-canada
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Residential backyard pool service is largely unlicensed; public/condo/hotel pools fall under
+        provincial health rules (e.g. Ontario Regulation 565: designated trained operator, water chemistry,
+        daily records, health-unit inspection; BC Pool Regulation similarly), plus chemical-handling safety.'
+    recurring_revenue: partly
+    software_saturation: some

@@ -29,12 +29,15 @@ regions:
   US:
     operators:
       count: 2625
-      text: 2,625 micro market operators (NAMA/Technomic 2022–2023 Industry Census, 2023 forecast; up from 2,100 in 2020), serving 76,250 payment kiosks; many also run vending
+      text: 2,625 micro market operators (NAMA/Technomic 2022–2023 Industry Census, 2023 forecast; up
+        from 2,100 in 2020), serving 76,250 payment kiosks; many also run vending
       source_url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
       label: unlabeled
     incumbent_software: 365 Retail Markets, Cantaloupe, Nayax; Moneta Market
     pain_signals:
-    - text: 'Micro market operator on r/365RetailExperience (about 2025): "I''ve found the billing and invoice system with 365/ADM pretty lackluster. Payments aren''t always straightforward, and reconciling everything can be frustrating." They also cite a 5% fee with a $50 monthly minimum'
+    - text: 'Micro market operator on r/365RetailExperience (about 2025): "I''ve found the billing and
+        invoice system with 365/ADM pretty lackluster. Payments aren''t always straightforward, and reconciling
+        everything can be frustrating." They also cite a 5% fee with a $50 monthly minimum'
       urls:
       - https://www.reddit.com/r/365RetailExperience/comments/1nj1fz5/think_youre_profitable_dont_forget_the_5_to_adm365/
       flags: []
@@ -44,3 +47,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/vending-machine-operators/1113/
+      text: 'unknown: micro-markets exist in Canada (e.g. through vending/foodservice operators) but no
+        Canada count of micro-market operators alone was found; proxy is IBISWorld Canada Vending Machine
+        Operators 2026 reporting 756 businesses owning/stocking/servicing vending machines, which is not
+        a micro-market operator count'
+    incumbent_software: 365 Retail Markets and Cantaloupe (including Seed/ePort) evidenced in Canadian
+      vending/micro-market/unattended retail; Parlevel is in the 365 family
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canada-specific micro-market operator complaint was found in the searched public sources;
+        shrink/theft material found was US/general and was not reused as Canadian pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No distinct federal micro-market operator licence found; provincial food-safety/public-health
+        rules for packaged/fresh food, municipal business licensing, payment/tax rules and host-site contract
+        requirements apply, varying by province and food type
+    recurring_revenue: 'yes'
+    software_saturation: some

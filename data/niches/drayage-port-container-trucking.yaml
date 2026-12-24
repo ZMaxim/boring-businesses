@@ -30,12 +30,18 @@ regions:
   US:
     operators:
       count: 81525
-      text: 'estimate: 81,525 active US carriers declare intermodal containers on their MCS-150 (Carrier Vetting Report, FMCSA census as of 2026-12-12); 60% have 1 power unit and 87% have 5 or fewer. Self-declared cargo type, so it overstates dedicated drayage firms'
+      text: 'estimate: 81,525 active US carriers declare intermodal containers on their MCS-150 (Carrier
+        Vetting Report, FMCSA census as of 2026-12-12); 60% have 1 power unit and 87% have 5 or fewer.
+        Self-declared cargo type, so it overstates dedicated drayage firms'
       source_url: https://carriervettingreport.com/cargo/intermodal/
       label: estimate
     incumbent_software: PortPro, CargoWise (Trinium), tmsez; Profit Tools, Compcare (legacy)
     pain_signals:
-    - text: 'In r/drayage "What TMS system is everyone using?" (Nov 2025): "Port Pro - nice dispatch system, but falls down and doesn''t live up to the marketing and hype everywhere else"; another operator says PortPro "is literally 10x the price of tmsez per truck. Portpro requires annual commitment". A drayage TMS company employee (vendor voice) says customers lose lanes "due to BCO EDI requirements they couldn’t meet with their existing TMS". Thread has vendor comments'
+    - text: 'In r/drayage "What TMS system is everyone using?" (Nov 2025): "Port Pro - nice dispatch system,
+        but falls down and doesn''t live up to the marketing and hype everywhere else"; another operator
+        says PortPro "is literally 10x the price of tmsez per truck. Portpro requires annual commitment".
+        A drayage TMS company employee (vendor voice) says customers lose lanes "due to BCO EDI requirements
+        they couldn’t meet with their existing TMS". Thread has vendor comments'
       urls:
       - https://www.reddit.com/r/drayage/comments/1or38k1/what_tms_system_is_everyone_using/
       flags:
@@ -45,4 +51,33 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.portvancouver.com/port-operations/truck-licensing-system
+      text: 'unknown: no national count of Canadian drayage/port container trucking firms found; activity
+        is port-by-port, not a single national licensed class. Proxy only: Vancouver Fraser Port Authority
+        TLS page lists dozens of TLS-approved drayage carriers for Port of Vancouver (lists updated Dec
+        2026/Feb 2026), excluding other ports such as Montreal, Halifax and Prince Rupert and non-TLS
+        work.'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: BC container-trucking licensing/tag allocation and minimum-rate enforcement have
+        generated operator litigation and disputes, including carriers alleging tag allocations threatened
+        drivers, fleets and solvency.'
+      urls:
+      - https://www.trucknews.com/company/obcctc/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'BC Lower Mainland is heavily regulated: BC Container Trucking Act licence via Office of BC
+        Container Trucking Commissioner, minimum driver rates/fuel surcharge, truck tags, plus federal
+        Port Authorities Operations Regulations/Vancouver Fraser Port Authority TLS authorization, GPS,
+        truck-age and terminal data-interface rules. Other Canadian ports/provinces do not have the same
+        BC regime; general provincial carrier safety/licensing and federal transport rules still apply.'
+    recurring_revenue: partly
     software_saturation: unknown

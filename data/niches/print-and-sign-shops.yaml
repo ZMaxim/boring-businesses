@@ -43,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/printing/433/
+      text: 'unknown: no combined Canadian print-and-sign shop count found. Proxies kept separate and
+        not summed (overlap unknown): IBISWorld Printing in Canada 5,058 businesses in 2026 (NAICS 32311CA,
+        commercial printing incl. screen/quick printing) and IBISWorld Billboard & Sign Manufacturing
+        in Canada 1,603 businesses in 2025 (NAICS 33995CA, excludes paper/paperboard displays).'
+    incumbent_software: shopVOX listed on Capterra Canada for print/sign shops (Canadian user base not
+      verified on opened page)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No verifiably Canadian print/sign shop operator complaint found; shop-management forum complaints
+        found did not establish Canadian location, so not reused.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Mostly municipal/provincial: municipal sign by-laws and sign permits, provincial building
+        code/electrical approval for larger or illuminated signs (e.g. Ontario), zoning, workplace safety
+        and environmental rules for inks/solvents; no single federal print-shop licence.'
+    recurring_revenue: partly
+    software_saturation: some

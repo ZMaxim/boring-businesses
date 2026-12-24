@@ -34,7 +34,8 @@ regions:
       label: unlabeled
     incumbent_software: Bambi, Duet, RouteGenie
     pain_signals:
-    - text: Operators say RouteGenie took months to learn; Bambi billing reports force manual re-keying and uncollectible claims
+    - text: Operators say RouteGenie took months to learn; Bambi billing reports force manual re-keying
+        and uncollectible claims
       urls:
       - https://www.reddit.com/r/NEMToperators/comments/1vih479/which_of_bambi_duet_and_routegenie_is_the_best/
       flags:
@@ -45,3 +46,32 @@ regions:
       note: medical need, recurring, payer compliance
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: exists in Canada as private patient-transfer/stretcher and wheelchair transport
+        (e.g. Transdev/Voyago Health in Ontario/Quebec/Manitoba plus many small local firms), but no national
+        operator count found; not a US-style broker/Medicaid NEMT market'
+    incumbent_software: Bambi (NEMT scheduling/dispatch marketed with Canadian provincial guides; vendor-seeded
+      evidence)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase, vendor-seeded: Ontario non-ambulance patient transfer has no provincial licence,
+        vehicle/staffing standard or fee protection, so cheapest operators set price and hospitals cannot
+        distinguish quality, per Bambi citing 2011 Ontario Ombudsman findings'
+      urls:
+      - https://www.hibambi.com/blog/ontario-patient-transfer-regulatory-gap
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial patchwork, no federal NEMT licence: Ontario non-ambulance transfer is largely
+        unlicensed (Ambulance Act covers unstable+care+stretcher) except Reg.611 six-month accessible-vehicle
+        inspections and payer/vendor contracts; other provinces differ (e.g. Alberta patient transfer
+        under Emergency Health Services, Manitoba licensing/public-need described by vendor source); OHIP
+        does not pay routine NEMT in Ontario'
+    recurring_revenue: partly
+    software_saturation: few

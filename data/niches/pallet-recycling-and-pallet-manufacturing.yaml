@@ -26,12 +26,14 @@ regions:
   US:
     operators:
       count: 2793
-      text: 2,793 employer establishments in NAICS 321920 Wood Container and Pallet Manufacturing (Census CBP 2023, via naicscodes.org), up 4.4% since 2018; 68% have fewer than 20 employees
+      text: 2,793 employer establishments in NAICS 321920 Wood Container and Pallet Manufacturing (Census
+        CBP 2023, via naicscodes.org), up 4.4% since 2018; 68% have fewer than 20 employees
       source_url: https://naicscodes.org/code/321920-wood-container-and-pallet-manufacturing/
       label: unlabeled
     incumbent_software: PalletRight (ScrapRight team), PalletFlow (UK), Pallet Insights (Helioz)
     pain_signals:
-    - text: 'Paraphrase (vendor copy): PalletFlow says spreadsheets, dockets and an experienced yard manager carry a pallet business until it outgrows them. No operator complaint found'
+    - text: 'Paraphrase (vendor copy): PalletFlow says spreadsheets, dockets and an experienced yard manager
+        carry a pallet business until it outgrows them. No operator complaint found'
       urls:
       - https://palletflow.co.uk/
       flags:
@@ -44,3 +46,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 310
+      label: unlabeled
+      source_url: https://bioresources.cnr.ncsu.edu/wp-content/uploads/2026/10/BioRes_21_4_11437_LeFort_HP_Material_Usage_Canada_Wood_Pallet_Container_Sector_25684.pdf
+      text: 'LeFort et al. (2026, BioResources), citing Statistics Canada (2023) NAICS 321920 classification:
+        target population of 310 Canadian firms engaged in pallet and wood packaging activities; includes
+        manufacturing/repair-recycling activity within that code, not a pure pallet-recycling-only count.'
+    incumbent_software: Pallet Design System (PDS), marketed to CWPCA members in Canada in English/French
+      via NWPCA partnership
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian pallet operator complaint/forum post found in public search; only industry/lumber-market
+        commentary, not used as operator pain.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal CFIA Heat-Treated Wood Products Certification Program (Directive D-13-01) / ISPM 15
+        for export wood packaging (56C for 30 minutes, registered facilities, CWPCA as authorized auditor);
+        plus provincial occupational health/safety, fire and municipal zoning. Domestic-only pallets are
+        lighter.
+    recurring_revenue: partly
+    software_saturation: few

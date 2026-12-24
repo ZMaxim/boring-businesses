@@ -44,3 +44,29 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 26581
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/landscaping-services/1497/
+      text: 'IBISWorld Canada, 2026: 26,581 Landscaping Services businesses in Canada (NAICS 56173CA),
+        covering landscape care/maintenance and related installation; modelled industry count, not a registry
+        census.'
+    incumbent_software: LMN, Jobber, Housecall Pro, Service Autopilot, Yardbook (marketed/evidenced for
+      Canadian landscaping and lawn-care operators)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Toronto-area landscaping/snow consultant describes low-snow winters cutting high-margin
+        snow revenue and hourly staff hours, leaving salaried/guaranteed-hour staff underused and some
+        clients questioning all-inclusive snow contracts.'
+      urls:
+      - https://www.nextraconsulting.ca/blog/the-low-snow-blues
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No single federal landscaping licence; provincial pesticide applicator/operator licensing
+        where chemicals are applied (e.g. Ontario Pesticides Act/O. Reg. 63/09), municipal business/tree
+        bylaws, workers' compensation and, for snow work, slip-and-fall liability.
+    recurring_revenue: 'yes'
+    software_saturation: crowded

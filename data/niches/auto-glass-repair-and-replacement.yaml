@@ -57,3 +57,31 @@ regions:
         duty, and no state licenses calibration technicians. https://theautobodydirectory.com/guides/adas-calibration-laws-by-state
     recurring_revenue: 'no'
     software_saturation: crowded
+  CA:
+    operators:
+      count: 1107
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/811121
+      text: Researchupon table on opened NAICS 811121 page lists 1,107 Canadian establishments for NAICS
+        811122 Automotive glass replacement shops; year, employee threshold and counting method not stated
+        on that page, so unlabeled. StatCan defines 811122 as establishments primarily replacing/repairing
+        motor vehicle glass.
+    incumbent_software: Auto Glass CRM (marketed for US & Canada multi-shop use; vendor page only, Canadian
+      installed base not evidenced)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Canadian sources describe ADAS calibration after windshield replacement as driven
+        by OEM procedures and insurer/public-insurer programme rules rather than a single statute, creating
+        documentation/reimbursement friction for shops.'
+      urls:
+      - https://ridez.ca/adas-calibration-canada-windshield-replacement/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial repair/consumer rules and insurer accreditation dominate; BC/Saskatchewan/Manitoba
+        public insurers ICBC/SGI/MPI set glass-programme rules. No federal/provincial law explicitly requiring
+        ADAS calibration was evidenced; OEM and insurer requirements apply in practice. Trade certification
+        varies by province.
+    recurring_revenue: 'no'
+    software_saturation: some

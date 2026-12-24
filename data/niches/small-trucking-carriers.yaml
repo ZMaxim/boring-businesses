@@ -27,12 +27,14 @@ regions:
   US:
     operators:
       count: 436000
-      text: ~436,000 carriers with 10 or fewer trucks (92.4% of 471,933; secondary source citing FMCSA census)
+      text: ~436,000 carriers with 10 or fewer trucks (92.4% of 471,933; secondary source citing FMCSA
+        census)
       source_url: https://s4l.io/research/truck-driver-shortage-statistics
       label: unlabeled
     incumbent_software: TruckingOffice, AscendTMS, Tailwind
     pain_signals:
-    - text: AscendTMS has slow multi-screen load entry and weak accounting; Tailwind users report slowness and poor support
+    - text: AscendTMS has slow multi-screen load entry and weak accounting; Tailwind users report slowness
+        and poor support
       urls:
       - https://www.capterra.com/p/122488/AscendTMS-Logistics-Software/reviews/?page=3
       flags:
@@ -43,3 +45,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/484
+      text: 'unknown: no Canada count isolating small carriers found; proxy is ISED/Statistics Canada
+        Canadian Industry Statistics 2025 reporting 153,867 establishments for all truck transportation
+        (NAICS 484), 99.5% with 0-99 employees, which includes large carriers and all freight types and
+        is not a small-carrier count'
+    incumbent_software: Geotab, ISAAC Instruments, Samsara, Motive, Powerfleet/Fleet Complete (BigRoad),
+      TruckMate, Rose Rocket, Axon, Tailwind and Loadlink evidenced for Canadian fleets/carriers
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: Ontario owner-operators complained in 2021 that insurance premiums and underwriting rules
+        favouring large fleets made hiring and operating small trucking businesses unaffordable, with
+        examples of large premium increases
+      urls:
+      - https://www.trucknews.com/transportation/ndp-member-calls-for-truck-insurance-relief/1003150384/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Federal hours-of-service and certified ELD rules for extra-provincial carriers; provincial
+        NSC carrier registration/safety ratings (e.g. Ontario CVOR, Quebec RPEVL), driver licensing/training,
+        vehicle inspection, insurance and IFTA where applicable
+    recurring_revenue: partly
+    software_saturation: crowded

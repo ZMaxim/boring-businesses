@@ -42,3 +42,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/cosmetic-beauty-product-manufacturing/499/
+      text: 'unknown: IBISWorld Canada proxy is 258 Cosmetic & Beauty Product Manufacturing businesses
+        in 2025 (NAICS 32562CA, includes large firms such as L''Oreal Canada and manufacturers, not independent
+        brands that outsource/import); proxy not promoted'
+    incumbent_software: Shopify (evidenced in a Canada cosmetics-selling guide; general commerce platform,
+      not cosmetics-specific compliance software)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Vendor/agency guide says Canadian beauty brands struggle to keep Health Canada notification
+        status, INCI lists, bilingual labels and approved claims consistent when formulas change
+      urls:
+      - https://www.thriftizer.com/blog/beauty-on-shopify-in-canada-cosmetic-notification-bilingual-labels
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Federal Food and Drugs Act/Cosmetic Regulations: manufacturers/importers must notify Health
+        Canada within 10 days after first sale, check Cosmetic Ingredient Hotlist, bilingual labelling;
+        therapeutic/SPF-type claims can reclassify products as drugs/NHPs; Quebec French-language rules
+        add requirements'
+    recurring_revenue: partly
+    software_saturation: unknown

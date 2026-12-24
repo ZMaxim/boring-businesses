@@ -42,3 +42,28 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.IBISWorld.com/canada/number-of-businesses/janitorial-services/1496/
+      text: 'unknown: no Canada count separating residential/commercial cleaning found; proxy IBISWorld
+        2026 counts 40,874 janitorial businesses (NAICS 56172CA), including window and transportation-equipment
+        cleaning and house-cleaning, so broader than this niche'
+    incumbent_software: Jobber, Housecall Pro, ZenMaid, BookingKoala, Swept (Halifax, commercial janitorial)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Canadian cleaning-software vendor describes small operators stuck with scheduling chaos in
+        group chats, recurring-job exceptions, and owner-held schedules
+      urls:
+      - https://flexmaid.ca/blog/ultimate-guide-cleaning-business-canada
+    buyer: ''
+    regulation:
+      level: light
+      note: No provincial general-cleaning licence found; municipal business licences vary (e.g. Calgary
+        licenses cleaners), provincial workers' compensation on hiring, WHMIS for hazardous products,
+        GST/HST after federal small-supplier threshold
+    recurring_revenue: 'yes'
+    software_saturation: crowded

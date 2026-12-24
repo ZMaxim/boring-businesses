@@ -45,3 +45,31 @@ regions:
       note: safety regulation, annual compliance
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/54135?lang=eng&wbdisable=true
+      text: 'unknown: no Canada-wide count of fire-protection-inspection-only firms found; NAICS 541350
+        Building inspection services includes fire protection inspection and home inspection examples,
+        and ISED publishes no establishment count at that level, so no proxy is promoted to count. In
+        Canada this is split across fire alarm, sprinkler, extinguisher and life-safety inspection trades
+        rather than one counted niche.'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - paraphrase
+      text: No Canadian fire-protection-inspection operator complaint/forum signal found in free public
+        search; evidence found was code/credential guidance only.
+      urls:
+      - https://firealarmacademy.ca/guides/who-can-work-on-fire-alarms-ontario
+    buyer: ''
+    regulation:
+      level: heavy
+      note: No national licence; provincial fire/building codes govern. Ontario Fire Code requires annual
+        fire-alarm tests/inspections by persons completing a Fire Marshal-accepted program (CFAA or ECAO
+        Certi-Fire), electrical work needs compulsory-trade/ESA licensing, and sprinkler/fire-protection
+        installer is a compulsory trade in Ontario.
+    recurring_revenue: 'yes'
+    software_saturation: unknown

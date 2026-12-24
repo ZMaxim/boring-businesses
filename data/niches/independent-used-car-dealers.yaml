@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: DealerCenter, Frazer, DealersCloud
     pain_signals:
-    - text: DealerCenter called expensive, slow and clunky (older 2017 thread); Frazer cheaper but with recent complaints
+    - text: DealerCenter called expensive, slow and clunky (older 2017 thread); Frazer cheaper but with
+        recent complaints
       urls:
       - https://www.reddit.com/r/askcarsales/comments/6284nx/dealer_management_software_recommendations/
       flags:
@@ -43,3 +44,30 @@ regions:
       note: used cars are a transport necessity; state title compliance
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/used-car-dealers/1004/
+      text: 'unknown for independent-only dealers: proxy IBISWorld Canada Used Car Dealers NAICS 44112CA
+        counted 7,610 businesses in 2026, but includes larger/franchise-linked used operations such as
+        AutoCanada and is not independent-only, so not promoted to count'
+    incumbent_software: ScaleDMS, Dealerpull, AutoBunny, VosDealer, Dealersway and Dealertrack DMS are
+      marketed to Canadian independent/used dealers, with Ontario OMVIC forms in some products
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'DesRosiers/UCDA survey reported via a vendor blog: 52.1% of independent dealers said sourcing
+        used inventory got worse in first half of 2026 amid off-lease shortage; vendor-seeded paraphrase
+        of survey result'
+      urls:
+      - https://readyhub.ca/blog/2026/12/used-vehicle-sourcing-trade-ins-not-enough/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial dealer registration/consumer rules; Ontario dealers/salespeople must register with
+        OMVIC under Motor Vehicle Dealers Act, with certification course, premises, disclosures, all-in
+        pricing and garage-register/record duties
+    recurring_revenue: 'no'
+    software_saturation: crowded
