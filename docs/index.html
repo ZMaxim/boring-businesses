@@ -82,8 +82,7 @@
     <p class="cta">Want one of these niches researched for your country — operators, incumbent
       software, pain signals, economics? I do applied research sprints and build agent-run
       data systems for boring businesses.
-      <!-- TODO(Max): replace profile link with your preferred contact (email / form / LinkedIn) -->
-      <a href="https://github.com/ZMaxim">Get in touch →</a></p>
+            <a href="https://github.com/ZMaxim">Get in touch →</a></p>
   </header>
 
   <div class="controls">
@@ -142,7 +141,7 @@ const val = v => (v === "" || v == null || v === "unknown")
 
 function syncURL(){
   const p = new URLSearchParams();
-  Object.entries(state).forEach(([k,v]) => { if (v && v !== "name") p.set(k,v); });
+  Object.entries(state).forEach(([k,v]) => { if (v && !(k === "sort" && v === "name")) p.set(k,v); });
   history.replaceState(null,"", p.toString() ? "?" + p : location.pathname);
 }
 function readURL(){
@@ -153,12 +152,14 @@ function readURL(){
 
 function buildFilters(){
   const el = document.getElementById("filters");
+  if (!["name","ops-desc","ops-asc"].includes(state.sort)) state.sort = "name";
   el.innerHTML = FILTERS.map(([key,label]) => {
     const values = key === "skill"
       ? [...new Set(rows.flatMap(r => splitList(r.skills)))].sort()
       : [...new Set(rows.map(r => r[key]).filter(Boolean))].sort();
+    if (state[key] && !values.includes(state[key])) state[key] = "";
     const opts = ['<option value="">' + label + ': all</option>']
-      .concat(values.map(v => `<option ${state[key]===v?"selected":""}>${esc(v)}</option>`));
+      .concat(values.map(v => `<option value="${esc(v)}" ${state[key]===v?"selected":""}>${esc(v)}</option>`));
     return `<select data-filter="${key}" aria-label="${label}">${opts.join("")}</select>`;
   }).join("") +
   `<select data-filter="sort" aria-label="Sort">
@@ -186,12 +187,16 @@ function matches(r){
 }
 
 function card(r){
-  const entry = `${REPO}/blob/main/${r.file}`;
+  const entry = esc(`${REPO}/blob/main/${r.file}`);
   const subs = splitList(r.subreddits).map(s =>
     `<a href="https://www.reddit.com/${esc(s)}/" rel="noopener">${esc(s)}</a>`).join(" ");
-  const ops = r.operator_count == null || r.operator_count === ""
-    ? '<span class="unknown">unknown</span>'
-    : `${Number(r.operator_count).toLocaleString("en-US")}` +
+  const opNum = (r.operator_count == null || r.operator_count === "")
+    ? NaN : Number(r.operator_count);
+  const ops = Number.isNaN(opNum)
+    ? (r.operator_label && r.operator_label !== "unknown"
+        ? '<span class="unknown">see entry</span>'
+        : '<span class="unknown">unknown</span>')
+    : `${opNum.toLocaleString("en-US")}` +
       (r.operator_label ? ` <span class="unknown">(${esc(r.operator_label)})</span>` : "");
   // Any future index fields (economics, customer acquisition, …) render automatically.
   const extra = Object.keys(r).filter(k => !KNOWN.has(k) &&
@@ -222,10 +227,15 @@ function card(r){
 
 function render(){
   let out = rows.filter(matches);
+  const opCount = (r, fallback) => {
+    if (r.operator_count == null || r.operator_count === "") return fallback;
+    const n = Number(r.operator_count);
+    return Number.isNaN(n) ? fallback : n;
+  };
   if (state.sort === "ops-desc")
-    out.sort((a,b) => (b.operator_count ?? -1) - (a.operator_count ?? -1));
+    out.sort((a,b) => opCount(b,-1) - opCount(a,-1));
   else if (state.sort === "ops-asc")
-    out.sort((a,b) => (a.operator_count ?? Infinity) - (b.operator_count ?? Infinity));
+    out.sort((a,b) => opCount(a,Infinity) - opCount(b,Infinity));
   else out.sort((a,b) => a.name.localeCompare(b.name) || a.region.localeCompare(b.region));
   const niches = new Set(out.map(r => r.slug)).size;
   document.getElementById("count").textContent =
@@ -252,7 +262,7 @@ async function load(){
        <a href="${REPO}">GitHub</a>.</div>`;
     return;
   }
-  readURL(); buildFilters(); render();
+  readURL(); buildFilters(); syncURL(); render();
 }
 document.getElementById("q").addEventListener("input", e => {
   state.q = e.target.value; syncURL(); render();
