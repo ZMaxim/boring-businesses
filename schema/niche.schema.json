@@ -17,6 +17,21 @@
       "description": "What building software for this niche involves, only where the entry's evidence shows it. Empty means not yet researched.",
       "items": { "enum": ["scheduling", "routing", "dispatch", "compliance records", "payments & billing", "accounting sync", "integrations", "mobile field app", "inventory", "estimates & quotes", "CRM", "POS", "reporting", "documents & paperwork", "AI / voice agent", "hardware & devices"] }
     },
+    "subreddits": {
+      "type": "array",
+      "description": "Reddit communities relevant to this niche, operator communities first. Empty means none found or not yet researched. Audience says who actually posts there; do not present a customer/DIY subreddit as an operator community. No subscriber counts: they go stale.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "audience", "note"],
+        "properties": {
+          "name": { "type": "string", "pattern": "^r/[A-Za-z0-9_]{2,21}$" },
+          "url": { "type": "string", "pattern": "^https://www\\.reddit\\.com/r/[A-Za-z0-9_]{2,21}/$" },
+          "audience": { "enum": ["operators", "mixed", "customers", "unknown"] },
+          "note": { "type": "string", "description": "Who posts there and any caveat, e.g. mostly DIY homeowners, US-centric, inactive." }
+        }
+      }
+    },
     "incumbent_software": { "type": "string", "description": "Optional. Software recorded for the niche when the source did not tie it to one region. Do not copy this into a region as if it were confirmed there." },
     "pain_signals": { "$ref": "#/$defs/pain_signals", "description": "Optional. Pain evidence recorded for the niche when the source did not tie it to one region." },
     "boring": {

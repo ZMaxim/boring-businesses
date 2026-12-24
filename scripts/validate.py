@@ -17,7 +17,7 @@ NICHES = ROOT / "data" / "niches"
 SCHEMA = ROOT / "schema" / "niche.schema.json"
 
 TOP = ["slug", "name", "aliases", "sector", "skills", "boring", "regions"]
-TOP_OPTIONAL = ["incumbent_software", "pain_signals"]
+TOP_OPTIONAL = ["incumbent_software", "pain_signals", "subreddits"]
 REGION = ["operators", "incumbent_software", "pain_signals", "buyer", "regulation",
           "recurring_revenue", "software_saturation"]
 REGION_OPTIONAL = ["note"]
@@ -205,6 +205,31 @@ def check_pains(path, pains, where):
             str_list(path, p.get("flags"), f"{pw}.flags", PAIN_FLAGS)
 
 
+SUBREDDIT = re.compile(r"^r/[A-Za-z0-9_]{2,21}$")
+
+
+def check_subreddits(path, subs):
+    if not isinstance(subs, list):
+        err(path, "subreddits must be a list")
+        return
+    seen = set()
+    for i, s in enumerate(subs):
+        sw = f"subreddits[{i}]"
+        if keys(path, s, ["name", "url", "audience", "note"], sw):
+            name = s.get("name")
+            if not (isinstance(name, str) and SUBREDDIT.match(name)):
+                err(path, f"{sw}.name {name!r} must look like r/Example")
+            elif name.lower() in seen:
+                err(path, f"{sw}.name {name} is duplicated")
+            else:
+                seen.add(name.lower())
+                expected = f"https://www.reddit.com/{name}/"
+                if s.get("url") != expected:
+                    err(path, f"{sw}.url must be {expected}")
+            one_of(path, s.get("audience"), ["operators", "mixed", "customers", "unknown"], f"{sw}.audience")
+            text(path, s.get("note"), f"{sw}.note", allow_empty=True)
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
     if not keys(path, block, REGION, where, REGION_OPTIONAL):
@@ -236,6 +261,8 @@ def validate(path, seen):
         text(path, d.get("incumbent_software"), "incumbent_software", allow_empty=True)
     if "pain_signals" in d:
         check_pains(path, d.get("pain_signals"), "pain_signals")
+    if "subreddits" in d:
+        check_subreddits(path, d.get("subreddits"))
 
     slug = d.get("slug")
     if not (isinstance(slug, str) and SLUG.match(slug)):

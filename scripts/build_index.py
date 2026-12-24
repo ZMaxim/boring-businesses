@@ -20,7 +20,7 @@ CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
           "physical_local_recurring_or_compliance", "run_by_operators"]
 COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
            "operator_label", "skills", "buyer", "regulation", "recurring_revenue",
-           "software_saturation", "boring_verdict"] + [f"check_{c}" for c in CHECKS] + ["file"]
+           "software_saturation", "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
 
 
 def load_niches():
@@ -46,6 +46,7 @@ def flatten(d, region, block):
         "recurring_revenue": block["recurring_revenue"],
         "software_saturation": block["software_saturation"],
         "boring_verdict": d["boring"]["verdict"],
+        "subreddits": "; ".join(s["name"] for s in d.get("subreddits", [])),
         "file": f"data/niches/{d['slug']}.yaml",
     }
     for c in CHECKS:
