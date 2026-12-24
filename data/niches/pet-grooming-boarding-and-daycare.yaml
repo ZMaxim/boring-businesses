@@ -5,6 +5,17 @@ sector: Pets
 skills:
 - scheduling
 - reporting
+subreddits:
+- name: r/doggrooming
+  url: https://www.reddit.com/r/doggrooming/
+  audience: operators
+  note: Professional groomers only (flair required); salon workflow, tools and client issues, owner questions
+    restricted to set days.
+- name: r/petsitting
+  url: https://www.reddit.com/r/petsitting/
+  audience: operators
+  note: Pet-sitting/boarding providers discussing client management, insurance and booking logistics;
+    distinct from grooming.
 boring:
   checks:
     unglamorous:

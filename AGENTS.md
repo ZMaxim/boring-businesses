@@ -21,6 +21,7 @@ Top-level facts apply to the niche everywhere:
 - `sector`: what kind of business.
 - `skills`: what building software for this niche involves, e.g. scheduling, routing, compliance records, payments & billing, integrations, mobile field app.
 - `boring`: five checks (`unglamorous`, `needed_not_wanted`, `steady_demand`, `physical_local_recurring_or_compliance`, `run_by_operators`), each pass, mild, fail or unrecorded, plus `verdict` (Boring, Borderline, Not boring) and `reason`.
+- `subreddits`: Reddit communities relevant to the niche, operator communities first, each with `name` (r/Example), `url`, `audience` (operators, mixed, customers, unknown) and a `note` saying who actually posts there. Never present a customer/DIY subreddit as an operator community, never invent a subreddit name, and record no subscriber counts (they go stale). Empty means none found or not yet researched.
 - Optional top-level `incumbent_software` and `pain_signals`: evidence recorded for the niche when the source did not tie it to one region. Do not treat that evidence as confirmed in every region.
 
 Region-specific facts live under `regions`, keyed by ISO country code or a named region:
