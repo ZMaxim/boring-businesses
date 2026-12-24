@@ -60,9 +60,8 @@ regions:
     economics:
       currency: USD
       typical_ticket:
-        text: $19.32 per pallet per month median storage, $9.34 per pallet receiving, $1.45 per B2C order
-          first pick included (3PL Hub 2,100 quotes 2025-26 via Darrigo Consulting); average monthly minimum
-          $752 in Fulfillment Advisor 2026 survey
+        text: $19.32 per pallet per month median storage, $9.34 per pallet receiving, $1.45 per B2C order first
+          pick included (3PL Hub 2,100 quotes 2025-26 via Darrigo Consulting)
         source_url: https://www.darrigoconsulting.com/blog/3pl-pricing
         label: estimate
       purchase_frequency:
@@ -71,11 +70,10 @@ regions:
         source_url: https://fareye.com/resources/blogs/3pl-pricing
         label: estimate
       gross_margin:
-        text: 5%-10% typical net margin for fulfillment center (IdeaCrystal unverified national estimate);
-          boutique 3PL model 15%-25% net EBITDA at scale in another guide - conflict noted, net basis not
-          gross
-        source_url: https://ideacrystal.com/en/is-it-profitable/fulfillment-center
-        label: estimate
+        text: 'unknown: no gross-margin benchmark found; sources found report net margins, which are not gross
+          margin and are not promoted'
+        source_url: null
+        label: unknown
       startup_capex:
         text: Small shared-space launch $30,000-$100,000 initial capital; dedicated single-client warehouse
           $200,000-$750,000, leased space incl. racking/forklifts/WMS/working capital (Racklify illustrative
@@ -88,8 +86,8 @@ regions:
         source_url: https://racklify.com/encyclopedia/how-much-does-it-cost-to-start-a-3pl-startup-budget-break-even/
         label: estimate
       owner_earnings:
-        text: 'unknown: no public SDE range for small 3PLs; nearest proxy is earnings-band multiples below
-          $500,000 SDE, not a typical earnings figure'
+        text: 'unknown: no public SDE range for small 3PLs; nearest proxy is earnings-band multiples, not a
+          typical earnings figure'
         source_url: null
         label: unknown
       sale_multiple:

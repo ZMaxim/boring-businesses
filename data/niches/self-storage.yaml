@@ -61,10 +61,10 @@ regions:
         source_url: https://www.yourcaio.co/news/self-storage-tenant-length-of-stay-2026-operating-model
         label: estimate
       gross_margin:
-        text: 60%-75% NOI margin, operating expense ratio about 35% nationally (SBA Feasibility Study blog,
-          2026) - NOI basis, not gross; large REIT same-store NOI margins 70%-75.2% Q3 2026
-        source_url: https://www.sba-feasibility-study.com/blog/how-much-car-wash-gas-station-self-storage-make
-        label: estimate
+        text: 'unknown: no gross-margin benchmark found; sources found report NOI margins, which are not gross
+          margin and are not promoted'
+        source_url: null
+        label: unknown
       startup_capex:
         text: Single-story construction $40-$70/sq ft, multi-story climate-controlled $85-$125/sq ft; 100
           units from scratch about $750,000-$1.25M including land and site work (SBA Feasibility Study blog,
@@ -77,13 +77,12 @@ regions:
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: no audited independent owner-earnings range; nearest proxy is illustrative 50,000
-          sq ft model owner profit about $184,500/year, explicitly model-derived not observed'
+        text: 'unknown: no audited independent owner-earnings range; nearest proxy is an illustrative model-derived
+          owner profit, explicitly not observed'
         source_url: null
         label: unknown
       sale_multiple:
-        text: Cap rates 5%-7.5% on NOI in 2026, tightest Class A primary markets (SBA Feasibility Study blog);
-          Marcus & Millichap average 6.59% Sept 2026 via Hawkto
+        text: Cap rates 5%-7.5% on NOI in 2026, tightest Class A primary markets (SBA Feasibility Study blog)
         source_url: https://www.sba-feasibility-study.com/blog/how-much-car-wash-gas-station-self-storage-make
         label: estimate
       seasonality:
