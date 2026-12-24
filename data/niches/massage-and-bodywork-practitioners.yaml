@@ -45,7 +45,7 @@ regions:
   CA:
     operators:
       count: 23000
-      label: estimate
+      label: unlabeled
       source_url: http://www.hhr-rhs.ca/images/PDFs/Massage_Therapists.pdf
       text: 'Canadian Massage Therapist Alliance count cited in 2023 Introduction to Health Occupations
         in Canada: over 23,000 registered massage therapists in Canada (website, n.d.; 19,500 in 2019
@@ -55,6 +55,7 @@ regions:
     pain_signals:
     - flags:
       - paraphrase
+      - old
       text: '2022 survey of 1,103 Ontario massage therapists: 85% had experienced work-related pain, 54.6%
         worked in pain, 31% reported loss of income and 30.5% had considered/changing profession.'
       urls:
