@@ -73,8 +73,8 @@ regions:
         source_url: https://flowcert.co/blog/backflow-testing-cost-2026-complete-guide
         label: unlabeled
       gross_margin:
-        text: 'unknown: no gross-margin benchmark found; nearest proxy is 55%-70% net margin claim for solo
-          operator after expenses (FlowCert vendor guide), not gross margin'
+        text: 'unknown: no gross-margin benchmark found; nearest proxy is a vendor net-margin claim for solo
+          operators, not gross margin'
         source_url: null
         label: unknown
       startup_capex:
@@ -115,9 +115,8 @@ regions:
         source_url: https://aobackflowandfire.com/terms
         label: unlabeled
       churn:
-        text: 'unknown: no reliable churn rate found; Prospect Labs cites a BookAllLeads claim of 60-70% annual
-          contract loss from missed follow-up but explicitly warns not to bank on it, so it is not promoted
-          as churn.'
+        text: 'unknown: no reliable churn rate found; a lead-vendor claim of high annual contract loss from
+          missed follow-up is explicitly warned against by its citer, so it is not promoted as churn.'
         source_url: null
         label: unknown
       payment_terms:
