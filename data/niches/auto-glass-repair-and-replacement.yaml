@@ -63,6 +63,48 @@ regions:
         duty, and no state licenses calibration technicians. https://theautobodydirectory.com/guides/adas-calibration-laws-by-state
     recurring_revenue: 'no'
     software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $250-$1,500+ per full windshield replacement and $50-$150 per chip/small-crack repair (AAA cost
+          guide)
+        source_url: https://www.aaa.com/autorepair/articles/how-much-does-windshield-repair-or-replacement-cost
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no sourced typical interval between glass jobs per vehicle found; insurance-claim
+          share statistics are a proxy for volume, not per-customer frequency'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 40%-60% gross margin on full windshield replacements and 80%-90% on chip repairs (Accio industry
+          summary citing StartupFinancialProjection; weak secondary source, definitions not stated)
+        source_url: https://www.accio.com/biz-company/glass-company-that-comes-to-you
+        label: estimate
+      startup_capex:
+        text: $157,150-$326,850 to open a Glass Doctor Auto Option franchise, including $59,900 franchise
+          fee, per 2026 FDD Item 7 summary; franchise-based, real-estate purchase not included (FranchiseChecker
+          FDD summary)
+        source_url: https://franchisechecker.com/franchise/glass-doctor/
+        label: estimate
+      working_capital:
+        text: $36,750-$78,750 additional funds for first 3 months in Glass Doctor Auto Option 2026 FDD Item
+          7 summary; franchise-based (FranchiseChecker FDD summary)
+        source_url: https://franchisechecker.com/franchise/glass-doctor/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: Glass Doctor FDD Item 19 reports gross sales per outlet, not owner earnings/SDE; no
+          public SDE benchmark found for auto glass specifically'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: only ambiguous/segmented DealStats medians found in a dated broker report, with conflicting
+          SDE multiples by segment; not promoted to a figure'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced national seasonal pattern found for auto glass demand'
+        source_url: null
   CA:
     operators:
       count: 1107
@@ -91,3 +133,37 @@ regions:
         varies by province.
     recurring_revenue: 'no'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

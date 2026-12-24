@@ -56,6 +56,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $100-$200 average ticket per repair (2025, BusinessDojo guide); flagship screens $180-$400,
+          batteries $70-$150
+        source_url: https://dojobusiness.com/blogs/news/smartphone-repair-resale-shop-complete-guide
+        label: estimate
+      purchase_frequency:
+        text: 'Episodic, damage-driven: 31% of US smartphone owners reported damaging a phone in past 12 months
+          and 23% of those who damaged took it to a repair shop (Allstate Protection Plans 2023 surveys, via
+          TWICE)'
+        source_url: https://www.twice.com/retailing/allstate-protection-plans-78-million-americans-damaged-their-smartphones-in-the-last-year
+        label: unlabeled
+      gross_margin:
+        text: 20%-50% gross profit margin depending on repair mix and parts sourcing; base case 35% after
+          parts cost, excl. fixed overhead (2025, BusinessDojo guide). Note other guides claim higher parts-only
+          margins, definition conflict
+        source_url: https://dojobusiness.com/blogs/news/smartphone-repair-resale-shop-complete-guide
+        label: estimate
+      startup_capex:
+        text: $25,000-$50,000 for small-to-mid-size shop incl. tools, initial parts, rent deposit, licenses,
+          fit-out, launch marketing; excl. real-estate purchase (2025, BusinessDojo guide)
+        source_url: https://dojobusiness.com/blogs/news/smartphone-repair-resale-shop-complete-guide
+        label: estimate
+      working_capital:
+        text: $4,000-$10,000 cash buffer, target 1-2 months of fixed costs for payroll, parts restock, utilities
+          (BusinessDojo guide)
+        source_url: https://dojobusiness.com/blogs/news/smartphone-repair-resale-shop-complete-guide
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no reliable SDE/owner-earnings range found in free sources; listing-level cash flows
+          vary widely and are asking-side, not promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 1.88x average earnings (SDE/cash flow) multiple, 0.47x revenue, median sale price $150,000 for
+          cell phone & computer repair businesses sold Q3 2021-Q2 2026 (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/industry-valuation-multiples
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: No sourced seasonal pattern found; demand is damage-driven year-round but level not established
+        source_url: null
   CA:
     operators:
       count: null
@@ -84,3 +127,37 @@ regions:
         rules elsewhere
     recurring_revenue: 'no'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -3,7 +3,7 @@
 Read this first. It tells an AI agent how this catalog is laid out, how to find niches that match the reader's own skills or goals, and how to add a niche.
 
 ## What this is
-A catalog of boring businesses: old, unglamorous service businesses, with sourced evidence for each one. Entries are neutral and descriptive. There are no suitability scores, because every reader brings different skills, time and goals. Match niches against what the reader tells you about themselves. The catalog can be used by solo developers, entrepreneurs, and people considering buying into a business. It does not contain revenue, margins, valuations or purchase multiples.
+A catalog of boring businesses: old, unglamorous service businesses, with sourced evidence for each one. Entries are neutral and descriptive. There are no suitability scores, because every reader brings different skills, time and goals. Match niches against what the reader tells you about themselves. The catalog can be used by solo developers, entrepreneurs, and people considering buying into a business. Region entries include economics (ticket, frequency, gross margin, startup capex, working capital, owner earnings, sale multiple, seasonality) as sourced, planning-grade estimates; see the economics field below.
 
 ## Layout
 | path | what it is |
@@ -32,15 +32,16 @@ Region-specific facts live under `regions`, keyed by ISO country code or a named
 - `regulation.level`: light, moderate, heavy or unknown, with a `note`.
 - `recurring_revenue`: yes, partly, no or unknown.
 - `software_saturation`: few, some, crowded or unknown.
+- `economics`: `currency` plus seven metrics (`typical_ticket`, `purchase_frequency`, `gross_margin`, `startup_capex`, `working_capital`, `owner_earnings`, `sale_multiple`), each `{text, source_url, label}`, and `seasonality` (`{level: none|moderate|strong|unknown, note, source_url}`). The text carries the range, unit, year, definition/basis and source name; `estimate` is a guide/range/planning figure, `unlabeled` a sourced figure of unestablished certainty, `unknown` means no defensible figure (text starts with "unknown", `source_url` null). Figures are not comparable across entries and must not be sorted or averaged; franchise, vendor, public-company and broader-category figures say so in their text. US economics are researched for most niches; other regions are mostly `unknown`. Never copy an economics figure from one region into another.
 
 A region may also have a `note` when software or pain evidence was not recorded for that region.
 
 Empty or `unknown` means not yet researched, not "no". `unlabeled` means a sourced count whose certainty was not established. `verified` is not used just because a source page says "verified".
 
 ## Finding niches for a reader
-1. Ask, or read from context, what the reader can do and wants: skills (e.g. mobile apps, integrations, compliance workflows), markets or regions they can reach, tolerance for regulation, whether they want recurring revenue, and any constraints they mention. A reader considering buying a business may care about operator counts, regulation and how operators already work; do not invent financial figures the catalog does not have.
-2. Start from `data/index.csv` to narrow by fields that are actually populated: `region`, `boring_verdict`, `sector`, and `skills` where present. Do not treat empty `buyer`, `unknown` `regulation`, `unknown` `software_saturation` or `unknown` `recurring_revenue` as a negative match; those fields are populated for Canada rows and some newer US entries but mostly unresearched in older US rows. Do not sort `operator_count` as if the figures were comparable; open the YAML and read `operators.text`.
-3. Open the YAML files of the candidates and read the evidence for the relevant region: operator count and its label, incumbent software, pain signals and their flags, and the boring checks. Most entries have one pain signal, often a single anecdote.
+1. Ask, or read from context, what the reader can do and wants: skills (e.g. mobile apps, integrations, compliance workflows), markets or regions they can reach, tolerance for regulation, whether they want recurring revenue, and any constraints they mention. A reader considering buying a business may care about operator counts, regulation, economics and how operators already work; do not invent financial figures the catalog does not have, and present economics figures with their label, basis and source, not as audited data.
+2. Start from `data/index.csv` to narrow by fields that are actually populated: `region`, `boring_verdict`, `sector`, and `skills` where present. Do not treat empty `buyer`, `unknown` `regulation`, `unknown` `software_saturation` or `unknown` `recurring_revenue` as a negative match; those fields are populated for Canada rows and some newer US entries but mostly unresearched in older US rows. Do not sort `operator_count` as if the figures were comparable; open the YAML and read `operators.text`. The index `economics_filled` column is coverage (0-8 fields with evidence), not a quality or suitability score; `seasonality` is the only economics value in the index.
+3. Open the YAML files of the candidates and read the evidence for the relevant region: operator count and its label, incumbent software, pain signals and their flags, economics figures with their labels and bases, and the boring checks. Most entries have one pain signal, often a single anecdote.
 4. Match niches to the reader's own criteria, and say which evidence supports each match. Do not present a match as objective; it depends on the reader.
 5. Cite the source links from the entries. Say when a field is unknown, a count is an estimate, a count is unlabeled, or a pain signal is a paraphrase.
 

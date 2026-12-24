@@ -49,6 +49,49 @@ regions:
       note: office-based brokerage, but recurring and compliance-bound
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $2.07 per mile spot van rate, $2.42 per mile contract van rate (Oct 2025, DAT Freight & Analytics
+          national averages; per-load total depends on haul length, not stated)
+        source_url: https://www.dat.com/company/news-events/news-releases/dat-truckload-volumes-fell-for-the-fourth-straight-month-in-october
+        label: unlabeled
+      purchase_frequency:
+        text: 'unknown: no public source found for loads per shipper per month/year for small brokerages;
+          repeat shipper relationships are described qualitatively only'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 10-20% gross margin per load, roughly $200-$500 on a full truckload, 12-15% common range (2026
+          guide, Premium Business Lenders; spread between shipper rate and carrier pay)
+        source_url: https://www.premiumbusinesslenders.com/guides/business-funding-for-freight-brokers
+        label: estimate
+      startup_capex:
+        text: $8,000-$15,000 all-in first-year budget before working capital, excl. real-estate purchase (2026
+          guide, Premium Business Lenders; includes $300 FMCSA filing, BMC-84 bond premium, insurance, load
+          board/TMS)
+        source_url: https://www.premiumbusinesslenders.com/guides/business-funding-for-freight-brokers
+        label: estimate
+      working_capital:
+        text: $10,000-$50,000 cash reserves to cover carrier-pay gap while shipper invoices age; carriers
+          paid in ~15 days vs shippers ~45 days in factoring example (2026 guide, Premium Business Lenders)
+        source_url: https://www.premiumbusinesslenders.com/guides/business-funding-for-freight-brokers
+        label: estimate
+      owner_earnings:
+        text: $50,000-$150,000+ per year for a solo broker moving steady volume, basis not defined as SDE
+          (2026 guide, BrokerPro Academy)
+        source_url: https://www.brokerproacademy.com/blog/independent-freight-brokerage
+        label: estimate
+      sale_multiple:
+        text: 3.0x-4.5x SDE for owner-operated freight brokerages (2026, YourExitValue valuation guide; larger
+          firms quoted on EBITDA separately)
+        source_url: https://www.yourexitvalue.com/industries/freight-brokerage
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Peak late summer-early fall (Aug-Oct retail/holiday stocking) with second holiday push; quieter
+          early year (TruckSmarter seasonal freight guide)
+        source_url: https://www.trucksmarter.com/blog/seasonal-freight-patterns-insights-for-owner-operators
   CA:
     operators:
       count: null
@@ -75,3 +118,37 @@ regions:
         license truck operators not brokers; US loads require FMCSA broker registration/financial security
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

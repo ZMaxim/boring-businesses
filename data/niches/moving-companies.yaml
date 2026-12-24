@@ -57,6 +57,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $875-$2,545 per local move, average $1,694 per move (Angi cost data via Kejoola; local = within
+          100 miles in Angi definition)
+        source_url: https://kejoola.com/blog/moving-company-prices
+        label: estimate
+      purchase_frequency:
+        text: 7.8% of Americans aged 1+ moved in past year in 2023, about 1 in 13 people per year (Census
+          Bureau CPS via HomeSnacks; people, not households/jobs)
+        source_url: https://www.homesnacks.com/moving-statistics/
+        label: unlabeled
+      gross_margin:
+        text: 35-60% gross margin after crew wages, fuel and consumables (2027 guide, How-To-Start.com; stated
+          as planning range, no authoritative national margin series)
+        source_url: https://how-to-start.com/guides/us/services/how-to-start-a-moving-company
+        label: estimate
+      startup_capex:
+        text: $20,000-$83,000 for one-used-truck local moving company, excl. real-estate purchase; new-truck/interstate
+          $60,000-$120,000+ (2027 guide, How-To-Start.com)
+        source_url: https://how-to-start.com/guides/us/services/how-to-start-a-moving-company
+        label: estimate
+      working_capital:
+        text: 'unknown: no standalone working-capital/months-of-expenses figure found in public sources; startup
+          range does not separate cash buffer'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public SDE range found for typical small movers; net-margin percentages in guides
+          do not define owner earnings in dollars'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.54x average earnings multiple, 0.63x revenue, for moving and shipping businesses (BizBuySell
+          transportation guide; earnings = SDE for businesses under $1M earnings)
+        source_url: https://www.bizbuysell.com/learning-center/guide/sell-transportation-business
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Peak May-Sep, busiest Jun-Aug, peak prices 20-30% above off-season; winter trough (FreightWaves
+          Checkpoint peak moving season guide)
+        source_url: https://www.freightwaves.com/checkpoint/when-is-peak-moving-season/
   CA:
     operators:
       count: 2637
@@ -85,3 +127,37 @@ regions:
         other provinces' consumer/permit rules vary
     recurring_revenue: 'no'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

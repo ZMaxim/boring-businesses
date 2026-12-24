@@ -52,6 +52,50 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $1,431 average annual auto-insurance expenditure per insured vehicle in 2024, premium paid by
+          the customer (NAIC via Daily Driver Advocate); the agency retains only its commission share of premium
+        source_url: https://dailydriveradvocate.com/car-insurance/why-is-car-insurance-only-6-months
+        label: unlabeled
+      purchase_frequency:
+        text: Auto policies renew every 6 or 12 months, with most major US insurers selling 6-month terms
+          as standard, i.e. two renewals a year (BudgetSeniors guide citing Insure.com 2026 data)
+        source_url: https://www.budgetseniors.com/insurance/what-does-a-6-month-premium-mean-for-car-insurance/
+        label: estimate
+      gross_margin:
+        text: 'unknown: no observed gross-margin benchmark found; nearest proxies are producer commission
+          splits and a consultant''s 60% gross-margin management target, neither of which is an observed industry
+          gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $5,000-$50,000+ to start an independent agency (Insureon, May 2025, via Zarla guide); lean home-office
+          itemized range $7,600-$29,200 including a reserve, excluding real-estate purchase
+        source_url: https://www.zarla.com/guides/how-to-start-an-insurance-agency
+        label: estimate
+      working_capital:
+        text: Reserve for the months before commissions pay the bills is the largest part of lean startup
+          cost; worked example allows $12,000 for three months at $4,000/month costs before first commission
+          payment (Yellow Stake agency startup-cost guide, checked Nov 2026)
+        source_url: https://yellowstake.com/guides/cost-to-start-an-insurance-agency
+        label: estimate
+      owner_earnings:
+        text: Median owner earnings (SDE) $180,000 for insurance agencies sold 2021-2025 on median revenue
+          $322,643 (BizBuySell sold listings, mostly agencies under 10 employees)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/insurance-agency
+        label: unlabeled
+      sale_multiple:
+        text: 1.88x-3.44x SDE (lower-to-upper quartile, median 2.70x) and 0.94x-2.17x revenue for small agencies
+          sold 2021-2025 (BizBuySell); larger agencies priced on EBITDA are a different basis
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/insurance-agency
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal pattern found for independent agency revenue; renewals spread
+          across policy anniversary dates, but no public seasonality benchmark was found'
+        source_url: null
   CA:
     operators:
       count: null
@@ -81,3 +125,37 @@ regions:
         is provincial, not a single federal licence.
     recurring_revenue: 'yes'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

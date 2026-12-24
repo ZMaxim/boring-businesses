@@ -52,6 +52,51 @@ regions:
       note: medical need, recurring, payer compliance
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'Medicaid broker base rate plus loaded mileage per one-way trip: ambulatory $14-$25 + $1.60-$2.40/mile,
+          wheelchair $28-$45 + $2.80-$4.25/mile, stretcher $85-$150 + $5.00-$8.50/mile; modeled average $55
+          per wheelchair-van trip (2025-2026, NEMT Business Academy vendor guide)'
+        source_url: https://nemtbusinessacademy.com/blog/nemt-business-plan
+        label: estimate
+      purchase_frequency:
+        text: 'Recurring standing-order cadence for dialysis patients: round trip 3 times per week, 52 weeks/year
+          (156 scheduled ride-days/year); other medical trips episodic (RouteGenie NEMT provider guide)'
+        source_url: https://routegenie.com/blog/dialysis-transportation-nemt-providers/
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no sourced gross-margin series found; nearest proxy is net margin only (vendor guide
+          claims 20-35% net for single-vehicle Medicaid operation), not promoted to gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $30,200-$94,300 total launch capital for one vehicle incl. vehicle $15,000-$55,000, first-year
+          insurance, permits, software and working capital; excludes real-estate purchase (2025-2026 operator
+          ranges, NEMT Business Academy vendor guide)
+        source_url: https://nemtbusinessacademy.com/blog/nemt-business-plan
+        label: estimate
+      working_capital:
+        text: $5,000-$15,000 for 60-90 days; Medicaid reimbursement typically 30-60 days after trip (NEMT
+          Business Academy vendor guide)
+        source_url: https://nemtbusinessacademy.com/blog/nemt-business-plan
+        label: estimate
+      owner_earnings:
+        text: $40,000-$60,000/year single-vehicle owner earnings; $72,000-$120,000/year for 5-10 vehicle fleet
+          operators, basis unstated net profit (2025 Medium guide by Elitemedfinancials, weak/vendor-adjacent
+          source)
+        source_url: https://medium.com/@elitemedfinancials/is-non-emergency-medical-transportation-nemt-a-profitable-business-in-2026-a-data-driven-guide-ab63f524082e
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no NEMT-specific sold-business multiple found in free sources; nearest BizBuySell
+          category is limo/passenger transportation, a different mix, not promoted'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: none
+        note: Dialysis/recurring medical demand is fixed-schedule year-round and does not go away between
+          seasons (RouteGenie)
+        source_url: https://routegenie.com/blog/dialysis-transportation-nemt-providers/
   CA:
     operators:
       count: null
@@ -81,3 +126,37 @@ regions:
         does not pay routine NEMT in Ontario'
     recurring_revenue: partly
     software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -98,7 +98,7 @@
     "region": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["operators", "incumbent_software", "pain_signals", "buyer", "regulation", "recurring_revenue", "software_saturation"],
+      "required": ["operators", "incumbent_software", "pain_signals", "buyer", "regulation", "recurring_revenue", "software_saturation", "economics"],
       "properties": {
         "operators": {
           "type": "object",
@@ -125,7 +125,44 @@
           }
         },
         "recurring_revenue": { "enum": ["yes", "partly", "no", "unknown"], "description": "Whether operators in this region earn recurring revenue (routes, contracts, memberships, renewals)." },
-        "software_saturation": { "enum": ["few", "some", "crowded", "unknown"], "description": "How many established software products serve this niche in this region." }
+        "software_saturation": { "enum": ["few", "some", "crowded", "unknown"], "description": "How many established software products serve this niche in this region." },
+        "economics": { "$ref": "#/$defs/economics" }
+      }
+    },
+    "economics_metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "source_url", "label"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "description": "The figure as text: range or value, unit, year, definition/basis and source name. Starts with 'unknown' when no defensible figure exists. Figures are not comparable across entries; read the text." },
+        "source_url": { "type": ["string", "null"], "pattern": "^https?://" },
+        "label": { "enum": ["verified", "estimate", "unlabeled", "unknown"], "description": "estimate for a guide/range/planning figure presented as such by its source; unlabeled for a sourced figure whose certainty was not established; unknown when there is no defensible figure (source_url null). verified is reserved as for operator counts and is not used for economics in the current catalog." }
+      }
+    },
+    "economics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "typical_ticket", "purchase_frequency", "gross_margin", "startup_capex", "working_capital", "owner_earnings", "sale_multiple", "seasonality"],
+      "description": "Region economics. Planning-grade estimates with the source named in each text; not comparable across entries.",
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217 currency the figures are stated in." },
+        "typical_ticket": { "$ref": "#/$defs/economics_metric", "description": "What a customer pays per job/visit/order/month; the unit is in the text." },
+        "purchase_frequency": { "$ref": "#/$defs/economics_metric", "description": "How often a typical customer buys, or contract/renewal cadence." },
+        "gross_margin": { "$ref": "#/$defs/economics_metric", "description": "Gross margin % range, with its definition where the source gives one." },
+        "startup_capex": { "$ref": "#/$defs/economics_metric", "description": "Cost to start/open; franchise vs independent and real-estate inclusion are stated in the text." },
+        "working_capital": { "$ref": "#/$defs/economics_metric", "description": "Cash reserve / months of costs / payment-terms reality." },
+        "owner_earnings": { "$ref": "#/$defs/economics_metric", "description": "Owner earnings (SDE) range for a typical small operator, basis in the text." },
+        "sale_multiple": { "$ref": "#/$defs/economics_metric", "description": "Sale multiple of SDE/EBITDA/revenue, basis in the text." },
+        "seasonality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["level", "note", "source_url"],
+          "properties": {
+            "level": { "enum": ["none", "moderate", "strong", "unknown"] },
+            "note": { "type": "string", "minLength": 1, "description": "Peak/trough pattern, or why seasonality is unknown." },
+            "source_url": { "type": ["string", "null"], "pattern": "^https?://" }
+          }
+        }
       }
     }
   }

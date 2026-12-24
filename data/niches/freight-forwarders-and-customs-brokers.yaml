@@ -64,6 +64,48 @@ regions:
       note: trade paperwork and customs compliance, operator-run
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $75-$200 per shipment customs entry filing fee, plus $25-$50 ISF filing on ocean shipments;
+          freight charge itself is separate and lane-dependent (2026 guide, Plain Freight)
+        source_url: https://plainfreight.com/guides/what-is-a-customs-broker
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no public source found for shipments/entries per importer per month for small forwarders;
+          per-shipment billing is documented but cadence is client-specific'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 15-25% gross margin on ocean/air freight bookings, plus flat documentation/customs fees (Avvale
+          shipping business plan template; % of port-to-port cost)
+        source_url: https://avvale.co.uk/pages/shipping-business-plan-template
+        label: estimate
+      startup_capex:
+        text: $20,000-$75,000 to start an ocean-import freight forwarder, excl. real-estate purchase (Avvale
+          template; covers FMC OTI licence/bond, customs software and initial working capital, not separated)
+        source_url: https://avvale.co.uk/pages/shipping-business-plan-template
+        label: estimate
+      working_capital:
+        text: 'unknown: startup range above bundles initial working capital without separating it; no standalone
+          months-of-expenses or payment-terms figure found in public sources'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public SDE/owner-earnings range found for small US forwarders/customs brokers;
+          3PL/brokerage earnings are a different segment and not promoted here'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no forwarder/customs-broker-specific sale multiple found; freight-brokerage/3PL multiples
+          are adjacent proxies only and not promoted here'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Ocean peak Aug-Oct pre-holiday inventory, second rush before Chinese New Year, taper Nov-Dec
+          (2026 guide, Suaid Global, asset-light forwarder)
+        source_url: https://suaidglobal.com/insights/ocean-freight-peak-season/
   CA:
     operators:
       count: 4964
@@ -91,3 +133,37 @@ regions:
         transport
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

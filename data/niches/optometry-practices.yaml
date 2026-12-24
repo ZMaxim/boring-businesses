@@ -48,6 +48,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Around $285 revenue per comprehensive exam visit national average; optical tickets separately
+          $350-$650 in BizMetricsHQ benchmarks (Premium Business Lenders optometry guide, 2026)
+        source_url: https://www.premiumbusinesslenders.com/guides/business-funding-for-optometrists
+        label: unlabeled
+      purchase_frequency:
+        text: Typical patient has one exam a year and replaces glasses every year or two; contact lens reorders
+          more frequent but often online (Fewer & Fewer optometry practices profile, assessed 2026-12-10)
+        source_url: https://www.fewerandfewer.com/industry/optometry-ophthalmology-practices/
+        label: unlabeled
+      gross_margin:
+        text: 58-72% gross margins typically; operating margins 22-32% in same benchmark set (BizMetricsHQ
+          optometry practice benchmarks, 175+ practices 2025-2026)
+        source_url: https://www.bizmetricshq.com/industries/optometry-practice/
+        label: estimate
+      startup_capex:
+        text: '$350,000-$750,000 to launch most optometry practices, median near $525,000, including buildout,
+          diagnostic equipment, optical inventory and working capital, excl. real-estate purchase (BizMetricsHQ
+          optometry benchmarks); conflict: cold-start build $215,500-$506,000 in Premium Business Lenders
+          guide'
+        source_url: https://www.bizmetricshq.com/industries/optometry-practice/
+        label: estimate
+      working_capital:
+        text: 'unknown: no separate working-capital buffer benchmark found; nearest proxy is working capital
+          included inside startup ranges above, not promoted to a standalone figure'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: Owner-operators typically earn $180,000-$280,000 total compensation per year, median around
+          $235,000 (BizMetricsHQ optometry benchmarks, 2025-2026; compensation basis, not pure SDE)
+        source_url: https://www.bizmetricshq.com/industries/optometry-practice/
+        label: estimate
+      sale_multiple:
+        text: '4.5x-6.5x EBITDA, median near 5.2x (BizMetricsHQ optometry benchmarks, 2025-2026); weak/conflicting:
+          BizBuySell has no optometry-only sold benchmark, its broader medical-practices category implies
+          lower SDE multiples for smaller practices'
+        source_url: https://www.bizmetricshq.com/industries/optometry-practice/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Back-to-school exam rush in August and larger November-December rush as vision/FSA benefits
+          expire; January slower as deductibles reset (Lucid optometry cash-flow guide)
+        source_url: https://www.lucid.now/guides/cash-flow-forecasting-for-optometry-practices/
   CA:
     operators:
       count: 6665
@@ -73,3 +118,37 @@ regions:
         to health records.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

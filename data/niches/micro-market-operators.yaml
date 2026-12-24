@@ -56,6 +56,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: '$3.02 average micro market transaction in 2025 (Cantaloupe data via Axiobench micro market
+          statistics); conflict: vendor guides cite $3.50-$7.00 tickets for fresh-food-heavy sites'
+        source_url: https://axiobench.com/micro-market-industry-statistics/
+        label: unlabeled
+      purchase_frequency:
+        text: 'unknown: no sourced per-customer purchase frequency found; nearest proxy is site participation/transaction
+          counts in vendor models, not promoted to a customer frequency figure'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: '60-70% average gross margin on product (price minus product cost, before fees/fuel/insurance/time)
+          for micro-markets (Vending Machine HQ course comparison); conflict: a vendor model with COGS about
+          45% implies about 55% before commissions/fees'
+        source_url: https://www.vendingmachinehq.com/training/module/module_1/m1_l2
+        label: estimate
+      startup_capex:
+        text: $15,000-$25,000 average cost to launch a single-location micro market in 2026, excl. real-estate
+          purchase (The Vending Club, vendor/operator guide)
+        source_url: https://www.thevendingclub.net/blog/mastering-the-micro-market-a-startup-cost-breakdown-for-vending-pros-2026
+        label: estimate
+      working_capital:
+        text: $1,500-$3,000 opening inventory to fill a micro market (The Vending Club 2026 breakdown, vendor
+          guide); this is inventory fill, not a full cash buffer
+        source_url: https://www.thevendingclub.net/blog/mastering-the-micro-market-a-startup-cost-breakdown-for-vending-pros-2026
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no micro-market-specific owner earnings/SDE benchmark found; nearest proxy is a vendor
+          model of $15,000-$20,000 net profit per year for a single high-traffic market, not promoted to owner
+          earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no micro-market-specific sale multiple found; nearest proxy is vending-route multiples,
+          not promoted to this niche'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Workplace/school occupancy drives dips in holiday periods and summer vacations; summer lifts
+          cold drinks, winter lifts hot drinks (eVending seasonal trends guide, vending/unattended retail)
+        source_url: https://evending.com/blogs/news/seasonal-trends-every-vending-operator-should-watch
   CA:
     operators:
       count: null
@@ -81,3 +125,37 @@ regions:
         requirements apply, varying by province and food type
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

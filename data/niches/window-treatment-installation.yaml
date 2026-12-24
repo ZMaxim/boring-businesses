@@ -69,6 +69,48 @@ regions:
         1260 for operating cords on custom window coverings has applied since 30 May 2023. https://www.law.cornell.edu/cfr/text/16/1260.1'
     recurring_revenue: 'no'
     software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $211-$1,343 per blinds installation job for eight windows, national average $757 including materials
+          $40-$120 per window (2026, Angi blinds installation cost guide)
+        source_url: https://www.angi.com/articles/how-much-does-it-cost-install-blinds-or-shades.htm
+        label: estimate
+      purchase_frequency:
+        text: Replacement cycle roughly every 4-8 years for interior blinds, 6-10 years roller shades, 8-10
+          years cellular shades, per Attachments Energy Rating Council ranges cited by Value Blinds Direct
+        source_url: https://valueblindsdirect.com/blogs/value-blinds/window-treatment-replacement-cycles-explained
+        label: estimate
+      gross_margin:
+        text: 'unknown: no reliable public gross-margin benchmark found for independent installers; modeled
+          product-cost shares in secondary profiles were not promoted to a margin figure'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'Franchise: $100,500-$211,250 total initial investment for one Budget Blinds territory, excluding
+          office/showroom space (2026 FDD Item 7 summary, Franchise Consultants and Brokers)'
+        source_url: https://www.franchiseconsultantsandbrokers.com/budget-blinds-franchise-cost/
+        label: estimate
+      working_capital:
+        text: 'Franchise: Budget Blinds FDD Item 7 includes $25,000-$40,000 additional funds for before opening
+          and first 3 months, and separately recommends $100,000 working capital for first year (2026 FDD
+          summary)'
+        source_url: https://www.franchiseconsultantsandbrokers.com/budget-blinds-franchise-cost/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no median SDE/owner-earnings series found for window-treatment installers; individual
+          listings and franchise gross-sales disclosures are not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.0x-3.5x SDE rule of thumb for window covering businesses (DealStream industry guide, historical
+          transaction norms)
+        source_url: https://dealstream.com/industry-guides/window-covering-businesses/rules-of-thumb
+        label: estimate
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal demand pattern found for window-treatment installation specifically'
+        source_url: null
   CA:
     operators:
       count: null
@@ -94,3 +136,37 @@ regions:
         licence found.
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

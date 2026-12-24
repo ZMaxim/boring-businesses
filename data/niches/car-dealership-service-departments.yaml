@@ -59,6 +59,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $494 service and parts revenue per average customer-pay repair order in 2025 at franchised dealerships
+          (NADA Data 2025, reported by WickedFile fixed-ops guide); AI service-advisor vendor pricing is quote-only
+          and third-party estimates conflict, so no AI subscription ticket is stated
+        source_url: https://www.wickedfile.com/blogs/fixed-ops
+        label: unlabeled
+      purchase_frequency:
+        text: 2.4 average service visits per vehicle per year, assumption used in Cox Automotive 2026 Fixed
+          Ops and Ownership Study (Cox Automotive media deck, April 2026)
+        source_url: https://www.coxautoinc.com/wp-content/uploads/2026/04/MEDIA-DECK_2026-Cox-Automotive-Fixed-Ops-and-Ownership-Study_FINAL.pdf
+        label: unlabeled
+      gross_margin:
+        text: 72% or more total service-department gross profit on sales as NADA 2026 guide target (not a
+          measured average); parts guide is 40% gross (NADA guides reported by WickedFile)
+        source_url: https://www.wickedfile.com/blogs/fixed-ops
+        label: unlabeled
+      startup_capex:
+        text: 'unknown: a franchised dealership service department is not normally opened standalone; no public
+          buildout capex separated from whole-dealership acquisition/franchise cost found'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: Warranty receivables guided at about 25% of current-month parts and labor sales, i.e. cash tied
+          up awaiting factory payment (NADA 2026 guide reported by WickedFile)
+        source_url: https://www.wickedfile.com/blogs/fixed-ops
+        label: unlabeled
+      owner_earnings:
+        text: 'unknown: service departments are departments of franchised dealerships, not standalone owner-operated
+          businesses with public SDE figures'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no standalone service-department sale multiple found; whole-dealership blue-sky multiples
+          are a different basis and are not promoted here'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced national seasonal pattern for dealership service demand found'
+        source_url: null
   CA:
     operators:
       count: null
@@ -86,3 +128,37 @@ regions:
         warranty/franchise requirements.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

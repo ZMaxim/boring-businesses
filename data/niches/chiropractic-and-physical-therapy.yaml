@@ -54,6 +54,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Revenue per visit $90-$140 for physical therapy and $45-$85 for chiropractic (BizMetricsHQ PT
+          vs chiropractic comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/physical-therapy-vs-chiropractic-clinic/
+        label: estimate
+      purchase_frequency:
+        text: Physical therapy 8-14 visits per episode; chiropractic 12-24+ visits per year (BizMetricsHQ
+          PT vs chiropractic comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/physical-therapy-vs-chiropractic-clinic/
+        label: estimate
+      gross_margin:
+        text: 'unknown: sources found report EBITDA/net margins (PT 18-28%, chiropractic 25-35% in BizMetricsHQ)
+          rather than a comparable gross margin; nearest proxy is those operating margins, not promoted to
+          gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Startup cost $215,000-$505,000 for physical therapy and $150,000-$350,000 for chiropractic,
+          excl. real-estate purchase (BizMetricsHQ PT vs chiropractic comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/physical-therapy-vs-chiropractic-clinic/
+        label: estimate
+      working_capital:
+        text: 'Physical therapy: carry 4-6 months working capital, $40,000-$120,000 for a solo clinic (PulseRevOps
+          PT startup guide); chiropractic solo working capital $40,000-$90,000 in BizMetricsHQ solo vs multi-doctor
+          comparison'
+        source_url: https://pulserevops.com/knowledge/q9687
+        label: estimate
+      owner_earnings:
+        text: Owner compensation $100,000-$220,000 per year for physical therapy and $80,000-$200,000 for
+          chiropractic (BizMetricsHQ PT vs chiropractic comparison, 2025-2026; compensation basis, not pure
+          SDE)
+        source_url: https://www.bizmetricshq.com/comparisons/physical-therapy-vs-chiropractic-clinic/
+        label: estimate
+      sale_multiple:
+        text: Practice value 2.5x-4.0x SDE for physical therapy and 2.0x-3.5x SDE for chiropractic (BizMetricsHQ
+          PT vs chiropractic comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/physical-therapy-vs-chiropractic-clinic/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Chiropractic schedule thins in June/July travel (July often slowest), August back-to-school/fall-sports
+          bump, January deductible reset and winter injuries (Beyaoshy chiropractic year guide)
+        source_url: https://beyaoshy.com/blog/chiropractic-year-fsa-deductibles-snow-and-backpacks
   CA:
     operators:
       count: null
@@ -81,3 +126,37 @@ regions:
         and auto-insurance billing rules add administrative burden.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

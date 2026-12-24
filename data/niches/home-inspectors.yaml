@@ -49,6 +49,47 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $296-$425 per home inspection for most homeowners, national average $344 (Angi cost guide via
+          HomeMews, prices checked Dec 2026)
+        source_url: https://homemews.com/blog/best-home-inspection-service-on-a-budget/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: tied to home purchase/listing transactions rather than a repeat cadence; no per-customer
+          frequency figure found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 65-80% gross margin claimed for home inspection operators before owner compensation and taxes
+          (Inspections Over Coffee franchise marketing, 2026); illustrative, not audited
+        source_url: https://homeinspectionsovercoffee.com/home-inspection-franchise/is-it-profitable/
+        label: unlabeled
+      startup_capex:
+        text: 'Franchise basis: WIN Home Inspection total initial investment $41,200-$49,800 including $18,900-$21,000
+          franchise fee (2026 FDD Item 7 via TrueFranchiseCost)'
+        source_url: https://truefranchisecost.com/franchise/win-home
+        label: estimate
+      working_capital:
+        text: 'Franchise basis: WIN Home Inspection additional funds first 3 months $1,000-$2,500 in Item
+          7 (2026 FDD via KickstartMyFranchise)'
+        source_url: https://www.kickstartmyfranchise.com/franchises/win-home-inspection/
+        label: estimate
+      owner_earnings:
+        text: Independent solo year-1 owner cash flow $45,000-$75,000 in PulseRevOps comparison of 2026 FDDs
+          and independent benchmarks; basis is owner cash flow, not audited SDE
+        source_url: https://pulserevops.com/knowledge/q15084
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no credible transaction multiple found for home inspection businesses in sources read'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: April-June is busiest for most US home inspectors with spring home-buying season; winter is
+          slow (American Society of Home Inspectors)
+        source_url: https://www.homeinspector.org/reporter-articles/gearing-up-for-the-busy-season/
   CA:
     operators:
       count: null
@@ -78,3 +119,37 @@ regions:
         2026.
     recurring_revenue: 'no'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -58,6 +58,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $1,200-$8,500 per crew/unit day-rate depending on service technicality; per-job/per-stage and
+          $3-$6/barrel water hauling also used (Avvale oilfield services guide, vendor template)
+        source_url: https://avvale.co.uk/pages/oilfield-services-business-plan-template
+        label: estimate
+      purchase_frequency:
+        text: Per-job/day-rate work under Master Service Agreements after operator pre-qualification; repeat
+          call-outs from E&P operators, no fixed consumer cadence (Avvale guide)
+        source_url: https://avvale.co.uk/pages/oilfield-services-business-plan-template
+        label: estimate
+      gross_margin:
+        text: 'unknown: no sourced gross-margin range for small well-service contractors; nearest proxy is
+          typical net margin 8%-22% (higher technical, lower trucking) from Avvale vendor guide, not promoted
+          to gross'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $250,000-$750,000 for truck-and-tool service line (water hauling, wireline, rentals); $75,000-$150,000
+          labour/consulting entry; excl. real-estate purchase (Avvale vendor guide)
+        source_url: https://avvale.co.uk/pages/oilfield-services-business-plan-template
+        label: estimate
+      working_capital:
+        text: $80,000-$250,000 buffer to survive net-45/60 receivables from operators (Avvale vendor guide)
+        source_url: https://avvale.co.uk/pages/oilfield-services-business-plan-template
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no SDE/owner-earnings range for small well-service contractors found; worked examples
+          in vendor guides are model outputs, not promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 3x-5x EBITDA for single-basin small oilfield services company ($1M-$3M EBITDA); 4x-6x regional
+          diversified (2026 CT Acquisitions M&A advisor guide, marketing source)
+        source_url: https://ctacquisitions.com/how-to-sell-an-oilfield-services-business/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: US oilfield activity generally lower Jan-Mar, builds through remainder of year; commodity/rig-count
+          cycle dominates over seasonality (Ensign Energy annual information form)
+        source_url: https://www.ensignenergy.com/wp-content/uploads/2026/11/2025-ANNUAL-INFORMATION-FORM.pdf
   CA:
     operators:
       count: 10802
@@ -86,3 +128,37 @@ regions:
         prequalification; federal rules apply to interprovincial pipelines/offshore where relevant.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

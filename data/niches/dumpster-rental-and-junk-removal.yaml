@@ -53,6 +53,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Dumpster median published price $419 for 20-yard, $345 for 10-yard (Dumpster Price Index Aug
+          2026, 1,395 companies); junk removal full truck about $675, half truck about $375 (LawnStarter via
+          ClearOut Local, 2026)
+        source_url: https://dumpsterpriceindex.com/research/dumpster-rental-statistics/
+        label: estimate
+      purchase_frequency:
+        text: Per job/per rental, typically 7-10 day dumpster rental period included in base price (Dumpsters.com
+          via ClearOut Local, Oct 2026); junk removal one-time visit
+        source_url: https://clearoutlocal.com/guides/dumpster-rental-vs-junk-removal/
+        label: estimate
+      gross_margin:
+        text: Gross margin about 47% per independent junk job model, labor 35%-45% and dump fees 8%-15% of
+          revenue; net margin 15%-25% independent (PulseRevOps 2027 guide citing FDD/IBISWorld benchmarks)
+        source_url: https://pulserevops.com/knowledge/q15062
+        label: estimate
+      startup_capex:
+        text: Independent 1-truck junk removal $45,000-$95,000 total investment, 2 trucks $120,000-$220,000
+          (PulseRevOps); franchise 1-800-GOT-JUNK $184,000-$294,000 FDD 2025 - franchise figure named as such
+        source_url: https://pulserevops.com/knowledge/q15062
+        label: estimate
+      working_capital:
+        text: Franchise working capital $30,000-$50,000 within $100,000-$300,000 launch cost (ScaleYourJunk
+          franchise vs independent guide) - franchise/vendor guide figure
+        source_url: https://www.scaleyourjunk.com/academy/franchise-vs-independent
+        label: estimate
+      owner_earnings:
+        text: $90,000-$150,000 per year seller's earnings for solo operator with one helper (Harry's Financial
+          startup guide, 2026)
+        source_url: https://www.harrysfinancial.com/how-to-start-a-junk-removal-business-real-costs-margins-income
+        label: estimate
+      sale_multiple:
+        text: 2.8x-3.5x SDE for existing 1-800-GOT-JUNK territory resale (PulseRevOps guide) - franchise resale
+          basis, no independent multiple sourced
+        source_url: https://pulserevops.com/knowledge/q15062
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Demand lowest Dec-Jan, highest Jul-Aug; dumpster searches high Mar-Aug, lowest Dec (Mile Zero
+          Marketing Ahrefs US estimates 2024-2026)
+        source_url: https://milezeromarketing.com/junk-removal/guides/junk-removal-marketing-by-season
   CA:
     operators:
       count: null
@@ -80,3 +123,37 @@ regions:
         plus CVOR/commercial-vehicle rules and licensed disposal sites'
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

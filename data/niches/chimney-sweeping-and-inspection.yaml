@@ -67,6 +67,46 @@ regions:
         standards, not a general government licence. https://www.chimney.services/rights
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $129-$381 per annual cleaning, average $254 (Angi 2026, 19,349 verified projects); Level 2 inspection
+          $260-$460
+        source_url: https://www.angi.com/articles/how-much-does-chimney-sweep-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Annual inspection per NFPA 211, regardless of use (SmartService guide summarizing NFPA 211)
+        source_url: https://www.smartservice.com/blog/start-a-chimney-sweep-business
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no defined gross-margin benchmark found in sources opened'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $15,000-$45,000 realistic independent startup incl. $3,000-$8,000 equipment kit and $10,000-$30,000
+          used vehicle (SmartService guide); equipment-only starts quoted $3,000-$10,000 elsewhere
+        source_url: https://www.smartservice.com/blog/start-a-chimney-sweep-business
+        label: estimate
+      working_capital:
+        text: 'unknown: no cash-buffer figure found; strong fall concentration implies off-season reserve
+          need, unquantified'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: Owner-operator on residential route $60,000-$120,000 per year (SmartService guide); basis not
+          defined as SDE
+        source_url: https://www.smartservice.com/blog/start-a-chimney-sweep-business
+        label: estimate
+      sale_multiple:
+        text: Small chimney/cleaning businesses around 2.0x-2.3x SDE drawing on BizBuySell Cleaning & Janitorial
+          category, median near 2.08x (CT Acquisitions, Sep 2026, with caveat category is a proxy); other
+          guides quote 2.5x-4.5x, conflict noted
+        source_url: https://ctacquisitions.com/guides/chimney-sweep-business-valuation/
+        label: estimate
+      seasonality:
+        level: strong
+        note: Oct-Dec typically 50%-70% of annual revenue; concentrated fall/early winter (ServiceGrid playbook)
+        source_url: https://servicegrid.app/playbook/how-to-start-a-chimney-sweep-business
   CA:
     operators:
       count: null
@@ -91,3 +131,37 @@ regions:
         chimney fire; Quebec uses APC/RBQ-linked professionals
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

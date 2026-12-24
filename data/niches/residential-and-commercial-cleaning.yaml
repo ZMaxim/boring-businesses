@@ -52,6 +52,53 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $118-$238 per residential house-cleaning visit, national average $176 (2026 Angi data as reported
+          by DusterBook, nearly 99,000 projects); residential basis only, commercial work is priced per sq
+          ft on a different basis
+        source_url: https://dusterbook.com/blog/how-much-to-charge-for-house-cleaning
+        label: estimate
+      purchase_frequency:
+        text: 'Recurring residential cadence: weekly service $75-$200 per visit or every-two-weeks $100-$250
+          per visit (2026 Angi data as reported by DusterBook)'
+        source_url: https://dusterbook.com/blog/how-much-to-charge-for-house-cleaning
+        label: estimate
+      gross_margin:
+        text: Residential cleaning 40-55% and commercial cleaning 35-45% gross margin, defined as (revenue
+          - COGS) / revenue (Opora citing ISSA Commercial Cleaning Financial Benchmarks 2024/BSCAI); other
+          guides give materially different ranges
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/cleaning-business-financial-kpis
+        label: estimate
+      startup_capex:
+        text: $144,150-$203,950 total initial investment for a Molly Maid franchise (franchise model, residential
+          cleaning), including $14,900 initial franchise fee plus $49,500-$77,000 territory fee (2026 FDD
+          summary, FreeFDDs)
+        source_url: https://freefdds.com/fdd/molly-maid
+        label: estimate
+      working_capital:
+        text: $50,000-$60,000 additional funds for the first 3 months (payroll, marketing, fuel), excluding
+          owner salary/draw, Molly Maid franchise Item 7 (2026 FDD summary, FreeFDDs)
+        source_url: https://freefdds.com/fdd/molly-maid
+        label: estimate
+      owner_earnings:
+        text: Median cash flow (SDE basis) $135,017 for cleaning businesses sold in full-year 2025, median
+          sale price $325,000 on median revenue $424,088 (BizBuySell Insight Report closed transactions as
+          cited by BroomBook); single mixed 'Cleaning Businesses' category, not split residential/commercial
+        source_url: https://broombook.com/guides/buy-a-cleaning-business
+        label: unlabeled
+      sale_multiple:
+        text: Average 2.30x cash flow (SDE) and about 0.78x revenue for cleaning businesses sold in full-year
+          2025 (BizBuySell Insight Report as cited by BroomBook); mixed cleaning category
+        source_url: https://broombook.com/guides/buy-a-cleaning-business
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Residential demand spikes in spring (March-May) and pre-holiday November, with a January-February
+          lull; commercial accounts follow a flatter contract/budget cycle (Opora seasonal marketing analysis,
+          2026)
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/cleaning-business-seasonal-marketing
   CA:
     operators:
       count: null
@@ -77,3 +124,37 @@ regions:
         GST/HST after federal small-supplier threshold
     recurring_revenue: 'yes'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -49,6 +49,50 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $10-$25 per basic tunnel wash (up to $40+ premium) and $3-$8 per self-serve wash (StartupsCost
+          2026 guide)
+        source_url: https://startupscost.com/ideas/is-a-car-wash-profitable/
+        label: estimate
+      purchase_frequency:
+        text: About once every 2 weeks per car owner on average, cleaning not necessarily paid wash (AmericanMuscle
+          survey of 1,005 US car owners, June 2026)
+        source_url: https://www.americanmuscle.com/how-often-americans-wash-their-cars.html
+        label: unlabeled
+      gross_margin:
+        text: About 80% average gross margin for an in-bay automatic car wash (2027 planning guide, How to
+          Start; definition not stated)
+        source_url: https://how-to-start.com/guides/us/automotive/how-to-start-a-car-wash-business
+        label: estimate
+      startup_capex:
+        text: $950,000-$2.1 million all-in for a 4-bay self-serve wash, $1.2-$3 million in-bay automatic,
+          $3.5-$8 million+ tunnel, including land costs in the source ranges; lower guides excluding land
+          conflict (Mattias Car Wash Systems 2026 breakdown reported by BusinessPlanFirm)
+        source_url: https://businessplanfirm.com/car-wash-business-plan
+        label: estimate
+      working_capital:
+        text: $30,000-$75,000 six-month working-capital reserve for a single-bay in-bay automatic on a leased
+          site (2027 planning guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/automotive/how-to-start-a-car-wash-business
+        label: estimate
+      owner_earnings:
+        text: $191,451 median owner earnings (SDE) for car washes sold on BizBuySell 2021-2025, on $555,000
+          median revenue, five-year median (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/car-washes
+        label: unlabeled
+      sale_multiple:
+        text: 3.20x-6.70x SDE middle half, median 5.18x, for car washes sold on BizBuySell 2021-2025; owned
+          real estate lifts multiples (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/car-washes
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: 'Regional and opposite by climate: winter road-salt surge in Midwest/Northeast, spring/summer
+          peak in Sun Belt, rain collapses retail volume (Car Wash Snapshot seasonal playbook 2026, citing
+          Rinsed/AMP data)'
+        source_url: https://www.ghlcarwashsnapshot.com/blog/car-wash-seasonal-demand-playbook/
   CA:
     operators:
       count: 3399
@@ -77,3 +121,37 @@ regions:
         and business licences. Federal Fisheries Act can apply to deleterious discharges.
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

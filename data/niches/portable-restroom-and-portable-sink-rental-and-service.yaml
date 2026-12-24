@@ -57,6 +57,47 @@ regions:
       note: sanitation at sites without plumbing, regulation
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $125-$275 per month per standard unit on job site with weekly cleaning; hand-wash station $50-$150
+          per month (2026, SepticTankHub synthesis of US price guides)
+        source_url: https://www.septictankhub.com/blog/how-much-does-a-porta-potty-cost/
+        label: estimate
+      purchase_frequency:
+        text: Weekly servicing is industry standard for normal construction unit; monthly rental cycle (ServiceCore/Patriot
+          via SwapProof guide, 2026)
+        source_url: https://swapproof.com/start
+        label: unlabeled
+      gross_margin:
+        text: 40%-60% gross margin once truck paid off (2026, Reservety startup guide; definition not fully
+          specified)
+        source_url: https://reservety.com/guides/portable-restroom/how-to-start-a-portable-toilet-rental-business.html
+        label: estimate
+      startup_capex:
+        text: $58,200-$166,000 for 15-20 unit starter operation incl. used vacuum truck and $10,000-$20,000
+          working-capital reserve, excl. real-estate purchase (2026, RentInno guide)
+        source_url: https://www.rentinno.com/blog/portable-toilet-rental-business/
+        label: estimate
+      working_capital:
+        text: $10,000-$20,000 working capital reserve in 15-20 unit startup budget (2026, RentInno guide)
+        source_url: https://www.rentinno.com/blog/portable-toilet-rental-business/
+        label: estimate
+      owner_earnings:
+        text: $176,635 median owner earnings (SDE) for waste management & recycling businesses sold on BizBuySell
+          2021-2025 - broad category explicitly incl. portable toilet rentals, not niche-only (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/waste-management-recycling
+        label: unlabeled
+      sale_multiple:
+        text: 3.14x SDE median, 2.14x-3.88x interquartile, waste category incl. portable toilets sold 2021-2025
+          (BizBuySell via Claver); 0.81x revenue median
+        source_url: https://goclaver.com/tools/service-business-valuation-calculator
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Highest demand May-September, peak June-August weddings/festivals/construction; winter trough
+          (Stahla Services summer planning guide)
+        source_url: https://stahla.com/peak-season-planning-how-to-lock-premium-restroom-trailers-summer-2026
   CA:
     operators:
       count: 400
@@ -86,3 +127,37 @@ regions:
         2026; Alberta/BC flush-unit thresholds differ'
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

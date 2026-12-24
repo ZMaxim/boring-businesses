@@ -53,6 +53,49 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: About $139 per session average fee in 2024, state averages $122-$227, SimplePractice billing
+          data via Emease summary; self-pay guides commonly $100-$250 per session
+        source_url: https://emease.com/research/therapy-cost-statistics
+        label: unlabeled
+      purchase_frequency:
+        text: Typically once every 1-2 weeks (American Psychiatric Association via MindShift); commonly weekly
+          at start, then biweekly/monthly
+        source_url: https://mindshiftwellnesscenter.com/how-often-should-you-go-to-therapy/
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no gross-margin benchmark found; nearest proxy is 20%-30% profit margin for therapy
+          practices (DojoBusiness), which is not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $10,000-$50,000 startup capital; solo $10,000-$20,000, group $30,000+ (2026, DojoBusiness guide),
+          excluding real-estate purchase
+        source_url: https://dojobusiness.com/blogs/news/therapy-practice-profitable
+        label: estimate
+      working_capital:
+        text: Insurance reimbursement lag 30-90 days for commercial insurance, vs same-day cash-pay (LaunchAdvisor,
+          2026); no cash-buffer amount stated
+        source_url: https://www.launchadvisor.co/guides/solo-vs-group-vs-telehealth-mental-health-counseling-practice
+        label: unlabeled
+      owner_earnings:
+        text: 'Illustrative solo example: 20 sessions x $150 x 46 weeks = $138,000 gross, take-home roughly
+          $80,000-$95,000 after operating expenses and taxes (Reframe Practice); not SDE and not a market
+          median'
+        source_url: https://reframepractice.com/answers/private-practice/is-private-practice-worth-it-for-therapists
+        label: estimate
+      sale_multiple:
+        text: Counselling/psychology groups 2.5x-4.5x adjusted EBITDA; solo 0.5x-1x gross collections (Behavioral
+          Health Business Broker working ranges, updated Nov 2026, broker marketing)
+        source_url: https://behavioralhealthbusinessbroker.com/sell-counseling-practice/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Summer dip June-August, busier Oct-Feb / January and late Aug-Sep back-to-school surge (Grow
+          Therapy/TheraPlatform via PilotPractice, 2026)
+        source_url: https://pilotpractice.com/blog/therapy-practice-summer-slump/
   CA:
     operators:
       count: null
@@ -82,3 +125,37 @@ regions:
         apply.'
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

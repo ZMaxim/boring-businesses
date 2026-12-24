@@ -48,6 +48,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $13.50 per foot per month median for a monthly wet slip, $10.08-$25.31/ft/mo 25th-75th percentile;
+          $75/mo median flat-rate dry storage (2026, Boatwork market pricing guide)
+        source_url: http://boatwork.co/articles/marina-slip-and-boat-storage-cost-guide/
+        label: estimate
+      purchase_frequency:
+        text: Monthly or annual slip/storage contract; transient dockage nightly at $2.42/ft/night median
+          (2026, Boatwork)
+        source_url: http://boatwork.co/articles/marina-slip-and-boat-storage-cost-guide/
+        label: estimate
+      gross_margin:
+        text: 44% net income margin (operating expenses typically 56% of revenue, excluding rent to municipal
+          landlords; industry standard cited 2022, Port of Los Angeles/Westrec budget letter) - net/NOI-type
+          margin, not gross margin
+        source_url: https://portoflosangeles.org/kmedia/getmedia/c2537e1c-b07c-4e11-9a21-a56140c19c95/Item-5_Waterfront-Real-Estate_Westrec_Board-Letter
+        label: unlabeled
+      startup_capex:
+        text: $25,000-$75,000 per slip for a simple protected-water marina, $100,000-$300,000+ per slip full-service
+          coastal; 100-slip project $10M-$30M+ (2026, ThePricer cost guide; development cost, land treatment
+          varies)
+        source_url: https://www.thepricer.org/how-much-does-it-cost-to-build-a-marina/
+        label: estimate
+      working_capital:
+        text: 'unknown: no reliable public figure found; nearest proxy is seasonal cash-flow guidance to reserve
+          for 3-5 lean winter months, not a dollar buffer'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: About $117,000/year estimated owner income on average $972,000 revenue at 12.0% profit margin
+          (Census SUSB 2021 via RevenueRanked; modeled estimate, conflicts with higher NOI margins for slip-only
+          marinas)
+        source_url: https://revenueranked.com/business/marinas
+        label: estimate
+      sale_multiple:
+        text: 6%-10% cap rate on NOI, premium coastal 5%-8%; operating business rules of thumb 4x-8x EBITDA
+          (2026, National Marina Sales broker guide)
+        source_url: https://www.nationalmarinasales.com/value-my-marina/
+        label: estimate
+      seasonality:
+        level: strong
+        note: Peak May-Sep, slow Nov-Mar in northern markets; summer fuel/transient/service peak, winter trough
+          (Fizel seasonality guide)
+        source_url: https://fizel.com/resources/how-seasonality-shapes-outdoor-businesses
   CA:
     operators:
       count: 521
@@ -74,3 +119,37 @@ regions:
         and waterway'
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

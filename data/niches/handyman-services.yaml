@@ -65,6 +65,48 @@ regions:
         work still needs trade licensing. https://www.bizinsure.com/blog/handyman-license-requirements-state/
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $176-$690 per handyman job, average about $409; $50-$150 per hour (Angi via HomeUpkeepInsider
+          guide)
+        source_url: https://homeupkeepinsider.com/handyman-cost-guide/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: episodic repair/project demand; no credible repeat-purchase frequency found, though
+          property-manager punch-list work can recur'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 40-60% gross margin for general handyman services, net 10-25% (Pocket Boss contractor margin
+          guide, 2026; guideline ranges, not survey data)
+        source_url: https://thepocketboss.com/blog/understanding-contractor-profit-margins
+        label: estimate
+      startup_capex:
+        text: 'Franchise basis: Ace Handyman Services total initial investment $132,200-$226,000 including
+          $70,000-$100,000 franchise fee, first three months (2026 FDD Item 7 via TrueFranchiseCost); independent
+          solo start is far lower but not quantified credibly in sources read'
+        source_url: https://truefranchisecost.com/franchise/ace-handyman-services
+        label: estimate
+      working_capital:
+        text: 'Franchise basis: Ace Handyman Services additional funds for first 3 months $30,000-$45,000
+          in Item 7 (franchisor investment page)'
+        source_url: https://acehandymanfranchising.com/investment/
+        label: estimate
+      owner_earnings:
+        text: 'Franchise marketing basis: Ace Handyman single-territory $49K owner discretionary income (~6%)
+          on $775K+ AUV, multi-unit $223K (~15%) on $1.5M+ AUV (franchisor page; some outlets, not an average)'
+        source_url: https://acehandymanfranchising.com/investment/
+        label: unlabeled
+      sale_multiple:
+        text: About 2x-4x SDE for owner-operated handyman shops under roughly $1M earnings; 4x-7x EBITDA for
+          managed multi-tech firms (CT Acquisitions advisory guide, 2026)
+        source_url: https://ctacquisitions.com/sell-your-business/handyman/
+        label: estimate
+      seasonality:
+        level: unknown
+        note: 'unknown: no credible month-by-month demand source found for general handyman work'
+        source_url: null
   CA:
     operators:
       count: null
@@ -92,3 +134,37 @@ regions:
         licensing for construction/renovation work.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

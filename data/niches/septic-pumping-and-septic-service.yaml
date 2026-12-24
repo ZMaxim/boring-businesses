@@ -55,6 +55,46 @@ regions:
       note: sanitation, regulation, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $297-$578 per pump-out for most homeowners, $428 average (2026, Angi, 6,850 projects, via CompareSewerRepair)
+        source_url: https://comparesewerrepair.com/guides/septic-tank-pumping-cost/
+        label: estimate
+      purchase_frequency:
+        text: Household tanks typically pumped every 3-5 years, inspected at least every 3 years (US EPA SepticSmart)
+        source_url: https://www.epa.gov/septic/how-care-your-septic-system
+        label: unlabeled
+      gross_margin:
+        text: 45%-55% gross margin, direct costs 45%-55% incl. labor/vehicle/disposal (SepticMind benchmark
+          guide; vendor/software source, definition given)
+        source_url: https://septicmind.com/septic-company-profit-margin-guide
+        label: estimate
+      startup_capex:
+        text: $25,000-$60,000 solo owner-operator with used vacuum truck; $75,000-$150,000 mid-level independent,
+          excl. real-estate purchase (2026, SepticTankHub guide)
+        source_url: https://www.septictankhub.com/blog/septic-business-startup-costs/
+        label: estimate
+      working_capital:
+        text: $5,000-$15,000 working capital for fuel/disposal until cash flow (Commercial Vehicle Guide startup
+          table, updated 2026)
+        source_url: https://commercialvehicleguide.com/business-guides/how-to-start-a-septic-pumping-business.html
+        label: estimate
+      owner_earnings:
+        text: $176,635 median owner earnings (SDE) for waste management & recycling businesses sold on BizBuySell
+          2021-2025 - broad category explicitly incl. septic services, not niche-only (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/waste-management-recycling
+        label: unlabeled
+      sale_multiple:
+        text: 3.14x SDE median, 2.14x-3.88x interquartile, waste category incl. septic sold 2021-2025 (BizBuySell
+          via Claver); 0.81x revenue median
+        source_url: https://goclaver.com/tools/service-business-valuation-calculator
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Peak May-June (real estate/recreational property), high Jul-Aug, secondary Sep-Oct, slowest
+          Jan-Feb/Nov-Dec in cold climates (SepticMind seasonal guide)
+        source_url: https://septicmind.com/septic-service-pricing-seasonal-adjustment
   CA:
     operators:
       count: null
@@ -79,3 +119,37 @@ regions:
         quantity/type and addresses pumped (Ontario Onsite Wastewater Association guidance)'
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

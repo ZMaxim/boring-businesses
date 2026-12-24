@@ -57,6 +57,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $183 national average per job/room basis as reported, most pay $123-$242 per room, $0.20-$0.90
+          per sq ft (Angi 2026, 49,415 verified projects)
+        source_url: https://www.angi.com/articles/how-much-does-carpet-cleaning-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Professional cleaning every 12-18 months for most homes per Carpet and Rug Institute guidance;
+          6-12 months with pets/kids/allergies (ProTech summary)
+        source_url: https://protechdki.com/how-often-should-carpets-be-professionally-cleaned/
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no defined gross-margin benchmark found; nearest proxies are 15%-25% net margin and
+          25%-45% SDE margin syntheses, not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'Franchise: Chem-Dry $77,600-$248,295 and Stanley Steemer $175,685-$509,745 total investment
+          excl. real estate (2026 FDDs via Franchise Chatter); independent portable start far lower'
+        source_url: https://www.franchisechatter.com/2026/12/08/chem-dry-vs-stanley-steemer-franchise-comparison-2026-fdd-side-by-side/
+        label: unlabeled
+      working_capital:
+        text: 'Franchise working capital: Chem-Dry $2,500-$9,000 (3 months), Stanley Steemer $15,000-$40,000
+          (6 months) in 2026 FDD comparison (Franchise Chatter)'
+        source_url: https://www.franchisechatter.com/2026/12/08/chem-dry-vs-stanley-steemer-franchise-comparison-2026-fdd-side-by-side/
+        label: unlabeled
+      owner_earnings:
+        text: 'unknown: no carpet-specific typical SDE dollar range found; nearest proxy is cleaning/janitorial
+          sector median owner earnings, a blend not promoted here'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.0x-3.5x SDE in 2026, median transaction 2.4x-2.6x SDE (YourExitValue, Apr 2026); sector-blend
+          BizBuySell data run lower, conflict noted
+        source_url: https://www.yourexitvalue.com/blogs/what-multiple-does-a-carpet-cleaning-business-sell-for
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Spring peak, Sep-Nov second peak, Jan-Feb slowest; peak months 40%-60% more revenue than slow
+          months in typical residential operation (Coast2Coast funding guide, 2026)
+        source_url: https://www.coast2coastfastfunding.com/blog/business-funding-for-carpet-cleaning-companies
   CA:
     operators:
       count: 530
@@ -79,3 +121,37 @@ regions:
         by city, IICRC Carpet Cleaning Technician is a voluntary commercial credential
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

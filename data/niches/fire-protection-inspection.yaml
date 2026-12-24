@@ -55,6 +55,53 @@ regions:
       note: safety regulation, annual compliance
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $250-$500 per annual NFPA 25 sprinkler inspection for a small office/retail single-riser building;
+          $500-$1,500 small commercial full program, $5,000-$13,000+ large warehouse/campus (FireProtectNearMe
+          directory guide, compiled July 2026 contractor pricing)
+        source_url: https://www.fireprotectnearme.com/insights/fire-sprinkler-inspection-cost
+        label: estimate
+      purchase_frequency:
+        text: 'Code-driven recurring: sprinklers quarterly contractor tests plus annual full NFPA 25 inspection,
+          fire alarm annual NFPA 72 test, extinguishers annual NFPA 10 professional maintenance, 5-year sprinkler
+          internal inspection (FireProtectNearMe schedule guide, July 2026)'
+        source_url: https://www.fireprotectnearme.com/insights/commercial-fire-inspection-schedule
+        label: unlabeled
+      gross_margin:
+        text: 50% or more gross margin for test and inspection and for monitoring, 40-50% repair/maintenance,
+          25-35% new construction (CLA Meridian Capital Summer 2025 fire and life safety update, via Salt
+          Creek Advisory)
+        source_url: https://saltcreekadvisory.com/articles/fire-protection-inspection-revenue-sale-value-2026
+        label: unlabeled
+      startup_capex:
+        text: 'Franchise basis: Fire Safety Division total initial investment $95,000-$180,000 including $35,000
+          franchise fee (FranchiseVoice franchise listing, marketing figures); independent startup cost not
+          established from sources read'
+        source_url: https://franchisevoice.com/fire-safety-division-franchise-opportunities
+        label: estimate
+      working_capital:
+        text: 'Franchise basis: $15,000-$25,000 working capital for first 3 months in Fire Safety Division
+          franchise investment table (FranchiseVoice marketing listing)'
+        source_url: https://franchisevoice.com/fire-safety-division-franchise-opportunities
+        label: estimate
+      owner_earnings:
+        text: 'unknown: sources read give EBITDA margins/multiples for larger firms but no SDE/owner-earnings
+          range for a typical small inspection operator'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: About 5x-8x adjusted EBITDA planned for fire protection companies with $1M-$5M EBITDA, higher
+          when inspection/repair/monitoring share of gross profit is over 65% (Salt Creek Advisory planning
+          assumption, 2026); smaller firms trade lower on SDE per other advisors
+        source_url: http://Saltcreekadvisory.com/articles/fire-protection-valuation-multiples-2026
+        label: estimate
+      seasonality:
+        level: none
+        note: Work is scheduled on code cycles (quarterly/annual/5-year NFPA deadlines) through the year rather
+          than a weather season (FireProtectNearMe inspection schedule)
+        source_url: https://www.fireprotectnearme.com/insights/commercial-fire-inspection-schedule
   CA:
     operators:
       count: null
@@ -83,3 +130,37 @@ regions:
         installer is a compulsory trade in Ontario.
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

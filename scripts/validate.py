@@ -19,7 +19,9 @@ SCHEMA = ROOT / "schema" / "niche.schema.json"
 TOP = ["slug", "name", "aliases", "sector", "skills", "boring", "regions"]
 TOP_OPTIONAL = ["incumbent_software", "pain_signals", "subreddits"]
 REGION = ["operators", "incumbent_software", "pain_signals", "buyer", "regulation",
-          "recurring_revenue", "software_saturation"]
+          "recurring_revenue", "software_saturation", "economics"]
+ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup_capex",
+                "working_capital", "owner_earnings", "sale_multiple"]
 REGION_OPTIONAL = ["note"]
 SECTORS = ["Property & storage", "Auto & transport", "Personal care & beauty",
            "Natural, health products & wellness", "Home & trade services", "Food & hospitality",
@@ -230,6 +232,39 @@ def check_subreddits(path, subs):
             text(path, s.get("note"), f"{sw}.note", allow_empty=True)
 
 
+def check_economics(path, econ, where):
+    if not keys(path, econ, ["currency"] + ECON_METRICS + ["seasonality"], where):
+        return
+    currency = econ.get("currency")
+    if not (isinstance(currency, str) and re.match(r"^[A-Z]{3}$", currency)):
+        err(path, f"{where}.currency must be a 3-letter ISO currency code")
+    for m in ECON_METRICS:
+        mw = f"{where}.{m}"
+        item = econ.get(m)
+        if not keys(path, item, ["text", "source_url", "label"], mw):
+            continue
+        text(path, item.get("text"), f"{mw}.text")
+        url_or_none(path, item.get("source_url"), f"{mw}.source_url")
+        one_of(path, item.get("label"), LABELS, f"{mw}.label")
+        if item.get("label") == "unknown":
+            if item.get("source_url"):
+                err(path, f"{mw}.label is unknown but source_url is set")
+            if isinstance(item.get("text"), str) and not item["text"].startswith("unknown"):
+                err(path, f"{mw}.label is unknown but text does not start with 'unknown'")
+        elif item.get("label") in LABELS and not item.get("source_url"):
+            err(path, f"{mw} has a figure but no source_url")
+    season = econ.get("seasonality")
+    sw = f"{where}.seasonality"
+    if keys(path, season, ["level", "note", "source_url"], sw):
+        one_of(path, season.get("level"), ["none", "moderate", "strong", "unknown"], f"{sw}.level")
+        text(path, season.get("note"), f"{sw}.note")
+        url_or_none(path, season.get("source_url"), f"{sw}.source_url")
+        if season.get("level") == "unknown" and season.get("source_url"):
+            err(path, f"{sw}.level is unknown but source_url is set")
+        if season.get("level") in ("none", "moderate", "strong") and not season.get("source_url"):
+            err(path, f"{sw} has a level but no source_url")
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
     if not keys(path, block, REGION, where, REGION_OPTIONAL):
@@ -246,6 +281,7 @@ def check_region(path, region, block):
         text(path, reg.get("note"), f"{where}.regulation.note", allow_empty=True)
     one_of(path, block.get("recurring_revenue"), ["yes", "partly", "no", "unknown"], f"{where}.recurring_revenue")
     one_of(path, block.get("software_saturation"), ["few", "some", "crowded", "unknown"], f"{where}.software_saturation")
+    check_economics(path, block.get("economics"), f"{where}.economics")
 
 
 def validate(path, seen):

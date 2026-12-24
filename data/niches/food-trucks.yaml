@@ -48,6 +48,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $12-$18 average ticket per order (How-To-Start food truck guide, 2027 figures)
+        source_url: https://how-to-start.com/guides/us/food-beverage/how-to-start-a-food-truck-business
+        label: estimate
+      purchase_frequency:
+        text: 'Infrequent for most consumers: in Saint Leo University Polling Institute national poll (2015,
+          n=1,022), 24% bought once or twice a year, 13% once or twice a month, 11% once a week or more, 48%
+          never; dated, not a current regular-customer cadence'
+        source_url: https://polls.saintleo.edu/new-poll-from-saint-leo-university-shows-nearly-half-of-consumers-have-never-eaten-at-a-food-truck/
+        label: unlabeled
+      gross_margin:
+        text: 55-70% planning gross margin, i.e. food and packaging cost 30-45% of sales (How-To-Start food
+          truck guide)
+        source_url: https://how-to-start.com/guides/us/food-beverage/how-to-start-a-food-truck-business
+        label: estimate
+      startup_capex:
+        text: $60,000-$150,000 startup cost, 25th-75th percentile across 320+ operators 2025-2026, excl. real-estate
+          purchase (BizMetricsHQ food truck benchmarks)
+        source_url: https://www.bizmetricshq.com/industries/restaurant-types/food-truck/
+        label: estimate
+      working_capital:
+        text: $10,000-$25,000 working capital line in startup breakdown (BizMetricsHQ food truck benchmarks,
+          2025-2026)
+        source_url: https://www.bizmetricshq.com/industries/restaurant-types/food-truck/
+        label: estimate
+      owner_earnings:
+        text: Median owner earnings (SDE) $70,000 per year, food trucks sold on BizBuySell 2021-2025, on median
+          revenue $240,000 (BizBuySell valuation benchmarks)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/food-truck
+        label: unlabeled
+      sale_multiple:
+        text: 1.00x-2.31x SDE (bottom to top quartile, median 1.43x), sold businesses 2021-2025 (BizBuySell
+          valuation benchmarks)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/food-truck
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Peak revenue spring and summer, heavily weather-dependent; winter significantly slower in northern
+          climates, event catering steadier year-round (Stackrows food truck valuation template)
+        source_url: https://stackrows.com/templates/valuation/food-truck
   CA:
     operators:
       count: null
@@ -76,3 +118,37 @@ regions:
         with provincial public-health/food-premises, fire/gas, commissary and vehicle requirements
     recurring_revenue: 'no'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

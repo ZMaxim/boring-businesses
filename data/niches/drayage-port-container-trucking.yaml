@@ -63,6 +63,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $330-$675 per container move within 25 miles of a US port/rail ramp, typical trucker bid including
+          fuel, excluding chassis/waiting/storage/tolls, December 2026 (GoComet guide citing Gateway Lines
+          rate board, 11 locations)
+        source_url: https://www.gocomet.com/blog/drayage-cost/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: priced per container move, but no sourced typical moves-per-customer or contract cadence
+          found for drayage buyers'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 10%-20% typical gross margin for trucking/drayage in freight-forwarding context, revenue minus
+          direct carrier/vendor costs (GoFreight benchmark guide)
+        source_url: https://gofreight.com/glossary/what-is-the-gross-margin-of-freight-forwarders.html
+        label: estimate
+      startup_capex:
+        text: $80,000-$150,000 for a one-truck for-hire trucking company on used equipment, general trucking
+          not drayage-specific and including trailer assumptions that drayage may not need (2027 planning
+          guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/services/how-to-start-a-trucking-company
+        label: estimate
+      working_capital:
+        text: $20,000-$100,000+ working-capital reserve because brokers pay on 30-60 day terms, general trucking
+          guide (2027 planning guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/services/how-to-start-a-trucking-company
+        label: estimate
+      owner_earnings:
+        text: $400,000 median owner earnings (SDE) for broader trucking companies sold on BizBuySell 2021-2025,
+          on $1.95 million median revenue, not drayage-only (BizBuySell data reported by WorthAccelerator)
+        source_url: https://www.worthaccelerator.com/industries/trucking-company-valuation
+        label: unlabeled
+      sale_multiple:
+        text: 2.29x-3.56x SDE middle half, median 2.96x, for broader trucking companies sold on BizBuySell
+          2021-2025, not drayage-only (BizBuySell data reported by WorthAccelerator)
+        source_url: https://www.worthaccelerator.com/industries/trucking-company-valuation
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Peak import season August-October, with September-October terminal congestion from holiday inventory;
+          January-February post-holiday/Chinese New Year trough (DwellZero seasonal demurrage analysis of
+          US ports)
+        source_url: https://dwellzero.com/blog/seasonal-demurrage-patterns-us-ports
   CA:
     operators:
       count: null
@@ -92,3 +137,37 @@ regions:
         BC regime; general provincial carrier safety/licensing and federal transport rules still apply.'
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

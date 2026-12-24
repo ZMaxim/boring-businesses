@@ -53,6 +53,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'unknown: no reliable average job ticket found across print and sign work; individual product
+          prices (e.g. vehicle wraps) are not a typical ticket for the whole shop'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: no public benchmark for repeat-order cadence; B2B project work with recurring accounts
+          described qualitatively but not quantified in sources found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 35-45% gross margin (revenue minus direct labor, materials and outside services) for a $5M commercial
+          print shop example (Beancount print-shop bookkeeping guide); sign-only product margins reported
+          higher elsewhere, conflict noted
+        source_url: https://beancount.io/blog/2026/05/27/commercial-print-shop-sign-manufacturer-bookkeeping-job-costing-press-hour-rate-asc-606-customer-specific-goods-paper-ink-spoilage-section-179-bonus-depreciation-makeready-waste-press-uptime-kpi-guide
+        label: estimate
+      startup_capex:
+        text: 'Franchise: $231,225-$386,285 estimated initial investment for a full-service FASTSIGNS center
+          including franchise fee, equipment and leasehold improvements, excluding real-estate purchase (2026
+          FDD Item 7 summary, FranchiseBA)'
+        source_url: https://www.franchiseba.com/fastsigns-franchise-article/
+        label: estimate
+      working_capital:
+        text: 'Franchise: FASTSIGNS 2026 FDD Item 7 includes three months of additional funds within total
+          investment; Kickstart summary lists additional funds $35,000-$55,000 for 3 months'
+        source_url: https://www.kickstartmyfranchise.com/franchises/fastsigns/
+        label: estimate
+      owner_earnings:
+        text: Median SDE $191,814 for printing shops currently listed nationally (about 74 active listings,
+          asking basis), as reported by Regalis Capital
+        source_url: https://learn.regaliscapital.com/what-is-my-printing-shop-worth/
+        label: unlabeled
+      sale_multiple:
+        text: Print shops 2.0x-3.5x SDE and sign shops 2.5x-4.0x SDE (IBBA Market Pulse Q4 2024 and BizBuySell
+          closed transactions as cited by 1800BizBroker 2026 guide)
+        source_url: https://1800bizbroker.com/selling-a-printing-or-sign-business-valuation-guide/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: September-November peak for print demand from trade shows, holiday marketing and year-end campaigns
+          (ParcelPuffin print-shop calendar); client mix drives peaks
+        source_url: https://blog.parcelpuffin.com/print-shop-content-calendar-april-peak-season/
   CA:
     operators:
       count: null
@@ -76,3 +120,37 @@ regions:
         and environmental rules for inks/solvents; no single federal print-shop licence.'
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -55,6 +55,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $163-$538 per job, average $351 (Angi Oct 2026, 101,757 verified projects, via NestPriced summary);
+          hourly $50-$130, service call $100-$200
+        source_url: https://nestpriced.com/plumbing-electrical/electrician-cost-per-hour-2026/
+        label: unlabeled
+      purchase_frequency:
+        text: 'unknown: episodic/project-driven for residential service; no sourced typical repeat interval
+          per customer found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: Service gross profit margin average 40%-50%, construction 35%-45%, defined as revenue before
+          overhead after direct job costs (Breakthrough Academy benchmarks)
+        source_url: https://www.btacademy.com/blog/electrician-profit-margin-benchmarks
+        label: estimate
+      startup_capex:
+        text: $10,000-$50,000 solo residential launch incl. vehicle/tools/working capital, excl. real-estate
+          purchase; lean $10,000-$20,000, equipped $30,000-$50,000 (Yello Electrical, 2026)
+        source_url: https://yelloelectrical.com/electrical-contracting-business-startup-costs/
+        label: estimate
+      working_capital:
+        text: Working capital 3 months overhead $2,000-$10,000 in solo startup budget (Yello Electrical, 2026);
+          project work can involve retainage/slow payment, unquantified here
+        source_url: https://yelloelectrical.com/electrical-contracting-business-startup-costs/
+        label: estimate
+      owner_earnings:
+        text: Median SDE $385,902 on median revenue $1,724,323 for electrical/mechanical contractors sold
+          2021-2025, BizBuySell benchmarks via Munera Capital; category blends electrical with mechanical,
+          proxy noted
+        source_url: https://www.muneracapital.com/learn/buy/electrical
+        label: unlabeled
+      sale_multiple:
+        text: Median 2.56x SDE, interquartile 1.96x-3.15x, electrical/mechanical contractors sold 2021-2025
+          BizBuySell via Munera Capital; larger managed firms sell on EBITDA at higher multiples
+        source_url: https://www.muneracapital.com/learn/buy/electrical
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal pattern quantified; construction mix drives cyclicality more than
+          calendar season in sources opened'
+        source_url: null
   CA:
     operators:
       count: 15680
@@ -81,3 +124,37 @@ regions:
         Alberta master-electrician permit system; Canadian Electrical Code adopted provincially with amendments'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

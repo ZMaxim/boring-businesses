@@ -64,6 +64,48 @@ regions:
       note: Installer licensing not verified on an opened official source.
     recurring_revenue: 'no'
     software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $90-$150 per furniture assembly job, national average $110, up to $450 for complex items (Bob
+          Vila guide updated Jan 19, 2024, citing Angi/HomeAdvisor)
+        source_url: https://www.bobvila.com/articles/cost-to-assemble-furniture/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: purchase is episodic with furniture buying/moving; no credible repeat-frequency figure
+          found in sources read'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no credible gross-margin benchmark found; labor-only pricing guides do not state operator
+          margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Roughly $300-$2,500 to start solo (tools, insurance, registration), comfortable budget near
+          $2,500, excluding vehicle purchase (Honestly Profitable guide, estimates)
+        source_url: https://honestlyprofitable.com/businesses/furniture-assembly-business/
+        label: estimate
+      working_capital:
+        text: 'unknown: no public cash-buffer figure found; low fixed costs are described qualitatively only'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no SDE/owner-earnings range found; platform hourly rates are prices charged, not owner
+          earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no transaction multiple found for furniture-assembly businesses; mostly solo/platform
+          work with little transferable goodwill in sources read'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: 'Demand follows furniture buying and moving: June-July moving-season surge and April-early June
+          home-setup demand, weaker in winter (PreOwned Marketplace seasonal timing guide; proxy is furniture
+          demand, not assembly bookings)'
+        source_url: https://preownedmarketplace.com/when-to-buy-sell-pre-owned-seasonal-timing-guide
   CA:
     operators:
       count: null
@@ -90,3 +132,37 @@ regions:
         licensing may apply if work exceeds simple assembly.
     recurring_revenue: 'no'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

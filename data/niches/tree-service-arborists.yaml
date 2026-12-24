@@ -61,6 +61,53 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Tree removal $200-$2,000 per tree, national average $750; tree trimming $270-$1,800 per tree,
+          national average $460 (Angi figures as reported by KeystoneProGuide); removal vs trimming are separate
+          job types
+        source_url: https://keystoneproguide.com/guides/tree-services/cost
+        label: estimate
+      purchase_frequency:
+        text: Mature shade trees pruned every 3-5 years, young trees every 2-3 years, fruit trees annually;
+          removal is episodic (arborist guidance, Martin Tree and Turf Care, 2026)
+        source_url: https://martintreeandturfcare.com/resources/is-tree-pruning-necessary-every-year
+        label: estimate
+      gross_margin:
+        text: 42-48% industry-average gross margin, defined as revenue minus direct labor, equipment and disposal
+          costs; top performers 52-58% (StumpIQ vendor statistics page; definitions vary and fully-loaded
+          labor/vehicle costing gives lower figures elsewhere)
+        source_url: https://www.stumpiq.com/tree-service-company-statistics
+        label: estimate
+      startup_capex:
+        text: About $69,700 lean start with used equipment including insurance, gear and working capital,
+          vs about $333,700 well-equipped with new bucket truck and chipper (Equipment Financing HQ worked
+          budgets); bootstrap guides renting a chipper quote far less
+        source_url: https://equipmentfinancinghq.com/start/tree-service-business/
+        label: estimate
+      working_capital:
+        text: $10,000 working capital assumed in the lean budget and $25,000 in the well-equipped budget (Equipment
+          Financing HQ worked budgets; explicitly stated assumptions, not observed data)
+        source_url: https://equipmentfinancinghq.com/start/tree-service-business/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no tree-service-only owner-earnings benchmark published; nearest proxy is BizBuySell''s
+          broader landscaping/yard-service sold category, which mixes lawn care with tree work and should
+          not be promoted to arborists'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no published dataset gives a tree-service-specific sale multiple (Munera Capital notes
+          BizBuySell''s industry table has no tree-service row); advisor pages quote multiples without an
+          established dataset, so none is promoted here'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Busiest April-June and September-October, off-season November-March, with storm-damage spikes
+          possible any month and large regional variation (StumpIQ); stronger in northern markets
+        source_url: https://www.stumpiq.com/tree-service-busiest-months
   CA:
     operators:
       count: null
@@ -87,3 +134,37 @@ regions:
         Toronto private trees 30cm+)
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

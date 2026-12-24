@@ -18,9 +18,12 @@ ROOT = Path(__file__).resolve().parent.parent
 NICHES = ROOT / "data" / "niches"
 CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
           "physical_local_recurring_or_compliance", "run_by_operators"]
+ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup_capex",
+                "working_capital", "owner_earnings", "sale_multiple"]
 COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
            "operator_label", "skills", "buyer", "regulation", "recurring_revenue",
-           "software_saturation", "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
+           "software_saturation", "economics_filled", "seasonality",
+           "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
 
 
 def load_niches():
@@ -45,6 +48,12 @@ def flatten(d, region, block):
         "regulation": block["regulation"]["level"],
         "recurring_revenue": block["recurring_revenue"],
         "software_saturation": block["software_saturation"],
+        # Count of the 8 economics fields with evidence (7 metrics + seasonality).
+        # Coverage only: the figures themselves are not comparable across entries.
+        "economics_filled": sum(1 for m in ECON_METRICS
+                                if block["economics"][m]["label"] != "unknown")
+                            + (1 if block["economics"]["seasonality"]["level"] != "unknown" else 0),
+        "seasonality": block["economics"]["seasonality"]["level"],
         "boring_verdict": d["boring"]["verdict"],
         "subreddits": "; ".join(s["name"] for s in d.get("subreddits", [])),
         "file": f"data/niches/{d['slug']}.yaml",

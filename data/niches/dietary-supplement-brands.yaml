@@ -54,6 +54,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $60-$100 average order value per order for supplement stores/brands (Dojo Business supplement-store
+          profitability guide, 2026)
+        source_url: https://dojobusiness.com/blogs/news/supplement-store-profitable
+        label: estimate
+      purchase_frequency:
+        text: Subscription/autoship cadence commonly every 30 days for a one-month supply, with 30/60/90-day
+          options by pack size (Cancel.co supplement autoship guide describing brand terms)
+        source_url: https://cancel.co/blog/supplement-auto-ship-subscriptions
+        label: estimate
+      gross_margin:
+        text: 71-80% gross margin for public supplement pure-plays in FY2025 (LifeVantage, USANA, Herbalife,
+          Nature's Sunshine, Medifast 10-Ks as compiled by Eightx); small private brands may differ
+        source_url: https://eightx.co/blog/supplements-financial-benchmark
+        label: unlabeled
+      startup_capex:
+        text: $10,000-$50,000 initial capital for smaller e-commerce/DTC supplement brands including inventory,
+          branding and basic marketing; custom formulations $100,000-$250,000 (Dojo Business guide)
+        source_url: https://dojobusiness.com/blogs/news/supplement-store-profitable
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced cash-buffer benchmark for small supplement brands; inventory-turn figures
+          for public companies are a proxy not promoted to a working-capital figure'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no median SDE/owner-earnings series found for independent supplement brands; public-company
+          operating margins are not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 6x-15x EV/EBITDA for supplement brands depending on channel/brand strength, Capstone Partners
+          average about 11.4x 2023-2026 as reported by MergersCorp; smaller founder-led brands reported far
+          lower elsewhere, conflict/size dependence noted
+        source_url: https://mergerscorp.com/insights/supplement-valuation-multiples-nutraceutical-channel/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: January peak for weight-management/fitness/multivitamins; immune categories build September
+          and peak November-February (RV Pharma supplement seasonality calendar)
+        source_url: https://rvpharma.com/blog/seasonal-supplement-demand-calendar.html
   CA:
     operators:
       count: null
@@ -81,3 +124,37 @@ regions:
         proposed cost-recovery fees paused late 2025 per CHFA.'
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

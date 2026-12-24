@@ -58,6 +58,49 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $100-$300 per quarterly visit or $40-$70 per monthly visit for a 1,500-sq-ft home; one-time
+          service $300-$550 (2026, Angi cost guide)
+        source_url: https://www.angi.com/articles/how-much-does-pest-control-service-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Recurring monthly or quarterly service plans are the standard cadence, with one-time and annual
+          visits also offered (2026, Angi cost guide)
+        source_url: https://www.angi.com/articles/how-much-does-pest-control-service-cost.htm
+        label: estimate
+      gross_margin:
+        text: 52.8% gross margin at Rollins (largest US operator), defined as revenue less cost of services
+          before depreciation/amortisation, FY2025 Form 10-K as cited by CT Acquisitions; small-operator margins
+          will differ
+        source_url: https://ctacquisitions.com/guides/pest-control-business-valuation/
+        label: unlabeled
+      startup_capex:
+        text: $150,155-$191,575 total initial investment for a Mosquito Joe franchise (franchise model, mosquito/pest
+          control), including $42,500 franchise fee and large marketing fees (2026 FDD summary, FDD Exchange)
+        source_url: https://fddexchange.com/fdd/mosquito-joe-2026/
+        label: estimate
+      working_capital:
+        text: $16,780-$28,050 additional funds for the first 3 months, Mosquito Joe franchise Item 7 (2026
+          FDD summary, FDD Exchange)
+        source_url: https://fddexchange.com/fdd/mosquito-joe-2026/
+        label: estimate
+      owner_earnings:
+        text: SDE $71,964-$187,787 (lower-to-upper quartile), median $124,184, for pest-control businesses
+          sold 2021-2025 in BizBuySell data as cited by Munera Capital
+        source_url: https://www.muneracapital.com/learn/valuation/pest-control
+        label: unlabeled
+      sale_multiple:
+        text: 1.69x-3.00x SDE, median 2.04x, pest-control businesses sold 2021-2025 in BizBuySell data as
+          cited by Munera Capital; some advisor pages quote higher ranges
+        source_url: https://www.muneracapital.com/learn/valuation/pest-control
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Spring/summer pest activity lifts revenue (Rollins Q3 2025 revenue share 27.3% vs Q1 21.9%);
+          recurring service plans dampen the swing (YESSMEDIA citing Rollins 2025 reporting)
+        source_url: https://yessmedia.com/guides/pest-pressure-by-month/
   CA:
     operators:
       count: 1368
@@ -84,3 +127,37 @@ regions:
         Act/O. Reg. 63/09, with category limits, records and insurance); rules and classes vary by province.
     recurring_revenue: 'yes'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

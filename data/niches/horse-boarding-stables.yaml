@@ -53,6 +53,46 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $500 per horse per month median across all board types; full board median $650/month, typical
+          range $350-$1,250/month (Board and Stable, 1,603 US facilities with published pricing)
+        source_url: https://www.boardandstable.com/answers/how-much-does-it-cost-to-board-a-horse
+        label: estimate
+      purchase_frequency:
+        text: Monthly billing per horse; board is priced per month (Board and Stable published-pricing dataset)
+        source_url: https://www.boardandstable.com/answers/how-much-does-it-cost-to-board-a-horse
+        label: unlabeled
+      gross_margin:
+        text: 35%-55% of revenue gross margin for a 24-stall full-care boarding barn (2027 planning guide,
+          How to Start)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-horse-boarding-facility
+        label: estimate
+      startup_capex:
+        text: $180,000-$890,000 to open a 24-stall full-care barn, excluding land purchase (2027 planning
+          guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-horse-boarding-facility
+        label: estimate
+      working_capital:
+        text: $30,000-$150,000 working-capital reserve, described as 3-6 months of costs for a 24-stall barn
+          (2027 planning guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-horse-boarding-facility
+        label: estimate
+      owner_earnings:
+        text: $1,500-$12,000 per month realistic income for a solo operator, basis not stated as SDE and varying
+          by experience (Honestly Profitable guide)
+        source_url: http://honestlyprofitable.com/businesses/horse-boarding-business/
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no public BizBuySell/BizQuest benchmark found for boarding stables specifically; nearest
+          proxy would be general equestrian/farm sales, not promoted to a figure'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: monthly board is year-round, but no sourced national peak/trough pattern found'
+        source_url: null
   CA:
     operators:
       count: null
@@ -79,3 +119,37 @@ regions:
         voluntary certification
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

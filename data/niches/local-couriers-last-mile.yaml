@@ -56,6 +56,49 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $15-$75 per delivery depending on distance/urgency for local courier/same-day work (PublicProofAI
+          Academy guide; contracted last-mile per-stop work is priced far lower per stop and is a different
+          model)
+        source_url: https://academy.publicproofai.com/businesses/local-courier
+        label: estimate
+      purchase_frequency:
+        text: Monthly contracts for recurring runs alongside per-delivery pricing (PublicProofAI Academy guide;
+          deliveries per client per month not quantified)
+        source_url: https://academy.publicproofai.com/businesses/local-courier
+        label: estimate
+      gross_margin:
+        text: 38% gross margin in base-case scenario model, 30% conservative / 42% aggressive (2026-2027 benchmarks,
+          PublicProofAI Academy; scenario model, not measured industry average)
+        source_url: https://academy.publicproofai.com/businesses/local-courier
+        label: estimate
+      startup_capex:
+        text: $15,000-$40,000 recommended startup range, excl. real-estate purchase (PublicProofAI Academy
+          guide; budget $3,000-$12,000, premium $60,000-$200,000)
+        source_url: https://academy.publicproofai.com/businesses/local-courier
+        label: estimate
+      working_capital:
+        text: 'unknown: no standalone working-capital/months-of-expenses figure found; startup ranges bundle
+          vehicle/insurance without separating cash buffer'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public SDE/owner-earnings range found for small local couriers; net-margin guides
+          do not define owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 1.8x-4.8x SDE/EBITDA indicative band for last-mile/hotshot fleets (2026, SellMyLogisticsCompany
+          valuation guide; basis varies by size)
+        source_url: https://sellmylogisticscompany.com/guides/how-much-is-your-logistics-company-worth/
+        label: estimate
+      seasonality:
+        level: strong
+        note: 'Holiday peak: Cyber Week parcel volume ~40% above rest of year (ShipMatrix data via FreightWaves);
+          trough after holidays'
+        source_url: https://www.freightwaves.com/news/large-parcel-carriers-hit-cyber-week-record-for-on-time-delivery
   CA:
     operators:
       count: null
@@ -80,3 +123,37 @@ regions:
         work
     recurring_revenue: 'yes'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
