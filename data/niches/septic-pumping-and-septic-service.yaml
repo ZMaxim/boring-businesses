@@ -212,3 +212,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 5096
+      text: 'Portal Salário from Receita Federal data to Oct 2026 (updated 3 Dec 2026): 2,908 active firms
+        excluding MEI (2,770 matrizes, 138 filiais) plus 2,188 active MEI whose main activity is CNAE 3702-9/00
+        atividades relacionadas a esgoto, summed here as 5,096; IBGE defines the subclass as emptying/cleaning
+        septic tanks, sumidouros and sewage pits, cleaning sewage boxes/galleries/pipes and sludge removal,
+        also including chemical-toilet cleaning and excluding sewer-network management/construction and
+        chemical-toilet rental. Firms doing limpa-fossa only as a secondary CNAE and informal fosseiros
+        are excluded.'
+      source_url: https://www.salario.com.br/empresas/atividades-relacionadas-a-esgoto/
+      label: unlabeled
+    incumbent_software: Field Control is evidenced in Brazil with a dedicated desentupidora product (real-time
+      technician location, digital checklists/service orders, route and reports for fossa/pipe work); Auvo
+      is a generic Brazilian external-team alternative labelled generic, and no septic-only Brazilian system
+      was evidenced.
+    pain_signals:
+    - text: Field Control's Brazilian desentupidora page frames the operator pain as difficulty managing
+        the field team across fossa, pipe and drain jobs, with paper checklists, cameras and carbon-copy
+        pads replaced by app-based orders.
+      urls:
+      - https://fieldcontrol.com.br/blog/aplicativo-para-empresa-desentupidora.html
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará plus licenciamento ambiental for limpa-fossa collection/transport and discharge
+        only to authorised ETE/sanitation-company points (e.g. CETESB/CADRI in SP, SANEPAR anuência in PR),
+        vigilância sanitária and Lei 9.605/1998 exposure for illegal dumping; fosseiro (limpador de fossa)
+        is an MEI-permitted occupation under CNAE 3702-9/00, while truck fleets serving condominiums/industry/prefeituras
+        operate as ME/EPP companies.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

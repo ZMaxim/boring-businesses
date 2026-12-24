@@ -214,3 +214,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: Econodata dataset updated 2026-12-01 records
+        8,174 companies under CNAE 7119-7/01 (serviços de cartografia, topografia e geodésia), covering
+        agrimensura, topographic studies, georeferencing and boundary surveys; it is a CNPJ/activity register
+        count, not a CREA-licensed-firm census, and firms doing surveying under engineering or other secondary
+        CNAEs may be excluded while cartography/geodesy firms are included.'
+      source_url: https://www.econodata.com.br/consulta-cnae/m7119701-servicos-de-cartografia-topografia-e-geodesia
+      label: unknown
+    incumbent_software: Brazil-evidenced technical tools include Métrica TOPO, TopoGRAPH, TopoCAL, Sistema
+      Posição and GeoOffice for processing/SIGEF work, plus niche management such as Fragasoft TOPOGRAFIA
+      (topografia e georreferenciamento); generic CAD/GIS (Civil 3D, QGIS) is also used and labelled generic
+      here.
+    pain_signals:
+    - text: A Brazilian surveying-management vendor frames the operator pain as guessed per-hectare/per-vertex
+        quotes and forgotten technical filings (ART e peças técnicas) with expiry dates across client properties.
+      urls:
+      - https://www.fragasoft.com.br/en/fabrica-40/topografia
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Regulated technical work in Brazil: firms/professionals generally need CREA registration and
+        a qualified responsável técnico, ART for engineering services, and INCRA credentialing for rural
+        georeferencing (georreferenciamento); CNAE 7119-7/01 is not MEI-eligible, though Simples Nacional
+        is possible.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -208,3 +208,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of bottled-water delivery firms (distribuidoras/revendas de água mineral,
+        garrafão routes) or water-cooler (bebedouro) rental/service operators was found; distribution is
+        split between envasadoras'' own routes, wholesale distributors (CNAE 4635-4/01 comércio atacadista
+        de água mineral) and MEI beverage retailers (CNAE 4723-7/00), and cooler rental is not a distinct
+        category. Proxy only, not this niche''s count: SGB/ANM Sumário Mineral 2018 reported 1,205 active
+        mineral/table-water lavra concessions at end-2017, of which 567 productive complexes declared bottling
+        (envase), excluding distributors and delivery-only firms.'
+      source_url: http://sgb.gov.br/mercado-de-agua-mineral-brasileiro
+      label: unknown
+    incumbent_software: 'Brazil distributor systems evidenced: Sistema Eficiente and GDS/GDSystem (orders,
+      fiado/credit control, vasilhame/comodato control, fiscal emission for água mineral distributors, GDS
+      also for gás revendas) and Fragasoft AGUAROTA (fixed routes, repurchase prediction, bottles-on-loan
+      per client).'
+    pain_signals:
+    - text: 'Brazilian distributor guides paraphrased the operator pain as returnable garrafões being lost
+        capital: each missing bottle is a loss, expired/damaged vasilhames (three-year life under ANM rules)
+        must be checked and removed, and who bears replacement and how bottles are counted each delivery
+        must be settled by contract.'
+      urls:
+      - https://qmixdigital.com.br/negocios/abrir-uma-distribuidora-de-agua-mineral/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Distributors need municipal alvará and licença sanitária (vigilância sanitária; ANVISA RDC 173/2006
+        good practices for storage/distribution/commercialisation of bottled water) and may not refill garrafões;
+        envase itself is heavy-regulated (ANM lavra concession, ANVISA registration, returnable-bottle three-year
+        life under Resolução ANM 193/2024). Retail beverage resale can be MEI (CNAE 4723-7/00) while wholesale
+        mineral-water trade (4635-4/01) is not MEI.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

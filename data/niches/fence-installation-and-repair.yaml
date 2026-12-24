@@ -231,3 +231,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of fence installation and repair firms (instalação de cercas,
+        gradis e alambrados) was found; fencing is usually sold and installed by metal/wire-mesh manufacturers
+        and serralherias (metal workshops) alongside gates and railings, not as a standalone counted trade.
+        Proxy only, not this niche''s count: Portal Salário, updated 2026-12-03 from Receita Federal data
+        to 10/2026, counts 22,191 active non-MEI companies plus 75,731 active MEIs in CNAE 2542-0/00 (fabricação
+        de artigos de serralheria, exceto esquadrias) — all metalwork fabrication including gates, grilles
+        and hardware, excluding informal serralheiros and fence installers registered under other codes,
+        so it must not be read as a fence-installer total.'
+      source_url: https://www.salario.com.br/empresas/fabricacao-de-artigos-de-serralheria/
+      label: unknown
+    incumbent_software: No Brazil niche-specific fencing software evidenced; generic Brazilian field-service
+      tools Field Control and Auvo (orçamentos, ordens de serviço, roteiros) are the evidenced incumbents
+      for installation crews, labelled generic here.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: a Brazilian serralheria-systems vendor describes gates returning
+        from site because a driveway slope noted only in a WhatsApp photo was never taken to the workshop
+        — extra trips, cutting, welding and repainting outside the quoted price — and steel-profile prices
+        moving between quote and purchase, with consumables forgotten in head-calculated budgets.'
+      urls:
+      - https://thainanprado.com.br/blog/sistema-para-serralheria
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará and zoning/setback and condominium rules for walls, gradis and concertina;
+        electric fences (cerca elétrica) trigger municipal/state rules and technical standards and should
+        be installed by qualified electricians. Serralheiro is an MEI-permitted occupation; no national
+        fence-installer licence.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -225,3 +225,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count isolating grease-trap (caixa de gordura) pumping plus hood/duct (coifa)
+        cleaning was found; the work is split between desentupidoras/limpa-fossa firms, facilities cleaners
+        and specialised coifa cleaners. Proxy only, not this niche''s count: CEBRASSE, from Receita Federal
+        tax/social data for active CNPJs in 2022 excluding MEI, counted 4,231 firms in ''atividades de limpeza
+        não especificada anteriormente'' (CNAE 8129-0/00), which IBGE defines to include cleaning grease
+        and water tanks and chimneys/ducts but also pools, streets and industrial machinery, and excludes
+        MEI and firms registering the work under sewage or general-cleaning CNAEs.'
+      source_url: https://cebrasse.org.br/wp-content/uploads/2025/03/Representatividade-Cebrasse-Dec-24.pdf
+      label: unknown
+    incumbent_software: 'No Brazil grease/hood-specific system was evidenced; generic field-service tools
+      labelled generic here: Field Control (marketed in Brazil to desentupidoras for technician location,
+      checklists and service orders) and Auvo (Brazilian external-team management).'
+    pain_signals:
+    - text: No Brazilian operator complaint specific to grease trap pumping and hood cleaning was found
+        in free public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará plus vigilância sanitária expectations for food premises (periodic caixa de
+        gordura cleaning, with proof of service), ABNT NBR 14518 for commercial kitchen ventilation/hood
+        systems and fire-safety (AVCB) linkage, and environmental licensing/MTR-style traceability where
+        collected grease is transported for authorised disposal; small cleaning activity can sit in MEI
+        occupations under CNAE 8129-0/00, but vacuum-truck disposal work is typically a company operation.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

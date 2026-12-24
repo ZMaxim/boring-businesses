@@ -216,3 +216,103 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count isolating independent cosmetics brands was found; Brazil
+        has no US MoCRA category, and brand counts differ from factory/company counts because many independent
+        brands use third-party/contract manufacturers (terceirização). Proxy only, not this niche''s count:
+        ABIHPEC''s sector panorama (updated 22/10/2025) lists 3,675 beauty and personal-care companies in
+        Brazil and about 400 ABIHPEC member companies representing roughly 90% of the sector; that is the
+        wider industry including large groups, manufacturers and importers, not independent brands, and
+        excludes informal/unregistered sellers.'
+      source_url: https://abihpec.org.br/site2019/wp-content/uploads/2026/02/Panorama-do-Setor-de-Beleza-e-Cuidados-Pessoais_12.08.2026.pdf
+      label: unknown
+    incumbent_software: 'Brazil cosmetics-industry/distribution systems, not dedicated independent-brand
+      incumbents: e-Gestão ERP for cosmetics/saneantes manufacturers, third-party manufacturers and own-brand
+      businesses (ANVISA RDC and batch traceability, outsourcing, e-commerce, FEFO stock), Teknisa cosmetics-industry
+      system (formula, batch, quality laudo, MRP, fiscal/SPED, ANVISA-validatable modules) and IVY ERP for
+      cosmetics distributors (batch/expiry, ANVISA traceability, AFE/licence records). Sources: https://e-gestao.com.br/erp/cosmeticos-e-saneantes/
+      ; https://teknisa.com/sistema-para-industria/cosmeticos ; https://ivyapp.com.br/segmentos/sistema-para-distribuidora-de-cosmeticos'
+    pain_signals:
+    - text: Launching an independent brand means coordinating a licensed third-party manufacturer, formula
+        ownership, samples and testing, packaging, ANVISA notification/registration, technical responsibility,
+        labelling and minimum batch sizes; a mistake in that chain causes rework, registration delay or
+        a product that cannot reach the shelf.
+      urls:
+      - https://www.thomas-macedo.com/artigos/como-lancar-marca-de-cosmeticos-do-zero.html
+      - https://natuphitus.com.br/terceirizacao-de-cosmeticos-para-quem-nunca-lancou-uma-marca/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'ANVISA, not MoCRA: RDC 907/2024 and related rules make market access product-by-product (prior
+        notification for lower-risk products, registration before sale for listed higher-risk groups), with
+        AFE/operating authorisation and local sanitary licence where applicable, a technical responsible
+        professional, GMP for manufacturers, labelling/INCI, batch/expiry traceability and claim substantiation;
+        contract manufacturing does not remove the brand/registration holder''s responsibility, and MEI
+        is generally not the vehicle for cosmetics manufacturing/brand operation at scale.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

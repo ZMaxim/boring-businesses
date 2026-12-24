@@ -228,3 +228,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of window-treatment installation (instalação de cortinas e persianas)
+        businesses was found; installation is usually bundled by curtain/blind retailers (lojas de cortinas
+        e persianas), decorators or autonomous installers (instaladores) with no dedicated CNAE or registry.
+        Proxy only, not this niche''s count: MapaDoVarejo''s commercial base listed 4,424 curtain-and-blind
+        stores in Brazil on 24 Dec 2026 (359 in chains, rest independent; method not stated), covering retail
+        storefronts and excluding pure installers, online-only sellers and informal operators.'
+      source_url: https://mapadovarejo.com.br/moveis-e-decoracao/cortinas-e-persianas
+      label: unknown
+    incumbent_software: 'No Brazil niche-specific packaged system for curtain/blind (cortinas e persianas)
+      shops was evidenced in Portuguese searches; a Brazilian developer describes custom systems separating
+      quote measurements (medida de orçamento) from final production measurements (medida final) and notes
+      small shops may use supplier quote/order tools plus generic finance software. Generic (labelled generic):
+      Brazilian field-service tools such as Field Control cover installation service orders but no window-treatment
+      vertical was evidenced. Sources: https://thainanprado.com.br/blog/sistema-para-persianas-e-cortinas
+      ; https://fieldcontrol.com.br/blog/equipe-de-campo.html'
+    pain_signals:
+    - text: A made-to-measure curtain or blind cut a few millimetres short becomes scrap with no return,
+        and without measurement/installation evidence the shop cannot prove whether the measure, order entry
+        or manufacturer was wrong, so it absorbs the rework (retrabalho) cost.
+      urls:
+      - https://be-human.ai/pt/blog/agente-de-ia-loja-de-persianas-e-cortinas
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal alvará/inscrição and ISS for installation services; small installers may operate
+        as MEI (microempreendedor individual) under permitted occupations, while retail shops add ICMS and
+        consumer-law duties for made-to-measure goods. Motorised blinds add electrical-safety care, and
+        condominium/building rules govern drilling and facade appearance.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

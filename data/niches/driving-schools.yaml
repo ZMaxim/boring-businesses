@@ -216,3 +216,90 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of driving schools (autoescolas/centros de formação de condutores,
+        CFCs) was found in free public sources; CFCs are accredited state by state by Detrans under CONTRAN/SENATRAN
+        rules, and a recent rule change also allows autonomous instructors outside CFCs, so accredited-centre
+        counts would miss those instructors'
+      source_url: null
+      label: unknown
+    incumbent_software: iCFC, CFC Produtivo, SysCFC, e-Condutor, CFCWEB and Techvision ERP for autoescolas/CFCs,
+      plus AgendaInstrutor for autonomous instructors, evidenced in Portuguese for Brazilian driver training.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Feneauto said in 2026 that new CNH rules — digital theory, practical lessons cut from 20 hours
+        to two, and autonomous instructors allowed without a driving school — had already caused about 100,000
+        sector layoffs, with small one-car/one-motorcycle schools hit hardest.
+      urls:
+      - https://fatorrrh.com.br/novas-regras-da-cnh-provocam-100-mil-demissoes-e-viram-alvo-de-acao-no-stf/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: CONTRAN/SENATRAN sets the licensing process (Resolution 1,020/2025 removed minimum theory hours,
+        set two practical hours and allowed autonomous instructors) and state Detrans accredit CFCs, instructors,
+        vehicles and premises; municipal alvará also applies.
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

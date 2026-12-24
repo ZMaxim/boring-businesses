@@ -223,3 +223,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: Brazil has no roofing-contractor CNAE or licence registry to count; roof construction/repair
+        (telhados/coberturas) sits inside broad CNAE 4399-1/99 and much residential work is done by MEI
+        telhadistas, pedreiros and general builders, so the US-style roofing contractor is not separately
+        countable. Proxy only, not this niche''s count: Econodata''s dataset updated 2026-12-01 records
+        35,228 companies in CNAE 4399-1/99 (other specialised construction), which also includes gutters,
+        fences, concrete pumping, façade jet-washing and high-rise work, and excludes general contracting
+        (divisions 41/42) and waterproofing (4330-4/01).'
+      source_url: https://www.econodata.com.br/consulta-cnae/f4399199-servicos-especializados-para-construcao-nao-especificados-anteriormente
+      label: unknown
+    incumbent_software: 'Brazil telhadista-evidenced: Loqal Pro markets quotes, client lists and scheduling
+      to telhadistas in Portuguese; otherwise generic Brazilian construction quote apps (Orça Rápido covers
+      roofing calculations among all construction stages). Generic (labelled generic): Field Control/Auvo/Produttivo
+      field-service tools have no evidenced roofing vertical. Sources: https://loqalpro.app/pt-br/para/telhadistas
+      ; https://play.google.com/store/apps/details?id=com.orcarapido'
+    pain_signals:
+    - text: A leak rarely sits above the stain, so quoting without an on-site diagnosis misses hidden structural,
+        termite and infiltration problems and produces price surprises.
+      urls:
+      - https://hidrotexencanador.com.br/telhadista-empresa-de-telhados-sao-paulo/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: NR-35 height-work duties (training, ASO fitness, risk analysis, fall protection) and NR-18 roof
+        prohibitions (rain, strong wind, fragile surfaces); municipal permits for major roof/structure changes,
+        CREA/CAU technical responsibility (ART/RRT) for structural work, condominium approval for common
+        roofs, and construction-waste disposal rules. Small telhadistas can operate as MEI under 4399-1/99.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

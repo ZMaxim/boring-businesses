@@ -210,3 +210,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: the US-style independent optometry practice (optometria) is not a cleanly counted
+        Brazil category; optometrists sit inside mixed CNAE 8650-0/99 (atividades de profissionais da área
+        de saúde não especificadas anteriormente), eye diagnosis/prescription is contested with medical
+        ophthalmology (oftalmologia), and the closest local retail form is the optical shop (ótica). Proxy
+        only, not this niche''s count: Receita Federal open CNPJ data for October 2026, compiled by Marktech,
+        show 76653 active establishments with CNAE 4774-1/00 (comércio varejista de artigos de óptica) as
+        main activity, including 21120 MEI and 9444 branches; that is optical retail, not optometry practices,
+        and excludes ophthalmology clinics and secondary-activity shops.'
+      source_url: https://www.marktech.tech/franquias/mercados/oticas/
+      label: unknown
+    incumbent_software: Brazilian optical-shop systems evidenced include ssOtica, TekÓtica and Opticalora
+      for óticas (clientes/receitas, ordens de serviço, estoque, crediário e nota fiscal); no optometry-practice-only
+      incumbent was evidenced.
+    pain_signals:
+    - text: No Brazilian operator complaint specific to optometry practices was found in free public search;
+        US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Optical shops (óticas) need municipal licence (alvará), sanitary requirements that vary by state/municipality
+        (vigilância sanitária) and a technical responsible where local law requires one; optometrists (optometristas)
+        face scope limits versus physicians/ophthalmologists (oftalmologistas), and lens/frame retail has
+        consumer and fiscal rules. MEI exists for an independent optical-goods trader (comerciante de artigos
+        de ótica independente), not for clinical eye care.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

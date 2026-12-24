@@ -211,3 +211,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: party and event rental (locação de equipamentos e móveis para festas e eventos) has
+        no single CNAE in Brazil — furniture and party-goods rental (7729-2/02), recreational-equipment
+        rental such as inflatables (7721-7/00) and stages/temporary structures (7739-0/03) are separate
+        codes, each also covering non-event rental, and operators commonly register several, so no clean
+        niche count was found. Proxy only, not this niche''s count: 24,151 active establishments with main
+        activity CNAE 7729-2/02, rental of furniture, utensils and household/personal appliances and musical
+        instruments (aluguel de móveis e utensílios, inclusive para festas), in Receita Federal CNPJ data,
+        December 2026 base, per Olho CNPJ; this includes office-furniture and appliance rental and excludes
+        inflatables and staging registered elsewhere.'
+      source_url: https://olhocnpj.com.br/setores/7729202-aluguel-de-moveis-utensilios-e-aparelhos-de-uso-domestico-e-pessoal-instrumentos-musicais
+      label: unknown
+    incumbent_software: Youloca and Decora App — party/decoration rental systems (pegue e monte kits, party
+      furniture and pieces, inflatables); Festoque — inflatables, event furniture, decoration and tents;
+      LocaFacil and Simplexo ERP — rental management covering party/event equipment with reservations, contracts,
+      delivery/return and damage (avaria) control.
+    pain_signals:
+    - text: 'Paraphrase: a Brazilian party-equipment rental operator recounts a speaker cabinet cracked
+        during a birthday party and the client questioning the charge; without a signed contract, delivery
+        term and pre-loading photos, proving the damage happened after delivery — and charging repair rather
+        than full replacement — becomes a dispute.'
+      urls:
+      - https://uloc.com.br/blog/quebrou-na-festa-quem-responde-pelo-equipamento-em-maos
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal business licence (alvará) for the depot/showroom, with fire-department approval
+        (AVCB/CLCB) for storage and, for tents, stages and temporary structures, municipal event/structure
+        permits and technical-responsibility requirements (ART) in many cities. MEI is allowed for party
+        furniture/utensil and recreational-equipment rental occupations (locador de móveis e utensílios,
+        inclusive para festas).
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

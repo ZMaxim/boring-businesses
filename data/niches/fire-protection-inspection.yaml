@@ -222,3 +222,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of fire-protection inspection firms was found; the NFPA-style
+        US form does not exist as such in Brazil — the closest local forms are Inmetro-registered extinguisher
+        inspection/maintenance firms (inspeção e manutenção de extintores, Portaria Inmetro 58/2022) plus
+        engineering firms supporting AVCB/CLCB fire-department approval, neither with a published national
+        firm count found. Proxy only, not this niche''s count: Grafo.sh''s compilation of the CNPJ registry,
+        updated 2026-11-16, lists 8,670 active companies with primary CNAE 4322-3/03 (instalações de sistema
+        de prevenção contra incêndio) — fire-system installation/maintenance registrations including MEI,
+        excluding extinguisher-only firms under CNAE 3314-7/10, AVCB consultants under engineering codes
+        and informal operators.'
+      source_url: https://grafo.sh/categoria/f
+      label: unknown
+    incumbent_software: Easy Alert (Brazilian condominium maintenance-deadline platform tracking extinguisher
+      recharge/inspection due dates and evidence, per its NBR 12962 guide) plus generic Brazilian field-service
+      tools Field Control and Auvo for inspection crews, the latter labelled generic.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Easy Alert''s 2026 Brazilian building-maintenance report, cited in
+        its NBR 12962 guide, found extinguisher recharge had expired without record in 21.4% of 111 buildings,
+        because each extinguisher carries three deadlines (inspeção, recarga, teste hidrostático) that spreadsheets
+        fail to track.'
+      urls:
+      - https://easyalert.com.br/blog/nbr-12962-extintores-condominio/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: State Corpo de Bombeiros rules and AVCB/CLCB approval, ABNT NBR 12962/12693 and Inmetro Portaria
+        58/2022 registration for extinguisher inspection/maintenance, municipal alvará conditioned on fire
+        approval, and CREA/CAU technical responsibility (ART/RRT) for fire-system projects and laudos; not
+        an MEI activity for the registered-company service.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

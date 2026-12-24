@@ -222,3 +222,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 851235
+      text: 'ANATC (national cargo-transport companies association), November 2026, citing ANTT data: of
+        905,467 carriers with active RNTRC registration, 632,628 are autonomous cargo carriers (transportadores
+        autônomos de cargas, TAC — individuals, usually one truck) and 218,607 are companies treated as
+        TAC-equivalent with up to three vehicles (empresas equiparadas a TAC); the count is the sum of those
+        two small-operator categories. Brazil''s small-carrier form is dominated by the autônomo rather
+        than the US-style small fleet company. Excludes larger road-freight companies (ETC) with more than
+        three vehicles, cooperatives (CTC), and pending or suspended RNTRC registrations.'
+      source_url: https://anatc.com.br/piso-minimo-de-frete-os-desafios-que-a-reforma-tributaria-traz-para-2027/
+      label: unlabeled
+    incumbent_software: 'Brazilian TMS products for carriers (transportadoras): Bsoft TMS and Portal do
+      Transportador aimed at small/medium carriers (CT-e/MDF-e/CIOT issuance, freight tables including the
+      ANTT minimum-freight floor, billing), plus Brudam, ESL Cloud, TOTVS Logística TMS and Senior for larger
+      carriers. Freight marketplaces and vehicle telematics/tracking are separate layers, not TMS.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: A Brazilian cargo-transport association article by an operator-side executive says many small
+        carriers and autônomos run with little administrative and tax structure, that a large share of freight
+        goes untaxed, and that the coming tax reform will force spending on fiscal regularity, accounting
+        and finance that the minimum freight floor does not cover, squeezing margins further.
+      urls:
+      - https://anatc.com.br/piso-minimo-de-frete-os-desafios-que-a-reforma-tributaria-traz-para-2027/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Federal sector regulation: mandatory RNTRC registration with ANTT (suspension possible), statutory
+        minimum freight floor (piso mínimo de frete) enforced increasingly through electronic documents
+        (CT-e/MDF-e), driver working-time and rest rules, vehicle inspection and cargo insurance requirements;
+        municipal licence and tax registration sit underneath.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

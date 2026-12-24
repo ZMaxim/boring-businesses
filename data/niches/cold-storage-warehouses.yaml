@@ -227,3 +227,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: dated ABIAF/GCCA Brasil Rede Brasileira de Armazéns
+        Frigorificados 2019 counted 178 refrigerated-warehouse units (armazéns frigorificados) totaling
+        about 10.0 million m3, split 73 GCCA/ABIAF members, 77 non-members and 28 government; the 150 non-government
+        units were used for independent/public refrigerated storage, excluding in-house operations and dry
+        storage, and the count is old relative to later capacity growth.'
+      source_url: https://www.gcca.org/legacy-system/1.1%20-%20Francisco.pdf
+      label: unknown
+    incumbent_software: Generic-but-evidenced WMS (warehouse management) such as Delage WMS for temperatura
+      controlada, integrated with temperature monitoring/IoT sensors and supervisory systems; large operators
+      also use SAP-class ERP/WMS labelled generic, with no single Brazil cold-storage-only platform evidenced.
+    pain_signals:
+    - text: 'Brazilian cold-chain vendor coverage paraphrased: keeping specific temperatures creates infrastructure,
+        regulatory and cost challenges, especially energia elétrica, equipment, monitoring, manutenção and
+        trained teams in armazéns com temperatura controlada.'
+      urls:
+      - https://delage.com.br/blog/cold-chain-o-papel-do-wms-em-armazens-com-temperatura-controlada/
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - old
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Heavy: food cold storage typically needs vigilância sanitária licensing and, for animal products,
+        MAPA/SIF inspection and export habilitations where applicable; ANVISA rules apply to pharma, plus
+        fire, environmental (refrigerants/efluentes), worker-safety in câmaras frias and municipal alvará.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

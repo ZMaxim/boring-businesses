@@ -212,3 +212,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of water-treatment/whole-home filtration dealers was found; sales
+        are split among specialised filter/purifier resellers, appliance and home-improvement retail, e-commerce
+        and manufacturer networks, with no dealer CNAE or registry. Proxy only, not this niche''s count:
+        ABRAFIPA figures reported by Revista Meio Filtrante (article looking to 2018, so old) counted 162
+        companies with 1,085 Inmetro-certified product models in the residential filter sector; that is
+        certified manufacturers/brands, not dealers or installers.'
+      source_url: https://www.meiofiltrante.com.br/Artigo/1582/novidades-no-mercado-de-filtracao-residencial
+      label: unknown
+    incumbent_software: 'No Brazil dealer-specific system for filter sales, installation and refill/service
+      routes found in Portuguese searches. Generic (labelled generic): Produttivo (equipment maintenance/facilities
+      segments, recurring service plans) and Auvo (technical-assistance field teams, contracts, service
+      orders) could run installers but have no evidenced water-filtration vertical. Sources: https://www.produttivo.com.br/quem-somos/
+      ; https://www.editions-dp.com/pt/ranking-software-para-assistencia-tecnica'
+    pain_signals:
+    - text: The appliance sells once but the refill should sell every year, and customers forget the model,
+        where they bought it and the change date, so dealers lose the repeat sale unless they remind at
+        the right moment.
+      urls:
+      - https://cl3.com.br/blog/loja-virtual-de-filtros-de-agua-e-refil
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Equipment for improving drinking-water quality needs compulsory Inmetro certification and conformity
+        seal under Portaria Inmetro 102/2022 (ABNT NBR 16098), with declared particle/chlorine/bacteriological
+        performance; replacement filter elements are excluded from that certification (ABRAFIPA runs a voluntary
+        seal). Dealers still need municipal alvará/inscrição, possible vigilância sanitária licensing by
+        locality/activity, honest health claims under consumer law, and plumbing/electrical safety for installation.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

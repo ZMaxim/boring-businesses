@@ -210,3 +210,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of boarding-only stables (hospedagem/pensionato de cavalos)
+        was found; boarding is usually offered by haras and hípicas alongside breeding, training and lessons.
+        Proxy only, not this niche''s count: a secondary CNPJ-list vendor counted 4,294 active head-office
+        companies in horse/mule breeding and haras (criação de cavalos, haras e muares), including MEI,
+        checked 2026-12-24, which excludes informal and individual operators and does not isolate boarding.'
+      source_url: https://empresasbrasileiras.com.br/setores/agro/criacao-de-cavalos.html
+      label: unknown
+    incumbent_software: EquinoGestor, Haras Gestão, HarasPlan and Haras Fácil — Brazilian haras/hípica systems
+      evidenced with boarding (hospedagem), stall, monthly billing (mensalidades) and horse health modules.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: In a 2024 Brazilian interview study, equine practitioners and enthusiasts said better horse
+        management was blocked by lack of financial resources, limited physical space, shortage of qualified
+        labour, time constraints and inadequate tools.
+      urls:
+      - https://www.mendeley.com/catalogue/a4bac9ee-cd5d-3859-920b-51189f23aa32/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and rural/urban zoning, environmental rules for manure and effluent, animal-health
+        requirements overseen with CRMV-registered veterinarians, and GTA animal-transit documentation for
+        moving horses; no single federal boarding licence.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

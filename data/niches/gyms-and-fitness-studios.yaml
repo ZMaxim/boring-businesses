@@ -216,3 +216,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 84362
+      text: Marktech counted 84,362 active establishments with main CNAE 9313-1/00 (atividades de condicionamento
+        físico) in Receita Federal open CNPJ data for Oct 2026, covering gyms (academias), physical-health
+        centres and specialised places for gymnastics, weight training, yoga and pilates, plus individual
+        physical-education instructors/personal trainers, and excluding physiotherapy/hydrotherapy (8650-0/04)
+        and secondary-CNAE-only firms; it is a secondary count of official CNPJ data, not an ACAD/IBGE publication.
+      source_url: https://www.marktech.tech/franquias/mercados/academias/
+      label: unlabeled
+    incumbent_software: 'Brazil niche-specific and crowded: Tecnofit (verified on its pricing page: plans
+      by active students/alunos, agenda/presence, access control, training records, student app, Wellhub/TotalPass
+      integration), Sistema Pacto, ABC Evo (ex-W12), Nextfit, Cloud Gym, SCA, Actuar and others — a 2026
+      Brazilian comparison lists 15 gym systems. Sources: https://www.tecnofit.com.br/precos/ ; https://blog.sistemapacto.com.br/melhores-sistemas-para-academias/'
+    pain_signals:
+    - text: Member non-payment (inadimplência) is reported as Brazilian gyms' third-biggest challenge, with
+        operations above 15% default losing margin and staff time to collections while mature recurring-debit
+        operations stay under 6%.
+      urls:
+      - https://blog.sistemapacto.com.br/como-lidar-com-inadimplencia-controle-caixa/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Municipal alvará and sanitary/fire approvals, plus CONFEF/CREF system requirements: gyms (academias)
+        must operate with a CREF-registered technical manager (responsável técnico) and registered physical-education
+        professionals for supervised activities, with state/municipal rules on pre-participation health
+        screening (atestado/PAR-Q) and consumer rules on enrolment contracts/cancellation.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

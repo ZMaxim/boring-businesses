@@ -214,3 +214,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no checked Brazilian count of small landlords/property managers (pequenos locadores/administradores
+        de imóveis) as a distinct population was found; individual landlords (locadores pessoa física) are
+        not registered as a class. Proxy only, not this niche''s count: the Cofeci-Creci system reported
+        about 74,000 registered real-estate firms (empresas imobiliárias) and about 650,000 brokers (corretores
+        de imóveis) in March 2025, which includes sales-only agencies and excludes unregistered individual
+        landlords and informal managers.'
+      source_url: https://creci-pb.gov.br/sistema-cofeci-creci-amplia-fronteiras-e-fortalece-o-mercado-imobiliario-brasileiro-no-cenario-internacional/
+      label: unknown
+    incumbent_software: Superlógica/Arbo, a Brazilian real-estate management platform (sistema de gestão
+      imobiliária) for agencies (imobiliárias) covering lease contracts (contratos de locação), boleto billing,
+      arrears (inadimplência), owner payouts (repasses), DIMOB reporting to Receita Federal and maintenance;
+      condominium-management software (gestão condominial) and generic accounting are labelled adjacent/generic.
+    pain_signals:
+    - text: No Brazilian operator complaint specific to Small landlords / property managers was found in
+        free public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Brazil: leasing is governed by the Tenancy Law (Lei do Inquilinato, Lei 8.245/1991) on guarantees,
+        rent adjustment, receipts and eviction; real-estate intermediation/management by firms and brokers
+        requires CRECI registration under Lei 6.530/1978 (registro no Creci), agencies file DIMOB with Receita
+        Federal, and municipal ISS/permit (ISS e alvará) plus LGPD for tenant data apply; an individual
+        landlord (locador pessoa física) renting own property is not CRECI-registered but remains under
+        tenancy, tax (IRPF/carnê-leão) and consumer rules.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

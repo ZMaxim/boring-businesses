@@ -216,3 +216,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 632
+      text: 632 tourist campgrounds (acampamentos turísticos) registered in Cadastur, the Ministry of Tourism
+        (Ministério do Turismo) registry of tourism providers, at end-June 2022, up from 465 in December
+        2021, per MTur/UFSC reporting; this is the registered formal population only and excludes unregistered/informal
+        camping areas (áreas de camping informais), tent-only sites that never registered, and motorhome
+        support points (pontos de apoio a motorhomes) that are not registered campgrounds. A broader Sebrae/DataSebrae
+        CNAE 5590-6/02 (campings) company count exists but was not used as the headline because its chart
+        total was not cleanly stated.
+      source_url: https://www.gov.br/turismo/pt-br/assuntos/noticias/caravanismo-cresce-36-no-pais-em-seis-meses
+      label: verified
+    incumbent_software: CampFlow, a Brazilian camping/lodging system (sistema para camping e pousada) handling
+      pitch/area reservations (reservas de áreas/vagas), per-person and vehicle/energy fees (taxas por pessoa,
+      veículo e energia), monthly/seasonal contracts (mensalistas), FNRH guest registration (FNRH), Pix/card
+      payment and NFS-e; generic hotel PMS/channel managers are labelled generic/adjacent.
+    pain_signals:
+    - text: No Brazilian operator complaint specific to RV parks & campgrounds was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Brazil: tourist campgrounds (acampamentos turísticos) are tourism providers under the General
+        Tourism Law (Lei Geral do Turismo, Lei 11.771/2008) and must register in Cadastur (cadastro no Ministério
+        do Turismo), with CNAE 5590-6/02 (campings), municipal permit/land-use approval (alvará e uso do
+        solo), environmental licensing and sanitation/water/sewage compliance (licenciamento ambiental e
+        saneamento), and fire prevention (prevenção e combate a incêndio/AVCB); MEI is not available for
+        lodging (hospedagem).'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

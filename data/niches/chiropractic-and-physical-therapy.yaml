@@ -216,3 +216,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 67609
+      text: 67609 active establishments in Brazil in August 2026 with CNAE 8650-0/04 (atividades de fisioterapia)
+        as main activity in Receita Federal CNPJ data, compiled by Censo Empresarial; it covers physiotherapy
+        clinics/offices, rehabilitation centres, hydrotherapy and RPG, and excludes fitness/hydrogymnastics.
+        Chiropractic (quiropraxia) in Brazil is mainly a physiotherapy specialty or an integrative practice
+        under another code, so standalone chiropractic practices not using 8650-0/04 as main activity are
+        not separated or fully included.
+      source_url: https://censoempresarial.com.br/cnae/8650004-fisioterapia
+      label: unlabeled
+    incumbent_software: Brazilian clinic systems evidenced for physiotherapy/health clinics include Feegow
+      and Afya iClinic (agenda, prontuário eletrônico, financeiro e faturamento TISS); no chiropractic-only
+      incumbent was evidenced.
+    pain_signals:
+    - text: A Brazilian physiotherapy-software vendor says insurer claim denials (glosas de convênio) from
+        authorisation, form and clinical-record errors multiply across many sessions per patient and can
+        consume the thin per-session margin.
+      urls:
+      - https://fisioclick.com.br/blog/como-evitar-glosas-fisioterapia
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Physiotherapists are regulated by COFFITO/CREFITO (conselho de fisioterapia); clinics need municipal
+        licence (alvará), sanitary licence (licença sanitária) and a technical responsible where required.
+        Physiotherapy is not an MEI occupation, so practices normally use a micro/small company under Simples
+        Nacional.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -210,3 +210,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of small pallet recycling/manufacturing yards (reciclagem e fabricação
+        de paletes) was found; manufacturing and used-pallet recovery sit in different CNAEs and many yards
+        are informal. Proxy only, not this niche''s count: Receita Federal open CNPJ data for Oct 2026 recorded
+        3,099 active establishments with main CNAE 1623-4/00 (fabricação de artefatos de tanoaria e de embalagens
+        de madeira), which includes pallets but also boxes, crates, cable reels and barrels, and excludes
+        used-pallet repair/recovery under CNAE 3319-8/00.'
+      source_url: https://granelli.com.br/artigos/fabricacao-de-paletes-de-madeira/
+      label: unknown
+    incumbent_software: 'Brazil niche-adjacent: PalletControl is a Brazilian SaaS for pallet stock, entries/exits,
+      transfers, pending returns (pendências e devoluções) aimed at pallet pool/logistics control rather
+      than small-yard manufacturing/recycling. Generic ERP (labelled generic): industrial ERPs such as ProduçãoPro
+      (wood/furniture and packaging segments) and retail/industrial systems like eGestor cover production
+      orders, stock and NF-e but no pallet-yard vertical was evidenced. Sources: https://www.linkedin.com/posts/palletcontrol_palletcontrol-logistica-supplychain-activity-7514443550525186048-d1KJ
+      ; https://www.producaopro.com.br/erp-industrial ; https://egestor.com.br/segmentos/fabrica-de-moveis-e-marcenaria.php'
+    pain_signals:
+    - text: Pallets not returned, lost paper vouchers (vale-palete) and balance divergences turn apparently
+        profitable operations into losses, because returnable-asset control sits outside fiscal/transport
+        documents and proof of return stays open after delivery.
+      urls:
+      - https://marcalegal.com.br/logistica/custos-logisticos-tornam-a-gestao-dos-paletes-alternativa-para-amenizar-pressao/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and fire approval for timber yards, state environmental licensing and legal-wood-origin
+        documentation (DOF/origem florestal) where applicable; export wood packaging needs MAPA phytosanitary
+        treatment/marking under ISPM 15 (NIMF 15), and PBR standard pallets (palete PBR) require ABRAS specification/credentialing.
+        Waste-wood disposal and NR-12 saw/nailer safety also apply.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -224,3 +224,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 151465
+      text: 'Combined primary-activity registry count: Grafo.sh''s compilation of the CNPJ registry, updated
+        2026-11-16, lists 112,063 active companies in CNAE 4322-3/02 (instalação e manutenção de sistemas
+        centrais de ar-condicionado, ventilação e refrigeração) plus 39,402 in CNAE 4322-3/01 (instalações
+        hidráulicas, sanitárias e de gás), totalling 151,465. MEI are included (the plumbing code alone
+        is about 70% MEI); a firm doing both trades is counted once under its primary CNAE, secondary-activity
+        registrations and informal encanadores/técnicos are excluded, and the plumbing code also covers
+        gas and sanitary installation.'
+      source_url: https://grafo.sh/categoria/f
+      label: unlabeled
+    incumbent_software: 'Auvo (Brazilian field-service system with a climatização/refrigeração solution:
+      PMOC checklists, preventive maintenance by equipment, service orders and QR-code equipment history)
+      and Field Control (Brazilian, for assistências técnicas and climatização maintenance contracts), both
+      evidenced in Portuguese for this segment.'
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Auvo''s Brazilian refrigeration/climatização marketing pitches firms
+        that must fill in PMOCs, schedule recurring preventive visits per equipment and prove service with
+        photos and signatures, noting the PMOC still needs a mechanical engineer to sign.'
+      urls:
+      - https://conteudo.auvo.com/evento-teste-gratis
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Lei 13.589/2018 requires a PMOC (Plano de Manutenção, Operação e Controle) for air-conditioned
+        public/collective buildings, with CREA technical responsibility for larger systems; municipal alvará,
+        refrigerant-handling and electrical/hydraulic standards (ABNT NBRs), and gas-installation rules
+        where applicable. Encanador and instalador de ar-condicionado have MEI occupations; PMOC/engineering
+        work needs ME/EPP with a responsible engineer.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

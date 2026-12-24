@@ -222,3 +222,105 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no combined current Brazil stock count for pet grooming plus boarding/daycare was
+        found; grooming is CNAE 9609-2/08 (higiene e embelezamento de animais domésticos) while boarding/daycare
+        is CNAE 9609-2/07 (alojamento de animais domésticos, which also covers animal training), and many
+        operators combine retail pet shop (4789-0/04), grooming, boarding/daycare and sometimes veterinary
+        services (7500-1/00) under one main CNAE. Proxy only, not this niche''s count: Sebrae figures reported
+        10,587 pet hygiene/beautification (banho e tosa) businesses opened in 2023 and 5,893 in January-June
+        2024, over 90% as MEI, with pet-shop retail counted separately (18,883 created in 2023); openings
+        are not the current stock and exclude informal/home operators and secondary-activity services.'
+      source_url: https://www.clubedosimba.com.br/2024/07/em-uma-decada-abertura-de-saloes-para.html
+      label: unknown
+    incumbent_software: 'Brazil niche-specific, verified as requested: SimplesVet (pet shops and banho e
+      tosa: grooming packages, recurring appointments, bather agenda, checklist, stock, finance, NFS-e/NFC-e,
+      WhatsApp; vendor claims 8,200+ veterinary clinics/pet shops) and Vetus/PetVet (veterinary clinics,
+      pet shops, pet hotels and daycares: grooming control, service packages, vaccines, agenda, commissions,
+      stock, finance, multi-branch), plus boarding/daycare-specific Milisa, TIMBE Pet, Trimly, Ledog PRO
+      and CãoGestão (reservations, occupancy, routine/vaccine records, monthly plans/credits, tutor updates).
+      Sources: https://simples.vet/ ; https://simples.vet/plano-simplesvet-para-petshops/ ; https://vetus.com.br/universidade/funcionalidades-da-plataforma-vetus/
+      ; https://milisa.net/ ; https://pet.timbe.com.br/ ; https://www.trimlysoft.com.br/sistema-para-hotel-pet'
+    pain_signals:
+    - text: Packages sold and recorded manually make remaining grooming/daycare credits hard to know, holiday
+        boarding fills while following weeks sit empty, medication and routine instructions can be missed,
+        and incompatible dogs must be kept from sharing space.
+      urls:
+      - https://syncpetz.com.br/gestao/creche-e-hotel-pet-clubinho-ou-pay-as-you-go/
+      - https://simples.vet/blog/gestao/pet-shop-banho-e-tosa-ed-simplesvet-resolve/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará/zoning with sanitary/environmental, noise, waste and effluent controls; CRMV
+        registration and veterinary technical responsibility may be required depending on services and state,
+        and veterinary procedures require a veterinarian. Vaccination/health records, animal-welfare, escape
+        prevention, separation by size/temperament and medication/feeding records apply; MEI covers banhista/tosador/esteticista
+        de animais and pet sitter under CNAE 9609-2/08, while boarding/daycare under 9609-2/07 is more limited
+        for MEI (animal trainer is the clear MEI occupation).
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

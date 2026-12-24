@@ -13,7 +13,7 @@ Contributions are welcome: new niches, better sources, corrections, extra region
 To add a niche, follow `skills/add-business/SKILL.md`. Agents can use it directly. Other skills, if added later, live in `skills/<skill-name>/SKILL.md`.
 
 ## Regions
-Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list, pain signal, economics figure or customer-acquisition evidence from one region into another.
+Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `CA`, `BR`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list, pain signal, economics figure or customer-acquisition evidence from one region into another.
 
 ## Evidence rules
 - Every number needs a source link in the same file.

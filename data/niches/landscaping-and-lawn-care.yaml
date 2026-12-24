@@ -215,3 +215,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 88895
+      text: 'Econodata''s CNPJ compilation, updated 2026-12-01, records 88,895 companies in CNAE 8130-3/00
+        (atividades paisagísticas: planting, treatment and maintenance of gardens and lawns for residential,
+        public, industrial and commercial buildings, urban tree pruning/planting and green-area maintenance;
+        excluding landscape-architecture projects 7111-1/00, plant production and landscaping construction).
+        The source does not split MEI from other firms; informal jardineiros and facilities firms registered
+        under other primary codes are excluded.'
+      source_url: https://www.econodata.com.br/consulta-cnae/n8130300-atividades-paisagisticas
+      label: unlabeled
+    incumbent_software: No Brazil niche-specific landscaping software evidenced; generic Brazilian field-service
+      tools Field Control and Auvo (rotas, ordens de serviço recorrentes, fotos antes/depois) are the evidenced
+      incumbents for recurring-visit crews, labelled generic here.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: a Brazilian financial-BPO vendor pitching jardinagem/paisagismo firms
+        describes labour cost as the margin risk — seasonality makes right-sizing crews hard year-round,
+        every garden differs so tasks resist standardisation, and unclear processes or underprepared teams
+        cause rework that raises cost per project.'
+      urls:
+      - http://2bpo.com.br/blog/custo-mao-de-obra-jardinagem-paisagismo
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará and local rules on tree pruning/removal (poda e supressão de árvores, often
+        requiring prefeitura authorisation), pesticide application rules, and CAU/CREA responsibility for
+        landscape projects and larger works. Jardineiro independente (CNAE 8130-3/00) is MEI-permitted;
+        maintenance firms serving condomínios operate as ME/EPP.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

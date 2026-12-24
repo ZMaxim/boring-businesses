@@ -219,3 +219,91 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 118000
+      text: About 118,000 structured mechanical workshops (oficinas mecânicas estruturadas) in Brazil, cited
+        Dec 2026 from Receita Federal and Sindirepa Nacional data; the same source says active registrations
+        exceed 283,000 when MEI and small service providers are included, so the 118,000 excludes most MEI/informal
+        repairers and franchised dealer workshops are not separated
+      source_url: https://dana.com.br/o-dia-do-mecanico-e-a-importancia-da-reparacao-automotiva/
+      label: unlabeled
+    incumbent_software: 'Ultracar (sistema de gestão para oficinas) for independent workshops (oficinas
+      mecânicas): service orders, stock, fiscal, scheduling and CRM; Plataforma CERA also serves workshops'
+    pain_signals:
+    - text: Brazilian repair-sector reporting describes scarcity of qualified labour as the main challenge,
+        with workshops competing for technicians updated on embedded electronics, hybrids, EVs and computerised
+        diagnostics
+      urls:
+      - https://dana.com.br/o-dia-do-mecanico-e-a-importancia-da-reparacao-automotiva/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará, fire-safety AVCB where applicable, environmental rules for oil/parts waste
+        and effluents, consumer-protection (CDC) duties; MEI possible for small repairers, no federal professional
+        licence for mechanics found
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

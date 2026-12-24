@@ -225,3 +225,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of tile-and-grout restoration specialists was found; there is no dedicated
+        CNAE, and the work is split among general cleaning/floor-revitalisation firms (8121-4/00, 8129-0/00),
+        coating applicators (4330-4/05) and other finishing works (4330-4/99), often as one service line
+        rather than a standalone US-style tile-and-grout company. Proxy only, not this niche''s count: Grafo.sh
+        listed 42,318 active companies in CNAE 4330-4/99 (outras obras de acabamento da construção), updated
+        16/11/2026, covering plastering, glass, awnings, prefab pools and other finishing, not tile/grout
+        restoration.'
+      source_url: https://grafo.sh/categoria/4330499
+      label: unknown
+    incumbent_software: 'No Brazil tile/grout-restoration-specific system found. Adjacent: Maria Brasileira
+      franchise sells floor/surface revitalisation (including grout treatment) through its units, and generic
+      Brazilian construction quote apps (Orça Rápido) calculate flooring/tiling among other stages. Generic
+      (labelled generic): Field Control cleaning segment could schedule crews but has no evidenced tile-restoration
+      workflow. Sources: https://www.mariabrasileira.com.br/servicos/revitalizacao-de-piso ; https://play.google.com/store/apps/details?id=com.orcarapido'
+    pain_signals:
+    - text: A customer reported tiles lifting and grout releasing within four years of delivery, blaming
+        missing double-bonding and uncollapsed mortar ridges, and demanded full re-laying under technical
+        standards.
+      urls:
+      - https://www.reclameaqui.com.br/vila-construtora/meu-piso-estufou-e-soltou-o-rejunte-exijo-reparo-pela-construtora_nxjpcdoLq6C3SiFY/
+      flags:
+      - paraphrase
+      - customer-side
+    buyer: ''
+    regulation:
+      level: light
+      note: Cosmetic regrouting/restoration needs only municipal alvará/inscrição (MEI routes exist for
+        ladrilheiro/azulejista and coating applicators); condominium renovations follow NBR 16280 with engineer/architect
+        sign-off when they affect systems or structure, ABNT standards govern tile/grout specification (e.g.
+        NBR 13753, NBR 14992), and chemical/dust safety plus consumer-code warranty apply.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

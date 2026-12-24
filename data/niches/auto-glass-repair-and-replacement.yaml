@@ -227,3 +227,91 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 2728
+      text: Mapa do Varejo counted 2,728 open auto-glass shops (lojas de vidros automotivos) in its Brazil
+        database on 24 Dec 2026, 312 in chains and the rest independent; this is a commercial listings database,
+        not an official CNPJ census, and may miss informal/mobile fitters.
+      source_url: https://mapadovarejo.com.br/autopecas-e-pneus/vidros-automotivos
+      label: unlabeled
+    incumbent_software: Apol Auto (Brazilian system for auto-glass shops/vidraçarias with glass ordering,
+      delivery checks and warranty records) and Hiper, a generic Brazilian management ERP marketed to automotive-glass
+      companies.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: A Nov 2026 Reclame Aqui customer complaint said insured customers in Curitiba were directed
+        to a single saturated Autoglass unit with 10-15 day appointment waits, leaving a truck with a broken
+        windshield unable to circulate.
+      urls:
+      - https://www.reclameaqui.com.br/autoglass/meu-caminhao-esta-parado-com-o-vidro-quebrado-e-a-autoglass-nao-resolve_e7ejAQInWNwgYyJ_/
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal alvará, Bombeiros AVCB where applicable and waste-glass disposal; safety glazing
+        must meet Brazilian technical standards and insurer-network accreditation (credenciamento) governs
+        much insured work, but there is no sector operating licence.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

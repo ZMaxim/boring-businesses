@@ -221,3 +221,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 903
+      text: 'Contador One calculation from Receita Federal open CNPJ data, September 2026 position (updated
+        2026-11-04): active companies whose main activity is CNAE 0910-6/00 support activities for oil and
+        natural-gas extraction (atividades de apoio à extração de petróleo e gás natural), covering contract
+        drilling, well cementing, rig repair/dismantling and field firefighting. Excludes the well operators
+        themselves (CNAE 0600-0/01), geological studies (7119-7/02), offshore support-vessel and general
+        industrial-service firms registered under other main activities, and firms listing oilfield support
+        only as a secondary activity.'
+      source_url: https://contador.one/cnae/0910600-atividades-de-apoio-a-extracao-de-petroleo-e-gas-natural
+      label: unlabeled
+    incumbent_software: 'No Brazil-specific off-the-shelf system for oilfield service contractors was evidenced:
+      Salesforce markets generic CRM/field-service software for oilfield services and equipment in Brazil,
+      and local firms such as ZERO-D (Espírito Santo) build custom contract/field-service systems for oil-and-gas
+      maintenance, inspection and logistics suppliers — generic/custom software, not a niche product.'
+    pain_signals:
+    - text: 'Paraphrase: Petrobras'' Mais Valor programme lets suppliers anticipate receivables through
+        a reverse auction with financial institutions because invoices are paid only on contracted terms
+        (Petrobras reported an average payment term in Brazil of 31 days in 2025), so service suppliers
+        either carry the working-capital cost or pay a discount to be paid early.'
+      urls:
+      - https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/R25.htm
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Strict federal sector regime: ANP regulation of oil and gas activities, environmental licensing
+        (IBAMA/state bodies), offshore and industrial safety norms (NRs, including NR-37 for offshore platforms),
+        and demanding operator supplier-qualification (notably Petrobras) on safety, quality and local content;
+        the activity is not MEI-permitted and sits outside Simples Nacional in practice.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

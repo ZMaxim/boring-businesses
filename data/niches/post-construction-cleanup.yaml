@@ -239,3 +239,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: Brazil has no separate CNAE or registry for limpeza pós-obra; it is usually booked
+        under CNAE 8121-4/00 (general building/home cleaning) or 8129-0/00 (specialised cleaning) and often
+        sold as one service line of a general cleaning firm, so the US-style standalone post-construction
+        cleanup company is not separately countable here. Proxy only, not this niche''s count: 16,046 active
+        establishments had main CNAE 8121-4/00 in Receita Federal open CNPJ data for Oct 2026 (Marktech
+        count), covering all general cleaning of homes, offices, factories and hospitals and excluding pest
+        control, pool cleaning, façade blasting, domestic service (9700-5/00) and secondary-CNAE-only firms.'
+      source_url: https://www.marktech.tech/franquias/mercados/empresas-de-limpeza/
+      label: unknown
+    incumbent_software: 'No Brazil post-construction-specific system found. Adjacent cleaning software covers
+      it as a service type: ProTakip and Presto schedule pós-obra jobs alongside recurring cleaning, with
+      per-m² pricing. Generic (labelled generic): Field Control has a professional-cleaning segment page
+      (contracts, checklists, photos, geolocation). Sources: https://protakip.com/pt-br/software-limpeza-residencial/
+      ; https://fieldcontrol.com.br/segmentos/limpeza-geral.html'
+    pain_signals:
+    - text: Mobilising the crew before other trades have finished generating dust, paint and debris turns
+        the final clean into rework, and improvised products risk staining new floors, glass and fittings.
+      urls:
+      - https://constancialimpeza.com.br/sua-equipe-esta-perdendo-tempo-tentando-limpar-a-sujeira-que-a-obra-deixou/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará/inscrição and ISS; CNAE 8121-4/00 firms are ME or larger (not MEI), while a
+        solo diarista MEI uses 9700-5/00. Heavy debris/entulho removal and disposal is a separate activity
+        with municipal waste rules; chemical/PPE safety and condominium work rules apply on site.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

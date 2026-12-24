@@ -213,3 +213,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 9257
+      text: Econodata dataset updated 2026-12-01 records 9,257 Brazilian companies in CNAE 9603-3/04 (serviços
+        de funerárias), covering funeral-home activity and administration of funeral-assistance plans when
+        combined with providing the funeral service; it is a commercial CNPJ dataset, not an official IBGE/Receita
+        publication, and does not reliably capture secondary-CNAE-only or informal operators. It excludes
+        cemetery management (9603-3/01), cremation (9603-3/02), burial services (9603-3/03) and other funeral-related
+        services (9603-3/99) unless separately registered.
+      source_url: https://www.econodata.com.br/consulta-cnae/s9603304-servicos-de-funerarias
+      label: unlabeled
+    incumbent_software: 'Brazil niche-specific: Heternum for funeral homes, cemeteries, crematoria and funeral-assistance
+      plans (contract lifecycle, automatic boleto/Pix/card billing, WhatsApp/email/SMS collection, delinquency
+      alerts/blocks, reports); research strongly evidenced Heternum without completing a vendor census of
+      funeral-plan/deathcare systems. Sources: https://www.heternum.com.br/blog/plano-funerario-gestao-automatizada
+      ; https://www.heternum.com.br/blog/como-digitalizar-a-gestao-de-funerarias-e-cemiterios-pode-ajudar-sua-empresa-a-lucrar-mais'
+    pain_signals:
+    - text: Funeral-plan delinquency (inadimplência) is critical, and manual contract, boleto and collection
+        processes make portfolio health hard to see and let late contracts remain usable until regularised.
+      urls:
+      - https://www.heternum.com.br/blog/plano-funerario-gestao-automatizada
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and local funeral-service rules, sanitary rules for body handling, somatoconservation,
+        transport, wake premises and waste, plus death-certificate/cartório and burial/cremation authorisation
+        and transport documentation. Planos de assistência funerária are regulated by Lei 13.261/2016 with
+        consumer/contract and collection rules; CNAE 9603-3/04 can be MEI, but premises, team and plan operations
+        often require larger company forms and local licences.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

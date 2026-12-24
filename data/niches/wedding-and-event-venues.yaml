@@ -212,3 +212,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 30338
+      text: 'Olho CNPJ count from Receita Federal open CNPJ data, December 2026 base: active establishments
+        whose main activity is CNAE 8230-0/02 party and event houses (casas de festas e eventos), covering
+        management of party/reception houses and rental of event spaces. Excludes event catering (bufê,
+        CNAE 5620-1/02), event organisation/planning (8230-0/01), hotels and restaurants hosting weddings
+        under other main activities, and venues listing the activity only as secondary.'
+      source_url: https://olhocnpj.com.br/setores/8230002-casas-de-festas-e-eventos
+      label: unlabeled
+    incumbent_software: 'Oniplataforma — management system for party houses/event spaces (casas de festas:
+      WhatsApp sales funnel, agenda, contracts, per-event finance); FestPRO, MeEventos and Gestão Festa
+      — event/venue systems sold to buffets and party spaces in Brazil; Synapp — event-house system covering
+      WhatsApp service, quotes, date agenda, contracts and per-event finance.'
+    pain_signals:
+    - text: 'Paraphrase (client-facing guide): in Brazil''s events market, promises made verbally or on
+        WhatsApp about what is included, breakage (quebra), overtime and cancellation rarely prevent conflicts;
+        venues and clients dispute extra charges when the contract does not state them in writing.'
+      urls:
+      - https://meucerimonialista.com.br/blog/perguntas-para-fazer-antes-de-contratar-fornecedor-e-contrato
+      flags:
+      - paraphrase
+      - customer-side
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal business licence (alvará de funcionamento) conditioned on fire-department approval
+        with capacity limits (AVCB/CLCB), zoning and noise rules, and health-surveillance licence (vigilância
+        sanitária) where food is served; music use triggers ECAD royalty collection. MEI is allowed for
+        the occupation proprietário(a) de casas de festas e eventos, though larger venues operate as companies.
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

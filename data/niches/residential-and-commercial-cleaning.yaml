@@ -222,3 +222,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 16046
+      text: Marktech counted 16,046 active establishments (head offices and branches, 770 branches) whose
+        main CNAE is 8121-4/00 (limpeza em prédios e em domicílios) in Receita Federal open CNPJ data, Oct
+        2026 competence. The CNAE covers general non-specialised cleaning of homes, offices, factories,
+        warehouses, hospitals and public buildings plus windows/external corridors; it excludes domestic
+        service/diaristas (9700-5/00, the MEI route), pest control, pool cleaning, façade blasting, combined
+        building-support services (8111-7/00) and firms doing cleaning only as a secondary CNAE. Active
+        CNPJ does not prove the establishment is trading.
+      source_url: https://www.marktech.tech/franquias/mercados/empresas-de-limpeza/
+      label: unlabeled
+    incumbent_software: 'Brazil cleaning-evidenced: Field Control''s professional-cleaning segment, ProTakip
+      and Presto for residential/commercial cleaning scheduling, crews and recurring visits. Generic (labelled
+      generic): Auvo and Produttivo serve facilities/field teams with service orders, routes and contracts.
+      Sources: https://fieldcontrol.com.br/segmentos/limpeza-geral.html ; https://protakip.com/pt-br/software-limpeza-residencial/
+      ; https://www.produttivo.com.br/'
+    pain_signals:
+    - text: Cleaning/facilities firms churn staff at very high rates (a WGI RH Tec analysis of Novo CAGED/RAIS
+        put 2025 turnover at 69.1%), so supervisors repeatedly cover vacant posts across client sites and
+        retrain replacements.
+      urls:
+      - https://bravto.co/blog/turnover-em-facilities-e-limpeza
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará/inscrição and ISS vary by city; CNAE 8121-4/00 is not MEI (solo diarista MEI
+        is 9700-5/00), commercial cleaning with labour supply sits in Simples Anexo IV with INSS paid outside
+        the DAS, and CLT staff bring the category's collective agreement, insalubridade rules (e.g. public
+        bathrooms) and payroll/working-time duties. Vigilância sanitária licensing can apply for health/food-sector
+        clients and chemical storage.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

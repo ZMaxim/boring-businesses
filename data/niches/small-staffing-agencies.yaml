@@ -220,3 +220,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 4736
+      text: Econodata figure reported in 2026 of approximately 4,736 active empresas de recrutamento e seleção
+        in Brazil, counting CNPJs registered in personnel-selection/RH activities (agências de emprego,
+        recrutamento e seleção); it mixes boutiques and larger consultancies and may exclude temporary-labour/outsourcing
+        firms under CNAE 7820-5/00 and informal headhunters.
+      source_url: https://www.maquinadeleads.com/artigos/gerar-listas-agencias-recrutamento
+      label: unlabeled
+    incumbent_software: Brazil-evidenced ATS/recruiting platforms include Gupy (including Gupy Kenoby),
+      Pandapé, VAGAS.com, Sólides, Abler and Recruta Simples, plus generic LinkedIn Recruiter labelled generic;
+      agencies also buy testes, job boards and admissão digital tools.
+    pain_signals:
+    - text: 'Brazilian market coverage paraphrased: agencies depend on speed and quality of delivery to
+        renew client contracts, with many simultaneous vagas overloading triagem de currículos and pushing
+        adoption of ATS and automated candidate service.'
+      urls:
+      - https://www.maquinadeleads.com/artigos/gerar-listas-agencias-recrutamento
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Moderate for recrutamento e seleção (CNAE 7810-8/00, alvará and LGPD candidate-data duties;
+        charging candidates is restricted in practice), heavier if the agency also does trabalho temporário/terceirização
+        under Lei 6.019/1974, which requires Ministério do Trabalho registration and capital/compliance
+        rules.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

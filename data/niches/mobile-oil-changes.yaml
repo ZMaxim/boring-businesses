@@ -220,3 +220,90 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of mobile oil-change operators (troca de óleo a domicílio / oficina
+        móvel) was found; the form exists as mobile workshops and franchise models, but it has no separate
+        CNAE/registry and fixed oil-change shops, MEI and informal mechanics are not separable'
+      source_url: null
+      label: unknown
+    incumbent_software: 'OficinaTop system for Brazilian oil-change shops and workshops (troca de óleo e
+      lubrificação): plate/km/oil-and-filter service orders, lubricant stock control, next-change windshield
+      label and WhatsApp return reminders; evidenced for fixed shops, not mobile-specific'
+    pain_signals:
+    - text: 'For Brazilian oil-change operators generally (no mobile-specific complaint found), vendor guidance
+        describes the trade as repeat-purchase: operators who do not record mileage and call the customer
+        back lose the next change to a nearby fuel station, and lubricant/filter stock-outs surface mid-service'
+      urls:
+      - https://oficinatop.com.br/sistema-para-troca-de-oleo
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará/MEI, environmental licensing and mandatory reverse-logistics/disposal for used
+        lubricating oil and filters (CONAMA rules), condominium/site permission for on-site work
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
