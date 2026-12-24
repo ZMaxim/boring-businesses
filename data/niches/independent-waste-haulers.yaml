@@ -29,12 +29,14 @@ regions:
   US:
     operators:
       count: 10982
-      text: 10,982 employer establishments (Census CBP 2023, NAICS 562111 solid waste collection, via naicscodes.org; includes transfer stations and some dumpster haulers)
+      text: 10,982 employer establishments (Census CBP 2023, NAICS 562111 solid waste collection, via
+        naicscodes.org; includes transfer stations and some dumpster haulers)
       source_url: https://naicscodes.org/code/562111-solid-waste-collection/
       label: unlabeled
     incumbent_software: Trash Flow, CurbWaste, Docket
     pain_signals:
-    - text: 'Mostly happy users: Trash Flow averages 5.0 on Capterra; one dispatcher (Mar 2018, old) asks that "routes automatically upload each day, instead of having to manually upload"'
+    - text: 'Mostly happy users: Trash Flow averages 5.0 on Capterra; one dispatcher (Mar 2018, old) asks
+        that "routes automatically upload each day, instead of having to manually upload"'
       urls:
       - https://www.capterra.com/p/116609/Trash-Flow/reviews/
       flags:
@@ -46,3 +48,29 @@ regions:
       note: waste collection, recurring, compliance
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/562
+      text: 'unknown for independents specifically: proxy only, ISED NAICS 562 broader waste/remediation
+        was 5,797 establishments in 2025 on opened page, but that includes majors and all hazardous/non-hazardous
+        collection, so not promoted'
+    incumbent_software: E-Trip (Canadian CAD waste/roll-off dispatch); Descartes fleet/routing products
+      evidenced in Canadian logistics/waste-adjacent operations
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Toronto-area private haulers paraphrased (2021 report): rising fuel/truck costs and scarce
+        drivers who leave for city pay/benefits squeezed fixed-price municipal contracts'
+      urls:
+      - https://www.torontoenvironment.org/private_trash_haulers_were_supposed_to_save_toronto_taxpayers_millions_rubbish_suggests_a_new_report
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial environmental approvals/registrations for waste transportation and disposal, municipal
+        contracts/licensing, commercial-vehicle safety (e.g. Ontario CVOR), landfill/transfer-station
+        acceptance and tipping-fee regimes; hazardous streams add manifest/approval layers
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -42,3 +42,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 521
+      label: unlabeled
+      source_url: https://www.researchupon.com/reports/713930-marina-management-software
+      text: 'Researchupon NAICS 713930 marinas screen: 521 Canadian establishments with employees, 62%
+        under 10 employees; year not stated on opened page and excludes non-employer/club-only sites not
+        classified as marinas, so not a census of all docks/boat-storage sites'
+    incumbent_software: Dockwa (Canada expansion/CAD support evidenced), DockMaster, Storable Marine
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - vendor-seeded
+      text: No Canadian marina operator complaint/forum/review found in free public search; Dockwa Canada
+        material found was vendor expansion material, not operator pain
+      urls:
+      - https://www.researchupon.com/reports/713930-marina-management-software
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Layered federal/provincial/municipal control: water-lot/foreshore tenure and shoreline/dock/dredging
+        approvals, Transport Canada navigation rules, environmental/fuel/sewage and fish-habitat rules,
+        plus municipal zoning/site-plan for upland storage/buildings; exact authority varies by province
+        and waterway'
+    recurring_revenue: 'yes'
+    software_saturation: some

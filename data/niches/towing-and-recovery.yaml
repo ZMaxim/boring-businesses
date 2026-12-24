@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Towbook, Traxero, VortechPro
     pain_signals:
-    - text: Owners report Towbook crashes, vanishing impound vehicles and error messages; others are happy with it
+    - text: Owners report Towbook crashes, vanishing impound vehicles and error messages; others are happy
+        with it
       urls:
       - https://www.reddit.com/r/Hookit/comments/13e1ugw/towbook/
       flags:
@@ -42,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 1123
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/48841
+      text: 'ResearchUpon summarising Statistics Canada NAICS 48841: 1,123 Canadian motor-vehicle towing
+        establishments with employees, 77% with under 10 employees; excludes sole operators without payroll
+        and year was not stated on the opened page'
+    incumbent_software: Towbook, TRAXERO/Autura and Ranger SST named for Canadian towing companies by
+      a Canadian accounting firm; motor-club dispatch/invoicing integrations are important
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canada-specific towing-operator complaint was found in the searched public sources; material
+        found was mainly consumer-protection and Ontario certification/rate-transparency material, not
+        operator pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincially/municipally regulated and varies by province; Ontario's Towing and Storage Safety
+        and Enforcement Act requires tow operator, driver and vehicle-storage certificates since 2024,
+        filed maximum rates, consent-to-tow and itemised invoices, plus CVOR/insurance requirements
+    recurring_revenue: partly
+    software_saturation: some

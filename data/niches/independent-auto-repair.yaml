@@ -34,7 +34,8 @@ regions:
       label: unlabeled
     incumbent_software: Shopmonkey, Tekmetric, AutoLeap
     pain_signals:
-    - text: Owners report Shopmonkey 2.0 QuickBooks sync, tax and reporting problems; Tekmetric add-on costs
+    - text: Owners report Shopmonkey 2.0 QuickBooks sync, tax and reporting problems; Tekmetric add-on
+        costs
       urls:
       - https://www.reddit.com/r/mechanics/comments/1cc7gp3/anyone_regret_getting_shopmonkey_or_like_software/
       flags:
@@ -45,3 +46,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/automotive-repair-maintenance/1689/
+      text: 'unknown for independent-only shops: proxy IBISWorld Canada Automotive Repair & Maintenance
+        NAICS 81111CA counted 29,701 businesses in 2026, but it is broader than independent auto repair
+        and includes other repair/maintenance types and non-independent operators, so not promoted to
+        count'
+    incumbent_software: Protractor, AutoLeap, GEM-CAR, COSTAR PRO, Mitchell 1 Manager SE and MechanicZen
+      are compared/marketed for Canadian independent shops
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: AIA Canada told a House of Commons finance committee in June 2026 that automakers control
+        diagnostic/repair data access for independent shops and cited about 6,800 automotive technician
+        vacancies across Canada; association testimony paraphrased
+      urls:
+      - http://openparliament.ca/committees/finance/45-1/43/daniel-gleeson-1/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial consumer-protection estimate/authorization and invoicing rules, technician apprenticeship/Red
+        Seal trade system, workplace safety/environmental rules; no clear national automotive right-to-repair
+        framework identified in AIA testimony
+    recurring_revenue: partly
+    software_saturation: crowded

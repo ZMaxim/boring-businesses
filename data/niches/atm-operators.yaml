@@ -28,12 +28,14 @@ regions:
   US:
     operators:
       count: 187
-      text: 187 independent ATM deployers (Visa and Mastercard data cited by ATM Marketplace, Feb 2023; down from 418 a decade earlier)
+      text: 187 independent ATM deployers (Visa and Mastercard data cited by ATM Marketplace, Feb 2023;
+        down from 418 a decade earlier)
       source_url: https://www.atmmarketplace.com/articles/finding-the-right-exit-strategy-for-independent-atm-deployers/
       label: unlabeled
     incumbent_software: PAI, Prineta, Switch Commerce; fleet tool CashIn
     pain_signals:
-    - text: 'Paraphrase (vendor page): CashIn says most operators run their fleet across several processors, with several logins, several report formats, and a spreadsheet holding it all together'
+    - text: 'Paraphrase (vendor page): CashIn says most operators run their fleet across several processors,
+        with several logins, several report formats, and a spreadsheet holding it all together'
       urls:
       - https://cashinsoftware.com/
       flags:
@@ -44,4 +46,30 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.canada.ca/en/financial-consumer-agency/programs/research/banking-fees/atm.html
+      text: 'unknown: number of independent/white-label ATM operator firms not found. Proxy only: Financial
+        Consumer Agency of Canada citing Bank of Canada says approximately 60,000 ATMs in Canada, about
+        18,000 bank-owned; machines are not operator firms and one operator can run many machines.'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: from 2025-10-01 private ABM acquirers face FINTRAC money-services-business registration,
+        AML programme, identity-verification, record-keeping and reporting obligations, raising compliance
+        burden in the white-label chain.'
+      urls:
+      - https://www.mnp.ca/en/insights/directory/what-you-know-about-aml-obligations-private-abm-acquirers
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Federal: Interac network rules govern shared cash dispensing and on-screen convenience-fee
+        disclosure; from 2025-10-01 private ABM acquirer services are under PCMLTFA/FINTRAC MSB obligations.
+        Quebec has specific white-label ATM legislation. Bank-owned ATMs sit under federal financial-institution
+        regulation.'
+    recurring_revenue: partly
     software_saturation: unknown

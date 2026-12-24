@@ -35,7 +35,8 @@ regions:
       label: unlabeled
     incumbent_software: PayHOA, TOPS (Enumerate), Vantaca (management firms)
     pain_signals:
-    - text: PayHOA liked for billing but users report glitches, bank-sync delays and slow support; TOPS pricier with support complaints
+    - text: PayHOA liked for billing but users report glitches, bank-sync delays and slow support; TOPS
+        pricier with support complaints
       urls:
       - https://www.reddit.com/r/HOA/comments/18hz6ll/payhoa/
       flags:
@@ -46,3 +47,33 @@ regions:
       note: association compliance and dues, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://hoa.to/canada
+      text: 'unknown: US-style HOA does not exist nationally in this form in Canada; the equivalent bodies
+        are provincial condominium corporations, BC strata corporations and Quebec syndicates of co-owners,
+        with some Alberta/freehold homeowners associations by covenant. No national count of all such
+        bodies was found on an opened page, so provincial condo/strata counts are proxies only and not
+        promoted into count'
+    incumbent_software: MyCoridor, CondoAide, CoAgora, hoa.to (Canada condo/strata platforms evidenced
+      on opened/search pages)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Vendor page for Canadian condo/strata corporations cites reserve-fund study tracking, differing
+        provincial notice/vote/disclosure rules, bilingual communications, and status-certificate/AGM
+        errors leading to owner disputes and tribunal proceedings
+      urls:
+      - https://www.mycoridor.com/solutions/condo-management-canada
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'No federal HOA law; provincial regimes govern: Ontario Condominium Act 1998/CAO/CAT and CMRAO
+        manager licensing, BC Strata Property Act/CRT, Alberta Condominium Property Act, Quebec Civil
+        Code divided co-ownership; mandatory reserve/contingency funds and periodic studies, records access,
+        meeting/notice and resale-certificate rules vary by province'
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -32,7 +32,9 @@ regions:
       label: unlabeled
     incumbent_software: Jobber, Housecall Pro, The Customer Factor
     pain_signals:
-    - text: 'Owner review of The Customer Factor (May 2025, 1 star): "Not user friendly. My employees were not able to log their hours like I thought they would. Easier to use on a computer but I wanted to have the same access on my mobile device."'
+    - text: 'Owner review of The Customer Factor (May 2025, 1 star): "Not user friendly. My employees
+        were not able to log their hours like I thought they would. Easier to use on a computer but I
+        wanted to have the same access on my mobile device."'
       urls:
       - https://www.capterra.com/p/119405/The-Customer-Factor/reviews/
       flags: []
@@ -42,3 +44,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 798
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/56172
+      text: ResearchUpon table lists 798 Canadian window-cleaning establishments with employees (NAICS
+        561721); year and primary source not stated on opened page and no-payroll sole operators are excluded,
+        so total operators are higher
+    incumbent_software: Jobber, Housecall Pro
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Vendor guide for Canadian window cleaners describes freezing temperatures stopping exterior
+        residential work for months, creating seasonal cash-flow and rebooking pressure
+      urls:
+      - https://squeegify.co.uk/blog/seasonal-window-cleaning-business-canada
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Residential low-rise work is lightly licensed (municipal/workers' compensation rules), but
+        elevated work is provincially regulated; Ontario Reg. 859 governs window cleaning where fall distance
+        is 3m+, including registration, suspended-equipment, anchor, training and notice requirements
+    recurring_revenue: partly
+    software_saturation: some

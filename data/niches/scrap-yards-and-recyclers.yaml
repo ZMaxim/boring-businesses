@@ -42,3 +42,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/recycling-facilities/1518/
+      text: 'unknown for scrap yards specifically: proxy only, IBISWorld Canada Recycling Facilities (NAICS
+        56292CA, material recovery facilities, not scrap yards) reported 290 businesses in 2025 on opened
+        page; not promoted'
+    incumbent_software: ScrapIT (Canadian yards since late 1980s, LeadsOnline Canada/Alberta reporting,
+      GST/HST/PST); Tonnage (Ontario yard-built, Canada-only); Scraplytics (states live in Canada)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Compliance burden paraphrased: catalytic-converter/metal theft rules require seller ID, photos,
+        VIN/plate, ownership records and police reporting that vary by province/city'
+      urls:
+      - https://www.scrapitsoftware.com/ca
+      - https://smashrecycling.ca/blog/what-to-record-for-every-converter/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial/municipal patchwork plus environmental/zoning permits: BC Metal Dealers and Recyclers
+        Act, Alberta Scrap Metal Dealers and Recyclers Identification Act (no cash, traceable payment),
+        Manitoba Scrap Metal Act (restricted items, cash limits), Ontario no provincial scrap statute
+        found with city salvage/second-hand licensing; CARI is national trade association'
+    recurring_revenue: 'no'
+    software_saturation: some

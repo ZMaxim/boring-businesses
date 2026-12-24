@@ -42,3 +42,30 @@ regions:
       note: tax and bookkeeping compliance, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/5412
+      text: 'unknown: no exact small-firm count verified; proxy only — ISED Canadian Industry Statistics
+        (Statistics Canada special tabulation) lists 62,102 establishments in 2025 for the broader NAICS
+        5412 accounting, tax preparation, bookkeeping and payroll services, which also includes tax/payroll
+        firms and all sizes, so it is not promoted to count'
+    incumbent_software: QuickBooks Online/Desktop, Xero, Sage (incl. Sage 50), TaxCycle, ProFile, Taxprep
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian accounting/bookkeeping firms face a junior-staff shortage, with CPA
+        Ontario student numbers falling while registered firms rose, pushing preparation work onto senior
+        staff during tax season (vendor guide selling AI staffing, citing CPA Ontario/Robert Half).'
+      urls:
+      - https://www.growthshiner.com/insights/accounting-firm-staffing-shortage-ai
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial CPA regulators govern CPA title, firm registration and public accounting/audit;
+        bookkeeping itself has no single national licence. Federal CRA rules govern tax filing/EFILE and
+        GST/HST; provincial sales taxes (e.g. QST/PST) add compliance variation.
+    recurring_revenue: 'yes'
+    software_saturation: crowded

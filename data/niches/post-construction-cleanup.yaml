@@ -64,3 +64,31 @@ regions:
         liability/workers-comp certificates, a signed subcontract and lien waivers. Silica standard: https://www.law.cornell.edu/cfr/text/29/1926.1153'
     recurring_revenue: partly
     software_saturation: crowded
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.IBISWorld.com/canada/number-of-businesses/janitorial-services/1496/
+      text: 'unknown: no Canadian count found for post-construction cleanup specialists; the work sits
+        inside janitorial/cleaning. Proxy only: IBISWorld Canada counted 40,874 Janitorial Services businesses
+        in 2026 (NAICS 56172CA), covering commercial/residential contract cleaning broadly, not post-construction
+        cleanup.'
+    incumbent_software: Jobber, Housecall Pro, FieldPulse (evidenced for Canadian/Ontario cleaning and
+      janitorial businesses generally)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian facility-cleaning source describes cleaning/janitorial roles as among
+        the hardest to fill, with high turnover causing repeated recruitment/training, inconsistent quality
+        and reliability problems when staff quit or call in sick.'
+      urls:
+      - https://www.northraas.ca/insights/the-canadian-labour-shortage-and-what-it-means-for-facility-cleaning/
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal cleaning licence; provincial workers' compensation/occupational health and safety,
+        WHMIS/chemical and silica-dust controls on construction sites, and Quebec treats household cleaning
+        as not requiring an RBQ contractor licence.
+    recurring_revenue: partly
+    software_saturation: crowded

@@ -36,7 +36,9 @@ regions:
       label: unlabeled
     incumbent_software: Jobber, Housecall Pro, Markate
     pain_signals:
-    - text: Pressure washer of 4 years on r/pressurewashing (Sep 2025) runs on phone contacts, "Estimates in a random spreadsheet I made in 2021", a paper calendar and QuickBooks, and says generic CRMs lack surface, chemical and photo tracking
+    - text: Pressure washer of 4 years on r/pressurewashing (Sep 2025) runs on phone contacts, "Estimates
+        in a random spreadsheet I made in 2021", a paper calendar and QuickBooks, and says generic CRMs
+        lack surface, chemical and photo tracking
       urls:
       - https://www.reddit.com/r/pressurewashing/comments/1noq1bu/why_is_crm_so_completely_broken_in_the_pressure/
       flags:
@@ -47,3 +49,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.publicleads.com/guides/ontario-pressure-washing-for-google-profile-marketing
+      text: 'unknown: no official Canadian count found for pressure-washing/exterior-cleaning operators.
+        Proxy only: PublicLeads'' Canada list had 1,327 pressure-washing businesses as of November 25,
+        2026, but the list also carries window-cleaning and general cleaning categories, so it is not
+        a clean operator count.'
+    incumbent_software: Jobber, QuoteIQ, Housecall Pro (compared for Canadian pressure-washing companies;
+      Jobber bills Canadians in USD)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian pressure-washing guide describes earning the year in roughly five to
+        six working months between thaw and hard frost, with frozen water lines/snow-covered decks stopping
+        winter bookings and operators pairing with eavestrough cleaning or snow removal.'
+      urls:
+      - https://slotora.io/home-services-canada/guides/how-to-start-a-pressure-washing-business-canada
+    buyer: ''
+    regulation:
+      level: light
+      note: No national trade licence; municipal business licensing and sewer/stormwater bylaws govern
+        wash-water discharge (e.g. Toronto and Calgary prohibit wastewater reaching catch basins/storm
+        system), plus provincial workers' compensation and working-at-heights rules.
+    recurring_revenue: partly
+    software_saturation: some

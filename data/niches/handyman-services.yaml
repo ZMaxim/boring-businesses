@@ -55,3 +55,30 @@ regions:
         work still needs trade licensing. https://www.bizinsure.com/blog/handyman-license-requirements-state/
     recurring_revenue: partly
     software_saturation: crowded
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/2361?wbdisable=true
+      text: 'unknown: handyman services are not counted separately; proxy only — ISED reports 122,539
+        establishments in 2025 for NAICS 2361 Residential building construction, whose examples include
+        handyman construction services but which mainly counts house builders, remodelers and general
+        contractors, so it must not be used as the handyman count'
+    incumbent_software: Jobber, Housecall Pro (evidenced for Canadian home-service/trades operators, not
+      handyman-only)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Broader Canadian construction pain, not handyman-specific: KPMG/CCA 2025 survey of 265 Canadian
+        construction companies found 78% experiencing skilled-worker shortage and 70% saying it affected
+        bidding/deadlines.'
+      urls:
+      - https://building.ca/construction-sector-ramping-up-tech-investments-to-address-labour-gap-kpmg-survey/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No general handyman licence found federally; scope is limited by provincial compulsory trades
+        (e.g. Ontario plumbing/electrical/HVAC/gas rules), municipal business licences, and Quebec RBQ
+        licensing for construction/renovation work.
+    recurring_revenue: partly
+    software_saturation: crowded

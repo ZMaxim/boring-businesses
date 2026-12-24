@@ -23,7 +23,8 @@ boring:
       result: pass
       reason: ''
   verdict: Boring
-  reason: 'Passes all five, mildly short on (2): grooming is partly appearance, but boarding and daycare are needed'
+  reason: 'Passes all five, mildly short on (2): grooming is partly appearance, but boarding and daycare
+    are needed'
 regions:
   US:
     operators:
@@ -44,3 +45,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 5749
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/pet-grooming-boarding/1735/
+      text: 'IBISWorld Pet Grooming & Boarding in Canada (NAICS 81291CA): 5,749 businesses as of 2025;
+        definition includes boarding, grooming and training plus animal shelters/obedience and guard-dog
+        training, and does not separately count daycare, so broader than grooming/boarding/daycare alone.'
+    incumbent_software: Groomi and Planimo (Quebec-built, used in Canada), MoeGo, Gingr, DaySmart Pet,
+      Pawfinity
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase of Ontario grooming operators'' published policies: late cancellations/no-shows
+        are charged fees (e.g. 48-hour notice and escalating no-show fees in Guelph; $40 no-call/no-show
+        fee in Belleville) because missed slots cannot be refilled.'
+      urls:
+      - https://www.allaboutgrooming.ca/policies/
+      - https://littlestinkers.ca/pages/no-call-no-show-grooming-clients
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No national kennel licence/register in Canada; provincial animal-welfare law (e.g. Ontario
+        PAWS Act standards of care, rabies vaccination requirements) plus municipal kennel/pet-establishment
+        licensing, zoning and noise by-laws that vary by municipality.
+    recurring_revenue: partly
+    software_saturation: crowded

@@ -43,3 +43,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/physical-therapists/1562/
+      text: 'unknown: no combined chiropractic + physical therapy business count verified; proxy only
+        — IBISWorld Canada counted 20,861 Physical Therapists businesses in 2026 (NAICS 62134CA, physiotherapy
+        only), and multidisciplinary clinics would double-count, so no count is promoted'
+    incumbent_software: Jane, Cliniko, ChiroTouch
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian allied-health clinics direct-billing insurers face split payments (patient
+        copay, delayed insurer payment, patient balance), denials/short-pays and receivables reconciliation
+        across TELUS Health eClaims and insurer portals (vendor/accounting guide).'
+      urls:
+      - https://cliniccpa.com/direct-billing-insurance-receivables/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Both professions are provincially regulated/licensed (provincial chiropractic and physiotherapy
+        colleges/regulators, national exams for chiropractors), with scope-of-practice, records, advertising
+        and privacy rules (PIPEDA/PHIPA-type provincial health privacy laws); insurer, WSIB/workers-compensation
+        and auto-insurance billing rules add administrative burden.
+    recurring_revenue: partly
+    software_saturation: some

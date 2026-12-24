@@ -42,3 +42,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 8604
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/roofing-contractors/198/
+      text: 'IBISWorld Canada 2026: 8,604 roofing-contractor businesses (NAICS 23816CA), including siding,
+        sheet-metal, skylight, flashing and roof-treatment work'
+    incumbent_software: Roofr, JobNimbus, AccuLynx, Jobber, Housecall Pro
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Canadian Roofing Contractors Association told Parliament there is an acute need for skilled
+        and unskilled labour, superintendents, project managers and estimators
+      urls:
+      - https://openparliament.ca/committees/human-resources/44-1/118/jim-facette-1/only/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Mostly provincial: no roofer trade licence in most provinces, but Quebec RBQ subclass 7.0,
+        Alberta prepaid-contractor and Saskatchewan/Manitoba direct-seller rules where applicable, provincial
+        fall-protection/working-at-heights rules, workers'' compensation (mandatory for Ontario construction
+        including solo operators), municipal permits/business licences'
+    recurring_revenue: 'no'
+    software_saturation: crowded

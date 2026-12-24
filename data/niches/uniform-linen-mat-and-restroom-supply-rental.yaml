@@ -27,12 +27,16 @@ regions:
   US:
     operators:
       count: 2326
-      text: '2,326 employer establishments (Census CBP 2023, via naicscodes.org): 1,421 industrial launderers (NAICS 812332, down 7.3% since 2018) plus 905 linen supply (NAICS 812331, up 5.4%). Average 47 and 61 employees per location'
+      text: '2,326 employer establishments (Census CBP 2023, via naicscodes.org): 1,421 industrial launderers
+        (NAICS 812332, down 7.3% since 2018) plus 905 linen supply (NAICS 812331, up 5.4%). Average 47
+        and 61 employees per location'
       source_url: https://naicscodes.org/code/812332-industrial-launderers/
       label: unlabeled
     incumbent_software: RouteManager (Textile Technologies / WorkWave), Raute, LinenTech, RouteStar
     pain_signals:
-    - text: 'Paraphrase: RouteManager reviews on Software Advice cite limited reporting, exports that are unclear, and having to contact support to add drivers or territories; reviewers are mostly from other route industries. No linen or uniform rental operator complaint verified'
+    - text: 'Paraphrase: RouteManager reviews on Software Advice cite limited reporting, exports that
+        are unclear, and having to contact support to add drivers or territories; reviewers are mostly
+        from other route industries. No linen or uniform rental operator complaint verified'
       urls:
       - https://www.softwareadvice.com/fleet-management/viamente-profile/reviews/
       flags:
@@ -41,5 +45,29 @@ regions:
     regulation:
       level: unknown
       note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: 204
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/industry/industrial-laundry-linen-supply/1731/
+      text: 'IBISWorld Canada, 2025: 204 businesses in Industrial Laundry & Linen Supply (NAICS 81233CA),
+        supplying laundered uniforms/linens on rental/contract basis; mat and restroom-supply rental are
+        not in that stated definition, so this covers the uniform/linen core only'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      text: No verified Canadian operator complaint found; complaint pages found were customer-side and
+        largely non-Canadian on the opened profile, so not used as Canadian operator pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: light
+      note: No Canada-specific federal rental licence evidenced; mainly provincial/municipal business,
+        workplace-safety, laundry effluent and commercial-contract rules (specifics not verified on an
+        opened page)
     recurring_revenue: 'yes'
     software_saturation: unknown

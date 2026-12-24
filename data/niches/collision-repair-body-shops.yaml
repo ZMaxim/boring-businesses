@@ -44,3 +44,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 4858
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/811121
+      text: 'Researchupon opened page: 4,858 Canadian establishments with employees in NAICS 811121 Automotive
+        body, paint and interior repair and maintenance, 75% under 10 employees; year/method not stated
+        and sole operators without payroll excluded.'
+    incumbent_software: Mitchell RepairCenter, Audatex/Qapter (Solera Canada), CCC ONE
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: MNP study of 41 Manitoba accredited facilities reported shrinking margins, parts/materials,
+        technician wages/availability, MPI compensation and administrative requirements as top threats;
+        average 11.5 hours per claim on estimating, parts acquisition and reconciliation.'
+      urls:
+      - https://www.collisionrepairmag.com/news/collision-repair/article/16581571/mpi-manitoba-collision-repair-margins-squeeze-despite-claims-rise
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial insurer accreditation and rate schedules dominate, especially public insurers ICBC
+        (BC), MPI (Manitoba), SGI (Saskatchewan); plus provincial technician certification, consumer-protection,
+        environmental paint/waste and workplace-safety rules. No single federal collision-shop licence.
+    recurring_revenue: partly
+    software_saturation: crowded

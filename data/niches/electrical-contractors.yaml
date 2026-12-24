@@ -27,12 +27,15 @@ regions:
   US:
     operators:
       count: 83342
-      text: 83,342 employer establishments (Census CBP 2023, NAICS 238210, via Optracs); 76.9% have fewer than 10 employees
+      text: 83,342 employer establishments (Census CBP 2023, NAICS 238210, via Optracs); 76.9% have fewer
+        than 10 employees
       source_url: https://optracs.com/research/
       label: unlabeled
     incumbent_software: ServiceTitan, Jobber, Housecall Pro; estimating Accubid, Bluebeam
     pain_signals:
-    - text: 'Electrical contractor on r/electricians (about May 2026): "We tried ServiceTitan, but for the cost we were extremely disappointed with the support and the workflow just really did not work for us."'
+    - text: 'Electrical contractor on r/electricians (about May 2026): "We tried ServiceTitan, but for
+        the cost we were extremely disappointed with the support and the workflow just really did not
+        work for us."'
       urls:
       - https://www.reddit.com/r/electricians/comments/1tglzkr/software_recommendations/
       flags: []
@@ -42,3 +45,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 15680
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/238210
+      text: Opened page reports 15,680 Canadian establishments with employees in NAICS 238210 electrical
+        contractors and other wiring installation contractors, year not stated on page; excludes sole
+        operators with no payroll
+    incumbent_software: Jobber, Housecall Pro, FieldPulse (general field-service tools evidenced as sold
+      to Canadian electrical/trades businesses)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      text: No Canadian electrical-contractor operator complaint was verified on an opened page in free
+        public search; customer-side unlicensed-work complaints were not treated as operator pain
+      urls: []
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Provincially licensed trade/contractor regimes, no single national licence: Ontario ESA Licensed
+        Electrical Contractor with designated Master Electrician and notifications/inspections, Quebec
+        CMEQ subclass 16, BC Technical Safety BC contractor licence with Field Safety Representative,
+        Alberta master-electrician permit system; Canadian Electrical Code adopted provincially with amendments'
+    recurring_revenue: partly
+    software_saturation: crowded

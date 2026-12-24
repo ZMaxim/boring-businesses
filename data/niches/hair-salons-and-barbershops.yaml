@@ -43,3 +43,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/hair-nail-skin-care-services/1718/
+      text: 'unknown: IBISWorld Canada proxy is 45,959 Hair, Nail & Skin Care Services businesses in 2026
+        (NAICS 81211CA, hair plus nail/skin/facials/makeup), broader than hair salons and barbershops
+        alone; proxy not promoted'
+    incumbent_software: Square Appointments and Fresha with Canadian pricing/pages compared for Canadian
+      salons (2026); other Canada-priced tools were in search results but not verified on opened pages
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Canadian salon guide frames no-shows as empty paid chair time and notes Quebec Consumer Protection
+        Act limits predetermined no-show penalties for salons, unlike most other provinces
+      urls:
+      - https://viteunecoupe.com/en/reduce-no-shows-hair-salon-canada
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial trade/public-health rules vary: hairstylist is a compulsory trade in some provinces
+        (e.g. Ontario Hairstylist 332A via Skilled Trades Ontario) and voluntary in others; municipal
+        licensing and personal-service health rules also apply'
+    recurring_revenue: partly
+    software_saturation: crowded

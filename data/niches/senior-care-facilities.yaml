@@ -30,12 +30,21 @@ regions:
   US:
     operators:
       count: 32200
-      text: 32,200 residential care communities, including assisted living and similar residential care homes (CDC/NCHS NPALS 2022), excluding homes with fewer than 4 beds; 57% are chain-affiliated. NORS counted 63,060 licensed residential care communities in 2024 (CRS, Sept 2026). Census counts 20,884 employer establishments in NAICS 623312 Assisted Living Facilities for the Elderly (CBP 2023, via naicscodes.org), up 3.5% since 2018; 62% have fewer than 20 employees
+      text: 32,200 residential care communities, including assisted living and similar residential care
+        homes (CDC/NCHS NPALS 2022), excluding homes with fewer than 4 beds; 57% are chain-affiliated.
+        NORS counted 63,060 licensed residential care communities in 2024 (CRS, Sept 2026). Census counts
+        20,884 employer establishments in NAICS 623312 Assisted Living Facilities for the Elderly (CBP
+        2023, via naicscodes.org), up 3.5% since 2018; 62% have fewer than 20 employees
       source_url: https://www.cdc.gov/nchs/fastats/residential-care-communities.htm
       label: unlabeled
     incumbent_software: ECP, ALIS, Synkwise; Eldermark, PointClickCare
     pain_signals:
-    - text: 'Small board-and-care in r/AssistedLiving (Jun 2021, old): "We chose ECP. It’s had an eMAR and eHR. It’s a bit clunky, but the good features make up for it." Caregiver in r/AssistedLiving (Jul 2022, old): a facility with no software used "just a notebook to write stuff down. That was awful, a lot of mistakes would get made and there was no accountability." Wellness Director RN on ECP, Capterra (Jun 2026): "The MAR is not user friendly. I have reported issues with med times being back dated to ECP with no resolution and it is still causing issues."'
+    - text: 'Small board-and-care in r/AssistedLiving (Jun 2021, old): "We chose ECP. It’s had an eMAR
+        and eHR. It’s a bit clunky, but the good features make up for it." Caregiver in r/AssistedLiving
+        (Jul 2022, old): a facility with no software used "just a notebook to write stuff down. That was
+        awful, a lot of mistakes would get made and there was no accountability." Wellness Director RN
+        on ECP, Capterra (Jun 2026): "The MAR is not user friendly. I have reported issues with med times
+        being back dated to ECP with no resolution and it is still causing issues."'
       urls:
       - https://www.reddit.com/r/AssistedLiving/comments/o1zps5/assisted_living_software_tools/
       - https://www.reddit.com/r/AssistedLiving/comments/s6lrn0/senior_facility_caregivers_operators_worst/
@@ -48,3 +57,30 @@ regions:
       note: elder care, state licensing, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.cihi.ca/en/long-term-care-homes-in-canada-how-many-and-who-owns-them
+      text: 'unknown: no single count covering Canadian LTC, assisted living and retirement homes found.
+        Proxy: CIHI counted 2,076 long-term care homes in 2021, but only publicly funded homes providing
+        24-hour nursing care; it explicitly excludes assisted living, supportive housing and retirement
+        homes, so this narrower subset is not promoted.'
+    incumbent_software: PointClickCare (reported deployed in 2,600 homes in Canada, extensive in Ontario,
+      Alberta and BC)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: CIHI reported persistent staff shortages in Canadian LTC and that 8% of direct-care
+        hours in 2023-2024 were overtime, signalling staffing pressure.'
+      urls:
+      - https://www.cihi.ca/en/insights-on-safety-well-being-and-staffing-in-long-term-care
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Split form in Canada: LTC/nursing homes are provincially licensed, inspected and largely
+        publicly funded with mandated assessments/reporting, while retirement/assisted-living homes fall
+        under separate provincial regimes (e.g. retirement-home regulators/tenancy law); no single federal
+        senior-care facility licence.'
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -43,3 +43,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/7225
+      text: 'unknown: no Canada count isolating independent restaurants found; proxy is ISED/Statistics
+        Canada Canadian Industry Statistics 2025 reporting 89,054 establishments for NAICS 7225 full-service
+        restaurants and limited-service eating places, which includes chains/franchises and drinking places
+        serving food'
+    incumbent_software: Square for Restaurants, Toast, Lightspeed Restaurant, TouchBistro, Clover and
+      Maitre'D sold to Canadian restaurants, with Quebec WEB-SRM certification constraints for some systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Restaurants Canada's Q4 report, summarised in 2026, found 44% of Canadian restaurants operating
+        at a loss or breaking even in November 2025, with labour costs cited by 89% and food costs by
+        88% of operators
+      urls:
+      - https://www.bakersjournal.com/restaurants-canada-survey-finds-restaurants-and-cafes-struggling/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial/territorial food-premises and public-health inspection, municipal business licensing
+        and zoning, provincial liquor licensing, employment standards/minimum wage, and Quebec WEB-SRM
+        mandatory sales-recording for covered establishments
+    recurring_revenue: partly
+    software_saturation: crowded

@@ -55,3 +55,26 @@ regions:
         industry credential (CSIA C-DET) exists but was not evidenced as legally required.
     recurring_revenue: partly
     software_saturation: some
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.researchupon.com/industries/561791
+      text: 'unknown: no Canada count for dryer-vent-cleaning businesses found; niche exists but often
+        bundled with duct/HVAC cleaning. Proxy only: 398 Canadian establishments with employees in NAICS
+        561791 duct and chimney cleaning, year not stated, is broader and not promoted to count. A Canadian
+        franchise page citing three locations is not a market count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian dryer-vent operator complaint was found in free public search
+      urls: []
+    buyer: ''
+    regulation:
+      level: light
+      note: No national/provincial dryer-vent-cleaning trade licence evidenced; municipal business licensing
+        and building/fire/condo requirements may apply, with gas/electrical work regulated provincially
+        if undertaken
+    recurring_revenue: partly
+    software_saturation: unknown

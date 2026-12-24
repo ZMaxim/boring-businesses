@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Buildium, AppFolio, TenantCloud
     pain_signals:
-    - text: Buildium/AppFolio called overpriced and complex for small portfolios; free tiers (Innago, Avail) already exist
+    - text: Buildium/AppFolio called overpriced and complex for small portfolios; free tiers (Innago,
+        Avail) already exist
       urls:
       - https://www.reddit.com/r/PropertyManagement/comments/1l3lnpj/how_do_you_organize_multiple_rental_properties/
       flags:
@@ -40,5 +41,31 @@ regions:
     regulation:
       level: unknown
       note: ''
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/property-management/1356/
+      text: 'unknown: IBISWorld Canada 2026 counts 36,011 businesses in broader Property Management (NAICS
+        53131CA, residential + nonresidential managed for others, incl. condo/commercial/large firms);
+        small landlords self-managing are not separated, proxy not promoted to count'
+    incumbent_software: Yardi Breeze Premier/Voyager, Buildium, DoorLoop, Mi Property Portal, Building
+      Stack, SingleKey
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'OREA/Abacus July 2025 Ontario survey (400-landlord oversample): 77% of landlords who interacted
+        with the Landlord and Tenant Board reported delays or other problems; RTA/LTB widely seen as outdated/backlogged,
+        27% had kept units vacant due to tenant-management challenges.'
+      urls:
+      - https://www.orea.com/~/media/Files/Downloads/2025/OREA-Abacus-Data-Rental-Study.pdf?rev=f91b9f801b514338b4339eb38a787952&hash=ACA0626A447F9921107FBBE8FE387E5E
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial tenancy law dominates: Ontario RTA/LTB + standard lease + rent guideline, BC RTA/RTB,
+        Alberta RTA, Quebec TAL + mandatory lease/French; condo/strata manager licensing in some provinces,
+        trust-accounting rules when holding owner funds, municipal rental licensing in some cities.'
     recurring_revenue: 'yes'
     software_saturation: crowded

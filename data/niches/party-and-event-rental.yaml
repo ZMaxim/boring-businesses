@@ -42,3 +42,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www150.statcan.gc.ca/n1/daily-quotidien/221012/dq221012b-eng.htm
+      text: 'unknown: no Canada-specific party/event rental operator count found (no IBISWorld Canada
+        party-supply-rental report found). Proxy only: Statistics Canada consumer goods rental/general
+        rental centres (2021) includes party and banquet equipment within general rental centres alongside
+        tools/equipment, with no party-rental count published on the opened page.'
+    incumbent_software: Goodshuffle Pro (stated US/Canada), Booqable, Rentman, Alert Rental Software (stated
+      US/Canada/Caribbean), Point of Rental, TapGoods
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian party/event rental operator complaint found in public search.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal business licensing/zoning; provincial building/fire codes for tents and temporary
+        structures (e.g. Ontario tent permits above size thresholds, fire safety plans, engineer-stamped
+        drawings for large tents), provincial workers' compensation and vehicle/insurance requirements.
+    recurring_revenue: 'no'
+    software_saturation: crowded

@@ -43,3 +43,30 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 5736
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/industry/employment-recruiting-agencies/1463/
+      text: 'IBISWorld Canada, 2025: 5,736 businesses in Employment & Recruiting Agencies in Canada (NAICS
+        56131CA; permanent placement, temporary/contract staffing and other employment services, all sizes
+        — not small agencies only)'
+    incumbent_software: Bullhorn, JobAdder, Vincere, Zoho Recruit
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Paraphrase: ACSESS summarising Statistics Canada employment-services data notes wage pressures
+        squeezed margins in 2022 and easing labour shortages reduced demand growth for employment services
+        in 2023.'
+      urls:
+      - https://acsess.org/data-resources/media-kit/fact-sheet
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial employment-standards law dominates; Ontario requires separate temporary-help-agency
+        and recruiter licences under the Employment Standards Act, 2000 since 2024, with security requirements
+        for agencies. Other provinces vary; federal/provincial privacy law (PIPEDA and provincial equivalents)
+        applies to candidate data.
+    recurring_revenue: partly
+    software_saturation: crowded

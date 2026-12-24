@@ -28,12 +28,15 @@ regions:
   US:
     operators:
       count: 16753
-      text: 16,753 employer establishments in NAICS 493110 General Warehousing and Storage (Census CBP 2023, via naicscodes.org), up 36.4% since 2018; 60% have fewer than 20 employees, average 90 employees per location. Includes large operators' warehouses, not only small 3PLs
+      text: 16,753 employer establishments in NAICS 493110 General Warehousing and Storage (Census CBP
+        2023, via naicscodes.org), up 36.4% since 2018; 60% have fewer than 20 employees, average 90 employees
+        per location. Includes large operators' warehouses, not only small 3PLs
       source_url: https://naicscodes.org/code/493110-general-warehousing-and-storage/
       label: unlabeled
     incumbent_software: Extensiv, ShipHero, Datex; Logiwa, Deposco
     pain_signals:
-    - text: '3PL worker in r/Warehousing (Sep 2025, vendor-heavy thread): "I work at a 3PL in Pennsylvania. In an AGM and I fuckin hate extensve. There is so much useless information on the Home Screen."'
+    - text: '3PL worker in r/Warehousing (Sep 2025, vendor-heavy thread): "I work at a 3PL in Pennsylvania.
+        In an AGM and I fuckin hate extensve. There is so much useless information on the Home Screen."'
       urls:
       - https://www.reddit.com/r/Warehousing/comments/1njec4i/another_3pl_software_package_question/
       flags:
@@ -44,3 +47,29 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/general-warehousing-storage/1224/
+      text: 'unknown: IBISWorld Canada 2025 counts 1,337 businesses in broader General Warehousing & Storage
+        (NAICS 49311CA, incl. bonded/general warehousing, related term third-party logistics provider),
+        not small 3PL/public warehouses alone; proxy not promoted to count'
+    incumbent_software: Logiwa, Fishbowl, NetSuite WMS, Manhattan Active WM, SAP EWM, Blue Yonder, Canary7
+      (GTA-marketed)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Vendor page aimed at GTA 3PLs says many still rely on spreadsheets, paper pick lists and legacy
+        WMS, creating delays, higher labour costs and client-loss risk.
+      urls:
+      - https://canary7.com/guides-insights/streamline-3pl-operations-across-the-gta-with-canary7
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial occupational health & safety/employment standards; federal/provincial overlays
+        by cargo: CBSA customs/bonded warehousing, CFIA food, Health Canada pharma distribution, TDG dangerous
+        goods, PIPEDA/Quebec Law 25 for customer data.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded

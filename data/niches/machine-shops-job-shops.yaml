@@ -43,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 3976
+      label: unlabeled
+      source_url: https://www.ibisworld.com/canada/industry/machine-shop-services/645/
+      text: 'IBISWorld Canada 2026: 3,976 businesses in Machine Shop Services in Canada (NAICS 33271CA),
+        including custom and repair machine shops'
+    incumbent_software: ProShop ERP, JobBOSS²
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Canadian Manufacturers & Exporters 2021 survey: over 80% of manufacturers faced labour/skills
+        shortages, shortages growing for machinists among skilled trades, and 42% lost opportunities or
+        paid penalties due to shortages'
+      urls:
+      - https://cme-mec.ca/blog/manufacturing-survey-labour-shortages-and-supply-chain-disruptions-constrain-recovery/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial occupational health and safety and workers' compensation regimes (e.g. Ontario
+        OHSA/WSIB, WorkSafeBC, Quebec CNESST), municipal zoning/fire/building rules, environmental rules
+        for coolants/waste; ISO/AS9100-type certification is customer-driven, not a general federal licence
+    recurring_revenue: partly
+    software_saturation: crowded

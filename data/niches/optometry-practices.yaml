@@ -42,3 +42,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 6665
+      label: verified
+      source_url: https://www.statcan.gc.ca/o1/en/plus/6173-vision-health-month-eyes-data
+      text: 'Statistics Canada: 6,665 offices of optometrists across Canada in December 2023; offices/business
+        locations, not individual optometrists.'
+    incumbent_software: Optosys; Visual-Eyes (named as considered alternative in Canadian clinic reviews)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: A 2025 Optosys reviewer (Director of Operations) complained the system was not
+        as up to date as alternatives, slow to make needed improvements, had more bugs than expected,
+        and handled large-clinic inventory poorly; reviewer was vendor-invited and received a gift card.'
+      urls:
+      - https://www.capterra.com/p/127480/Optosys/reviews/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Optometrists and opticians are regulated provincially; scope (e.g. prescribing, procedures),
+        public coverage and dispensing rules vary by province; federal/provincial privacy rules apply
+        to health records.
+    recurring_revenue: partly
+    software_saturation: some

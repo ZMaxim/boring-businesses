@@ -26,12 +26,15 @@ regions:
   US:
     operators:
       count: 712
-      text: 712 water delivery businesses (IBISWorld 2024, down 0.9% a year 2019–2024); operators deliver bottled water and water cooler tanks
+      text: 712 water delivery businesses (IBISWorld 2024, down 0.9% a year 2019–2024); operators deliver
+        bottled water and water cooler tanks
       source_url: https://www.ibisworld.com/united-states/industry/water-delivery-services/6571/
       label: unlabeled
     incumbent_software: Advantage Route, RouteStar
     pain_signals:
-    - text: 'Paraphrase: search summary of Advantage Route reviews reports complaints of slow or clunky software, limited automation and costly support; reviews read on the Capterra page were mostly from other industries'
+    - text: 'Paraphrase: search summary of Advantage Route reviews reports complaints of slow or clunky
+        software, limited automation and costly support; reviews read on the Capterra page were mostly
+        from other industries'
       urls:
       - https://www.capterra.com/p/1293/ServQuest/reviews/
       flags:
@@ -42,3 +45,30 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/bottled-water-production/286/
+      text: 'unknown: IBISWorld Canada proxy is Bottled Water Production, 61 businesses in 2026 (NAICS
+        31211bCA, purify/bottle for retail incl. ice), which does not count cooler-rental/home-office
+        delivery dealers; proxy not promoted'
+    incumbent_software: Raute (Canada GST/HST/PST and QuickBooks Online Canada support stated on vendor
+      page); Route Manager mentioned as a system dealers migrate from
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+      text: No Canadian water-delivery operator complaint found; vendor page describes route/bottle/deposit
+        reconciliation problems in marketing terms only
+      urls:
+      - https://www.raute.io/solutions/water-delivery/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Federal: bottled water regulated as food under Food and Drugs Act/Regulations Division 12,
+        Health Canada standards and CFIA inspection/labelling; provinces/territories may add source-water
+        and other requirements'
+    recurring_revenue: 'yes'
+    software_saturation: few

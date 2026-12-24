@@ -42,3 +42,26 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 980
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/811412
+      text: Opened page reports 980 Canadian establishments with employees in NAICS 811412 appliance repair
+        and maintenance, year not stated on page; excludes sole operators with no payroll, so true business
+        count is higher
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian operator complaint specific to appliance repair was found in free public search;
+        US pain was not reused
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No single Canadian appliance-repair licence; provincial gas/electrical regulators apply to
+        gas and fixed-wiring work (e.g. Ontario TSSA/ESA, BC Technical Safety BC), municipal business
+        licensing, and federal refrigerant-handling rules
+    recurring_revenue: partly
+    software_saturation: unknown

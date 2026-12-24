@@ -33,7 +33,8 @@ regions:
       label: unlabeled
     incumbent_software: OwnerRez, Hostaway, Guesty
     pain_signals:
-    - text: Hostaway users report steep price increases and billing confusion; OwnerRez users report weak accounting and duplicate imports
+    - text: Hostaway users report steep price increases and billing confusion; OwnerRez users report weak
+        accounting and duplicate imports
       urls:
       - https://www.reddit.com/r/ShortTermRentals/comments/1tgzgx0/a_30_increase_in_my_hostaway_subscription/
       flags:
@@ -44,3 +45,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://airbtics.com/top-airbnb-management-companies-in-canada
+      text: 'unknown: Airbtics snapshot (updated 2026-10-30) tracks 194 Airbnb management companies managing
+        44,143 tracked listings in Canada; tracked sample only, excludes off-Airbnb/small managers, proxy
+        not promoted to count'
+    incumbent_software: Guesty, Hostaway, Lodgify, OwnerRez, Smoobu
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: BC principal-residence rules led Victoria STR managers to say they would close/lay off staff
+        and that their lawful management businesses would be erased (reported Dec 2023, rules effective
+        May 2024).
+      urls:
+      - https://building.ca/times-up-for-some-short-term-rentals-in-b-c-as-new-housing-rules-transform-scene/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'No single national regime: BC Short-Term Rental Accommodations Act principal-residence +
+        provincial registry, Quebec CITQ registration, municipal licensing/night caps/principal-residence
+        rules (e.g. Toronto, Vancouver, Montreal), accommodation taxes, and federal denial of expense
+        deductions for non-compliant rentals since 2024. In many cities the non-principal-residence manager
+        model does not exist in this form.'
+    recurring_revenue: partly
+    software_saturation: crowded

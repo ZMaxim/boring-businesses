@@ -27,12 +27,16 @@ regions:
   North America:
     operators:
       count: null
-      text: 'estimate, old: about 10,000 water treatment dealers in North America, "Thousands of these dealers are independents" (WaterWorld, Apr 2005). No NAICS isolates dealers; installs fall under 238220, the HVAC & plumbing row'
+      text: 'estimate, old: about 10,000 water treatment dealers in North America, "Thousands of these
+        dealers are independents" (WaterWorld, Apr 2005). No NAICS isolates dealers; installs fall under
+        238220, the HVAC & plumbing row'
       source_url: https://www.waterworld.com/residential-commercial/article/14308257/supplier-programs-contribute-to-dealer-success
       label: estimate
     incumbent_software: Watertight, ServiceTitan, Smart Service, Advantage Route
     pain_signals:
-    - text: 'Paraphrase: a water well pump company on r/WaterWellDrilling (Oct 2024, about two years old) was moving off handwritten work orders, estimates and invoices and found its ServiceTitan rollout "a bit clunky"; it is a well pump company, not a dealer. No water treatment dealer complaint verified'
+    - text: 'Paraphrase: a water well pump company on r/WaterWellDrilling (Oct 2024, about two years old)
+        was moving off handwritten work orders, estimates and invoices and found its ServiceTitan rollout
+        "a bit clunky"; it is a well pump company, not a dealer. No water treatment dealer complaint verified'
       urls:
       - https://www.reddit.com/r/WaterWellDrilling/comments/1gf81xk/our_pump_company_is_switching_from_hand_written/
       flags:
@@ -43,4 +47,34 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://cwqa.ca/industry-professionals/about-cwqa/
+      text: 'unknown: dealer-only count not found; proxy Canadian Water Quality Association says it directly
+        represents more than 200 small/medium businesses and trains/certifies/advocates for over 1,000
+        companies, including dealers/retailers, distributors and manufacturers, so neither figure is a
+        whole-home dealer count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      - no-operator-complaint
+      text: 'Customer-side/regulatory signal only: Ontario bans unsolicited door-to-door contracts for
+        water treatment devices, filters and softeners, with such contracts void, reflecting consumer-sales
+        complaints rather than dealer operator pain'
+      urls:
+      - https://www.cleo.on.ca/en/publications/doorsales/all
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Federal: no device-specific regulation under Consumer Product Safety Act, but false-claims,
+        labelling and medical-claims rules apply and Health Canada recommends NSF/ANSI-certified devices;
+        provinces/municipalities govern drinking water and plumbing codes (Quebec bans sale/lease of unapproved
+        potable treatment units), Ontario bans unsolicited door-to-door water-treatment contracts, and
+        plumbing installation may require licensed trades depending on province/scope'
+    recurring_revenue: partly
     software_saturation: unknown

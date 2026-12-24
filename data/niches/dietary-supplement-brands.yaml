@@ -44,3 +44,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://nexarahealth.ca/resources/natural-health-product-site-licence-holders-canada-data
+      text: 'unknown: in Canada supplements are regulated as natural health products, not a separate dietary-supplement
+        category; Nexara count of Health Canada data at 14 Dec 2026 found 8,997 distinct holders of active
+        NHP product licences (13 Dec 2026) and 752 active site licences, covering vitamins/herbals/homeopathics/probiotics
+        and foreign holders, not Canadian supplement brands alone; proxy not promoted to count'
+    incumbent_software: Shopify, WooCommerce
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CHFA (2026) reports overlapping monograph/labelling changes, GMP testing costs, 60-day licensing
+        wait and paused cost-recovery fees raising compliance costs; coordinating labelling/monograph
+        changes could save an estimated $20-50M in duplicate redesigns.
+      urls:
+      - https://chfa.ca/news-post/a-year-of-advocacy-progress-and-building-a-stronger-industry/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Federal Natural Health Products Regulations: pre-market product licence/NPN (or DIN-HM) per
+        product, site licence + GMP for manufacture/package/label/import, bilingual labelling/Product
+        Facts transition to 2028, adverse-reaction reporting, Vanessa''s Law recall/label-change powers;
+        proposed cost-recovery fees paused late 2025 per CHFA.'
+    recurring_revenue: partly
+    software_saturation: some

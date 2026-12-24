@@ -26,7 +26,8 @@ regions:
   US:
     operators:
       count: 1572
-      text: 1,572 employer establishments in NAICS 488991 Packing and Crating (Census CBP 2023, via naicscodes.org), up 18.1% since 2018; 88% have fewer than 20 employees
+      text: 1,572 employer establishments in NAICS 488991 Packing and Crating (Census CBP 2023, via naicscodes.org),
+        up 18.1% since 2018; 88% have fewer than 20 employees
       source_url: https://naicscodes.org/code/488991-packing-and-crating/
       label: unlabeled
     incumbent_software: Crate Pro, Easy Crate Software
@@ -43,4 +44,31 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/freight-packing-logistics-services/1211/
+      text: 'unknown: no count isolating export crating/industrial packing verified; proxy IBISWorld Canada
+        Freight Packing & Logistics Services NAICS 48899CA counted 3,175 businesses in 2025, but that
+        broader industry includes packing/crating and logistics/support services beyond export/industrial
+        work; CWPCA ISPM-15 facility list also includes in-house producers and pallet/lumber firms, so
+        not promoted to count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - paraphrase
+      text: No Canadian operator complaint specific to export crating/industrial packing was found on
+        free public pages searched; evidence found was mainly operator marketing around ISPM-15 compliance
+      urls:
+      - https://www.canadianpallets.com/list-of-certified-facilities/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal CFIA HT Program/ISPM-15 certification for export wood packaging via authorized auditors
+        such as CWPCA; some listed producers are in-house only. Provincial workplace safety, transport
+        and customs/export documentation rules also apply by job
+    recurring_revenue: 'no'
     software_saturation: unknown

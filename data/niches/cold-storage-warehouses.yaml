@@ -28,12 +28,16 @@ regions:
   US:
     operators:
       count: 1376
-      text: 1,376 employer establishments in NAICS 493120 Refrigerated Warehousing and Storage (Census CBP 2023, via naicscodes.org), down 4.3% since 2018; 52% have fewer than 20 employees, average 48 employees per location
+      text: 1,376 employer establishments in NAICS 493120 Refrigerated Warehousing and Storage (Census
+        CBP 2023, via naicscodes.org), down 4.3% since 2018; 52% have fewer than 20 employees, average
+        48 employees per location
       source_url: https://naicscodes.org/code/493120-refrigerated-warehousing-and-storage/
       label: unlabeled
     incumbent_software: Extensiv, Datex, Made4net; Korber, Infor
     pain_signals:
-    - text: 'Paraphrase (industry explainer, not operator voice): very small cold stores still use spreadsheets or basic software but struggle with lot traceability, billing accuracy and customer reporting. No operator complaint found'
+    - text: 'Paraphrase (industry explainer, not operator voice): very small cold stores still use spreadsheets
+        or basic software but struggle with lot traceability, billing accuracy and customer reporting.
+        No operator complaint found'
       urls:
       - https://www.howindustrieswork.com/cold-chain/relationships/cold-chain-software-regional-cold-storage-operators
       flags:
@@ -44,4 +48,28 @@ regions:
       level: unknown
       note: food storage and cold-chain compliance
     recurring_revenue: unknown
+    software_saturation: unknown
+  CA:
+    operators:
+      count: 269
+      label: unlabeled
+      source_url: https://www.researchupon.com/industries/49312
+      text: 'Researchupon summary of Statistics Canada NAICS 49312 refrigerated warehousing and storage:
+        269 Canadian establishments with employees; year not stated on opened page, excludes establishments
+        without employees'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian cold-storage operator complaint/forum/review found in free public search; generic
+        vendor WMS claims were not used as Canada pain evidence
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal Safe Food for Canadians Regulations/CFIA licensing depends on activity (storage alone
+        vs imported-meat handling, processing/packaging/labelling for interprovincial/export trade), plus
+        provincial/municipal food-premises, building, refrigeration and workplace-safety rules; specific
+        licence need is activity-dependent
+    recurring_revenue: 'yes'
     software_saturation: unknown

@@ -42,3 +42,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/street-vendors/1683/
+      text: 'unknown: no reliable Canada count of food trucks alone found; proxy is IBISWorld Canada Street
+        Vendors (NAICS 72233CA) 2026 reporting 1,586 businesses, but that includes motorized vehicles
+        and non-motorized carts such as hot-dog carts and ice-cream trucks, so it is broader than food
+        trucks'
+    incumbent_software: Square for Restaurants, Toast and Clover evidenced for Canadian food trucks/mobile
+      food vendors
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: A St. John's food-truck operator described permit and power-supply hurdles, generator noise
+        bylaws and costly mast/meter installation, contrasting it with easier setup in Ontario; article
+        is old and location-specific
+      urls:
+      - https://www.thescope.ca/news-views/keep-on-truckin
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal licensing and street-vending permits vary sharply by city (e.g. Toronto motorized
+        refreshment vehicle licence plus mobile food vending permit, insurance and location rules), layered
+        with provincial public-health/food-premises, fire/gas, commissary and vehicle requirements
+    recurring_revenue: 'no'
+    software_saturation: crowded

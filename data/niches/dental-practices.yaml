@@ -42,3 +42,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      text: 'unknown: no defensible count of Canadian dental practices found. IBISWorld reports 33,751
+        dental practices in Canada, which looks implausibly high against the number of practising dentists,
+        so that figure is not used as the count.'
+      source_url: https://www.ibisworld.com/canada/industry/dental-offices/1557/
+      label: unknown
+    incumbent_software: ABELDent, ClearDent, Tracker, Dentrix, Open Dental
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Statistics Canada''s Survey of Oral Health Care Providers found 82.3% of Canadian
+        dental offices reported staffing/HR challenges in 2023, including difficulty recruiting skilled
+        employees and hygienists, plus rising labour costs.'
+      urls:
+      - https://www.statcan.gc.ca/o1/en/plus/8449-do-canadas-dental-offices-need-filling-more-resources-depends-province
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial dental regulatory colleges license dentists and govern scope, records, advertising,
+        infection control and professional corporations; hygienists/assistants have separate provincial
+        regulation. Federal Canadian Dental Care Plan participation adds billing/administrative requirements,
+        alongside provincial health-privacy law.
+    recurring_revenue: partly
+    software_saturation: crowded
