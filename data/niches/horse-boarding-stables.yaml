@@ -42,3 +42,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.horsejournals.com/popular/horse-industry/equestrian-canadas-2023-study-canadas-vibrant-horse-industry
+      text: 'unknown: no boarding-stable-only count found; Equestrian Canada 2023 study reporting gave
+        no number of horse-owning properties/facilities, noting about 47% of horses boarded in 2022 and
+        riders/trainers used about 1,884 commercial horse operations, which is not a boarding-stable census'
+    incumbent_software: StableSecretary, equineGenie, BarnManager
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Equestrian Canada 2023 study summary said facilities struggle to find staff and veterinary/farrier
+        support can be lacking in rural areas, alongside land cost/access and feed/hay price risks
+      urls:
+      - https://www.horsejournals.com/popular/horse-industry/equestrian-canadas-2023-study-canadas-vibrant-horse-industry
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial animal-protection/welfare laws (some incorporate NFACC equine code, e.g. BC), federal
+        Criminal Code animal cruelty and CFIA transport/disease rules, municipal zoning/land-use; boarding
+        often not treated as farming for tax/program purposes; Equestrian Canada Equine Care Program is
+        voluntary certification
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -58,3 +58,27 @@ regions:
         standards, not a general government licence. https://www.chimney.services/rights
     recurring_revenue: partly
     software_saturation: some
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.researchupon.com/industries/561791
+      text: 'unknown: no chimney-only Canada business count found. Proxy only: opened page reports 398
+        Canadian establishments with employees in NAICS 561791 duct and chimney cleaning services, year
+        not stated, combining duct/furnace cleaning with chimney cleaning and excluding no-payroll sole
+        operators; not promoted to count. WETT certifies individuals, not companies'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian chimney-sweep operator complaint was found in free public search
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: WETT Inc. certifies individuals (Chimney Sweep, Technician, SITE inspectors) for wood-burning
+        systems, often required by insurers/real-estate transactions; National/Ontario Fire Code requires
+        chimney/flue inspection at intervals not greater than 12 months, on appliance addition and after
+        chimney fire; Quebec uses APC/RBQ-linked professionals
+    recurring_revenue: partly
+    software_saturation: unknown

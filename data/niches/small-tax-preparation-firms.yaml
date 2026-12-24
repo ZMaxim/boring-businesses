@@ -26,12 +26,15 @@ regions:
   US:
     operators:
       count: 19464
-      text: 19,464 employer tax preparation firms (Census SUSB 2022) plus 106,403 self-employed tax preparation businesses (Census 2024), via Christoph Olivier Consulting; IBISWorld counts 128,169 businesses (2026)
+      text: 19,464 employer tax preparation firms (Census SUSB 2022) plus 106,403 self-employed tax preparation
+        businesses (Census 2024), via Christoph Olivier Consulting; IBISWorld counts 128,169 businesses
+        (2026)
       source_url: https://christopholivierconsulting.com/tax-preparation-industry-statistics/
       label: unlabeled
     incumbent_software: TaxDome, Canopy, Drake Portals
     pain_signals:
-    - text: 'Paraphrase: in a Jan 2026 r/taxpros thread, a commenter says TaxDome takes a very long time to set up and that support had ghosted them for 3 weeks'
+    - text: 'Paraphrase: in a Jan 2026 r/taxpros thread, a commenter says TaxDome takes a very long time
+        to set up and that support had ghosted them for 3 weeks'
       urls:
       - https://www.reddit.com/r/taxpros/comments/1qjdrjv/proscons_tax_dome_vs_canopy/
       flags:
@@ -42,3 +45,30 @@ regions:
       note: tax filing compliance, annual
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 4371
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/tax-preparation-services/1399/
+      text: 'IBISWorld Canada, 2025: 4,371 businesses in Tax Preparation Services in Canada (NAICS 54121dCA;
+        tax return preparation without accounting/bookkeeping/payroll, CPA offices excluded, all sizes
+        — not small firms only)'
+    incumbent_software: ProFile, TaxCycle, Taxprep, TurboTax Canada, UFile, H&R Block Canada tax software
+    pain_signals:
+    - flags:
+      - paraphrase
+      - no-operator-complaint
+      text: 'Paraphrase: Canadian tax preparation is highly seasonal, compressing intake, review and filing
+        into a few spring weeks, with EFILE suitability screening, signed T183 authorisations and six-year
+        record keeping adding administrative load; no direct Canadian operator complaint was found.'
+      urls:
+      - https://howtostart.ca/guides/how-to-start-a-tax-preparation-business-in-canada/
+    buyer: ''
+    regulation:
+      level: light
+      note: No national tax-preparer licence or designation is required in Canada; federal CRA EFILE registration
+        with annual suitability screening and certified software is the gate for electronic filing for
+        clients, plus Represent a Client authorisation and T183 retention. Quebec has a separate provincial
+        filing/authorisation system; CPA title/public accounting remain provincially regulated.
+    recurring_revenue: partly
+    software_saturation: some

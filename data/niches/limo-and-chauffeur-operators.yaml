@@ -43,3 +43,26 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/taxi-limousine-services/1951/
+      text: 'unknown: IBISWorld Canada 2025 counts 60,442 Taxi & Limousine Services businesses, a broader
+        proxy including taxis/rideshare-type drivers, not limo/chauffeur operators alone'
+    incumbent_software: Limo Anywhere, Moovs (listed for Canada on SourceForge/Capterra Canada)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - customer-side
+      text: No Canadian limo operator complaint/forum found; sources found were municipal licensing pages
+        and customer-side booking guides about licensing, insurance and hidden fees
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Municipal/provincial, not federal: e.g. Toronto Municipal Code Ch.546 licenses limousine
+        owners, drivers and service companies, requires $2M commercial liability, criminal/driving checks,
+        annual safety inspection and Pearson tariff rules; other municipalities/provinces differ'
+    recurring_revenue: partly
+    software_saturation: some

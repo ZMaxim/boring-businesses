@@ -28,12 +28,18 @@ regions:
   US:
     operators:
       count: 78
-      text: 78 cooking oil recycling businesses (IBISWorld 2026, down 3.0% a year 2021–2026), covering collectors and processors of yellow and brown grease; IBISWorld's definition also lists grease trap pumping. Reiter (Jan 2024, a UCO software vendor) says consolidation cut independent collectors in half
+      text: 78 cooking oil recycling businesses (IBISWorld 2026, down 3.0% a year 2021–2026), covering
+        collectors and processors of yellow and brown grease; IBISWorld's definition also lists grease
+        trap pumping. Reiter (Jan 2024, a UCO software vendor) says consolidation cut independent collectors
+        in half
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/cooking-oil-recycling/5810/
       label: unlabeled
     incumbent_software: Route Simplified (Reiter), GreasePro USA, DynoRoute
     pain_signals:
-    - text: 'Reiter Software founder, trade article (Jan 2022, old, vendor-authored): UCO collectors were "forcing them to adapt various programs like Excel and Google Maps that aren''t designed for their business to suit their needs"; a case-study collector "was paper-based, using spreadsheets". No independent collector complaint found'
+    - text: 'Reiter Software founder, trade article (Jan 2022, old, vendor-authored): UCO collectors were
+        "forcing them to adapt various programs like Excel and Google Maps that aren''t designed for their
+        business to suit their needs"; a case-study collector "was paper-based, using spreadsheets". No
+        independent collector complaint found'
       urls:
       - https://www.biobased-diesel.com/post/erp-software-a-necessity-in-the-uco-collection-business
       flags:
@@ -44,5 +50,27 @@ regions:
     regulation:
       level: unknown
       note: regulated waste pickup, recurring route
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: no Statistics Canada/IBISWorld Canada count isolating used-cooking-oil collectors
+        found; service exists in Canada largely inside rendering/food-by-product firms (e.g. Rothsay/Darling
+        in search results), so no standalone-niche count is claimed'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian used-cooking-oil collector operator complaint found on free public pages searched
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial/municipal waste, spill, transport and food-premises grease-storage rules apply;
+        e.g. Canmore bylaw requires animal-proof used-cooking-oil enclosures and permits (municipal example,
+        not national)
     recurring_revenue: 'yes'
     software_saturation: unknown

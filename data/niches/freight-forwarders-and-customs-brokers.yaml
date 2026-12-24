@@ -28,12 +28,19 @@ regions:
   US:
     operators:
       count: 21873
-      text: 21,873 employer establishments in NAICS 488510 Freight Transportation Arrangement (Census CBP 2023, via naicscodes.org), up 3.3% since 2018; 85% have fewer than 20 employees. The code also covers marine shipping agents and truck freight brokers. FindAForwarder's directory lists 14,916 freight forwarders and 9,854 ocean freight forwarders and NVOCCs from the FMC
+      text: 21,873 employer establishments in NAICS 488510 Freight Transportation Arrangement (Census
+        CBP 2023, via naicscodes.org), up 3.3% since 2018; 85% have fewer than 20 employees. The code
+        also covers marine shipping agents and truck freight brokers. FindAForwarder's directory lists
+        14,916 freight forwarders and 9,854 ocean freight forwarders and NVOCCs from the FMC
       source_url: https://naicscodes.org/code/488510-freight-transportation-arrangement/
       label: unlabeled
     incumbent_software: 'CargoWise, Magaya, Descartes; customs entry: NetCHB, CBCC, EZ ABI'
     pain_signals:
-    - text: 'Forwarder in r/freightforwarding (May 2025): "Avoid Magaya at all costs, unless you are a larger company. They have repeatedly pulled the rug out on empty promises and features." In r/freightforwarding "What TMS do you use?" (Jan 2023, old): "Almost everyone I’ve met that uses Cargowise hates it." and on Magaya: "the price keeps going up." Customs broker in r/CustomsBroker (May 2026): NetCHB "have had a lot of issues recently with errors and downtime. Also, their support is the worst."'
+    - text: 'Forwarder in r/freightforwarding (May 2025): "Avoid Magaya at all costs, unless you are a
+        larger company. They have repeatedly pulled the rug out on empty promises and features." In r/freightforwarding
+        "What TMS do you use?" (Jan 2023, old): "Almost everyone I’ve met that uses Cargowise hates it."
+        and on Magaya: "the price keeps going up." Customs broker in r/CustomsBroker (May 2026): NetCHB
+        "have had a lot of issues recently with errors and downtime. Also, their support is the worst."'
       urls:
       - https://www.reddit.com/r/freightforwarding/comments/1kic5sb/is_there_anything_that_works_as_good_as_cargowise/
       - https://www.reddit.com/r/freightforwarding/comments/10fb7g3/what_tms_do_you_use/
@@ -46,3 +53,31 @@ regions:
       note: trade paperwork and customs compliance, operator-run
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 4964
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/freight-forwarding-brokerages-agencies/1209/
+      text: IBISWorld Canada, Freight Forwarding Brokerages & Agencies NAICS 48851CA, 4,964 businesses
+        in 2025; industry acts as intermediary between shippers and carriers and companies are generally
+        freight forwarders, marine shipping agents or customs brokers. Separately CBSA list showed 428
+        licensed customs broker entries on opened page, a narrower licensed subset
+    incumbent_software: Descartes Canadian Customs Brokerage (formerly ITMR4) for Canadian customs brokers/forwarders,
+      with CARM, ACI/e-manifest and K84 features; CargoWise also marketed for Canadian forwarders
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Descartes vendor page says Canadian customs brokerage processes are becoming more complex
+        and demanding, pushing digitization/automation of manual processes; vendor-seeded paraphrase,
+        not independent operator complaint
+      urls:
+      - https://www.descartes.com/resources/knowledge-center/descartes-canadian-customs-brokerage
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Federal CBSA licensing for customs brokers, Customs Act/CARM accounting, ACI/e-manifest, release/accounting
+        and importer liability; Quebec CTQ intermediary registration can also catch forwarders for heavy-vehicle
+        transport
+    recurring_revenue: partly
+    software_saturation: crowded

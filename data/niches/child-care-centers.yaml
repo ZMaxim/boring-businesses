@@ -32,7 +32,8 @@ regions:
       label: unlabeled
     incumbent_software: Brightwheel, Procare, Playground
     pain_signals:
-    - text: Owners report Procare outages and billing/support issues; Brightwheel pushy sales and painful migration
+    - text: Owners report Procare outages and billing/support issues; Brightwheel pushy sales and painful
+        migration
       urls:
       - https://www.reddit.com/r/ECEProfessionals/comments/1km1len/procare_to_brightwheel/
       flags:
@@ -43,3 +44,28 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 14523
+      label: verified
+      source_url: https://www150.statcan.gc.ca/n1/daily-quotidien/250319/t001b-eng.htm
+      text: 'Statistics Canada, Canadian Survey on the Provision of Child Care Services, 2024: 14,523
+        centre-based child care providers in Canada (children aged 12 and younger, as of April 8, 2024;
+        excludes licensed and unlicensed home-based providers)'
+    incumbent_software: Lillio (formerly HiMama), Brightwheel, Storypark, Digital Childcare, CentreBloom
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Ontario centres struggle to recruit and retain qualified early childhood educators;
+        Ontario''s Auditor General reported many CWELCC centres operating below licensed capacity in 2023
+        due in part to staffing shortages and waitlist management difficulties.'
+      urls:
+      - https://brocku.ca/brock-news/2026/11/opinion-jaime-barratt-and-ramanpreet-kaur-bains-discuss-ontarios-child-care-wage-freeze/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial/territorial licensing governs ratios, staff qualifications, health/safety and inspections;
+        federal-provincial Canada-wide Early Learning and Child Care (CWELCC) agreements add fee, wage
+        and reporting conditions for participating centres, with rules varying by province.
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -43,3 +43,33 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.researchupon.com/industries/61161
+      text: 'unknown: no combined Canadian count for dance + martial arts + music studios verified; proxies
+        only — 1,543 Canadian employer establishments in NAICS 61161 fine arts schools (dance, music,
+        art, drama, photography; sole operators excluded, year not stated on page) and 2,217 in NAICS
+        61162 athletic instruction (includes martial arts but also hockey, gymnastics, riding etc.), so
+        neither is promoted to count and they should not be summed as the niche'
+    incumbent_software: Jackrabbit Dance, Studio Pro, The Studio Director, Amilia, Mindbody
+    pain_signals:
+    - flags:
+      - paraphrase
+      - no-operator-complaint
+      text: 'Paraphrase: Canadian dance studio guidance describes seasonal enrolment revenue against year-round
+        rent/payroll, underpricing pressure, and heavy owner administrative workload (parent communication,
+        tuition tracking, scheduling, competition planning); no direct operator complaint/forum post was
+        verified.'
+      urls:
+      - https://canadadances.ca/blog/run-a-profitable-dance-studio-canada
+    buyer: ''
+    regulation:
+      level: light
+      note: No single federal licence to teach dance/music/martial arts in Canada; provincial/municipal
+        business licensing, child-protection/vulnerable-sector checks, insurance, facility/fire rules
+        and GST/HST/PST apply, with martial-arts and music instruction largely association/credential-based
+        rather than statutorily licensed.
+    recurring_revenue: partly
+    software_saturation: some

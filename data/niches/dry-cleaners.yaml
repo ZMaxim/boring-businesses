@@ -43,3 +43,29 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 2115
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/dry-cleaners/1730/
+      text: 'IBISWorld Canada, Dry Cleaners (NAICS 81232CA), 2025: 2,115 businesses providing dry-cleaning
+        and laundering services, including drop-off/pick-up sites and specialty garment cleaning'
+    incumbent_software: CleanCloud, SMRT Systems, Geelus and Enlite listed on Canadian dry-cleaning software
+      directories (Capterra Canada/GetApp Canada)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - no-operator-complaint
+      text: No Canada-specific dry-cleaner operator complaint was found; IBISWorld's public summary attributes
+        pressure to casual workwear and efficient home laundry reducing demand for professional garment
+        care
+      urls:
+      - https://www.ibisworld.com/canada/industry/dry-cleaners/1730/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal Environment and Climate Change Canada PERC regulations for facilities using tetrachloroethylene
+        (handling, recovery, spill prevention, records and annual reporting under CEPA), plus provincial/municipal
+        business, workplace-safety, waste and in some provinces training requirements
+    recurring_revenue: partly
+    software_saturation: some

@@ -60,3 +60,29 @@ regions:
         and utility locating is required before digging. https://www.wexfordins.com/post/do-i-need-a-license-or-certification-to-operate-a-fence-contracting-business'
     recurring_revenue: partly
     software_saturation: crowded
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/2389
+      text: 'unknown: fence installation is not counted separately; proxy only — ISED Canadian Industry
+        Statistics reports 50,801 establishments in 2025 for NAICS 2389 Other specialty trade contractors,
+        a broader group including site preparation, crane rental, fence installation, sandblasting and
+        steeplejack work, so it must not be used as the fence count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Broader Canadian construction pain, not fence-specific: KPMG/CCA 2025 survey of 265 Canadian
+        construction companies found 78% experiencing skilled-worker shortage and 70% saying it affected
+        bidding/deadlines.'
+      urls:
+      - https://building.ca/construction-sector-ramping-up-tech-investments-to-address-labour-gap-kpmg-survey/
+    buyer: ''
+    regulation:
+      level: light
+      note: No provincial licence for deck/fence builders outside Quebec found; Quebec renovation contractors
+        need RBQ licence, and municipal fence height/pool-enclosure/property-line and utility-locate rules
+        apply locally.
+    recurring_revenue: 'no'
+    software_saturation: unknown

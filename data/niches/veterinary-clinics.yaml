@@ -42,3 +42,33 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 4328
+      label: verified
+      source_url: https://www.canadianveterinarians.net/about-cvma/latest-news/economic-impact-study-2024-update/
+      text: 'Canadian Veterinary Medical Association (with MNP): 4,328 accredited veterinary practice
+        facilities in Canada in 2023-24.'
+    incumbent_software: ezyVet (evidenced by Canadian veterinary reviewers on Capterra Canada)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: CVMA said practice owners and employers are struggling to hire and retain veterinary
+        professionals and paraprofessionals amid a structural veterinarian supply deficit projected to
+        2031.'
+      urls:
+      - https://www.veterinarypracticenews.ca/cvma-calls-on-federal-government-to-address-severe-workforce-shortage/
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: A Canadian registered veterinary technologist''s 2025 ezyVet review complained
+        of repeated inventory-management and billing problems and said the system was tedious and time-consuming,
+        harming efficiency.'
+      urls:
+      - https://www.capterra.ca/software/99977/ezyvet-cloud-vet-software?page=3
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Veterinarians and practice facilities are licensed/accredited provincially; federal rules
+        apply to drugs, controlled substances, animal health/reportable diseases and food-animal practice.
+    recurring_revenue: partly
+    software_saturation: some

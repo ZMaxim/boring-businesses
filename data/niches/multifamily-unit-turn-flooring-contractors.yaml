@@ -26,12 +26,17 @@ regions:
   US:
     operators:
       count: null
-      text: 'unknown for multifamily specialists: no public count isolates flooring contractors that serve apartment turns. Parent industry: 17,989 employer establishments in NAICS 238330 Flooring Contractors (Census CBP 2023, via naicscodes.org), up 9.4% since 2018; 96% have fewer than 20 employees'
+      text: 'unknown for multifamily specialists: no public count isolates flooring contractors that serve
+        apartment turns. Parent industry: 17,989 employer establishments in NAICS 238330 Flooring Contractors
+        (Census CBP 2023, via naicscodes.org), up 9.4% since 2018; 96% have fewer than 20 employees'
       source_url: https://naicscodes.org/code/238330-flooring-contractors/
       label: unknown
-    incumbent_software: Comp-U-Floor (multi-family module), QFloors (multi-family dealers), Turn One; VendoPlanner
+    incumbent_software: Comp-U-Floor (multi-family module), QFloors (multi-family dealers), Turn One;
+      VendoPlanner
     pain_signals:
-    - text: 'No multifamily-specific complaint found. General flooring businesses: flooring business in r/Flooring (Apr 2026) on QFloors: "it was the worst decision we ever made for our company." and on onboarding "Getting an email response from them was absolutely impossible"'
+    - text: 'No multifamily-specific complaint found. General flooring businesses: flooring business in
+        r/Flooring (Apr 2026) on QFloors: "it was the worst decision we ever made for our company." and
+        on onboarding "Getting an email response from them was absolutely impossible"'
       urls:
       - https://www.reddit.com/r/Flooring/comments/1srtuag/qfloors_software/
       flags:
@@ -43,3 +48,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://prismdb.ca/blog/how-many-contractors-in-canada
+      text: 'unknown: no Canadian count found for multifamily unit-turn flooring contractors as a distinct
+        niche; it appears to sit inside general flooring/renovation work rather than a separately counted
+        Canadian trade. Proxy only: PrismDB counted about 7,800 flooring-and-tile contractor businesses
+        in Canada in December 2026, all flooring/tile work, not apartment turns.'
+    incumbent_software: Cyncly Flooring (RFMS), MeasureSquare, Jobber, Yeeha (evidenced for Canadian flooring
+      stores/contractors generally; none evidenced specifically for multifamily turns in Canada)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian multifamily-turn flooring operator complaint found in free public search.
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Quebec: RBQ contractor licence required for construction/renovation work, subclass 9 finishing
+        covers floor coverings; other provinces generally license specific trades/cities rather than flooring
+        specifically, with building code, condo/strata and landlord-tenant rules affecting unit-turn work.'
+    recurring_revenue: partly
+    software_saturation: some

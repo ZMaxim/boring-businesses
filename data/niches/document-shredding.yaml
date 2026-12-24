@@ -65,3 +65,27 @@ regions:
         specification.
     recurring_revenue: 'yes'
     software_saturation: some
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: no Canada-specific operator count found in free public sources; niche exists (e.g.
+        Shred-it, Blue-Pencil, EnviroShred, Urban Impact) but is not separated in a distinct Canadian
+        NAICS/IBISWorld Canada category located, so no proxy promoted'
+    incumbent_software: Descartes Route Planner (evidenced for Shred-it fleet, old/vendor-reported); O'Neil
+      RSSQL reported by a Winnipeg records/shredding operator
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian operator complaint/forum signal found in free public search; evidence located
+        was vendor/customer compliance material only
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Federal PIPEDA secure-disposal expectations plus provincial privacy/health-record laws (e.g.
+        Ontario PHIPA context); NAID AAA/i-SIGMA certification is market-standard but not a federal licence;
+        chain-of-custody and certificates of destruction are central
+    recurring_revenue: 'yes'
+    software_saturation: few

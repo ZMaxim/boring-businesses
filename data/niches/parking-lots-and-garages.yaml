@@ -44,3 +44,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 391
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/parking-lots-garages/1739/
+      text: 'IBISWorld Canada, 2025: 391 Parking Lots & Garages businesses (NAICS 81293CA), operators
+        providing hourly/daily/monthly parking via ownership, lease or management contract; business count,
+        not facility/space count'
+    incumbent_software: PayByPhone, HonkMobile, Hangtag (Impark), Indigo, ZipBy, ParkPlus, EasyPark (evidenced
+      in BC/Canada parking use)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      - no-operator-complaint
+      text: 'BC customer-side complaint evidence: drivers face fragmented operator-specific parking apps,
+        convenience fees, enforcement/ticketing friction, privacy concerns and fake QR-code scams enabled
+        by inconsistent payment flows; no operator complaint was found'
+      urls:
+      - https://www.bitsandbonds.ca/post/bc-parking-apps-failure
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Primarily municipal: zoning, business licensing, signage/enforcement, accessible-parking
+        and rate/tax rules vary by city, with provincial consumer-protection, privacy (PIPEDA/provincial)
+        and building/fire-code rules for garages'
+    recurring_revenue: partly
+    software_saturation: crowded

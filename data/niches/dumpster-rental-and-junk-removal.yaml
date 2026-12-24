@@ -43,3 +43,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://mynextbusiness.app/ca/ideas/dumpster-rental-small-bin-trailer/
+      text: 'unknown: no dumpster/junk-only Canada count verified on an opened page (one source page rate-limited
+        on open); proxy only: Statistics Canada Canadian Business Counts via a secondary page reported
+        NAICS 562110 Waste collection at 1,300 businesses with employees and 887 without, July 2025, which
+        includes all waste collection, not just dumpster/junk, so not promoted'
+    incumbent_software: E-Trip (CAD-priced roll-off/waste dispatch); Jobber (Canadian field-service software
+      listing junk removal); Dumpster Controls (states USA and Canada availability)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Ontario dumpster/junk operator paraphrased: disposal fees, fuel, truck repairs, distance/route
+        density and idle bins can make busy-looking rentals unprofitable; fixed overhead continues when
+        bins sit unused'
+      urls:
+      - https://firstresponsejunkremoval.substack.com/p/i-did-175000-in-revenue-my-first
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Provincial waste-transportation permissions and municipal licensing; Ontario example: Environmental
+        Protection Act, Regulation 347 and O. Reg. 119/25 registration for waste transportation systems,
+        plus CVOR/commercial-vehicle rules and licensed disposal sites'
+    recurring_revenue: partly
+    software_saturation: some

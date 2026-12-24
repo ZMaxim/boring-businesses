@@ -43,3 +43,32 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/mental-health-substance-abuse-clinics/1568/
+      text: 'unknown: no count of Canadian therapy/counselling practices (including solo private practices)
+        found. Proxy: IBISWorld estimated 661 Mental Health & Substance Abuse Clinics businesses in Canada
+        in 2026 (NAICS 62142CA outpatient clinics), which is not the same population as private therapy/counselling
+        practices, so it is not promoted.'
+    incumbent_software: Jane App (used by a Canada-wide therapy collective for scheduling, charting, telehealth,
+      billing and invoicing)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: A Canadian private-practice podcast for therapists framed owner-dependence and
+        small administrative oversights as sources of lost revenue and unsustainable practice operations;
+        host sells practice-building services.'
+      urls:
+      - https://podscan.fm/podcasts/the-build-your-private-practice-podcast
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Regulation is provincial and title-specific: psychotherapists/psychologists/social workers
+        are regulated colleges in some provinces, while counsellor titles are not uniformly regulated
+        across Canada; privacy law (PIPEDA/provincial health-privacy statutes) and insurer billing rules
+        apply.'
+    recurring_revenue: partly
+    software_saturation: some

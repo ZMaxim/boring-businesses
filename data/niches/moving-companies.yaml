@@ -34,7 +34,8 @@ regions:
       label: unlabeled
     incumbent_software: SmartMoving, Supermove, MoveitPro
     pain_signals:
-    - text: SmartMoving called expensive with clunky inventory entry; Supermove criticised for cost and weak reporting/payroll
+    - text: SmartMoving called expensive with clunky inventory entry; Supermove criticised for cost and
+        weak reporting/payroll
       urls:
       - https://www.capterra.com/p/180048/SmartMoving-Software/reviews/
       flags:
@@ -45,3 +46,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 2637
+      label: estimate
+      source_url: https://WWW.IBISWORLD.COM/canada/number-of-businesses/moving-services/1154/
+      text: 'IBISWorld Canada, 2025: 2,637 Moving Services businesses (moving/relocation including trucking/shipping
+        household, institutional and commercial goods; largest AMJ Campbell)'
+    incumbent_software: Movegistics CRM (states trusted by movers in USA and Canada), Elromco MoveBoard
+      (US and Canada movers)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      - no-operator-complaint
+      text: 'Paraphrase, customer-side: Canadian Association of Movers complaints guidance centres on
+        lost/damaged goods, late delivery and higher-than-quoted cost, and notes labour/supply issues
+        causing delays and extra storage costs'
+      urls:
+      - https://www.mover.net/node/9023
+    buyer: ''
+    regulation:
+      level: light
+      note: No national mover licence; Ontario does not license moving companies, but Consumer Protection
+        Act rules require written contracts over $50, cap charges at estimate +10% without agreement,
+        and bar holding goods for extra payment; provincial carrier safety (e.g. CVOR over 4,500kg) and
+        other provinces' consumer/permit rules vary
+    recurring_revenue: 'no'
+    software_saturation: crowded

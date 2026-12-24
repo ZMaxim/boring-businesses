@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Booqable, EZRentOut, VQ Rental
     pain_signals:
-    - text: Rentman reported to have bugs, pricing and export problems; AV/lighting rental owners call tools a 'software nightmare'
+    - text: Rentman reported to have bugs, pricing and export problems; AV/lighting rental owners call
+        tools a 'software nightmare'
       urls:
       - https://www.reddit.com/r/livesound/comments/1m6pmcy/software_nightmare/
       flags:
@@ -42,3 +43,29 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 296
+      label: unlabeled
+      source_url: https://www.researchupon.com/reports/5323-general-rental-centres
+      text: 'Statistics Canada, December 2023, via Researchupon: 296 Canadian general rental centre establishments
+        (NAICS 5323) with employees; excludes heavy construction/industrial equipment rental (NAICS 53241,
+        a different broader proxy not promoted into count)'
+    incumbent_software: Latner Software, Texada Software, Renterra, Wynne Systems, InTempo Software, Point
+      of Rental Software (listed for Canadian equipment-rental operators)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Canadian Rental Association and Cooper Equipment Rentals representatives described labour
+        shortages/retention, economic uncertainty/tariffs/taxes/interest rates, sustainability costs for
+        smaller firms, safety, theft and fleet-management difficulty, and rental being behind on technology
+      urls:
+      - https://www.canadianrentalservice.com/2025-outlook-for-canadas-rental-industry/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Mainly provincial occupational health and safety/equipment inspection, maintenance-record
+        and operator-training rules (e.g. BC OHS Regulation, Alberta OHS Code), plus municipal business
+        licensing/zoning and federal/provincial tax and transport rules where applicable
+    recurring_revenue: partly
+    software_saturation: crowded

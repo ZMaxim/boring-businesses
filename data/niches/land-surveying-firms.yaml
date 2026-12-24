@@ -42,3 +42,29 @@ regions:
       note: needed for property deals and permits, compliance
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/surveying-mapping-services/1407/
+      text: 'unknown: no Canada-wide count of land-surveying firms only found; proxy only - IBISWorld
+        Canada 2026 counted 1,714 businesses in broader Surveying & Mapping Services (NAICS 54137CA) including
+        cadastral, topographic, hydrographic, photogrammetry and mapping, so not promoted to count'
+    incumbent_software: MicroSurvey CAD, FieldGenius and STAR*NET (MicroSurvey Software, West Kelowna,
+      BC)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: GoGeomatics reports licensed surveyors retiring with few replacements, land surveyors
+        among hardest roles to recruit in its Canadian workforce survey, and long licensing/articling/exam
+        paths deterring entrants.'
+      urls:
+      - https://gogeomatics.ca/who-will-build-the-future-geomatics-workforce-missing-from-canadas-infrastructure-ambitions/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincially licensed/self-regulated land surveyors with exclusive boundary scope; separate
+        federal Canada Lands Surveyor commission/licence under Canada Lands Surveyors Act for Canada Lands
+        (territories, national parks, Indigenous lands).
+    recurring_revenue: 'no'
+    software_saturation: crowded

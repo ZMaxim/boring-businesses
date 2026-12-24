@@ -27,12 +27,16 @@ regions:
   US:
     operators:
       count: 1283
-      text: 'estimate: 1,283 company matches for seal coating contractors (RevenueBase, Nov 2026, a B2B data vendor''s description match). No federal count isolates sealcoating; IBISWorld counts 138,636 paving businesses (2026), which also includes driveway and parking-lot paving'
+      text: 'estimate: 1,283 company matches for seal coating contractors (RevenueBase, Nov 2026, a B2B
+        data vendor''s description match). No federal count isolates sealcoating; IBISWorld counts 138,636
+        paving businesses (2026), which also includes driveway and parking-lot paving'
       source_url: https://revenuebase.ai/companies/seal-coating-contractors/united-states
       label: estimate
     incumbent_software: Jobber, QuoteIQ, GoPave, SaaSphalt
     pain_signals:
-    - text: 'Sealcoating and line striping owner on r/WhichCRM (May 2026): "I need to present all three options to my clients in ONE PDF"; says the current tool cannot build multiple package options with editable line items for one property'
+    - text: 'Sealcoating and line striping owner on r/WhichCRM (May 2026): "I need to present all three
+        options to my clients in ONE PDF"; says the current tool cannot build multiple package options
+        with editable line items for one property'
       urls:
       - https://www.reddit.com/r/WhichCRM/comments/1tiyrls/an_estimate_platform_with_options_packages_in_one/
       flags: []
@@ -42,3 +46,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.researchupon.com/industries/238990
+      text: 'unknown: no Canada count for sealcoating/line-striping alone found. Proxy only: opened page
+        reports 11,410 Canadian establishments with employees in NAICS 238990 all other specialty trade
+        contractors, year not stated, which includes asphalt coating/sealing/paving of private lots plus
+        many unrelated trades; line painting is classified elsewhere, so proxy not promoted to count'
+    incumbent_software: Jobber (Canadian general field-service vendor sold to Canadian trades; no asphalt-specific
+      Canadian incumbent evidenced)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian operator complaint specific to sealcoating/line-striping was found in free public
+        search
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial/municipal contractor and business licensing varies; Quebec construction licensing
+        via RBQ where applicable, municipal permits/bylaws for lots and road work; no national sealcoating
+        licence evidenced
+    recurring_revenue: partly
+    software_saturation: some

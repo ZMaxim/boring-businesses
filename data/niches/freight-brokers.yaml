@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Rose Rocket, Turvo, Revenova
     pain_signals:
-    - text: Small brokers call TMS tools complex, buggy and slow to add features; Rose Rocket criticised for per-record pricing
+    - text: Small brokers call TMS tools complex, buggy and slow to add features; Rose Rocket criticised
+        for per-record pricing
       urls:
       - https://www.reddit.com/r/FreightBrokers/comments/1ik8j2x/anyone_use_rocket_rocket_platform_that_launched/
       flags:
@@ -42,3 +43,29 @@ regions:
       note: office-based brokerage, but recurring and compliance-bound
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.truckerpro.ca/insights/regulations/freight-broker-licence-canada
+      text: 'unknown: Canada has no single national freight-broker licence/register verified, so no national
+        broker count; proxy IBISWorld NAICS 48851CA freight forwarding brokerages/agencies includes forwarders,
+        marine agents and customs brokers and is not a pure freight-broker count'
+    incumbent_software: TruckerPro for Brokers, LoadnShip TMS, Routelo and Rose Rocket are marketed to
+      Canadian freight brokers/brokerages
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Canadian carrier-facing guidance warns double brokering/re-brokering can leave the delivering
+        carrier unpaid and that fraudsters copy Canadian carrier identifiers such as CVOR/NSC numbers;
+        paraphrased, not a direct broker forum complaint
+      urls:
+      - https://freightfactorready.ca/guides/freight-factoring-scams
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal freight-broker licence found in Motor Vehicle Transport Act; Quebec requires transport
+        service intermediaries for heavy-vehicle transport to be on CTQ list, other provinces checked
+        license truck operators not brokers; US loads require FMCSA broker registration/financial security
+    recurring_revenue: partly
+    software_saturation: crowded

@@ -45,3 +45,28 @@ regions:
       note: care need, regulation, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 7304
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/home-care-providers/1579/
+      text: 'IBISWorld Canada, 2026 estimate: 7,304 businesses in Home Care Providers (NAICS 62161CA),
+        including home healthcare/nursing, hospice, therapy, homemaker and companion services; not a Statistics
+        Canada count.'
+    incumbent_software: AlayaCare; Procura (legacy, being migrated to AlayaCare at ParaMed in Canada)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: HealthCareCAN reported persistent personal support worker shortages among members
+        including home care providers, despite recruitment and training efforts, with a national PSW shortage.'
+      urls:
+      - https://www.healthcarecan.ca/portfolio_item/healthcarecan-submission-to-cimm-study-dec2026/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincially funded/contracted and provincially regulated delivery; professional licensing
+        for nurses/therapists, privacy law (federal PIPEDA and provincial health-privacy statutes such
+        as Ontario PHIPA), employment and occupational health rules; no single federal home-care agency
+        licence.
+    recurring_revenue: 'yes'
+    software_saturation: some

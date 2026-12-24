@@ -43,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.statcan.gc.ca/o1/en/plus/5329-working-out-numbers-your-gym-resolution
+      text: 'unknown: Statistics Canada proxy is 9,493 fitness and recreational sports centre locations
+        in June 2023, a broader industry also including gymnasiums, weight-training centres, pools, skating
+        rinks and spas; locations are not gym/studio operators, proxy not promoted'
+    incumbent_software: Mindbody, ABC Glofox, Zen Planner, Wodify, PushPress, Gymdesk, Memberora and others
+      listed for Canadian owners in a 2026 Canada pricing comparison (vendor-published, mostly USD pricing)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: Fitness Industry Council of Canada told Parliament COVID closures/restrictions left facilities
+        operating far below pre-COVID levels, with fixed costs/rent and monthly losses despite supports
+      urls:
+      - https://openparliament.ca/committees/health/43-2/28/scott-wildeman-1/only/
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly provincial consumer-contract, employment, public-health and municipal licensing rules;
+        no federal gym-operator licence evidenced
+    recurring_revenue: 'yes'
+    software_saturation: crowded

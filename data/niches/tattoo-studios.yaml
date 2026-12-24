@@ -43,3 +43,26 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.statcan.gc.ca/o1/en/plus/6625-ink-tattoos
+      text: 'unknown: Statistics Canada Dec 2023 counted 4,263 employer businesses plus 13,114 non-employer
+        businesses in other personal care services, which includes tattooing plus tattoo removal, tanning,
+        piercing/body modification and hair replacement/removal, so not a tattoo-studio count'
+    incumbent_software: Square Appointments, Fresha, Vagaro
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Canadian tattoo-studio operator complaint found on free public pages searched; sources
+        found were licensing/health-inspection guides and vendor pages
+      urls: []
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No national tattoo-artist licence; provincial public-health personal-service-setting rules
+        (e.g. Ontario O. Reg. 136/18 notice, infection control, invasive-procedure records) plus municipal
+        business/PSS licensing and insurance requirements vary by city
+    recurring_revenue: 'no'
+    software_saturation: some

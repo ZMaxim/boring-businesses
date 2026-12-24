@@ -28,10 +28,13 @@ regions:
   US:
     operators:
       count: 16565
-      text: 16,565 structural pest control companies (NPMA 2025); Census counted 16,535 employer establishments in NAICS 561710 Exterminating and Pest Control Services (CBP 2023, via naicscodes.org), up 12.4% since 2018, 88% with fewer than 20 employees
+      text: 16,565 structural pest control companies (NPMA 2025); Census counted 16,535 employer establishments
+        in NAICS 561710 Exterminating and Pest Control Services (CBP 2023, via naicscodes.org), up 12.4%
+        since 2018, 88% with fewer than 20 employees
       source_url: https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/
       label: unlabeled
-    incumbent_software: FieldRoutes (not published; Capterra lists from $350/month), PestPac (quote-based), GorillaDesk ($49/$99/$149 per route per month)
+    incumbent_software: FieldRoutes (not published; Capterra lists from $350/month), PestPac (quote-based),
+      GorillaDesk ($49/$99/$149 per route per month)
     pain_signals:
     - text: Owners report FieldRoutes payment fees, buggy rollouts and support loops
       urls:
@@ -44,3 +47,29 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: 1368
+      label: verified
+      source_url: https://www.statcan.gc.ca/o1/en/plus/1913-de-bug-these-data-numbers-pest-control-canadas-buildings
+      text: 'Statistics Canada, June 2022: 1,368 businesses nationwide in exterminating and pest control
+        services, up from 1,320 in June 2021; about half reported staff numbers.'
+    incumbent_software: GorillaDesk, FieldRoutes, PestPac by WorkWave, Briostack, Jobber (named in a Canadian
+      pest-control software guide; PestPac markets include Canada)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Paraphrase: Statistics Canada noted in 2022 that exterminating/pest businesses travel to
+        job sites and faced fuel-price increases, while the broader administrative/support industry projected
+        rising transport costs, inflation problems and recruiting/retention challenges.'
+      urls:
+      - https://www.statcan.gc.ca/o1/en/plus/1913-de-bug-these-data-numbers-pest-control-canadas-buildings
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Federal Pest Control Products Act/PMRA product registration plus provincial licensing of both
+        business and applicator/exterminator (e.g. Ontario operator + exterminator licences under Pesticides
+        Act/O. Reg. 63/09, with category limits, records and insurance); rules and classes vary by province.
+    recurring_revenue: 'yes'
+    software_saturation: crowded

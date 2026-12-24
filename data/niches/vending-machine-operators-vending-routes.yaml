@@ -23,17 +23,22 @@ boring:
       result: pass
       reason: ''
   verdict: Boring
-  reason: 'Passes all five, mildly short on (2): snacks are wanted, but the route is a steady operator business'
+  reason: 'Passes all five, mildly short on (2): snacks are wanted, but the route is a steady operator
+    business'
 regions:
   US:
     operators:
       count: 2564
-      text: 2,564 vending machine operator businesses (IBISWorld 2026, down 1.3% a year 2021–2026; employer businesses, so one-person operators are not counted); Census counts 3,227 employer establishments (NAICS 454210, 2023, via search summary)
+      text: 2,564 vending machine operator businesses (IBISWorld 2026, down 1.3% a year 2021–2026; employer
+        businesses, so one-person operators are not counted); Census counts 3,227 employer establishments
+        (NAICS 454210, 2023, via search summary)
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/vending-machine-operators/1113/
       label: unlabeled
     incumbent_software: VendSoft, Nayax, Cantaloupe; PARlevel
     pain_signals:
-    - text: 'Vending operator on r/vending (Jul 2024): Nayax is "lacking in so many other areas. For instance, there is no warehouse inventory management component, so we are continuing to do all of that work manually via Excel."'
+    - text: 'Vending operator on r/vending (Jul 2024): Nayax is "lacking in so many other areas. For instance,
+        there is no warehouse inventory management component, so we are continuing to do all of that work
+        manually via Excel."'
       urls:
       - https://www.reddit.com/r/vending/comments/1dthxmo/inventory_management_solutions/
       flags: []
@@ -43,3 +48,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 756
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/vending-machine-operators/1113/
+      text: 'IBISWorld Canada, 2026: 756 businesses in Vending Machine Operators in Canada (NAICS 45421CA),
+        establishments owning/stocking/servicing vending machines, excluding soft-drink producers'' own
+        machines'
+    incumbent_software: VendInventory (Toronto-built route/inventory software, works with Nayax and Cantaloupe
+      readers); Nayax Core; Cantaloupe Seed
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Canadian vending guidance notes cashless fees combine percentage/per-transaction
+        charges plus monthly per-machine platform fees, and small ticket sizes make per-transaction fees
+        materially affect net contribution, while consumers increasingly expect tap payment.'
+      urls:
+      - https://vendingcanada.ca/the-complete-guide-to-vending-services-in-canada-2026-edition/
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal vending-operator licence evidenced; provincial/municipal business, food-handling,
+        labelling, tax and location rules apply, with payment-device/currency standards affecting machines.
+    recurring_revenue: 'yes'
+    software_saturation: some

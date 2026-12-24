@@ -43,3 +43,32 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://coolcode.ca/businessbench/records/54135/
+      text: 'unknown: no home-inspector-only Canada count verified; proxy only — Statistics Canada Financial
+        Performance Data via ISED covers 2,178 Canadian businesses in 2024 for NAICS 54135 Building inspection
+        services with $30,000-$5 million revenue, a broader building-inspection category and revenue-banded
+        sample, not a home-inspector census'
+    incumbent_software: Spectora, ISN, HomeGauge, Expert Check (Canadian-built), Horizon by Carson Dunlop
+      (closing Dec 15, 2026 per vendor comparison)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Canadian vendor comparison claims inspectors are reconsidering tools after acquisitions/price
+        increases/client-portal offers, and that US tools lack CAD billing; this is vendor-seeded, not
+        an independent operator complaint.
+      urls:
+      - https://www.expertcheck.app/blog/inspection-software-comparison-canada-2026.html
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No national licence. BC and Alberta require provincial home-inspector licensing (Alberta also
+        licenses the business); Quebec RBQ residential building inspector certificate becomes mandatory
+        Oct 1, 2027; Ontario Home Inspection Act, 2017 licensing provisions were not in force as of late
+        2026.
+    recurring_revenue: 'no'
+    software_saturation: crowded

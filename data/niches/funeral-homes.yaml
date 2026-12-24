@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Passare, Halcyon, Parting Pro
     pain_signals:
-    - text: Owners call software fragmented, expensive and poorly supported; Parting Pro criticised for fees
+    - text: Owners call software fragmented, expensive and poorly supported; Parting Pro criticised for
+        fees
       urls:
       - https://www.capterra.com/p/179534/Parting-Pro/reviews/
       flags:
@@ -42,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: 2598
+      label: estimate
+      source_url: https://www.ibisworld.com/canada/industry/funeral-homes/1726/
+      text: 'IBISWorld Canada, 2025: 2,598 businesses in Funeral Homes in Canada (NAICS 81221CA), conducting
+        funerals/preparing deceased, including funeral homes combined with crematories'
+    incumbent_software: FrontRunner Professional (now Tribute Technology; Kingston, Ontario office/Canadian-built
+      suite); Pérennia (Canada-designed funeral/cemetery/crematorium software)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Ontario funeral-sector leaders warn of a deathcare workforce gap from retirements/aging
+        workforce, rural recruitment difficulty, and delayed memorials after direct cremation complicating
+        scheduling.'
+      urls:
+      - https://connectingdirectors.com/ontario-deathcare-workforce-crisis/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Provincial licensing of funeral establishments/directors/embalmers and pre-need/trust rules
+        (e.g. Ontario BAO under FBCSA); no single federal funeral-home licence, requirements differ by
+        province.
+    recurring_revenue: partly
+    software_saturation: some

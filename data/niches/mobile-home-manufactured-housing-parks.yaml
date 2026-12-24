@@ -33,7 +33,8 @@ regions:
       label: unlabeled
     incumbent_software: Rent Manager, ManageAmerica, Renter Insight
     pain_signals:
-    - text: A 200-pad operator calls Rent Manager's UI slow and 'windows 98'; small parks say it is $75+/user/month and run spreadsheets instead
+    - text: A 200-pad operator calls Rent Manager's UI slow and 'windows 98'; small parks say it is $75+/user/month
+        and run spreadsheets instead
       urls:
       - https://www.reddit.com/r/PropertyManagement/comments/1olqd4c/appfolio_for_mhp_mobile_home_park/
       flags:
@@ -42,5 +43,33 @@ regions:
     regulation:
       level: unknown
       note: ''
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://ecotrust.ca/latest/blog/breaking-down-barriers-to-energy-efficiency-in-manufactured-home-communities/
+      text: 'unknown: no national Canada manufactured/mobile-home park count found on an opened page.
+        Proxy only: Ecotrust Canada (2025) says BC has approximately 900 manufactured home parks and over
+        a quarter of Canada''s manufactured homes; BC-only proxy is not promoted into a national count'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      - no-operator-complaint
+      text: 'BC resident-side evidence: restrictive park rules and heat-pump bans linked to park electrical-capacity
+        fears were reported as barriers to retrofits, with residents describing cost pressure from pad
+        rent/utilities and difficulty moving homes; no Canadian park-operator complaint was found'
+      urls:
+      - https://ecotrust.ca/latest/blog/breaking-down-barriers-to-energy-efficiency-in-manufactured-home-communities/
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Provincial tenancy regimes: BC Manufactured Home Park Tenancy Act caps pad-rent increases
+        (annual limit plus proportional levies/utilities, 3 months'' notice) and Ontario Residential Tenancies
+        Act covers mobile-home/land-lease sites with rent-increase, maintenance, termination and tribunal
+        rules; municipal zoning also restricts new/expanded parks'
     recurring_revenue: 'yes'
     software_saturation: unknown

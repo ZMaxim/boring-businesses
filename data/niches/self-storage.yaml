@@ -31,7 +31,8 @@ regions:
       label: unlabeled
     incumbent_software: Storable (SiteLink, storEDGE), Tenant Inc., OpenUnit
     pain_signals:
-    - text: Owners say SiteLink prices rise every year while value falls; UX takes 5–6 clicks; one owner says prices doubled and processing was mandated after a merger
+    - text: Owners say SiteLink prices rise every year while value falls; UX takes 5–6 clicks; one owner
+        says prices doubled and processing was mandated after a merger
       urls:
       - https://www.reddit.com/r/selfstorage/comments/1hwu3f7/software_question/
       flags:
@@ -42,3 +43,28 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/storage-warehouse-leasing/1351/
+      text: 'unknown: IBISWorld Canada 2026 counts 1,757 businesses in broader Storage & Warehouse Leasing
+        (NAICS 53113CA, primarily self-storage, incl. warehouse leasing), not self-storage operators alone;
+        proxy not promoted to count'
+    incumbent_software: SiteLink, storEDGE (Storable), QuickBooks/Sage alongside
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Canadian operators face province-by-province lien/delinquent-tenant rules from general lien/warehousing
+        statutes rather than storage-specific law; notice, advertising and sale procedures differ and
+        an improper sale exposes the operator to a tenant claim (JBW Commercial, 2026).
+      urls:
+      - https://canadianstorageinfo.ca/2026/09/02/province-by-province-basics-zoning-lien-rights-and-tenant-rules/amp/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No federal storage statute; provincial lien law (e.g. Ontario Repair and Storage Liens Act,
+        BC Warehouse Lien Act, Quebec Civil Code), municipal zoning/licensing, provincial insurance rules
+        for tenant protection plans and property-tax assessment.
+    recurring_revenue: 'yes'
+    software_saturation: crowded

@@ -44,3 +44,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www150.statcan.gc.ca/n1/pub/96-325-x/2021001/article/00014-eng.htm
+      text: 'unknown: niche spans CSA plus other direct sales and small-farm size is not defined in source;
+        Statistics Canada 2021 Census of Agriculture (2020 reference year) counted 1,088 farms reporting
+        CSA/food baskets and 25,917 farms reporting any direct sales, neither of which is a small-farm
+        CSA/direct-sales operator count'
+    incumbent_software: Local Line
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: Canadian CSA farmers described struggling to keep members interested and demand not growing
+        past the same share of local-city population, with upfront payment, lack of box choice and narrow
+        pickup windows as model frictions
+      urls:
+      - https://www.country-guide.ca/guide-business/can-covid-19-save-community-supported-agriculture/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial food-premises, meat slaughter/inspection, egg/dairy/poultry marketing-board quota
+        and farm-gate rules vary sharply by province and product; federal Safe Food for Canadians rules
+        apply mainly to interprovincial/import/export and larger processors, labelling and traceability
+        still matter
+    recurring_revenue: 'yes'
+    software_saturation: some

@@ -26,12 +26,14 @@ regions:
   US:
     operators:
       count: null
-      text: 'unknown: no federal count isolates mobile detailers. Census counted 19,807 car wash and detailing employer locations (NAICS 811192, 2023), which includes fixed car washes (via mobiledetailingcost.com)'
+      text: 'unknown: no federal count isolates mobile detailers. Census counted 19,807 car wash and detailing
+        employer locations (NAICS 811192, 2023), which includes fixed car washes (via mobiledetailingcost.com)'
       source_url: https://mobiledetailingcost.com/articles/is-mobile-detailing-oversaturated
       label: unknown
     incumbent_software: Urable, Jobber, Square Appointments; Acuity, Fieldd
     pain_signals:
-    - text: 'Detailing business on Google Play, reviewing the Urable app (Nov 2026): "Way to many updates and everytime after and update I have trouble logging in and have to reset my password."'
+    - text: 'Detailing business on Google Play, reviewing the Urable app (Nov 2026): "Way to many updates
+        and everytime after and update I have trouble logging in and have to reset my password."'
       urls:
       - https://play.google.com/store/apps/details?hl=en_US&id=com.abenssolutions.urable
       flags: []
@@ -41,3 +43,27 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/industry/car-wash-auto-detailing/1695/
+      text: 'unknown: IBISWorld Canada 2026 counts 3,399 Car Wash & Auto Detailing businesses, a broader
+        proxy including fixed conveyor/in-bay/self-serve washes and shops, not mobile detailers alone'
+    incumbent_software: OrbisX (started in Ottawa detailing/tint shop), Jobber, Urable, Square Appointments
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: Canadian mobile detailers face a lean winter as freezing temperatures, short
+        days and customers assuming detailing is warm-weather-only cut exterior bookings, pushing operators
+        to interiors, salt removal and recurring plans'
+      urls:
+      - https://www.oxmotive.co/post/mobile-detailers-stay-booked-canadian-winter
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal/provincial detailer licence found; municipal business licence, water/wastewater
+        and chemical disposal bylaws, insurance and consumer-protection rules vary by province/municipality
+    recurring_revenue: partly
+    software_saturation: some

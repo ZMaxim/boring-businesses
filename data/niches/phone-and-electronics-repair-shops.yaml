@@ -27,12 +27,15 @@ regions:
   US:
     operators:
       count: 1447
-      text: 1,447 cell phone repair businesses (IBISWorld 2025, down 1.8% a year 2020–2025; IBISWorld expects the market to decline over the next five years)
+      text: 1,447 cell phone repair businesses (IBISWorld 2025, down 1.8% a year 2020–2025; IBISWorld
+        expects the market to decline over the next five years)
       source_url: https://www.ibisworld.com/united-states/industry/cell-phone-repair/5802/
       label: unlabeled
     incumbent_software: RepairDesk, RepairShopr, RepairQ
     pain_signals:
-    - text: 'Repair shop poster on r/iPhoneTechs, "RepairDesk Sucks" (about Oct 2024, roughly two years old): "From their so called integrations to their outdated help center to the awful layout and poor tech stack."'
+    - text: 'Repair shop poster on r/iPhoneTechs, "RepairDesk Sucks" (about Oct 2024, roughly two years
+        old): "From their so called integrations to their outdated help center to the awful layout and
+        poor tech stack."'
       urls:
       - https://www.reddit.com/r/iPhoneTechs/comments/1g7ogny/repairdesk_sucks/
       flags:
@@ -43,3 +46,31 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ibisworld.com/canada/number-of-businesses/electronic-computer-repair-services/1702/
+      text: 'unknown: IBISWorld Canada 2025 counts 2,607 Electronic & Computer Repair Services businesses,
+        a broader proxy including computers, office machines, medical/scientific/precision equipment and
+        TVs, not phone/electronics repair shops alone'
+    incumbent_software: RepairDesk (states customers in Canada), ToolboxPOS (CAD-priced for Canadian phone/repair
+      stores)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase, vendor-seeded: federal 2024 Copyright Act repair exception allows bypassing digital
+        locks but does not force manufacturers to sell parts, tools or manuals to independent Canadian
+        shops; only Quebec requires parts/repair-information availability'
+      urls:
+      - https://toolboxpos.ca/blog/right-to-repair-canada
+    buyer: ''
+    regulation:
+      level: light
+      note: No federal repair-shop licence; federal Copyright Act ss.41.12/41.121 repair/interoperability
+        exceptions (2024) and Competition Act refusal-to-supply provisions, Quebec Bill 29 parts/repair-information
+        and warranty rules phased in 2025-2026, provincial consumer-protection/e-waste and municipal business
+        rules elsewhere
+    recurring_revenue: 'no'
+    software_saturation: some

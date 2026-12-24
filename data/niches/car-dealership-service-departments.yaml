@@ -27,12 +27,19 @@ regions:
   US:
     operators:
       count: 16990
-      text: 16,990 franchised light-vehicle dealerships (NADA Data 2025), which wrote more than 276 million repair orders; 90.5% of owners run 1–5 dealerships
+      text: 16,990 franchised light-vehicle dealerships (NADA Data 2025), which wrote more than 276 million
+        repair orders; 90.5% of owners run 1–5 dealerships
       source_url: https://www.nada.org/nada/newsdata/nada-data
       label: unlabeled
-    incumbent_software: Numa, STELLA Automotive AI, Impel, myKaarma (prices not published); Kimoby Voice ($600/month add-on, kimoby.com/pricing); AutoService AI ($499–$1,299 per rooftop/month, vendor comparison page); Botcadence ($299/month)
+    incumbent_software: Numa, STELLA Automotive AI, Impel, myKaarma (prices not published); Kimoby Voice
+      ($600/month add-on, kimoby.com/pricing); AutoService AI ($499–$1,299 per rooftop/month, vendor comparison
+      page); Botcadence ($299/month)
     pain_signals:
-    - text: 'Service advisor in r/serviceadvisors "Phones phones phones" (Sep 2024, about two years old): "When I was hired here all I could hear was how bad we were with call backs, and it feels like my other advisors are actively avoiding it." CDK Global survey article (Feb 2025, vendor-authored, customer-side): "Forty percent of Service customers had this experience" of holds, transfers, callbacks or unanswered calls'
+    - text: 'Service advisor in r/serviceadvisors "Phones phones phones" (Sep 2024, about two years old):
+        "When I was hired here all I could hear was how bad we were with call backs, and it feels like
+        my other advisors are actively avoiding it." CDK Global survey article (Feb 2025, vendor-authored,
+        customer-side): "Forty percent of Service customers had this experience" of holds, transfers,
+        callbacks or unanswered calls'
       urls:
       - https://www.reddit.com/r/serviceadvisors/comments/1fnk0fg/phones_phones_phones/
       - https://www.cdkglobal.com/insights/how-unanswered-calls-hurt-service-department-satisfaction
@@ -46,3 +53,30 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.ourcommons.ca/documentviewer/en/45-1/INDU/meeting-28/evidence
+      text: 'unknown: service departments are not counted separately from dealerships in sources found;
+        niche does not exist as a standalone counted operator class in Canada. Proxy only: CADA told Parliament
+        in 2026 it represents 3,400 franchise new car and truck dealers across Canada writing 31 million
+        repair orders.'
+    incumbent_software: CDK Drive, Reynolds and Reynolds ERA-IGNITE, PBS Systems, Quorum XSellerator,
+      SERTI (Quebec), Dealertrack DMS, DealerSocket
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: AIA Canada identified recruiting/retaining skilled workers, fair access to repair
+        information, and keeping pace with vehicle technology as common collision/mechanical sector concerns.'
+      urls:
+      - https://www.autoserviceworld.com/aia-canada-prioritizes-right-to-repair-skilled-labour-and-research-in-2027/
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial dealer regulation (e.g. Ontario OMVIC under Motor Vehicle Dealers Act 2002, Alberta
+        AMVIC, BC VSA, Quebec OPC) mainly covers sales, not mechanics/repair facilities; service work
+        also under provincial consumer-protection, technician-certification, safety-inspection and OEM
+        warranty/franchise requirements.
+    recurring_revenue: partly
+    software_saturation: crowded

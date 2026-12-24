@@ -42,3 +42,31 @@ regions:
       note: licensing requirement, local
     recurring_revenue: unknown
     software_saturation: unknown
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: https://www.auditor.on.ca/en/content/annualreports/arreports/en23/AR_drivertraining_en23.pdf
+      text: 'unknown: no national Canada driving-school count verified on an opened page; proxy is Ontario
+        Auditor General Dec 2023 reporting 844 Ontario Ministry-licensed Beginner Driver Education schools
+        as of Sep 2023, which excludes other provinces and non-BDE instruction'
+    incumbent_software: DriveOS (serving Ontario, BC, Alberta on its site); DigiSparrow Driving School
+      CRM marketed for Canadian/Ontario BDE schools
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: Ontario audit found limited Ministry oversight, documentation-focused compliance audits, inconsistent
+        follow-up, and mystery shoppers at 11 of 14 schools allowed to shorten/abandon in-car training
+        while still receiving BDE certificates; this is regulator/customer-side evidence, not an operator
+        complaint
+      urls:
+      - https://www.auditor.on.ca/en/content/annualreports/arreports/en23/AR_drivertraining_en23.pdf
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Provincial licensing of schools/instructors; Ontario BDE schools are licensed, must deliver
+        40 hours including at least 10 in-vehicle hours by a licensed instructor, certify online, and
+        face audits/complaints and possible licence revocation
+    recurring_revenue: partly
+    software_saturation: some
