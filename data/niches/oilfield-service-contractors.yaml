@@ -100,6 +100,40 @@ regions:
         note: US oilfield activity generally lower Jan-Mar, builds through remainder of year; commodity/rig-count
           cycle dominates over seasonality (Ensign Energy annual information form)
         source_url: https://www.ensignenergy.com/wp-content/uploads/2026/11/2025-ANNUAL-INFORMATION-FORM.pdf
+    customer_acquisition:
+      discovery_channels:
+        text: 'Onyx Business Development''s vendor guide (2026) says large operators buy only from approved
+          vendors: work typically requires an internal sponsor in operations/procurement, prequalification
+          (often via ISNetworld, Avetta or Veriforce in oil and gas), a signed master service agreement and
+          vendor setup, then staying visible to field supervisors/project managers for work orders and quote
+          requests.'
+        source_url: https://onyxbusinessdevelopment.com/blog/how-to-get-on-approved-vendor-lists/
+        label: unlabeled
+      contract_length:
+        text: 'MSA-plus-work-orders in the filed example: the 2014 Dala Petroleum/Chisholm Partners master
+          service agreement in an SEC filing governs all work under written or oral work orders, runs 12 months,
+          then continues until either party gives at least 30 days'' written notice (not effective until in-progress
+          work is completed or terminated).'
+        source_url: https://www.sec.gov/Archives/edgar/data/845819/000151597114000248/exhibit102.htm
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US oilfield-service customer churn/retention rate was found; approved-vendor
+          status and MSA renewal do not guarantee work orders, and activity-cycle volume swings are not reported
+          as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: OilGasFactoring's vendor guide describes long operator terms as the norm it markets against,
+          using net-60 as its typical example and discussing net-30 vs net-60 and progress/milestone billing
+          for long jobs; terms are set in the MSA and vary by operator.
+        source_url: https://blog.oilgasfactoring.com/late-invoice-payments
+        label: estimate
+      collection_risk:
+        text: OilGasFactoring's vendor guide attributes late payment to operator cash pressure/liquidity chains,
+          vague MSA payment/late-fee/retainage terms and invoice/field-ticket errors, with escalation to demand
+          letters and, where state law supports it, mechanic's/materialman's liens on oil and gas property.
+        source_url: https://blog.oilgasfactoring.com/late-invoice-payments
+        label: unlabeled
   CA:
     operators:
       count: 10802
@@ -162,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

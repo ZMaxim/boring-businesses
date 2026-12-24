@@ -91,6 +91,44 @@ regions:
         note: Demand lower in winter, warmer months higher; northern earthwork/paving slows or stops in winter
           (Quipli State of Rental 2026 / United Rentals seasonality disclosure summary)
         source_url: https://www.quipli.com/resources/state-of-rental-report-2026/
+    customer_acquisition:
+      discovery_channels:
+        text: Rental Growth Systems equipment-rental marketing guide (vendor guide) says homeowners/DIY renters
+          are usually one-off and found primarily through Google Maps/local search and directories for a specific
+          machine near a job, while contractors, builders and commercial accounts rent repeatedly and are
+          developed through direct relationship outreach, repeat-account follow-up, reviews and referral partnerships
+          with complementary construction businesses; Google Ads and featured directory placement are presented
+          as paid options.
+        source_url: https://www.rentalgrowthsystems.com/resources/equipment-rental-marketing
+        label: estimate
+      contract_length:
+        text: Premium Business Lenders equipment-rental funding guide (lender guide, 2026) describes rentals
+          by the day or weekend for general-tool/homeowner work and contractor tickets from hundreds of dollars
+          a day to thousands a month on account terms, i.e. per-rental periods rather than a fixed customer
+          contract term; no typical account-agreement length or auto-renewal is established.
+        source_url: https://premiumbusinesslenders.com/guides/business-funding-for-equipment-rental-companies
+        label: estimate
+      churn:
+        text: 'unknown: no US equipment-rental-shop customer churn/retention rate with period and logo/revenue
+          basis was found in free public sources; repeat contractor accounts versus one-off homeowner rentals
+          in vendor guides are nearest proxies and are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Premium Business Lenders guide (lender guide, 2026): general-tool rental payment is usually
+          by card at the counter with deposits and damage waivers, while construction/industrial contractor
+          customers expect account terms and may pay in 30, 45 or 60 days, leaving contractor receivables
+          running 30-60 days after the machine is back in the yard.'
+        source_url: https://premiumbusinesslenders.com/guides/business-funding-for-equipment-rental-companies
+        label: estimate
+      collection_risk:
+        text: BARR Credit Services heavy-equipment-rental receivables guide (collections-vendor guide, 2026)
+          lists equipment retained beyond the rental period, extension and damage-billing disputes, unpaid
+          delivery charges and customers with project delays/liquidity constraints as common challenges, where
+          the customer may dispute the invoice while still possessing the equipment and the unit is unavailable
+          to other renters; it explicitly does not establish an equipment-rental delinquency percentage.
+        source_url: https://barrcredit.com/beyond-the-rental-agreement-managing-unpaid-invoices-and-commercial-credit-risk-in-heavy-equipment-rental/
+        label: estimate
   CA:
     operators:
       count: 296
@@ -151,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

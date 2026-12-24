@@ -96,6 +96,38 @@ regions:
         note: Summer dip June-August, busier Oct-Feb / January and late Aug-Sep back-to-school surge (Grow
           Therapy/TheraPlatform via PilotPractice, 2026)
         source_url: https://pilotpractice.com/blog/therapy-practice-summer-slump/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Thriveworks November 2025 survey of >2,000 US adults in/recently in/planning therapy, via Mental
+          Wealth Solutions: primary-care provider 39%, friends/family 32%, insurance resources 31%, search
+          engines 28%, online directories/Psychology Today 26% (multiple responses); paid directory/search
+          is secondary to referrals.'
+        source_url: https://mentalwealthsolutions.org/blog/how-therapists-get-first-clients-2026
+        label: unlabeled
+      contract_length:
+        text: Per-session, ordinarily weekly appointments with 24-hour cancellation notice in TMR Mental Health
+          Care PC's 2025 client agreement (NJ/NY sample); no fixed treatment term stated, missed/late-cancel
+          fees apply.
+        source_url: https://tmrmentalhealthcare.com/wp-content/uploads/2025/06/Informed-consent-English.pdf
+        label: unlabeled
+      churn:
+        text: 'Client-logo basis over an episode, not monthly revenue churn: Swift & Greenberg 2012 meta-analysis
+          (~84,000 adult patients) found 19.7% premature dropout; Olfson 2009 US survey found ~22% quit before
+          provider wanted, >70% of dropout after visit 1-2 (via PilotPractice, updated 2026).'
+        source_url: https://pilotpractice.com/blog/client-retention-rate-therapy-practice/
+        label: unlabeled
+      payment_terms:
+        text: Copays/deductibles at visit; insurance usually pays a few weeks after session (illustrated ~4
+          weeks), so practices carry payer float and watch claims unpaid past 30 days (Bomi Health billing
+          vendor guide, reviewed 2026).
+        source_url: https://www.bomihealth.com/blog/private-practice/national/therapist-payroll-float-fee-split
+        label: unlabeled
+      collection_risk:
+        text: Payer denials/rejected claims and slow payers land on the practice (Bomi Health, 2026); TMR
+          sample makes client liable for denied amounts, late fees after 30 days and possible attorney/collection
+          agency referral.
+        source_url: https://www.bomihealth.com/blog/private-practice/national/therapist-payroll-float-fee-split
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -159,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

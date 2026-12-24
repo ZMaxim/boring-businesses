@@ -95,6 +95,42 @@ regions:
         note: Seasonal markets earn 75-80% of annual revenue April-September; even year-round markets (e.g.
           Florida/Arizona) swing 30-40% between peak summer and winter (Pool Founder)
         source_url: https://www.poolfounder.com/pool-service-seasonal-revenue-patterns
+    customer_acquisition:
+      discovery_channels:
+        text: BizBaby vendor guide (checked August 2026) describes organic growth via route visibility to
+          neighbors, customer referrals with a bill credit, Google listing/reviews, green-pool recoveries
+          converting to weekly accounts, and referrals from pool builders, equipment shops, landscapers and
+          estate agents; distinctively, routes/accounts can also be bought through brokers, usually with seller
+          financing.
+        source_url: https://www.bizbaby.com/guides/pool-service/how-to-get-pool-customers
+        label: unlabeled
+      contract_length:
+        text: Pool Founder vendor analysis (2026) says most US pool companies operate month-to-month with
+          30-day cancellation rather than rigid annual contracts, while contract models typically run 6 or
+          12 months, often auto-renewing with 30-60 days' written notice and early-termination fees of one
+          to two months' charges.
+        source_url: https://www.poolfounder.com/contract-vs-no-contract-pool-service
+        label: unlabeled
+      churn:
+        text: Pool Founder vendor analysis (2026), citing DealStream and KMF Business Advisors, gives 80-90%
+          annual customer retention (account/logo basis) for companies using annual service agreements versus
+          75-85% retention / 15-25% annual churn without formal agreements; methodology and sample are not
+          shown on the page.
+        source_url: https://www.poolfounder.com/contract-vs-no-contract-pool-service
+        label: estimate
+      payment_terms:
+        text: Poolio vendor guide (2026) describes monthly recurring residential service billed in advance
+          or at month-end, with autopay on a saved card as the recommended default and payment links for non-autopay
+          accounts; extra work is advised to be billed within 48 hours of completion.
+        source_url: https://usepoolio.com/resources/how-to-collect-overdue-pool-service-invoices
+        label: unlabeled
+      collection_risk:
+        text: Poolio vendor guide (2026) warns balances compound because weekly service continues while unpaid
+          (e.g. 90 days late on a $160/month plan is $480 of labor/chemicals already spent), says 60+ day
+          balances are rarely recovered in full without a conversation and may be paused, put on arrangement
+          or written off, and notes unannounced pauses create chargeback risk.
+        source_url: https://usepoolio.com/resources/how-to-collect-overdue-pool-service-invoices
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -157,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

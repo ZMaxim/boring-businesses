@@ -94,6 +94,41 @@ regions:
         note: Peak wedding months Sep-Oct and May-Jun (Oct most popular, 17% of weddings per The Knot via
           venue guide); winter Jan-Mar trough, Saturdays scarce May-Oct
         source_url: https://www.loftlucia.com/post/chicago-event-space-availability-by-season
+    customer_acquisition:
+      discovery_channels:
+        text: WeddingPro (The Knot/WeddingWire vendor arm) reports roughly 73% of surveyed US couples turned
+          to wedding planning websites like The Knot and WeddingWire during venue search (Venue Selection
+          Study, 781 US couples; Real Weddings Study, 11,646 US couples married in 2022), using three to four
+          resources on average and inquiring with five venues and visiting four; listings/ads on those marketplaces
+          are a paid channel.
+        source_url: https://pros.weddingpro.com/report/what-couples-really-want-from-their-wedding-venues/
+        label: unlabeled
+      contract_length:
+        text: 'Single-date booking contract with a cancellation scale: Planned & Wed''s guide (updated December
+          2026) notes many venue contracts set cancellation charges that grow as the date approaches, e.g.
+          one Dallas hotel charging 20% of minimum revenue at 270+ days out rising to 100% within 90 days;
+          there is no national standard.'
+        source_url: https://plannedandwed.com/guides/wedding-deposits-and-payment-schedule
+        label: unlabeled
+      churn:
+        text: 'unknown: no meaningful public US venue customer churn rate was found; weddings are typically
+          one-off bookings, and repeat corporate/social event rates are not reported as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Planned & Wed's guide (December 2026) found two checked hotel venues asking 20-25% of the estimated
+          total at signing with the final balance due 7-10 days before the wedding (one with 50% three months
+          out and 25% one month out), while noting some venues ask half up front; venue balances are generally
+          due in full before the wedding.
+        source_url: https://plannedandwed.com/guides/wedding-deposits-and-payment-schedule
+        label: estimate
+      collection_risk:
+        text: 'Collection exposure is mainly cancellation/postponement and final-count true-ups rather than
+          post-event receivables: Planned & Wed notes deposits are commonly retained under a cancellation
+          scale and final guest counts are billed days before the event, so most money is collected before
+          the date.'
+        source_url: https://plannedandwed.com/guides/wedding-deposits-and-payment-schedule
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -152,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

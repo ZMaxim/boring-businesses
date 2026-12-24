@@ -97,6 +97,32 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
   GB:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for the UK.
@@ -147,6 +173,32 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for GB; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for GB; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for GB; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for GB; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for GB; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
   IL:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for Israel.
@@ -197,6 +249,32 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for IL; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for IL; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for IL; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for IL; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for IL; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
   US:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for the US.
@@ -253,6 +331,37 @@ regions:
         note: 'unknown: no hoist-specific seasonality source found; demand likely follows moving season but
           that proxy is not promoted to a level'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Move Craft Moving Solutions (US mover/coordinator guide) presents hoisting as rarely standalone:
+          it is planned into a licensed move and written into the mover''s quote/contract, so customers typically
+          reach it through the moving company they hire rather than a separate hoist marketplace; no US channel-share
+          data was found.'
+        source_url: https://movecraftmoving.com/hoisting-service-moving/
+        label: estimate
+      contract_length:
+        text: 'Per-job only in the opened US source: Move Craft says price is quoted per job (pieces, floor
+          height, weight, street access, permits) and the hoist should be named in the move contract; no recurring
+          term, auto-renewal or cancellation standard was established.'
+        source_url: https://movecraftmoving.com/hoisting-service-moving/
+        label: estimate
+      churn:
+        text: 'unknown: hoisting in the US is mostly an add-on to a one-off move in the opened source, so
+          there is no customer base or period over which churn/retention is reported; repeat-move rates were
+          not promoted as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: the opened US source establishes per-job quoting but not when payment is due (deposit,
+          completion or delivery); general moving-company payment rules were not imported to this niche.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no opened US source reported late payment, chargebacks or bad debt for furniture hoisting;
+          Move Craft flags large cash deposits as a consumer red flag, which is not operator collection-loss
+          evidence.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -312,3 +421,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

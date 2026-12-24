@@ -109,6 +109,39 @@ regions:
         note: No credible source found quantifying seasonal demand for tile/grout restoration specifically;
           indoor work suggests limited weather exposure but that is not sourced, so level left unknown
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Franchise-marketing basis only: Sir Grout''s International Franchise Association listing says
+          franchisees (70+ US locations) get a national call center booking appointments, franchisor digital/local
+          marketing campaigns, and claimed referrals/repeat business from homeowners and property managers;
+          independent-operator channel mix and paid-lead dependence are not established by this source.'
+        source_url: https://www.franchise.org/franchise-opportunities/sir-grout/
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no current industry-typical contract term, auto-renewal or cancellation rule was established
+          from opened sources; the nearest proxy is a 2015 single-franchisee dispute referencing a per-job
+          contract/work order with a deposit, which does not establish typical length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no published churn/retention rate was found in opened sources; franchise marketing
+          claims of referrals and repeat business from homeowners/property managers are not a churn measure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Weak single-franchisee basis only: in a 2015 Revdex/BBB-style dispute, one Sir Grout operator
+          stated it always requires a 20% deposit on client contracts, partly for job-specific materials and
+          day-of cancellations; balance timing and commercial terms are not established, and this should not
+          be read as current industry-typical.'
+        source_url: https://www.revdex.com/reviews/sir-grout/5867144
+        label: unlabeled
+      collection_risk:
+        text: 'Weak single-case basis only: the same 2015 Sir Grout dispute involved the customer filing a
+          credit-card dispute/chargeback over the deposit, with the operator stating the deposit was taken
+          from its bank account by the processor; no industry late-payment, bad-debt or chargeback rate is
+          given.'
+        source_url: https://www.revdex.com/reviews/sir-grout/5867144
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -166,3 +199,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

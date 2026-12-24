@@ -97,6 +97,39 @@ regions:
         note: Residential HVAC peaks June-August cooling and December-February heating with spring/fall shoulder
           troughs; plumbing demand is steadier (Manuall seasonal planning guide, Dec 2026)
         source_url: https://manuall.app/library/universal-seasonal-business-planning
+    customer_acquisition:
+      discovery_channels:
+        text: ACHR News reporting a Clear Seas Research/BNP Media homeowner survey in 2024 says 73% selected
+          an HVAC contractor by contacting the same company used in the past and 67% found their HVAC contractor
+          via word of mouth/recommendation including social media, down from 71% in 2023 (HVAC homeowner-survey
+          basis; plumbing not separately covered).
+        source_url: https://www.achrnews.com/articles/print/155046-survey-shows-how-homeowners-choose-their-hvac-contractor
+        label: unlabeled
+      contract_length:
+        text: American Residential Services Pro Service Plan terms auto-renew for successive 1-year periods
+          and may be terminated by either party on 30 days' prior written notice, with possible diagnostic-fee
+          charges for early cancellation in the first 90 days (Elite) or 180 days (Essential) (operator maintenance-plan
+          basis, not standalone jobs).
+        source_url: https://www.ars.com/pro-service-plan/terms-and-conditions
+        label: unlabeled
+      churn:
+        text: 'unknown: no US HVAC/plumbing customer or membership churn rate with period and logo/revenue
+          basis was found; repeat use of a past HVAC company in a homeowner survey is not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Richmond Heating, Cooling & Plumbing terms require payment in full promptly on completion, except
+          non-residential customers with pre-approved credit get 30 days from invoice receipt; yearly auto-renewing
+          service plans may be charged annually or in monthly installments (single-operator terms basis).
+        source_url: https://www.blazerservice.com/terms-and-conditions/
+        label: unlabeled
+      collection_risk:
+        text: Richmond Heating, Cooling & Plumbing terms impose 1.5% per month simple interest on overdue
+          payments plus reasonable attorneys' fees/collection costs, allow work to cease for non-payment,
+          give notice of possible lien rights, and reserve equipment removal/resale on payment default; no
+          incidence rate is stated.
+        source_url: https://www.blazerservice.com/terms-and-conditions/
+        label: unlabeled
   CA:
     operators:
       count: 29100
@@ -165,3 +198,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -94,6 +94,42 @@ regions:
         level: unknown
         note: 'unknown: recurring weekly routes, no sourced seasonal peak/trough quantified'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'FieldClients contractor-marketing guide: contracts come from business accounts sold one by
+          one in open-market/permit cities, city/county franchise-zone RFPs, roll-off work via general/demolition
+          contractors found from permits, and government bids via SAM.gov/state/local portals; private accounts
+          are won at new openings, ownership changes, rate rises, missed pickups or incumbent renewal windows,
+          not mainly via advertised leads.'
+        source_url: https://fieldclients.com/guides/waste-management-contracts/
+        label: unlabeled
+      contract_length:
+        text: 'FieldClients guide, citing WM posted commercial terms as the incumbent example: multi-year
+          business agreements auto-renew for another term; stopping a renewal term of 12+ months requires
+          written notice 90-180 days before expiry, and early exit on 30 days'' notice can trigger liquidated
+          damages of six months'' average charges. Municipal/franchise terms are long and set by the city;
+          roll-off is per project.'
+        source_url: https://fieldclients.com/guides/waste-management-contracts/
+        label: unlabeled
+      churn:
+        text: 'Every/Scuttleblurb investor guide to public majors (WM/Republic/WCN/GFL, not independents):
+          commercial volumes churn at about 9-10% versus low-single digits residential, yet the same source
+          says WM and Republic retain more than 95% of customers every year; basis (logo vs revenue) and exact
+          period for the 9-10% figure are not stated, so the two figures conflict/unreconciled.'
+        source_url: https://every.to/p/an-introduction-to-the-waste-management-business
+        label: estimate
+      payment_terms:
+        text: 'One operator example, WRM published terms: all invoiced amounts due within 15 days of invoice
+          date. No opened source established a single typical term for independent haulers across residential,
+          commercial and municipal work.'
+        source_url: https://wrmco.com/terms-and-conditions/
+        label: unlabeled
+      collection_risk:
+        text: 'WRM published terms: 18% per annum interest on past-due sums, suspension/termination for non-payment
+          after 10 days'' cure notice, attorney/collection costs, liquidated damages on early termination,
+          and a mechanic''s lien on customer equipment/fixtures.'
+        source_url: https://wrmco.com/terms-and-conditions/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -154,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -95,6 +95,39 @@ regions:
         note: Peak May-June (real estate/recreational property), high Jul-Aug, secondary Sep-Oct, slowest
           Jan-Feb/Nov-Dec in cold climates (SepticMind seasonal guide)
         source_url: https://septicmind.com/septic-service-pricing-seasonal-adjustment
+    customer_acquisition:
+      discovery_channels:
+        text: 'AdCamp marketing planning guide (2026): ranked channels are Google Business Profile/reviews
+          for emergency and pumping searches, reminders to past customers when tanks come due (EPA 3-5 year
+          pumping interval), referrals from realtors/home inspectors/plumbers/builders, then paid Google search
+          ads, Facebook/Nextdoor, and lead marketplaces whose leads may be shared with competitors (paid-lead
+          dependence presented as a test channel, not the core).'
+        source_url: https://adcamp.dev/resources/how-to-get-septic-customers
+        label: unlabeled
+      contract_length:
+        text: 'SepticMind vendor guide: much residential work is one-time/reactive pumping every 3-5 years;
+          optional maintenance structures include annual inspection agreements and 3-year pumping agreements
+          at a locked-in rate, pre-billed annually or as a lump sum.'
+        source_url: https://septicmind.com/septic-company-customer-retention-strategies
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US churn/retention rate with period and basis was found in opened sources;
+          SepticMind''s 80% vs 50% retention figures are an illustrative hypothetical, not observed data,
+          and the 3-5 year service interval makes annual churn a poor fit.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Wind River Environmental residential terms (effective 2026-06-05): payment due upon completion
+          unless otherwise agreed; card on file charged at time of service, check on delivery due at service,
+          deposits may be required for certain services, and invoicing only on agreed terms.'
+        source_url: https://www.wrenvironmental.com/resources/residential-disclaimer/
+        label: unlabeled
+      collection_risk:
+        text: 'Wind River Environmental terms (2026): late balances incur up to 1.5% per month plus document
+          recording, collection, attorneys'' and court costs; deposits are non-refundable if cancelled within
+          48 hours or access is not provided.'
+        source_url: https://www.wrenvironmental.com/resources/residential-disclaimer/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -153,3 +186,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

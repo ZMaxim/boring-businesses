@@ -96,6 +96,41 @@ regions:
         note: Demand relatively stable year-round with slight winter/post-holiday uptick from hospital discharges,
           falls and illness (Nikonomics non-medical home care business plan)
         source_url: https://toolkit.nikonomicspod.com/resources/non-medical-home-care-business/index.html
+    customer_acquisition:
+      discovery_channels:
+        text: 'Christoph Olivier Consulting guide citing HCAOA Private Duty Benchmarking Study 5th edition
+          via Activated Insights (edition year not stated, self-reported/directional): past/current clients
+          and families were the top referral source at 19.5%, followed by hospital discharge planners 8.8%
+          and Medicare-certified home health agencies 7.1%; MedPAC reported home health was the first post-acute
+          stop after 18.0% of fee-for-service Medicare hospital discharges in Jan-Oct 2024.'
+        source_url: https://christopholivierconsulting.com/home-care-agency-referral-sources/
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical private-duty client agreement term, auto-renewal or cancellation notice
+          was established from opened sources; Medicare 60-day certification and 30-day payment periods are
+          payer rules, not client contract length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'Caregiver by Cognitive vendor article citing Activated Insights: annual home-care client turnover
+          ran around 45% in 2024, described as a seven-year low, with churn concentrated in the first months;
+          basis is client (logo) turnover over one year, revenue basis not stated, and skilled home-health
+          churn is not separated.'
+        source_url: https://caregiverbycognitive.com/blog/average-home-care-client-length-of-stay
+        label: estimate
+      payment_terms:
+        text: 'NexiMed billing guide (Medicare home health only): payment is per 30-day period under PDGM,
+          with no advance payment—the Notice of Admission carries no payment since the RAP was eliminated
+          Jan 1, 2022—and each period is paid on a final claim submitted after the period ends. Private-pay
+          home-care billing timing is not covered.'
+        source_url: https://neximedbilling.com/blog/home-health-billing-pdgm-30-day-periods/
+        label: estimate
+      collection_risk:
+        text: 'NexiMed billing guide (Medicare home health): a late Notice of Admission reduces period payment
+          by one-thirtieth per day from start of care and cannot be billed to the beneficiary; periods below
+          the 2-6 visit LUPA threshold are paid per visit instead of the full period amount.'
+        source_url: https://neximedbilling.com/blog/home-health-billing-pdgm-30-day-periods/
+        label: estimate
   CA:
     operators:
       count: 7304
@@ -155,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

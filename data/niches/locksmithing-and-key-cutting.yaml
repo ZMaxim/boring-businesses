@@ -110,6 +110,36 @@ regions:
         note: Lockouts year-round; planned rekey/move-in work peaks May-August, rekey searches peak July-August
           and trough November-January in US search data (AdCamp calendar; DesignMeMarketing Ahrefs data)
         source_url: https://adcamp.dev/resources/locksmith-marketing-calendar
+    customer_acquisition:
+      discovery_channels:
+        text: Captivite locksmith guide (updated Dec 2, 2026, vendor guide) centers discovery on 'locksmith
+          near me' Google search/Map presence and reviews for urgent lockouts, plus repeat channels from property
+          managers/landlords, real-estate agents, commercial accounts and trade referrals.
+        source_url: https://captivite.com/blog/how-to-get-locksmith-customers
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical US term, auto-renewal or cancellation period was established; sources show
+          per-call work and recurring commercial/property-manager accounts as proxies, without a standard
+          contract length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no US locksmith customer churn/retention rate was found; repeat property-manager/commercial
+          work is a proxy and does not measure churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Lockstar Locksmith Tallahassee payment policy (effective Jul 12, 2026) states payment is generally
+          due on invoice receipt with a 3-calendar-day grace period, while approved commercial accounts get
+          net 30 plus a 15-day grace period (single-operator terms basis).
+        source_url: https://yhadsolutions.com/wp-content/uploads/2026/07/Accounts-Receivable-Payment-Policy.pdf
+        label: unlabeled
+      collection_risk:
+        text: Lockstar Locksmith Tallahassee policy adds a 5% late fee plus 1.5% monthly interest after the
+          grace period, allows referral to a collection agency/legal counsel after 60 days unpaid, a $35 returned-payment
+          fee, and credit hold/service suspension for delinquent accounts; no incidence rate is given.
+        source_url: https://yhadsolutions.com/wp-content/uploads/2026/07/Accounts-Receivable-Payment-Policy.pdf
+        label: unlabeled
   CA:
     operators:
       count: 1010
@@ -170,3 +200,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

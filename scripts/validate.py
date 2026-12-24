@@ -19,7 +19,9 @@ SCHEMA = ROOT / "schema" / "niche.schema.json"
 TOP = ["slug", "name", "aliases", "sector", "skills", "boring", "regions"]
 TOP_OPTIONAL = ["incumbent_software", "pain_signals", "subreddits"]
 REGION = ["operators", "incumbent_software", "pain_signals", "buyer", "regulation",
-          "recurring_revenue", "software_saturation", "economics"]
+          "recurring_revenue", "software_saturation", "economics", "customer_acquisition"]
+ACQ_FIELDS = ["discovery_channels", "contract_length", "churn", "payment_terms",
+              "collection_risk"]
 ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup_capex",
                 "working_capital", "owner_earnings", "sale_multiple"]
 REGION_OPTIONAL = ["note"]
@@ -265,6 +267,26 @@ def check_economics(path, econ, where):
             err(path, f"{sw} has a level but no source_url")
 
 
+def check_customer_acquisition(path, acq, where):
+    if not keys(path, acq, ACQ_FIELDS, where):
+        return
+    for m in ACQ_FIELDS:
+        mw = f"{where}.{m}"
+        item = acq.get(m)
+        if not keys(path, item, ["text", "source_url", "label"], mw):
+            continue
+        text(path, item.get("text"), f"{mw}.text")
+        url_or_none(path, item.get("source_url"), f"{mw}.source_url")
+        one_of(path, item.get("label"), LABELS, f"{mw}.label")
+        if item.get("label") == "unknown":
+            if item.get("source_url"):
+                err(path, f"{mw}.label is unknown but source_url is set")
+            if isinstance(item.get("text"), str) and not item["text"].startswith("unknown"):
+                err(path, f"{mw}.label is unknown but text does not start with 'unknown'")
+        elif item.get("label") in LABELS and not item.get("source_url"):
+            err(path, f"{mw} has a claim but no source_url")
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
     if not keys(path, block, REGION, where, REGION_OPTIONAL):
@@ -282,6 +304,8 @@ def check_region(path, region, block):
     one_of(path, block.get("recurring_revenue"), ["yes", "partly", "no", "unknown"], f"{where}.recurring_revenue")
     one_of(path, block.get("software_saturation"), ["few", "some", "crowded", "unknown"], f"{where}.software_saturation")
     check_economics(path, block.get("economics"), f"{where}.economics")
+    check_customer_acquisition(path, block.get("customer_acquisition"),
+                               f"{where}.customer_acquisition")
 
 
 def validate(path, seen):

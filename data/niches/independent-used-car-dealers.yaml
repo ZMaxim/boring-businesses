@@ -96,6 +96,40 @@ regions:
         note: Used retail sales peak in March on tax refunds, slow in fall/December (DealerVLO citing Cox
           Automotive)
         source_url: https://www.dealervlo.com/blog/used-car-sales-seasonality
+    customer_acquisition:
+      discovery_channels:
+        text: How Does This Industry Work (inferred/consensus synthesis) says the listing site is usually
+          an independent dealer's main, sometimes only, way to find buyers because it has no manufacturer
+          brand or service-customer base; in the US independents list on CarGurus, Cars.com, Autotrader.com
+          and Facebook Marketplace, with small dealers buying entry packages and many also using free/cheap
+          classifieds — i.e. paid-marketplace dependence.
+        source_url: https://www.howindustrieswork.com/car-listing-sites/players/independent-dealers
+        label: estimate
+      contract_length:
+        text: A sale is a one-off transaction; the ongoing contract is the buyer's finance. Zentucar's 2026
+          dealer guide puts in-house buy-here-pay-here portfolios at 18-36 months, while indirect (bank/credit-union)
+          contracts are assigned to the lender — the 18-36 month figure is BHPH-only, not all independents.
+        source_url: https://zentucar.com/dealer-guides/floorplan-and-fi-math/bhph-vs-retail-indirect-financing-cudl-dealertrack-reserve-chargebacks
+        label: estimate
+      churn:
+        text: 'unknown: no opened source reported repeat-buyer retention or customer churn with a period for
+          US independent used-car dealers; the listing-site synthesis notes few repeat/service customers qualitatively,
+          which is not a churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Zentucar (2026 benchmarks) states retail indirect lending via CUDL/Dealertrack pays the dealer
+          in 2-5 business days (prime 2-4, subprime 3-7), whereas BHPH cash returns over the 18-36 month note;
+          cash buyers pay at sale.
+        source_url: https://zentucar.com/dealer-guides/floorplan-and-fi-math/bhph-vs-retail-indirect-financing-cudl-dealertrack-reserve-chargebacks
+        label: estimate
+      collection_risk:
+        text: Zentucar (2026) reports lender-reserve chargebacks within a standard 90-day window for early
+          payoff/refinance/first-payment default on indirect deals, and 22-30% default/repossession cycles
+          for in-house BHPH portfolios; subprime indirect deals also carry bank acquisition fees deducted
+          from funding.
+        source_url: https://zentucar.com/dealer-guides/floorplan-and-fi-math/bhph-vs-retail-indirect-financing-cudl-dealertrack-reserve-chargebacks
+        label: estimate
   CA:
     operators:
       count: null
@@ -157,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

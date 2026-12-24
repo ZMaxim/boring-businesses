@@ -99,6 +99,38 @@ regions:
         note: 'Holiday peak: Cyber Week parcel volume ~40% above rest of year (ShipMatrix data via FreightWaves);
           trough after holidays'
         source_url: https://www.freightwaves.com/news/large-parcel-carriers-hit-cyber-week-record-for-on-time-delivery
+    customer_acquisition:
+      discovery_channels:
+        text: ZenBusiness (planning guide, updated 28 July 2026) describes direct pitches to local businesses
+          without delivery infrastructure (auto parts, florists, caterers, pharmacies), registering as a service
+          provider with logistics brokers/national carriers for overflow, networking with warehouse managers,
+          local SEO, and formal RFPs for large retailer route contracts.
+        source_url: https://www.zenbusiness.com/start-a-business/transportation/last-mile-delivery/
+        label: estimate
+      contract_length:
+        text: MedCourier Academy (training vendor, medical-courier segment) calls 12 months with auto-renewal
+          and 30-day mutual termination notice standard for medical courier agreements, long enough to justify
+          vehicle/insurance commitment; this is a segment-specific vendor claim, not established for all local/last-mile
+          work.
+        source_url: https://medcourieracademy.com/blog/medical-courier-contract-terms-to-include
+        label: estimate
+      churn:
+        text: 'unknown: no opened source gave a US local-courier/last-mile client churn or retention rate
+          with period and logo/revenue basis; contract renewal terms are not a retention rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: ZenBusiness (2026 planning guide) states commercial clients often operate on net-30 or net-60
+          payment terms, so the delivery business floats payroll/fuel/operating costs long before the first
+          invoice is paid.
+        source_url: https://www.zenbusiness.com/start-a-business/transportation/last-mile-delivery/
+        label: estimate
+      collection_risk:
+        text: MedCourier Academy warns couriers to watch for net-60-or-longer payment terms with no late fee
+          and asymmetric termination (client cancels in 7 days, courier needs 90) in medical-courier contracts;
+          no measured late-payment or bad-debt rate was given.
+        source_url: https://medcourieracademy.com/blog/medical-courier-contract-terms-to-include
+        label: estimate
   CA:
     operators:
       count: null
@@ -157,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

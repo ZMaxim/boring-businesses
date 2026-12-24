@@ -97,6 +97,39 @@ regions:
         note: Dialysis/recurring medical demand is fixed-schedule year-round and does not go away between
           seasons (RouteGenie)
         source_url: https://routegenie.com/blog/dialysis-transportation-nemt-providers/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Work mainly comes through payer channels rather than riders shopping: KFF reports that as of
+          2024, 30 states used a Medicaid NEMT brokerage model in some capacity, 12 used managed care and
+          19 used fee-for-service (states can mix models), so operators are found via broker/state/health-plan
+          networks and assigned trips.'
+        source_url: https://www.kff.org/medicaid/medicaids-transportation-benefit-and-the-people-who-use-it/
+        label: unlabeled
+      contract_length:
+        text: 'Example broker agreement: MTM''s standard Transportation Provider Services Agreement (2023
+          version posted by Pennsylvania) runs three years, renews only by mutual written agreement, guarantees
+          no minimum trips, and either side may terminate for convenience on 30 days'' written notice.'
+        source_url: https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/healthchoices/documents/transportation-provider-services-agreement-01-01-2023.pdf
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US operator-level customer churn/retention rate was found; broker contracts
+          can end on short notice and trip volume is not guaranteed, but that contract risk is not a measured
+          churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Broker-paid trips are paid after the ride on claim submission: the NEMT Guide (planning guide)
+          tabulates MTM''s standard agreement paying uncontested invoices within 30 days of online submission
+          and other brokers paying weekly to twice-monthly/within 30 days, with filing deadlines from 60 days
+          to a year by contract.'
+        source_url: https://nemtguide.com/guides/how-to-bill-nemt-brokers/
+        label: unlabeled
+      collection_risk:
+        text: 'Denial/clawback risk is documentation-driven: the NEMT Guide (planning guide) says brokers
+          pay only for assigned trips with a trip ID and approved drivers/vehicles, and claims that do not
+          match the assigned trip can wait, be denied, or be taken back later.'
+        source_url: https://nemtguide.com/guides/how-to-bill-nemt-brokers/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -160,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

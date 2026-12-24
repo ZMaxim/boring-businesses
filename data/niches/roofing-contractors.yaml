@@ -101,6 +101,44 @@ regions:
           of BLS Current Employment Statistics, NAICS 238160, 2022-2025; employment is a proxy for booked
           crews)
         source_url: https://theroofingbrief.com/cheapest-month-to-replace-a-roof/
+    customer_acquisition:
+      discovery_channels:
+        text: GigNGo guide (sources read November 2026), citing a 2025 Roofing Contractor magazine homeowner
+          survey (sponsored, sample size not stated, so directional), reports 79% found their roofer by word
+          of mouth, 62% through a search engine and 54% by returning to a company used before; it also lists
+          Google Business Profile, shingle-manufacturer contractor finders (GAF/Owens Corning/CertainTeed),
+          Nextdoor, insurance contractor networks that charge a share of each job, and paid leads (Google
+          Local Services Ads, Angi shared up to five pros, Thumbtack per lead).
+        source_url: https://gigngo.org/how-to-get-roofing-leads
+        label: unlabeled
+      contract_length:
+        text: 'Ilura Technology vendor guide (2026) describes a per-job replacement contract: signing with
+          a cancellation window (FTC cooling-off three business days for covered at-home sales of $25+), material
+          drop, then completion, with no recurring term or auto-renewal; warranty terms are separate from
+          contract length.'
+        source_url: https://iluratechnology.com/keel/how-to-get-paid-for-roofing-work/
+        label: unlabeled
+      churn:
+        text: 'unknown: no published churn/retention rate was found in opened sources; the nearest proxy is
+          survey evidence that many homeowners return to a prior roofer or arrive by word of mouth, which
+          reflects long replacement cycles and repeat/referral behavior, not annual churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Ilura Technology vendor guide (2026) recommends a deposit sized to material committed at delivery
+          (subject to state home-improvement deposit caps) and full balance collected on site the day of completion;
+          on insurance jobs the carrier releases actual cash value first, the homeowner owes the deductible
+          directly, and recoverable depreciation/supplements are released only after completion documentation/approval.
+        source_url: https://iluratechnology.com/keel/how-to-get-paid-for-roofing-work/
+        label: unlabeled
+      collection_risk:
+        text: Ilura Technology vendor guide (2026) warns money can take two months if payment structure is
+          wrong, a missing insurance completion package is a common reason roofers still wait 60 days after
+          finishing, mortgage-servicer endorsement can add weeks, and past-due escalation includes holding
+          warranty registration and preserving state mechanic's lien rights before preliminary-notice/filing
+          deadlines.
+        source_url: https://iluratechnology.com/keel/how-to-get-paid-for-roofing-work/
+        label: unlabeled
   CA:
     operators:
       count: 8604
@@ -159,3 +197,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

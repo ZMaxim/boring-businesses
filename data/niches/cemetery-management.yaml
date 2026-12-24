@@ -103,6 +103,36 @@ regions:
         note: 'At-need interments follow mortality: December-February deaths run about 15% higher per day
           than June-August, January busiest (ObituaryMonitor/CDC data 2023-2025 via Kaggle dataset summary)'
         source_url: https://www.kaggle.com/datasets/obituarymonitor/us-obituary-seasonality-by-state-and-county
+    customer_acquisition:
+      discovery_channels:
+        text: 'Municipal work is won by RFP/tender: the Town of Apex, NC 2025 RFP sought proposals for cemetery
+          burial management, scoring submitted cost, experience, references/track record and compliance; this
+          covers public-sector management, not private plot-sale discovery.'
+        source_url: https://apexnc.org/DocumentCenter/View/49352/Cemetery-Burial-Management-Request-for-Proposals?bidId
+        label: unlabeled
+      contract_length:
+        text: 'Multi-year municipal term in the Apex, NC example (2025 RFP): a five-year agreement with option
+          for two additional one-year extensions if both parties agree, with 5% annual fee increases; not
+          established as a national typical term.'
+        source_url: https://apexnc.org/DocumentCenter/View/49352/Cemetery-Burial-Management-Request-for-Proposals?bidId
+        label: unlabeled
+      churn:
+        text: 'unknown: no cemetery-management contract non-renewal/churn rate was found; a single municipal
+          RFP term is a proxy for duration, not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: In the Apex, NC model (2025 RFP) the town collects payment from the estate, notifies the vendor
+          within 24 hours of payment, and the vendor invoices the town within one week after work is completed
+          at proposal rates; the RFP does not state the town's payment lag.
+        source_url: https://apexnc.org/DocumentCenter/View/49352/Cemetery-Burial-Management-Request-for-Proposals?bidId
+        label: unlabeled
+      collection_risk:
+        text: At public-company cemetery operator Service Corporation International (2024 10-K), atneed cemetery
+          receivables were $21.703m with a $2.048m reserve for credit losses at Dec 31, 2024, and cemetery
+          trade write-offs were $0.878m in 2024; company-specific, not a management-contractor rate.
+        source_url: https://www.sec.gov/Archives/edgar/data/89089/000008908925000011/sci-12312024x10k.pdf
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -163,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

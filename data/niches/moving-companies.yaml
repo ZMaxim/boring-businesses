@@ -99,6 +99,49 @@ regions:
         note: Peak May-Sep, busiest Jun-Aug, peak prices 20-30% above off-season; winter trough (FreightWaves
           Checkpoint peak moving season guide)
         source_url: https://www.freightwaves.com/checkpoint/when-is-peak-moving-season/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Boosted Movers (vendor/marketing guide for US movers, 2026) lists seven lead channels: owned
+          referrals/partner networks (e.g. real-estate agents, apartment/property managers), repeat/past customers,
+          Google Business Profile/Maps and local organic search, plus rented Google Local Services Ads (per
+          lead), Google Search Ads (per click) and lead aggregators such as Thumbtack, Angi and Networx (per
+          lead, usually shared with competitors); no channel-share figure is given.'
+        source_url: https://boostedmovers.com/blog/moving-company-lead-generation
+        label: estimate
+      contract_length:
+        text: 'Per-move, not a recurring term, for interstate household goods: HaulHonest''s summary of FMCSA
+          rules (49 CFR Part 375, checked 2 November 2026) states the bill of lading must be provided, signed
+          and dated at least 3 days before loading, with a 3-day right to rescind without penalty; carrier
+          deposits are governed by the carrier''s tariff/written terms with no federal dollar cap or refund
+          deadline in Part 375, while brokers must disclose cancellation, deposit and refund policies under
+          49 CFR 371.117. Intrastate and corporate/relocation terms are not covered by this source.'
+        source_url: https://haulhonest.com/moving-deposits-cancellation-refunds
+        label: unlabeled
+      churn:
+        text: 'unknown: moving is largely episodic and no opened US source gave a repeat-customer, referral-based
+          retention or churn rate with a period and logo/revenue basis; repeat/referral channels in vendor
+          guides are not a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Interstate payment at delivery under FMCSA rules as summarised by HaulHonest (49 CFR Part 375,
+          checked 1 November 2026): on a binding estimate the mover can require the estimate amount at delivery
+          (plus customer-requested post-bill-of-lading services and impracticable-operation charges capped
+          at 15% of other charges due); on a non-binding estimate at most 110% of the estimate plus those
+          add-ons, with any leftover invoiced within 15 days after delivery (excluding weekends/federal holidays),
+          payable in 7 days and automatically extended to 30 days with a 1% service charge (minimum $20) per
+          30-day extension. No federal deposit cap applies to carriers (see contract terms).'
+        source_url: https://haulhonest.com/moving-extra-charges
+        label: unlabeled
+      collection_risk:
+        text: Ilura Technology (vendor guide, published 28 July 2026, updated 1 November 2026) states a mover
+          has no mechanic's lien after delivery (only a narrow warehouse lien over goods still stored under
+          a written agreement), so unpaid balances become contract claims; it identifies withholding over
+          alleged damage and card chargebacks weeks after delivery as common collection problems, and notes
+          corporate/property-manager work instead runs net 30 to net 45 via accounts payable. No bad-debt
+          or chargeback rate is given.
+        source_url: https://iluratechnology.com/keel/moving-customer-wont-pay/
+        label: estimate
   CA:
     operators:
       count: 2637
@@ -161,3 +204,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

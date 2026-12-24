@@ -93,6 +93,44 @@ regions:
         note: Many stores dip in summer and rise in colder/wetter months (SudsList KPI guide); vendor guide
           claims 5-10% summer revenue drop
         source_url: https://www.sudslist.com/guide/laundromat-kpis-every-owner-should-track
+    customer_acquisition:
+      discovery_channels:
+        text: Khaotic Digital self-service laundromat sales-pipeline guide (planning guide) says customers
+          find stores by searching Maps for 'laundromat near me/open now/with card payment' and choosing from
+          the first few by profile, photos, hours and reviews, by drive-by sign/lit window on a regular route,
+          or by neighbor/coworker/building-manager recommendation — walk-in, location-led discovery rather
+          than contracts or lead platforms.
+        source_url: https://khaoticdigital.com/amarillo/laundromats-dry-cleaners/self-service-laundromats/sales/
+        label: estimate
+      contract_length:
+        text: KwickOS laundromat POS guide (payment-vendor marketing) describes the coin model as anonymous
+          per-visit use with no customer list, repeat-visit data or loyalty mechanism, and prepaid/reloadable
+          balances as an optional add-on rather than a membership term; no fixed customer contract length
+          is described for self-service use.
+        source_url: https://kwickos.com/blog/laundromat-pos-loyalty-guide.html
+        label: estimate
+      churn:
+        text: 'unknown: no US coin-laundromat customer churn/retention rate with period and basis was found
+          in free public sources; anonymous coin payment means many stores have no repeat-visit data, and
+          weekly laundry habit/repeat-visit claims in vendor guides are nearest proxies not promoted to a
+          churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'HedgeStone business-broker page citing the Coin Laundry Association 2024 Laundry Industry Survey
+          (377 owner respondents, 2023 operations, multiple responses allowed): 71% of stores accepted quarters,
+          42% laundry cards, 42% credit/debit cards, 25% smartphone wallets and 25% a proprietary app, with
+          only 21% quarter-only — payment at the machine/kiosk per cycle, in a hybrid coin/card market.'
+        source_url: https://laundromatbusinessbroker.com/faq/is-coin-or-card-better-for-a-laundromat/
+        label: unlabeled
+      collection_risk:
+        text: HedgeStone broker comparison (2026) lists coin theft exposure at coin boxes and during collection
+          versus fraud and chargebacks for card/mobile payment, plus stored-value balances as a liability
+          that transfers with the store; because self-service payment is collected at the machine before/at
+          the cycle, the evidenced risk is shrinkage/chargebacks rather than invoiced bad debt, and no loss
+          rate is given.
+        source_url: https://laundromatbusinessbroker.com/faq/is-coin-or-card-better-for-a-laundromat/
+        label: estimate
   CA:
     operators:
       count: null
@@ -154,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -97,6 +97,40 @@ regions:
           northern US; mowing season about 24-26 weeks Northeast/Midwest vs 45-46 Southeast/Southwest (LandscapeDesk;
           LawnStarter via TableTurnerr)
         source_url: https://landscapedesk.com/guides/seasonal-planning/
+    customer_acquisition:
+      discovery_channels:
+        text: NiceList home-services guide, which includes lawn businesses among small home-service trades,
+          lists past customers, referrals, landlords/property managers, Google Business Profile/website discovery
+          and lead platforms that charge per lead when a customer is matched or makes contact, hired or not
+          (vendor guide basis).
+        source_url: https://nicelist.ai/blog/how-to-get-more-jobs-home-service-pro
+        label: estimate
+      contract_length:
+        text: Eden Studio lawn-care contract guide (2026) describes residential seasonal terms as a set number
+          of visits with an end date, residential annual terms as 12 months auto-renewing unless either side
+          gives 30 days' notice, and commercial terms as 12 months auto-renewing with a 60-90 day client notice
+          window (vendor guide basis).
+        source_url: https://eden.studio/blog/lawn-care-contract-terms-and-conditions/
+        label: estimate
+      churn:
+        text: 'unknown: no US-only churn rate was established; the nearest proxy found was a 2026 benchmarking
+          survey of 320 lawn-care/landscaping companies in the US and Canada reporting 89% average customer
+          retention for 2025, which is not promoted here as a US churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Eden Studio guide lists three route billing methods: pay per visit by card on file charged
+          the day of service, monthly in advance due on the first, or monthly in arrears; it states net 15
+          for commercial/property-manager accounts in one section and net 30 for commercial/property managers
+          in another, so the guide itself conflicts on commercial timing.'
+        source_url: https://eden.studio/blog/lawn-care-contract-terms-and-conditions/
+        label: estimate
+      collection_risk:
+        text: Eden Studio guide recommends a 1.5% monthly late fee and no new work on accounts with invoices
+          past 45 days, and illustrates commercial receivables piling up under net 30 with two months of billings
+          open in a slow stretch (hypothetical guide example, not an incidence rate).
+        source_url: https://eden.studio/blog/lawn-care-contract-terms-and-conditions/
+        label: estimate
   CA:
     operators:
       count: 26581
@@ -157,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

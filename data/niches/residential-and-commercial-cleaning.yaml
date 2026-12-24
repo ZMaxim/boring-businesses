@@ -99,6 +99,44 @@ regions:
           lull; commercial accounts follow a flatter contract/budget cycle (Opora seasonal marketing analysis,
           2026)
         source_url: https://www.oporasupply.com/blogs/opora-field-guide/cleaning-business-seasonal-marketing
+    customer_acquisition:
+      discovery_channels:
+        text: Uplinq vendor guide (commercial focus) lists Google Business Profile/search, door-to-door walk-ins
+          to small offices, paid lead sites Thumbtack/Angi (pay per lead, often shared, usually paid win or
+          lose), referrals, property/facility managers, general contractors/builders, subcontracting networks
+          and public bids from cities/counties/schools/agencies; residential channel shares are not covered
+          by this source.
+        source_url: https://getuplinq.com/guides/get-commercial-cleaning-clients
+        label: unlabeled
+      contract_length:
+        text: Commercial Trades Journal industry report (Fall 2026) says commercial cleaning contracts often
+          run three years but can usually be cancelled on 30 days' notice, with renewal/RFP pressure before
+          term end; residential term length is not established by this source.
+        source_url: https://www.commercialtradesjournal.com/industry-reports/commercial-cleaning-industry-report-fall-2026
+        label: unlabeled
+      churn:
+        text: Commercial Trades Journal (Fall 2026), reporting the BSCAI/Contracting Profits 2026 market study
+          (181 contractors, self-reported, leaning to established association-member firms, margin of error
+          ±7.2 points), found 69.5% of contractors lose under 10% of accounts per year (account/logo basis)
+          and 3.8% lose over half; the report says it could not find published residential cleaning retention
+          data.
+        source_url: https://www.commercialtradesjournal.com/industry-reports/commercial-cleaning-industry-report-fall-2026
+        label: unlabeled
+      payment_terms:
+        text: Opora vendor guide (2026, commercial focus, citing SBA/QuickBooks/BSCAI sources) calls net 30
+          standard for corporate/property-management/institutional clients, net 45/60 for large corporate/government,
+          net 15 for small-to-mid commercial, and due-on-receipt/net 7 for residential, small commercial and
+          new clients; monthly flat-rate contracts are advised to be invoiced on the 1st of the service month.
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/commercial-cleaning-net-30-terms
+        label: unlabeled
+      collection_risk:
+        text: Opora vendor guide (2026) claims, citing SBA Small Business Cash Flow Survey/BSCAI 2024 member
+          data, that 37% of small commercial cleaning companies report late payments on net-30-or-longer terms
+          caused them to miss payroll at least once, and citing BSCAI 2024/SBA data gives $8,200 median annual
+          bad-debt write-off for commercial cleaning companies under $1M revenue; collection escalation runs
+          to service suspension and agency/small-claims beyond 60 days.
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/commercial-cleaning-net-30-terms
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -158,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

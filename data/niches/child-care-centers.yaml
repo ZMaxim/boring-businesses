@@ -98,6 +98,41 @@ regions:
         note: Enrollment peaks around September school-year start, softens in summer as families use camps/travel/reduce
           days; infant/toddler stickier than preschool/school-age (daycare seasonality guide)
         source_url: https://byzfunder.com/resources/daycare/daycare-enrollment-seasonality-working-capital
+    customer_acquisition:
+      discovery_channels:
+        text: Baby Bangs' parent planning guide says most parents begin with a Google 'daycare near me' search
+          or Facebook parent-group recommendations, alongside free state Child Care Resource and Referral
+          (CCR&R) lists of licensed providers, state licensing databases, word of mouth and waitlists; no
+          channel shares are given.
+        source_url: https://baby-bangs.com/how-to-find-infant-care/
+        label: unlabeled
+      contract_length:
+        text: ChildCareComp's planning guide (updated 2026) says most contracts require two weeks' written
+          notice from parents (some centers 30 days), tuition is due through the notice period, and providers
+          may terminate immediately for non-payment or safety issues or with about 14 days' notice otherwise.
+        source_url: https://childcarecomp.com/articles/business-and-finance/daycare-contract-ideas
+        label: estimate
+      churn:
+        text: 'unknown: no public US center-level family churn/retention rate was found; children aging out,
+          moves and waitlist backfill make enrollment turnover hard to separate from churn, and no measured
+          rate is reported.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Tuition is commonly prepaid for the spot: ChildCareComp''s guide describes weekly/monthly rates
+          due in advance (e.g. Friday for the following week) regardless of attendance, plus registration
+          fees and a deposit of one to two weeks'' tuition; the University of Houston Children''s Learning
+          Centers handbook (2026) likewise charges weekly tuition in advance, due Friday for the following
+          week.'
+        source_url: https://childcarecomp.com/articles/business-and-finance/daycare-contract-ideas
+        label: estimate
+      collection_risk:
+        text: 'ChildCareComp''s guide frames non-payment as a core contract risk: deposits are applied to
+          outstanding balances, providers terminate immediately for non-payment, and unpaid tuition is pursued
+          under the signed agreement (including small claims); subsidy/voucher gaps must also be handled in
+          the contract.'
+        source_url: https://childcarecomp.com/articles/business-and-finance/daycare-contract-ideas
+        label: unlabeled
   CA:
     operators:
       count: 14523
@@ -157,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

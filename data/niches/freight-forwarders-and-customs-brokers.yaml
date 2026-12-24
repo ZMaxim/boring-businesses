@@ -106,6 +106,40 @@ regions:
         note: Ocean peak Aug-Oct pre-holiday inventory, second rush before Chinese New Year, taper Nov-Dec
           (2026 guide, Suaid Global, asset-light forwarder)
         source_url: https://suaidglobal.com/insights/ocean-freight-peak-season/
+    customer_acquisition:
+      discovery_channels:
+        text: '8leads (lead-generation vendor guide, updated 15 December 2026) lists five sources: direct
+          sales to importers/exporters who control freight under their Incoterms, nominations from overseas
+          agents, client referrals, partners such as customs brokers/3PLs/truckers, and trade events (e.g.
+          NCBFAA); larger importers are reached before annual ocean/air tenders, using US vessel-manifest
+          data to build prospect lists.'
+        source_url: https://8leads.io/guides/how-freight-forwarders-get-clients/
+        label: estimate
+      contract_length:
+        text: 'Basis is one US customer template (McWane LLC agreement for freight forwarding/customs brokerage,
+          dated 1 January 2026): 1-calendar-year term, automatic annual renewal unless 30 days'' non-renewal
+          notice, with per-shipment quotes during the term; not shown to be universal for small forwarders/brokers.'
+        source_url: https://www.mcwane.com/api/documents/download?d=5fddd6b5-90f2-4a4d-874e-c8d8a8ea623f&a=6851338affdf
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened source gave a US forwarder/customs-broker client churn or retention rate
+          with period and logo/revenue basis; 8leads'' qualitative claim that importers tend to stay until
+          a tender or service failure is not a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: In the McWane template (2026) the provider pays US Customs duties/taxes for immediate cargo
+          release and invoices the customer monthly for those advances, with per-shipment itemised invoices
+          and payment terms stated in each acknowledged quote; no single net-days standard is established
+          by this source.
+        source_url: https://www.mcwane.com/api/documents/download?d=5fddd6b5-90f2-4a4d-874e-c8d8a8ea623f&a=6851338affdf
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no opened US source quantified late payment, bad debt or duty-advance losses for forwarders/customs
+          brokers; the McWane template shows the provider advancing duties before monthly invoicing, which
+          is exposure, not a measured collection-loss rate.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: 4964
@@ -167,3 +201,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

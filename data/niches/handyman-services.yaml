@@ -107,6 +107,37 @@ regions:
         level: unknown
         note: 'unknown: no credible month-by-month demand source found for general handyman work'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: ProLicensed handyman guide (Nov 2026, vendor guide) describes first jobs from friends/family/neighbors
+          and referrals, discovery via Google Maps Business Profile and reviews, repeat work from property
+          managers/landlords/real-estate agents, and apps including Thumbtack pay-per-lead whether or not
+          hired.
+        source_url: https://prolicensed.com/guides/how-to-get-handyman-jobs
+        label: estimate
+      contract_length:
+        text: 'Per-project agreement in Handyman Kirk''s Washington terms: a binding agreement forms only
+          when scope, pricing and terms are confirmed/approved in writing before work begins, and late cancellations/no-shows
+          may incur fees or loss of deposit; no recurring term is stated (single-operator basis).'
+        source_url: https://handymankirk.com/terms-of-service/
+        label: unlabeled
+      churn:
+        text: 'unknown: no US handyman customer churn/retention rate was found; repeat/referral dependence
+          is a proxy and does not define a churn period or basis.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Handyman Kirk terms say small/standard projects may require a 10% upfront deposit with the balance
+          due on completion, while multi-day projects are generally 50% upfront and 50% on completion (single-operator
+          terms basis).
+        source_url: https://handymankirk.com/terms-of-service/
+        label: unlabeled
+      collection_risk:
+        text: Handyman Kirk terms say failure to pay as agreed may result in suspension of work, delays and/or
+          collection action, and reserve lien rights under Washington law for unpaid balances; this is remedy
+          evidence, not a late-payment rate.
+        source_url: https://handymankirk.com/terms-of-service/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -168,3 +199,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

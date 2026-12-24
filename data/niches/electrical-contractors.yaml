@@ -98,6 +98,36 @@ regions:
         note: 'unknown: no sourced seasonal pattern quantified; construction mix drives cyclicality more than
           calendar season in sources opened'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Residential: Google Business Profile/reviews, Google Local Services Ads pay-per-lead, Angi/HomeAdvisor/Thumbtack
+          shared marketplaces, pay-per-call and referrals; commercial: bid boards/plan rooms, GC invitations
+          and property managers (Augmented Trades guide, updated 2026, provider pages read Dec 2026).'
+        source_url: https://augmentedtrades.com/lead-generation-electrical-contractors/
+        label: unlabeled
+      contract_length:
+        text: Per service call/project for residential; commercial service agreements with property/facility
+          managers and phased GC project contracts (rough-in/trim/final) rather than a standard auto-renewing
+          consumer term (Augmented Trades guide, 2026).
+        source_url: https://augmentedtrades.com/lead-generation-electrical-contractors/
+        label: unlabeled
+      churn:
+        text: 'unknown: no electrical-contractor customer churn/retention rate found; repeat/referral and
+          service-agreement channels are described without logo/revenue churn by period.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Due on completion for home service calls, deposit plus balance within 14 days of final inspection
+          for larger home projects, Net-30 with PO for commercial/property management, progress billing by
+          phase (AR Workflow electrical invoicing guide, updated 2026).
+        source_url: https://arworkflow.com/blog/electrical-invoice-template-free-format-and-example
+        label: unlabeled
+      collection_risk:
+        text: 'AR Workflow citing Contractor Payment Report data: electrical invoices paid median 26 days
+          after issue with 42% late rate, lowest of trades in that dataset (year/basis as presented in 2026
+          guide); lien waivers/PO matching affect GC/commercial payment.'
+        source_url: https://arworkflow.com/blog/electrical-invoice-template-free-format-and-example
+        label: unlabeled
   CA:
     operators:
       count: 15680
@@ -158,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

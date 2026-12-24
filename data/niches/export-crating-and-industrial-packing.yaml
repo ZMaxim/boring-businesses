@@ -96,6 +96,38 @@ regions:
         level: unknown
         note: 'unknown: no sourced seasonal pattern found for export crating demand'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Victor Wood Products operator page (Baltimore export crating): works regularly with freight
+          forwarders, NVOCCs, commodity exporters and manufacturers through the Port of Baltimore, addresses
+          forwarder referrals of clients, and positions proximity to terminals and ISPM-15 documentation;
+          operator marketing basis, no channel-share figure.'
+        source_url: https://victorwoodproducts.com/export-packaging
+        label: unlabeled
+      contract_length:
+        text: 'American Box & Crating FAQ example (Dallas-Fort Worth): work is quote/order based with volume
+          pricing and repeat-order scheduling for manufacturers/warehouses and 15/30-day invoicing only for
+          pre-approved business/ongoing clients; no standing term length stated. One operator example.'
+        source_url: https://www.abcrating.com/learn/faqs
+        label: unlabeled
+      churn:
+        text: 'unknown: no US export-crating/industrial-packing customer churn/retention rate with period
+          and logo/revenue basis was found; repeat manufacturer/forwarder orders are the nearest proxy and
+          are not promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'American Box & Crating FAQ example: full payment required before production begins, minimum
+          50% deposit on large/custom bulk orders before material procurement, and 15/30-day invoicing terms
+          for pre-approved business accounts and ongoing clients. One operator example.'
+        source_url: https://www.abcrating.com/learn/faqs
+        label: unlabeled
+      collection_risk:
+        text: 'American Box & Crating FAQ example: prepayment before production and 50% deposits on large/custom
+          orders, with invoicing restricted to pre-approved accounts, are the stated controls; no late-payment,
+          chargeback or bad-debt rate given.'
+        source_url: https://www.abcrating.com/learn/faqs
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -157,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

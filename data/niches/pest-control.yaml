@@ -101,6 +101,41 @@ regions:
         note: Spring/summer pest activity lifts revenue (Rollins Q3 2025 revenue share 27.3% vs Q1 21.9%);
           recurring service plans dampen the swing (YESSMEDIA citing Rollins 2025 reporting)
         source_url: https://yessmedia.com/guides/pest-pressure-by-month/
+    customer_acquisition:
+      discovery_channels:
+        text: Scavi Company planning guide (2026) calls local search/Google map pack the core channel for
+          urgent pest searches, with paid search described as reliable but expensive per click, plus neighborhood/route-adjacent
+          referrals, real-estate and property-management standing work, reciprocal home-service partners,
+          and reactivation of the operator's own list; no channel shares are given.
+        source_url: https://scavicompany.com/blog/pest-control-lead-generation/
+        label: unlabeled
+      contract_length:
+        text: FieldCommerce vendor guide, citing Cetane Associates in Pest Management Professional (2025),
+          describes recurring customers as typically on annual auto-renew contracts ('a year, then it rolls'),
+          with monthly/bi-monthly/quarterly service cadence; it warns auto-renewal and cancellation rules
+          vary by state, and other operators may use no-lock-in agreements, so this is not universal.
+        source_url: https://fieldcommerce.ai/blog/pest-control-service-agreement-software
+        label: unlabeled
+      churn:
+        text: Scavi Company planning guide (2026) gives average tenure of three to five years on a well-run
+          residential book (account/logo basis implied); it does not publish an annual churn percentage, so
+          tenure should not be converted into a churn rate.
+        source_url: https://scavicompany.com/blog/pest-control-lead-generation/
+        label: estimate
+      payment_terms:
+        text: Pest Control Millionaires operator guide (Pest Badger owner, updated 2026) recommends card/ACH
+          on file before first service charged when the job is done, with quarterly or prepaid billing preferred
+          by that operator; its self-selected September 2026 poll of 40 owners found 21 billing monthly, 9
+          a mix, 7 per service, 2 commercial upfront/quarterly and 1 residential quarterly.
+        source_url: https://pestcontrolmillionaires.com/how-to-collect-payments-from-pest-control-customers/
+        label: unlabeled
+      collection_risk:
+        text: Same operator guide reports failed cards from expiry/replacement/fraud shutdowns, weekly review
+          of 30/60/90-day receivables, pausing service by 60 days unpaid and collections agency as last step;
+          it cites an anecdotal owner with $250,000-$300,000 in accounts receivable who took a $5,000 loan,
+          which is anecdotal, not an industry bad-debt rate.
+        source_url: https://pestcontrolmillionaires.com/how-to-collect-payments-from-pest-control-customers/
+        label: unlabeled
   CA:
     operators:
       count: 1368
@@ -161,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

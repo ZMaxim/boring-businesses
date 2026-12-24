@@ -95,6 +95,38 @@ regions:
         note: Busy May-October (weddings/outdoor events), secondary December holiday bump; Jan-Mar slow season
           revenue often drops 50%-70% from peak (BusinessDiscovered guide)
         source_url: https://businessdiscovered.com/party-rental-business-startup-costs-profit-complete-guide/
+    customer_acquisition:
+      discovery_channels:
+        text: Rankavi's planning guide says hosts find rental companies through online/local search (Google
+          Business Profile/Maps with photos and reviews) and referrals from event planners, venues and caterers,
+          with repeat bookings from planners/venues and word of mouth; no channel shares or paid-lead dependence
+          are quantified.
+        source_url: https://rankavi.com/blog/how-to-start-a-party-rental-business/
+        label: unlabeled
+      contract_length:
+        text: 'Per-event rental agreement: Booqable''s vendor guide (guidance drawn from US operator practice
+          and customer interviews, 2025-2026) describes a signed agreement per booking with tiered cancellation,
+          e.g. 30+ days refund less booking fee, 14-29 days 50% refund or reschedule credit, 7-13 days credit
+          only, under 7 days no refund.'
+        source_url: https://booqable.com/playbooks/party-rental-agreements-and-contracts/
+        label: estimate
+      churn:
+        text: 'unknown: no public US party/event-rental customer churn or repeat-booking rate was found; much
+          demand is one-off events while planner/venue/corporate repeat work is described only qualitatively.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Booqable's vendor guide (2025-2026 US operator guidance) describes a 25-50% deposit to confirm
+          the booking, remaining balance auto-charged about 7 days before delivery, card-on-file authorization
+          for post-event charges, and net-15/30 only for larger repeat corporate jobs against a signed PO.
+        source_url: https://booqable.com/playbooks/party-rental-agreements-and-contracts/
+        label: estimate
+      collection_risk:
+        text: 'Booqable''s guide centres collection risk on damage, loss, cleaning and late return: operators
+          take card-on-file authorization to charge those fees within 7 days of pickup, publish replacement
+          rates, and use security-deposit holds or damage waivers; no bad-debt rate is given.'
+        source_url: https://booqable.com/playbooks/party-rental-agreements-and-contracts/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -153,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

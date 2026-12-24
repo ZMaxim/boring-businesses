@@ -96,6 +96,41 @@ regions:
         note: January peak sign-ups 10.6% of annual joins, February 9.4%, March 9.22%, October lowest 6.95%
           (GymMaster US data 2025 as reported by Ryze)
         source_url: https://ryze-gyms.com/blog/gym-seasonal-marketing
+    customer_acquisition:
+      discovery_channels:
+        text: 'Planning guide (AdCamp, 2026): Google Business Profile/reviews and member referrals first,
+          then trial offers, paid Google Search ads ($67.36 per lead, WordStream 2026 Health & Fitness benchmarks)
+          and Facebook/Instagram ads, plus local employers/corporate wellness platforms; 82% of owners in
+          a 2026 Wellhub/HFA survey said acquisition costs rose.'
+        source_url: https://adcamp.dev/resources/how-to-get-gym-customers
+        label: estimate
+      contract_length:
+        text: 'Legal planning guide (LegalHelp): fixed-term gym agreements typically run 12-24 months, month-to-month
+          arrangements are increasingly common, most memberships auto-renew, and state health-club laws cap
+          terms (generally around 36 months) and require short cooling-off cancellation windows (typically
+          3-5 business days).'
+        source_url: https://legalhelp.us/gym-contract-template-renewal-cancellation-and-arbitration-clauses/
+        label: estimate
+      churn:
+        text: 'Trade-association survey via FITT Finder (2026): Health & Fitness Association 2025 benchmarking
+          operators kept an average of 66.4% of members during 2024 (about one in three members left in a
+          year, member-logo basis); HFA 2026 Global Retention Report (12.4M membership records) found 78.2%
+          active after 3 months and 54.4% after one year.'
+        source_url: https://fittfinder.com/resources/for-businesses/how-to-reduce-churn-fitness-business
+        label: unlabeled
+      payment_terms:
+        text: 'Legal planning guide (LegalHelp): initiation/enrollment fee at sign-up, monthly dues by bank
+          draft or card on set calendar dates, some gyms add a once-a-year maintenance fee; annual prepaid
+          options also exist.'
+        source_url: https://legalhelp.us/gym-contract-template-renewal-cancellation-and-arbitration-clauses/
+        label: estimate
+      collection_risk:
+        text: 'Guide citing Zuora Subscribed Institute/GoCardless (FITT Finder, 2026): 20-40% of subscription
+          churn generally (not gyms alone) comes from failed payments such as expired cards/insufficient funds,
+          making involuntary churn a material collection risk; gym contracts also itemize late and returned-payment
+          fees (LegalHelp). No gym-specific bad-debt rate was established.'
+        source_url: https://fittfinder.com/resources/for-businesses/how-to-reduce-churn-fitness-business
+        label: estimate
   CA:
     operators:
       count: null
@@ -155,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

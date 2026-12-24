@@ -94,6 +94,36 @@ regions:
         note: Spring (post-pollen) and fall (pre-winter) busiest for residential; winter slows residential
           in colder climates, commercial steadier year-round (Business Discovered)
         source_url: https://businessdiscovered.com/window-cleaning-business/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Planning guide (Cleaning Company SEO): residential work via Google Business Profile/local search,
+          neighborhood canvassing and referrals; commercial accounts via direct outreach to businesses and
+          property managers, with recurring route plans sold after first jobs. Paid Google Local Services
+          Ads are presented as a later add-on, not the base channel.'
+        source_url: https://cleaningcompanyseo.com/how-to-sell-window-cleaning-services/
+        label: estimate
+      contract_length:
+        text: 'Planning guide (Route Ready, 2026, commercial cleaning generally): commercial deals run 6-12
+          months fixed with auto-renewal or a renewal-notice window and 30-day written termination; residential
+          is ongoing until cancelled with notice. Window-cleaning-specific term distribution was not found.'
+        source_url: https://www.routereadykits.com/guides/commercial-cleaning-contract-template/
+        label: estimate
+      churn:
+        text: 'unknown: no US window-cleaning customer churn/retention rate with period and logo or revenue
+          basis was found; recurring monthly/quarterly/twice-yearly plans are the nearest proxy and do not
+          establish churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Planning guide (Route Ready, 2026): residential due at service by card on file; commercial
+          billed after work on net-15 or net-30 invoicing.'
+        source_url: https://www.routereadykits.com/guides/commercial-cleaning-contract-template/
+        label: estimate
+      collection_risk:
+        text: 'Planning guide (Route Ready, 2026): commercial slow-pay accounts are addressed with late-payment
+          interest commonly 1-1.5% per month; no bad-debt rate was found.'
+        source_url: https://www.routereadykits.com/guides/commercial-cleaning-contract-template/
+        label: estimate
   CA:
     operators:
       count: 798
@@ -153,3 +183,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

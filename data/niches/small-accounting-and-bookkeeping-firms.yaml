@@ -95,6 +95,42 @@ regions:
         note: Bookkeeping is monthly but tax work creates heavy Jan-Apr 15 busy season and Sep-Oct extension
           crunch, slowest Jul-Aug (StackRows accounting guide)
         source_url: https://stackrows.com/tools/cash-flow-calculator/accounting-firm
+    customer_acquisition:
+      discovery_channels:
+        text: 'Upcision (lead-generation vendor) November 2026 survey of 8 US accounting/bookkeeping firms
+          it generates leads for: client referrals brought 40-60% of new clients, professional referrals from
+          attorneys/bankers/brokers 10-25%, organic search 10-25%, and paid channels including search ads
+          and outbound lead programs 5-20%. Small vendor-survey basis, ranges as reported.'
+        source_url: https://upcision.com/bookkeeping/how-to-get-accounting-clients/
+        label: estimate
+      contract_length:
+        text: 'OnPay accounting engagement-letter template (vendor template, 2025): the engagement runs from
+          start to end date and automatically renews for subsequent one-year periods, and either party may
+          cancel at will with at least 30 days'' notice before the end of the current period. A template''s
+          terms, not evidence of typical firm contract length.'
+        source_url: https://onpay.com/wp-content/uploads/2025/05/Accounting-Client-Engagement-Letter-Template-Download.pdf
+        label: estimate
+      churn:
+        text: 'Upcision November 2026 survey of 8 US accounting/bookkeeping firms (lead-generation vendor):
+          monthly clients stay about 1-5 years, with the spread attributed to service and retention handling.
+          This is a tenure range from a small vendor survey, not an annual logo or revenue churn rate.'
+        source_url: https://upcision.com/bookkeeping/how-to-get-accounting-clients/
+        label: estimate
+      payment_terms:
+        text: 'OCTA bookkeeping engagement-letter template (vendor template, updated 2026): the fee is per
+          month or quarter, billed either in advance on the 1st or in arrears and paid by ACH or card on file,
+          with out-of-scope work billed hourly or quoted first. The template presents billing-timing options
+          and does not establish which split firms typically use.'
+        source_url: https://weareocta.com/resources/templates/bookkeeping-engagement-letter-template/
+        label: estimate
+      collection_risk:
+        text: Payment Resolution Partners billing/collections guide (collections-vendor guide, figures compiled
+          from sources accessed January 2025) claims the average accounting firm carries 45-60 days of outstanding
+          receivables and a 45-55 day DSO, with some firms tolerating 90+ day balances, realization of 85-90%
+          of billed fees, and write-offs above 5% of billings signalling systemic problems; vendor-guide figures,
+          not an audited industry rate.
+        source_url: https://paymentresolutionpartners.com/blog/accounting-firm-billing-collections-guide
+        label: estimate
   CA:
     operators:
       count: null
@@ -156,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

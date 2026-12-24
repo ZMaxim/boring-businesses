@@ -102,6 +102,39 @@ regions:
         note: 'Withdrawals steady through year in Zavros Network 414-ATM data Dec 2025-Nov 2026: May 4.7%
           above average day, January 7% below; location-type seasonality (beach/ski) can still be large'
         source_url: https://zavrosnetwork.com/atm-statistics/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Vendor guide (CallingAgency, 2026): host locations (the operator''s customers) are prospected
+          from state liquor-license records, Google Maps searches, census business data, ATM-locator gaps,
+          route walk-ins near existing machines, merchant referrals and purchased lists, then cold-called;
+          paid lead/list dependence exists via purchased lists and calling services.'
+        source_url: https://callingagency.com/blog/how-to-build-atm-placement-locations-prospect-list/
+        label: estimate
+      contract_length:
+        text: 'Legal guide (LegalClarity): most ATM placement agreements run an initial term of 3-5 years,
+          many with evergreen auto-renewal for another multi-year period unless written cancellation is sent
+          60-90 days before expiration; exclusivity clauses are near-universal and early termination usually
+          costs an amortized-installation or liquidated-damages buyout.'
+        source_url: https://legalclarity.org/atm-placement-agreements-key-terms-and-negotiation/
+        label: estimate
+      churn:
+        text: 'unknown: no ATM host-location churn/retention rate with period and logo or revenue basis was
+          found; 3-5 year placement terms with auto-renewal are a proxy only.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Legal guide (LegalClarity): cardholders pay a surcharge per withdrawal (national average roughly
+          $3.00-$3.50), the host merchant typically receives $0.50-$1.50 per transaction, and commission payments
+          typically land monthly, often by the 15th of the following month; interchange ($0.30-$0.60 per Visa
+          withdrawal) usually goes to the provider.'
+        source_url: https://legalclarity.org/atm-placement-agreements-key-terms-and-negotiation/
+        label: estimate
+      collection_risk:
+        text: 'Legal guide (LegalClarity): under Visa/Mastercard EMV liability shifts (2016/2017), counterfeit-card
+          fraud at a non-chip ATM falls on the ATM acquirer/operator rather than the issuing bank, with allocation
+          in full-service placements depending on contract language. No dispute/bad-debt rate was found.'
+        source_url: https://legalclarity.org/atm-placement-agreements-key-terms-and-negotiation/
+        label: estimate
   CA:
     operators:
       count: null
@@ -162,3 +195,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

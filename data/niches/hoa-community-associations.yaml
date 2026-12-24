@@ -95,6 +95,42 @@ regions:
         note: 'unknown: dues are recurring through year but no sourced seasonal revenue pattern for associations
           found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: LegalClarity HOA guide says membership is almost always automatic when a buyer purchases property
+          in the development and the recorded CC&Rs attach to the deed, so associations do not acquire owner-members
+          through search, referrals or lead platforms; the owner base changes when homes are bought and sold.
+          This treats the operator as the association itself, not a management company selling to boards.
+        source_url: https://legalclarity.org/homeowners-associations-rules-fees-and-your-rights/
+        label: unlabeled
+      contract_length:
+        text: 'LegalClarity HOA guide: CC&Rs are recorded in county land records and run with the land, obligations
+          transfer automatically to every future buyer, and residents are bound from accepting the deed —
+          membership has no fixed term, auto-renewal or cancellation right while the person owns the property,
+          unlike a separate HOA management-company contract.'
+        source_url: https://legalclarity.org/homeowners-associations-rules-fees-and-your-rights/
+        label: unlabeled
+      churn:
+        text: 'unknown: no US HOA/community-association member churn/retention rate with period and basis
+          was found in free public sources; member turnover is tied to home sales because obligations transfer
+          with the deed, and that mechanism is the nearest proxy, not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'LegalClarity HOA guide: owners pay mandatory regular assessments usually monthly or quarterly,
+          funding operations, insurance, landscaping, utilities and management fees, plus possible one-time
+          special assessments for major expenses the operating/reserve budget cannot cover, subject to governing-document
+          approval thresholds.'
+        source_url: https://legalclarity.org/homeowners-associations-rules-fees-and-your-rights/
+        label: unlabeled
+      collection_risk:
+        text: 'LegalClarity HOA guide: unpaid assessments are legal debts — the association can record a lien
+          clouding title and blocking sale/refinance, late fees and interest accumulate, in more than 20 states
+          a super-priority lien portion usually capped at six to nine months of regular assessments ranks
+          ahead of the first mortgage, and continued delinquency can lead to foreclosure, in some jurisdictions
+          without a court order. No delinquency rate is given.'
+        source_url: https://legalclarity.org/homeowners-associations-rules-fees-and-your-rights/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -159,3 +195,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -101,6 +101,42 @@ regions:
           2026 analysis, Zachary Hoppaugh); search interest is a demand proxy, not revenue, and cold-state
           winters are far weaker
         source_url: https://zacharyhoppaugh.com/blog/pressure-washing-marketing-calendar
+    customer_acquisition:
+      discovery_channels:
+        text: ServiceAnchor planning guide (2026, owner-operators with 1-3 rigs) orders channels as Google
+          Business Profile/reviews, last year's customers, neighbors of each job (yard signs/door hangers),
+          referrals, Google search ads and Facebook/Instagram ads, then bought leads last because many are
+          shared and paid for whether or not the job books; commercial accounts are prospected in person (property
+          managers, HOAs, storefronts).
+        source_url: https://getserviceanchor.com/pressure-washing-marketing
+        label: unlabeled
+      contract_length:
+        text: 'Single-operator basis only: Sunshine Pressure Washing and Window Cleaning LLC''s published
+          terms make the contract effective on acceptance of a proposal/estimate for the specified job, with
+          a $150 cancellation fee for late/no-notice cancellation; no recurring term or auto-renewal is stated
+          in those terms, and industry-typical commercial recurring terms were not established from opened
+          sources.'
+        source_url: https://www.sunshinepressurewashingandwindowcleaning.com/terms-and-conditions
+        label: unlabeled
+      churn:
+        text: 'unknown: no published churn/retention rate was found in opened sources; the nearest proxy is
+          a planning-guide illustration assuming a house-wash customer books once a year for up to five years,
+          explicitly labelled an assumption, not measured retention.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Single-operator basis only: Sunshine Pressure Washing''s terms require a 20-30% non-refundable
+          deposit to secure service, balance due on completion unless otherwise agreed, with some clients
+          on a net-30 schedule.'
+        source_url: https://www.sunshinepressurewashingandwindowcleaning.com/terms-and-conditions
+        label: unlabeled
+      collection_risk:
+        text: 'Single-operator basis only: Sunshine Pressure Washing''s terms impose a 7% late fee on invoices
+          over 10 days past due (or after 30 days on net-30 schedules), reserve civil suit after 30 days unpaid
+          (60 days for net-30 clients), refusal of future business for repeat late payers, and a $45 returned-check
+          fee; no industry late-payment or bad-debt rate is given.'
+        source_url: https://www.sunshinepressurewashingandwindowcleaning.com/terms-and-conditions
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -163,3 +199,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

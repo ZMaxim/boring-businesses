@@ -90,6 +90,37 @@ regions:
         note: April-June is busiest for most US home inspectors with spring home-buying season; winter is
           slow (American Society of Home Inspectors)
         source_url: https://www.homeinspector.org/reporter-articles/gearing-up-for-the-busy-season/
+    customer_acquisition:
+      discovery_channels:
+        text: HomeInspectionSEO guide (updated Dec 2, 2026, vendor guide) contrasts agent-led bookings, where
+          a real-estate agent recommends the inspector, with direct-to-buyer bookings via Google search/Maps,
+          ads, past clients and Google Business Profile, and states agents must receive nothing of value for
+          referrals under RESPA/ASHI rules it cites.
+        source_url: https://www.homeinspectionseo.com/learn/home-inspector-real-estate-agents
+        label: estimate
+      contract_length:
+        text: 'Per-inspection booking at Ally Property Inspections (Birmingham, AL): at least 24 hours'' notice
+          to reschedule/cancel without a fee, a $215 fee under 24 hours, and the full inspection fee may apply
+          for same-day no-show/no access (single-operator basis).'
+        source_url: https://allypropertyinspections.com/after-you-schedule-home-inspection-faqs/
+        label: unlabeled
+      churn:
+        text: 'unknown: no US home-inspector customer churn rate was found; dependence on referring agents
+          and transaction-driven demand are concentration proxies, not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Ally Property Inspections requires payment before the report is released, payable before or
+          on inspection day, with an optional pay-at-close product carrying a $50 fee and due within 60 days
+          of closing (single-operator terms basis).
+        source_url: https://allypropertyinspections.com/after-you-schedule-home-inspection-faqs/
+        label: unlabeled
+      collection_risk:
+        text: Ally Property Inspections gates report access on a signed agreement and completed payment, and
+          its pay-at-close option requires a card on file that is charged if the sale does not close within
+          60 days; this shows collection mitigants, not a bad-debt rate.
+        source_url: https://allypropertyinspections.com/after-you-schedule-home-inspection-faqs/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -153,3 +184,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

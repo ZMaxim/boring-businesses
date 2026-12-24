@@ -96,6 +96,38 @@ regions:
         note: National occupancy operated between 94.8% and 95.0% since beginning of 2024 through Q3 2026
           (Northmarq)
         source_url: https://www.northmarq.com/insights/insights/manufactured-housing-occupancy-holds-rent-growth-slows-q3-2026
+    customer_acquisition:
+      discovery_channels:
+        text: Trailstead Capital owner-operator guide says residents find homes/lots via the community office
+          directly (waitlists and vacancies posted at office/website), national listing portals Zillow, Apartments.com,
+          Realtor.com and MHVillage, local community Facebook groups, and local manufactured-home dealers
+          who partner with nearby communities.
+        source_url: https://www.trailsteadcapital.com/resources/mobile-homes-for-rent-guide
+        label: unlabeled
+      contract_length:
+        text: Wisconsin statute 710.15(1m) requires every mobile-home site/home rental agreement to be by
+          lease for a term of at least one year unless the resident requests a shorter term and the operator
+          agrees; basis is one state's law, so terms vary by state.
+        source_url: https://docs.legis.wisconsin.gov:443/1999/statutes/statutes/710/15/5m/k
+        label: unlabeled
+      churn:
+        text: Mobile Home University operator podcast states average mobile-home resident tenancy is around
+          14 years (some only five to 10 years, some months), implying low resident turnover on a tenure basis
+          rather than an annual logo-churn rate; no survey methodology or year is given in the opened page.
+        source_url: https://www.mobilehomeuniversity.com/mhp-mastery/churning-burning-and-learning
+        label: estimate
+      payment_terms:
+        text: Nolo legal guide (updated 2024) describes land-lease payments as monthly (or annual) fees paid
+          to lease the land under a manufactured home, like rent; Trailstead likewise describes monthly lot
+          rent for the homesite.
+        source_url: https://www.nolo.com/legal-encyclopedia/manufactured-homes-what-happens-if-im-behind-my-land-lease-payments.html
+        label: unlabeled
+      collection_risk:
+        text: Nolo (updated 2024) says skipping a land-lease payment or two will probably incur late fees
+          and habitual nonpayment can lead to eviction, court action to remove the home, and in some states
+          possible seizure of the home; moving a home can cost $5,000-$10,000, which affects collectability.
+        source_url: https://www.nolo.com/legal-encyclopedia/manufactured-homes-what-happens-if-im-behind-my-land-lease-payments.html
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -158,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -95,6 +95,38 @@ regions:
         note: Injectables year-round on a 3-4 month cycle; laser/peel demand shifts to fall-winter when sun
           exposure is lower (MiraStart med-spa seasonal guide)
         source_url: https://www.mirastart.com/blog/med-spa-seasonal-demand
+    customer_acquisition:
+      discovery_channels:
+        text: 'Referrals/word of mouth lead in a small 2025 survey (147 responses, Blair County-area networks,
+          nonprobability sample): 42.9% strongly agreed word of mouth and 41.4% referrals were how consumers
+          find med spas, ahead of online reviews, Google and Instagram on ''agree'' responses; treat as local,
+          not national.'
+        source_url: https://digitalcommons.georgiasouthern.edu/cgi/viewcontent.cgi?article=1043&context=amtp-proceedings_2025
+        label: unlabeled
+      contract_length:
+        text: 'Memberships that auto-renew are common but no standard term was found: Aesthetic Harbor''s
+          2026 summary of CorralData (>100 aesthetics brands, H1 2026) says brands with memberships cover
+          >90% of benchmark locations, median 18% of active clients are members, and auto-renewal cancellation
+          rules vary by state (e.g. California consent/cancel-channel rules).'
+        source_url: https://aestheticharbor.com/journal/patient-retention
+        label: unlabeled
+      churn:
+        text: 'Patient (logo) retention proxy: Guidepoint Qsight data summarised by Aesthetic Harbor (2026)
+          found on average 52% of non-surgical patients seen in 2024 returned in 2025 (63% at best performers),
+          implying about half did not return the next year; not a membership churn rate.'
+        source_url: https://aestheticharbor.com/journal/patient-retention
+        label: unlabeled
+      payment_terms:
+        text: 'Pay-per-visit with third-party financing offered: AmSpa/Synchrony (2025 announcement, rates
+          from 2026) promote CareCredit so qualified patients can pay over time for aesthetic procedures,
+          citing AmSpa''s average $527 spend per visit in 2024; merchant/financing fees apply to practices.'
+        source_url: https://www.americanmedspa.org/news/carecredit-remains-exclusive-financing-solution-for-amspa-members-as-synchrony-and-the-american-med-spa-association-extend-partnership/
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no med-spa bad-debt, chargeback or financing-default rate borne by practices was found
+          in opened sources; CareCredit merchant-rate promotion is not evidence of collection losses.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -153,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -91,6 +91,41 @@ regions:
         note: Wedding peaks May/Jun and Sep/Oct plus Nov-Dec corporate holiday peak; Jan-early Mar trough
           (CaterKit seasonality guide citing The Knot 2025 wedding month shares)
         source_url: https://caterkit.app/start/wedding-and-event-season
+    customer_acquisition:
+      discovery_channels:
+        text: Fully Booked Guides' planning guide says small caterers' best clients come from repeat corporate
+          accounts and referral partners (venues'/planners' preferred-caterer lists, sometimes for a venue
+          fee/percentage), plus Google/local search, wedding directories (The Knot/WeddingWire) and commission
+          marketplaces such as ezCater for first corporate orders, where the platform owns the customer relationship.
+        source_url: https://fullybookedguides.com/blog/how-to-get-clients-catering-business/
+        label: unlabeled
+      contract_length:
+        text: 'Per-event written agreement (repeat corporate accounts aside): Ava for Restaurants'' vendor
+          guide describes deposit at signing to hold the date, final-count deadline, sliding-scale refunds/cancellation
+          (deposit retained at medium notice, a rising share of the total due at short notice, full guaranteed
+          amount inside the final-count window).'
+        source_url: https://avaforrestaurants.com/insights/catering-deposits-and-payment-terms/
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US caterer customer churn/retention rate was found; repeat corporate ordering
+          is described qualitatively, while wedding/private events are largely one-off, and neither is reported
+          as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Ava for Restaurants' vendor guide describes deposit at signing, balance a few days before the
+          event with the final count for private clients (never left until after the event), two to three
+          installments for weddings/large events, full prepayment for short-notice orders, and short invoice
+          terms (e.g. 15 or 30 days) only for vetted business accounts.
+        source_url: https://avaforrestaurants.com/insights/catering-deposits-and-payment-terms/
+        label: unlabeled
+      collection_risk:
+        text: Ava's guide frames risk as buying food/rentals and scheduling staff before payment, cancelled
+          events without deposits, and late corporate invoices (missing POs/expired cards), managed via deposits,
+          card-on-file fallback, moving late accounts to prepayment, and collections/small claims as a last
+          step; no bad-debt rate is given.
+        source_url: https://avaforrestaurants.com/insights/catering-deposits-and-payment-terms/
+        label: unlabeled
   CA:
     operators:
       count: 6182
@@ -150,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

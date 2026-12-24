@@ -106,6 +106,36 @@ regions:
           regions, unheated northern garages roughly late May-mid-September, Florida winter is favorable (EpoxyArmorPro
           guide)
         source_url: https://epoxyarmorpro.com/blog/best-time-to-install-epoxy-flooring/
+    customer_acquisition:
+      discovery_channels:
+        text: CoatingOS vendor playbook (guide, 2026 Loud Bros operator data) says most homeowners pick a
+          coater from the Google map, reviews and increasingly an AI answer, with the website mainly catching
+          people who already know the name; no paid-lead share is given.
+        source_url: https://www.coatingos.com/playbook
+        label: estimate
+      contract_length:
+        text: 'Per-project installation agreement, not a recurring term, in Cougar King Epoxy''s Oklahoma
+          template: the signed agreement plus deposit reserves the installation date and the deposit is non-refundable
+          except as required by law or if the contractor cancels without cause (single-operator template basis).'
+        source_url: https://www.cougarkingepoxy.com/sign
+        label: unlabeled
+      churn:
+        text: 'unknown: no US customer churn/retention series was found for this largely one-off project trade;
+          repeat/referral activity is the nearest proxy and is not a churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: TORQ Coatings hiring guide states standard deposits typically run 25-30% of project cost, with
+          a typical structure of 30% at contract signing and the remainder after the customer inspects and
+          approves the finished work (guide/range basis).
+        source_url: https://torqcoatings.com/blog/common-mistakes-hiring-concrete-coating-contractors/
+        label: estimate
+      collection_risk:
+        text: Cougar King Epoxy's Oklahoma template charges 1.5% per month on late balances plus reasonable
+          collection costs/attorney fees where allowed, and allows suspension while payment is overdue; this
+          is contract remedy evidence from one operator, not a late-payment or bad-debt rate.
+        source_url: https://www.cougarkingepoxy.com/sign
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -166,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

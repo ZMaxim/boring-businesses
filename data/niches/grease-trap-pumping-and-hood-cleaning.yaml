@@ -106,6 +106,38 @@ regions:
         level: unknown
         note: 'unknown: compliance-driven schedule, but no sourced seasonal peak/trough found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'KokoQuest lead-generation vendor guide: most grease-trap companies grow through word of mouth
+          and repeat service; restaurant owners mainly search Google in an emergency, backup or inspection
+          notice, while proactive operators target new openings via health-permit records, restaurant groups
+          and door-to-door visits. Paid prospecting tools are presented as optional, not as the main channel.'
+        source_url: https://www.kokoquest.com/resources/facility-services/grease-trap-cleaning-leads
+        label: unlabeled
+      contract_length:
+        text: 'One operator example, Waste Resource Management (WRM) published terms: 3-year initial term,
+          automatically renewing for successive 3-year terms unless notice is given at least 60 days before
+          expiry; this is a single operator''s liquid-waste agreement, not an industry-typical term.'
+        source_url: https://wrmco.com/terms-and-conditions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US logo or revenue churn rate with period and basis was found in opened
+          sources; nearest proxy is KokoQuest''s qualitative claim that switching costs are near zero and
+          price undercuts prompt switching, which is not a churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Goatkeeper bookkeeping vendor guide: individual restaurant route accounts are paid on the day
+          of service, while regional/national multi-location chain accounts are often billed net 30 or net
+          60.'
+        source_url: https://goatkeeper.io/accounting/grease-trap-cleaning-pumping
+        label: estimate
+      collection_risk:
+        text: 'WRM published terms: invoices due within 15 days, 18% per annum interest on past-due sums,
+          termination/suspension after a 10-day cure period for non-payment, attorney/collection costs on
+          default, and an express mechanic''s lien on customer equipment/fixtures to secure amounts due.'
+        source_url: https://wrmco.com/terms-and-conditions/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -168,3 +200,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

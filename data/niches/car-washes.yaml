@@ -93,6 +93,39 @@ regions:
           peak in Sun Belt, rain collapses retail volume (Car Wash Snapshot seasonal playbook 2026, citing
           Rinsed/AMP data)'
         source_url: https://www.ghlcarwashsnapshot.com/blog/car-wash-seasonal-demand-playbook/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Touchless Car Wash Systems marketing guide citing a DRN-sponsored Carwash.com operator survey
+          published August 2024: word of mouth led acquisition methods, followed by social media marketing
+          at 47% and direct marketing at 37%, with 52% rating SEO/search marketing highly effective; operator-survey
+          basis for professional washes generally, vendor guide framing.'
+        source_url: https://touchlesscarwashsystems.com/insights/business/car-wash-marketing-strategies/
+        label: estimate
+      contract_length:
+        text: 'Mister Car Wash Unlimited Wash Club terms example (large US operator): membership auto-renews
+          monthly and card is charged recurring monthly until canceled, cancel at least 7 days before renewal
+          to avoid next billing, access continues to end of current billing period, no refunds/credits for
+          partially used periods in the terms.'
+        source_url: https://mistercarwash.com/member-terms/
+        label: unlabeled
+      churn:
+        text: 'Trilix vendor article reporting Rinsed Q3 2026 data from 3,000+ locations: total monthly membership
+          churn 7.8% (4.5% voluntary cancellations, 3.3% failed/expired cards), down from 7.9% in Q2 2026;
+          member/logo basis per month, vendor-reported industry aggregate, not all wash types.'
+        source_url: https://trilix.ai/blog/car-wash-membership-churn
+        label: unlabeled
+      payment_terms:
+        text: 'Mister Car Wash Unlimited Wash Club terms example: recurring monthly fee charged automatically
+          to debit/credit card on file each billing cycle until canceled; pay-per-wash retail timing not covered
+          by this source.'
+        source_url: https://mistercarwash.com/member-terms/
+        label: unlabeled
+      collection_risk:
+        text: 'Trilix vendor article reporting Rinsed Q3 2026: 3.3 percentage points of 7.8% monthly membership
+          churn were failed/expired cards never fixed, versus 4.5% voluntary; involuntary payment-failure
+          evidence on member basis, no chargeback rate given.'
+        source_url: https://trilix.ai/blog/car-wash-membership-churn
+        label: unlabeled
   CA:
     operators:
       count: 3399
@@ -155,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

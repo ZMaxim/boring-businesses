@@ -93,6 +93,39 @@ regions:
         note: Peak May-Sep, slow Nov-Mar in northern markets; summer fuel/transient/service peak, winter trough
           (Fizel seasonality guide)
         source_url: https://fizel.com/resources/how-seasonality-shapes-outdoor-businesses
+    customer_acquisition:
+      discovery_channels:
+        text: Propty vendor guide (checked 2026-11-30) says boaters find transient dockage via Google Business
+          Profile/Maps plus booking platforms Dockwa/Marinas.com and/or Snag-A-Slip, while seasonal/annual
+          slips are found via Google profile and the marina's own website, with long-term inquiries going
+          to leads/waitlists.
+        source_url: https://www.getpropty.ai/blog/marina-directory-listings-guide
+        label: unlabeled
+      contract_length:
+        text: Point Roberts Marina (WA) license agreement offers monthly terms and an annual term running
+          April 1 to March 31 that is deemed renewed for another annual term unless the marina receives 30
+          days' notice of intention not to renew; basis is one operator's published agreement, not an industry
+          survey.
+        source_url: https://www.pointrobertsmarina.com/contract/
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened source gave a US marina slip-holder churn or retention rate with period
+          and logo/revenue basis; waitlist/renewal mechanics at individual marinas are the nearest proxy and
+          are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Point Roberts Marina agreement: monthly payments are due by the 1st of the month, and customers
+          signing after the 7th also pay the next month''s rent in advance; basis is one operator''s published
+          agreement.'
+        source_url: https://www.pointrobertsmarina.com/contract/
+        label: unlabeled
+      collection_risk:
+        text: Point Roberts Marina agreement allows the marina on default to terminate immediately and remove
+          the vessel and customer property at the customer's cost, expense and risk, with storage rates applying
+          to boats removed from the water; no bad-debt rate is stated.
+        source_url: https://www.pointrobertsmarina.com/contract/
+        label: unlabeled
   CA:
     operators:
       count: 521
@@ -153,3 +186,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

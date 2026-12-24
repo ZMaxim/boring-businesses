@@ -102,6 +102,38 @@ regions:
         note: Work is scheduled on code cycles (quarterly/annual/5-year NFPA deadlines) through the year rather
           than a weather season (FireProtectNearMe inspection schedule)
         source_url: https://www.fireprotectnearme.com/insights/commercial-fire-inspection-schedule
+    customer_acquisition:
+      discovery_channels:
+        text: Strive Lead Gen fire-sprinkler-inspection guide ranks existing clients/renewals, property and
+          facility managers, associations/events, account-based outreach and public bids/RFPs ahead of Google/paid
+          search, which it treats as a smaller supporting channel (vendor guide basis).
+        source_url: https://www.striveleadgen.com/learn/industries/fire-sprinkler-inspection/
+        label: estimate
+      contract_length:
+        text: Good Stuart guide to public-buyer inspection, testing and maintenance contracts says terms are
+          typically 1-3 years with renewals; examples include Morris County, NJ at 24 months plus a 24-month
+          option in 2026 and Belknap County, NH at 1 year with two renewals (public-sector guide basis, not
+          private contracts).
+        source_url: https://goodstuart.com/guides/industries/fire-protection-inspection-contracts/
+        label: estimate
+      churn:
+        text: 'unknown: no US logo/revenue churn rate was found; public contracts coming to market every 3-6
+          years after renewals is a rebid-cycle proxy, not customer churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Johnson Controls US/Canada fire terms (rev. 12.12.24) provide progress billing under a schedule
+          of values, any upfront deposit within 30 days of signing before work starts, invoices due net 30,
+          and remaining balance when on-site labor is complete and before final inspections (large-operator
+          terms basis).
+        source_url: https://www.johnsoncontrols.com/legal/fire-installation-us-canada-terms
+        label: unlabeled
+      collection_risk:
+        text: Johnson Controls terms allow suspension/termination for outstanding invoices, interest at 1.5%
+          per month or the legal maximum, and collection fees of 25% of the past-due amount via agency/attorney
+          or 35% if litigation is commenced; this is remedy evidence, not a bad-debt rate.
+        source_url: https://www.johnsoncontrols.com/legal/fire-installation-us-canada-terms
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -164,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -91,6 +91,43 @@ regions:
         note: Demand higher spring/summer with construction and real-estate activity, lower availability pressure
           in winter (South Texas Surveying)
         source_url: https://stsurvey.com/land-surveying-information/stsurvey.com/c/Land-CAT-1A-Surveys/b/best-time-year-land-survey-texas
+    customer_acquisition:
+      discovery_channels:
+        text: SurveyorHires marketing guide (planning guide, not a survey) says work mainly comes from repeat
+          buyers who order all year — title companies, builders/developers, civil engineers, attorneys and
+          public agencies — plus being findable in local search/maps with reviews when a new buyer searches;
+          public work is won through agency procurement, federally under Brooks Act qualifications-based selection.
+          It notes NCEES model rules bar commissions/gifts to secure work, so paid referral fees are not the
+          channel.
+        source_url: https://www.surveyorhires.com/hiring/marketing-a-land-surveying-business/
+        label: estimate
+      contract_length:
+        text: 'City of Napa, CA on-call land surveying RFP example (issued 2020): selected firms get a two-year
+          on-call contract, extendable at the city''s discretion, with individual projects issued as task
+          orders. This is one public-agency example, not a typical term for private per-job surveying, which
+          no opened source established.'
+        source_url: http://www.cityofnapa.org/DocumentCenter/View/7329/RFP-Land-Surveying-Services
+        label: unlabeled
+      churn:
+        text: 'unknown: no US land-surveying client churn/retention rate with period and logo/revenue basis
+          was found in free public sources; repeat-buyer relationships in marketing guides are the nearest
+          proxy and are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: InvoiceCommand land-surveyor invoice template guide (vendor guide) says surveyors commonly collect
+          a 30-50% deposit at signing, or full payment upfront for small residential jobs, larger projects
+          may bill in stages, and balances are usually due on delivery or within 15-30 days; title companies
+          may pay at closing.
+        source_url: https://invoicecommand.com/invoice-templates/land-surveyor
+        label: estimate
+      collection_risk:
+        text: InvoiceCommand template guide (vendor guide) says many firms hold the final sealed survey/plat
+          until payment is received and some charge late fees around 1.5% per month if the contract states
+          it; if a client refuses to pay after field work, remedies depend on the contract and state lien/collection
+          rules for professional services. No bad-debt rate is given.
+        source_url: https://invoicecommand.com/invoice-templates/land-surveyor
+        label: estimate
   CA:
     operators:
       count: null
@@ -151,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

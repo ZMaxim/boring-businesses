@@ -94,6 +94,40 @@ regions:
         note: Winter is busy season in snow country from ice/snow collisions and holiday traffic, with January
           queues; regional, single-shop source (Heck's Collision Center, Show Low AZ)
         source_url: https://www.heckscollision.com/blog/why-winter-is-the-busiest-season-in-collision-repair-and-why-scheduling-ahead-matters
+    customer_acquisition:
+      discovery_channels:
+        text: 'ReputationRiser vendor article citing a 2020 Fix Auto USA study reported by Repairer Driven
+          News: 48.8% of collision customers chose their shop through word of mouth, 20.5% through internet
+          search and 17.5% through insurer referral; it also cites 2015 Insurance Information Institute research
+          via CollisionWeek that 79% wanted insurer recommendation and 72% were more likely to use the recommended
+          shop. Dated and potentially conflicting bases, not combined.'
+        source_url: https://learn.reputationriser.com/why-auto-body-shops-should-display-google-reviews-on-their-website/
+        label: unlabeled
+      contract_length:
+        text: 'How Does This Industry Work guide on DRP agreements: insurer may recommend the shop with commonly
+          no guaranteed volume and owner choice preserved, and either party can usually end the agreement
+          on short written notice without cause, commonly 30 days, varying by insurer; private agreements,
+          guide basis not a contract sample.'
+        source_url: https://www.howindustrieswork.com/body-shops/contracts/direct-repair-program-agreement
+        label: estimate
+      churn:
+        text: 'unknown: no US collision-shop customer churn/retention rate with period and logo/revenue basis
+          was found; episodic accident demand and DRP referral allocation are nearest proxies and are not
+          promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'How Does This Industry Work DRP guide: insurer pays the shop directly once repair is complete,
+          minus owner deductible which the shop collects from the owner, in exchange for agreed labor/parts/materials
+          concessions; no net-days figure stated.'
+        source_url: https://www.howindustrieswork.com/body-shops/contracts/direct-repair-program-agreement
+        label: unlabeled
+      collection_risk:
+        text: 'How Does This Industry Work DRP guide: agreements include insurer inspection/audit of repaired
+          vehicles, estimates and files with charge-backs for errors, plus supplement approval for hidden
+          damage; payer audit/chargeback and supplement-dispute evidence, no denial or bad-debt rate given.'
+        source_url: https://www.howindustrieswork.com/body-shops/contracts/direct-repair-program-agreement
+        label: unlabeled
   CA:
     operators:
       count: 4858
@@ -153,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -93,6 +93,39 @@ regions:
         note: Slowest January-February and mid-to-late summer; peak late fall through December holiday/gift
           demand, common pattern not industry-measured data (DoorstepHQ massage slow-season guide)
         source_url: https://doorstephq.com/blog/slow-season-massage-therapy-business
+    customer_acquisition:
+      discovery_channels:
+        text: 'Guide citing AMTA 2026 fact sheet and ABMP (Lumework, 2026): referrals are the main engine
+          - 74% of therapists receive referrals from other massage therapists, 64% from other healthcare professionals,
+          60% from chiropractic offices, and ABMP members report about 45% of new clients from existing clients;
+          Google Maps/''massage near me'' search and paid-per-lead Google Local Services Ads supplement referrals.'
+        source_url: https://www.lumework.studio/guides/get-more-massage-clients
+        label: unlabeled
+      contract_length:
+        text: 'Franchise example only (Massage Envy, via Store Policies summary of its official membership
+          page, 2026): membership starts with a 12-month term, then renews monthly, cancelled through the
+          home franchised location, unused sessions expire 60 days after cancellation. Independent practitioners''
+          per-session/package terms were not established.'
+        source_url: https://storepolicies.com/massage-envy-cancellation-policy/
+        label: unlabeled
+      churn:
+        text: 'unknown: no massage client churn/retention rate with period and logo or revenue basis was found;
+          rebooking behaviour (Zenoti 2026 spa benchmark via Lumework: guests rebooked once cancel 23%, twice
+          2%) is a proxy, not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Franchise example only (Massage Envy, 2026): monthly membership payment buys one 60-minute
+          session per month, unused sessions roll over while active; independent per-session payment timing
+          was not established in opened sources.'
+        source_url: https://storepolicies.com/massage-envy-cancellation-policy/
+        label: unlabeled
+      collection_risk:
+        text: 'Franchise example only (Massage Envy, 2026): same-day appointment cancellation may be charged
+          50% of service price and no-show 100% (or equivalent banked benefit), at the franchised location''s
+          discretion; no bad-debt or chargeback rate was found.'
+        source_url: https://storepolicies.com/massage-envy-cancellation-policy/
+        label: unlabeled
   CA:
     operators:
       count: 23000
@@ -154,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -101,6 +101,43 @@ regions:
         level: unknown
         note: 'unknown: no sourced national seasonal pattern for dealership service demand found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Cox Automotive 2025 Fixed Ops and Ownership Study summary: acquisition/retention starts at
+          vehicle sale handoff, but only 25% of buyers are introduced to service during purchase and 23% have
+          a first service appointment scheduled (32% and 30% for new-car buyers), while 80% of new buyers
+          say they would likely service at the selling dealership.'
+        source_url: https://www.coxautoinc.com/retail/resources/ownership-study
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no typical US dealership service-customer contract term/auto-renewal was found in
+          free public sources; per-repair-order and prepaid-maintenance bases were not sourced to a term and
+          are not promoted to a contract length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'Cox Automotive 2025 Fixed Ops and Ownership Study summary: the share of owners of vehicles
+          under two years old returning to the selling dealership for service fell from 72% to 54% since 2018
+          (owner/logo basis, selling-dealer return, not a defined annual churn rate); dealership share of
+          US service visits fell from 33% to 29% over the same period since 2018. Retention proxy, not revenue
+          churn.'
+        source_url: https://www.coxautoinc.com/retail/resources/ownership-study
+        label: unlabeled
+      payment_terms:
+        text: 'Corpay vendor article on warranty reimbursement: dealer performs factory-warranty work, fronts
+          the parts and carries a receivable until the OEM approves and settles against its schedule of compensation;
+          it notes statutory 30-day clocks in states such as Arizona (payment within 30 days after approval)
+          and Washington (approved claims paid within 30 days following receipt), and that customer-pay work
+          by contrast closes the same day.'
+        source_url: https://www.corpay.com/resources/blog/warranty-reimbursement
+        label: unlabeled
+      collection_risk:
+        text: 'Corpay vendor article: warranty claim rejection traces mainly to documentation and labor-operation
+          coding, DMS/accounting mismatches age warranty balances, and parts/sublet vendors are paid before
+          the OEM pays the dealer; payer-denial/delay evidence for warranty receivables, no bad-debt or chargeback
+          rate given.'
+        source_url: https://www.corpay.com/resources/blog/warranty-reimbursement
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -162,3 +199,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -100,6 +100,40 @@ regions:
         note: Peaks in produce season (Apr-Jul, reefer), back-to-school (Aug-Sep) and Q4 holiday freight (Oct-Dec);
           trough Jan-Feb post-holiday (FleetOwner seasonal freight guide)
         source_url: https://www.fleetowner.com/fleets-explained/article/55420277/fleets-explained-seasonal-for-hire-truck-demand-patterns
+    customer_acquisition:
+      discovery_channels:
+        text: 'Contract freight plus spot load boards/brokers: DAT Freight & Analytics (2024) says approximately
+          85% of all truckload freight moves under contract, with spot pricing reflected in loads posted to
+          its DAT One marketplace; small carriers therefore win work via shipper/broker contract tenders and
+          spot marketplace loads.'
+        source_url: https://s24.q4cdn.com/538403808/files/doc_news/DAT-Truckload-volumes-and-rates-diverged-in-August-2024.pdf
+        label: estimate
+      contract_length:
+        text: Lee Woodlands Group, citing a 2020 Transportation Research Part E study of almost two million
+          loads from 71 shippers (2015-2019), says US truckload RFPs usually run once a year with contracts
+          typically lasting one or two years, and only price binds, with no volume commitment; spot freight
+          is bought load by load.
+        source_url: https://leewoodlandsgroup.com/insights/logistics-lead-generation
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US small-carrier customer churn rate was found; annual re-tendering and
+          load-by-load spot buying mean accounts are contestable each cycle, but tender loss is not reported
+          as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Truck Command's vendor guide (2026) lists common broker terms as net 30 from invoice receipt,
+          net 45/60 with some larger brokers, quick pay in 2-5 business days for a typically 1.5-3% fee, or
+          factoring advances in 24-48 hours.
+        source_url: https://www.truckcommand.com/blog/how-do-truckers-get-paid
+        label: estimate
+      collection_risk:
+        text: Cargo Credible's vendor debt-recovery guide describes slow/non-paying brokers and shippers,
+          disputed/short-paid invoices, and recourse to the federally required $75,000 broker surety bond
+          (BMC-84/BMC-85), which is shared among claimants if a broker fails; its unsourced lateness percentages
+          are not relied on here.
+        source_url: https://www.cargocredible.com/blog/freight-debt-recovery-trucking/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -162,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

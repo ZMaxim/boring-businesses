@@ -105,6 +105,40 @@ regions:
         level: unknown
         note: 'unknown: no sourced national seasonal pattern found for auto glass demand'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'AAA insurance glass-claims page example: customers may choose their own vendor, but if they
+          have no preference the covered claim is referred to Safelite Solutions, AAA''s authorized glass
+          claims administrator, which AAA says has over 7,000 network glass repair shops nationwide and issues
+          a referral number; insurance/TPA referral network is a documented route alongside owner choice.
+          One insurer example.'
+        source_url: https://www.ace.aaa.com/content/ace-www/en/insurance/claims/auto-insurance-claims/glass-damage.html
+        label: unlabeled
+      contract_length:
+        text: 'unknown: consumer work is per claim/job in insurer descriptions, but typical glass-network/TPA
+          agreement term, auto-renewal and cancellation were not found in free public sources (network agreements
+          are private); per-job basis is not promoted to a network contract length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no US auto-glass customer or network-shop churn/retention rate with period and logo/revenue
+          basis was found; episodic breakage and insurer referral flow are nearest proxies and are not promoted
+          to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'AAA insurance example: once repairs are completed the vendor sends the invoice to the claims
+          representative for payment and any deductible is payable by the customer to the vendor; work repaired
+          before filing is invoiced to the insurer for review under policy terms. No net-days figure stated.'
+        source_url: https://www.ace.aaa.com/content/ace-www/en/insurance/claims/auto-insurance-claims/glass-damage.html
+        label: unlabeled
+      collection_risk:
+        text: 'US District Court for Minnesota, Alpine Glass v. Country Mutual (2010): disputes termed shortpays
+          arise when insurer reimbursement formula is below the glass provider''s calculation; plaintiff alleged
+          shortpays on 482 customer claims from 2003-2009, settled via policy arbitration. Dated, Minnesota/No-Fault
+          basis, not a current short-pay rate.'
+        source_url: https://cases.justia.com/federal/district-courts/minnesota/mndce/0:2009cv03492/110304/57/0.pdf
+        label: unlabeled
   CA:
     operators:
       count: 1107
@@ -167,3 +201,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

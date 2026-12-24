@@ -91,6 +91,39 @@ regions:
         note: Summer peak from children's appointments before school, year-end surge as insurance benefits
           expire, January restorative surge as annual maximums reset (Stackrows dental benchmarks)
         source_url: https://stackrows.com/templates/financial-model/dental-practice
+    customer_acquisition:
+      discovery_channels:
+        text: 'Smileproof vendor planning guide, which states it could not confirm a peer-reviewed US study
+          ranking dentist choice: listed routes are word-of-mouth referrals, Google ''dentist near me'', dental-plan
+          provider directories, Medicaid/CHIP locator, referrals from other offices, walk/drive-by visibility,
+          existing patients'' families, and social/ads last. No channel shares are given.'
+        source_url: https://smileproof.ai/en/blog/how-to-get-new-dental-patients/
+        label: estimate
+      contract_length:
+        text: 'Top Dentistry guide citing ADA Terminating a Network Agreement (updated Sep 26, 2023): dental
+          PPO network agreements may require 30, 60 or 90 days'' written notice to terminate, depending on
+          the signed contract; patient-level term is not stated.'
+        source_url: https://topdentistry.co/us/insights/leaving-dental-ppo-plan
+        label: estimate
+      churn:
+        text: 'unknown: no patient churn/retention rate with period and logo/revenue basis found; nearest
+          proxies are single-practice accounts of patient loss after dropping a PPO, which are anecdotal and
+          plan-specific, not practice churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: typical days-to-payment from patients or dental plans was not established from opened
+          sources; nearest proxy is that out-of-network plans may pay patients directly instead of the office,
+          creating a collection step, with no stated lag.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'Arini vendor benchmark guide for 2026 (vendor analysis, not an industry census): bad-debt write-offs
+          of 1%-2% of gross production are presented as healthy and above 2% as a problem, with net collection
+          rate benchmarks of 98%+ excellent; it attributes bad debt mainly to patient balances not collected
+          at point of service.'
+        source_url: https://www.arini.ai/blog/dental-write-off-percentage-benchmarks
+        label: estimate
   CA:
     operators:
       count: null
@@ -151,3 +184,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

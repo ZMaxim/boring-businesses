@@ -98,7 +98,7 @@
     "region": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["operators", "incumbent_software", "pain_signals", "buyer", "regulation", "recurring_revenue", "software_saturation", "economics"],
+      "required": ["operators", "incumbent_software", "pain_signals", "buyer", "regulation", "recurring_revenue", "software_saturation", "economics", "customer_acquisition"],
       "properties": {
         "operators": {
           "type": "object",
@@ -126,7 +126,21 @@
         },
         "recurring_revenue": { "enum": ["yes", "partly", "no", "unknown"], "description": "Whether operators in this region earn recurring revenue (routes, contracts, memberships, renewals)." },
         "software_saturation": { "enum": ["few", "some", "crowded", "unknown"], "description": "How many established software products serve this niche in this region." },
-        "economics": { "$ref": "#/$defs/economics" }
+        "economics": { "$ref": "#/$defs/economics" },
+        "customer_acquisition": { "$ref": "#/$defs/customer_acquisition" }
+      }
+    },
+    "customer_acquisition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["discovery_channels", "contract_length", "churn", "payment_terms", "collection_risk"],
+      "description": "How customers find operators, contract and churn reality, payment terms and collection risk in this region. Sourced text with basis and source named; not comparable across entries.",
+      "properties": {
+        "discovery_channels": { "$ref": "#/$defs/economics_metric", "description": "How customers actually find operators (search, recommendations, tenders, contracts, marketplaces, walk-in, referral networks); paid-lead dependence named where sourced." },
+        "contract_length": { "$ref": "#/$defs/economics_metric", "description": "Typical contract term, auto-renewal and cancellation; 'no contract / per-job' is a valid sourced answer, distinct from unknown." },
+        "churn": { "$ref": "#/$defs/economics_metric", "description": "Customer churn/retention with period and basis (logo vs revenue, monthly vs annual); proxies keep their own basis and are not converted into churn rates." },
+        "payment_terms": { "$ref": "#/$defs/economics_metric", "description": "When operators actually get paid: on completion, deposits/progress payments, net terms, third-party payer lag." },
+        "collection_risk": { "$ref": "#/$defs/economics_metric", "description": "Late payment, bad debt, chargebacks, payer denials and remedies (late fees, liens, suspension), described in text, not a score." }
       }
     },
     "economics_metric": {

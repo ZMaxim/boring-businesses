@@ -94,6 +94,37 @@ regions:
         note: In four-season markets spring/early summer heavy, Jan-Feb worst weeks with northern consumer
           work near-zero; warm climates flatter (Detailer Marketing HQ seasonality guide)
         source_url: https://www.detailermarketinghq.com/guides/seasonality-slow-season-detailing/
+    customer_acquisition:
+      discovery_channels:
+        text: Captivite (vendor guide, updated 19 December 2026) lists Google Business Profile/local 'mobile
+          detailing near me' search and reviews, before-and-after photos on Google/Instagram/TikTok, referrals,
+          and steady B2B work from dealers/used-car lots and fleets/local businesses, plus referral partnerships
+          with repair/body/tint shops.
+        source_url: https://captivite.com/blog/how-to-get-auto-detailing-customers
+        label: estimate
+      contract_length:
+        text: 'No term contract in the opened source: Captivite describes one-off details converted to recurring
+          maintenance washes every few weeks (its software supports repeating visits every 1-4 weeks for up
+          to 26 visits), booked visit-by-visit rather than a fixed term with auto-renewal.'
+        source_url: https://captivite.com/blog/how-to-get-auto-detailing-customers
+        label: estimate
+      churn:
+        text: 'unknown: no opened source gave a US mobile-detailing customer churn/retention rate with period
+          and logo/revenue basis; maintenance-plan enrolment is not a measured retention rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Captivite (2026 vendor guide): customers can pay a deposit or the full price when booking online,
+          deposits are recommended for full-day paint-correction/ceramic jobs with the rest due as stated
+          upfront, and payment can be taken on the spot by card at completion.'
+        source_url: https://captivite.com/blog/how-to-get-auto-detailing-customers
+        label: estimate
+      collection_risk:
+        text: 'Main exposure in the opened source is no-shows/late cancellations rather than bad debt: Captivite
+          recommends deposits to hold calendar time for big jobs and day-before reminders to cut no-shows;
+          no chargeback or unpaid-invoice rate was given.'
+        source_url: https://captivite.com/blog/how-to-get-auto-detailing-customers
+        label: estimate
   CA:
     operators:
       count: null
@@ -152,3 +183,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -99,6 +99,37 @@ regions:
         note: Unit turnover peaks May-August/Q2-Q3 with summer relocations and school calendars; Q3 generally
           highest turnover for multifamily REITs (Multi-Housing News, citing CBRE 2020 report)
         source_url: https://www.multihousingnews.com/summer-turnover-prep-for-property-managers/
+    customer_acquisition:
+      discovery_channels:
+        text: Flooring Contractor Growth guide (Nov 20, 2026, vendor guide) says rental-turnover flooring
+          work goes to whoever is already on the property manager's list, won by building a manager list and
+          making a fast, predictable-price turnover offer; one manager relationship can produce repeat monthly
+          turnovers and managers do not shop five quotes for every unit.
+        source_url: https://flooringcontractorgrowth.com/blog/next-30-days-property-manager-turnover-lists/
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical US master-service-agreement length, auto-renewal or cancellation notice
+          was established for unit-turn flooring; master agreements plus individual work orders are the nearest
+          structural proxy, without a sourced term.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no US vendor/customer churn rate was found for multifamily unit-turn flooring; loss
+          of a property-manager roster spot is a concentration proxy, not a measured churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: VendorAccess property-management vendor guide (2026, vendor/marketplace guide) says payment
+          terms typically run net-30 or net-45, with milestone payments as a counter to net-60 on large CapEx
+          jobs, and fixed pricing works best for predictable unit turns.
+        source_url: https://www.vendoraccess.com/articles/how-to-win-more-property-management-contracts-in-2026
+        label: estimate
+      collection_risk:
+        text: Flooring Contractor Growth guide warns many management companies pay on net 30 or slower and
+          advises agreeing payment terms up front in writing; this evidences slow-payment exposure, not a
+          bad-debt or chargeback rate.
+        source_url: https://flooringcontractorgrowth.com/blog/next-30-days-property-manager-turnover-lists/
+        label: estimate
   CA:
     operators:
       count: null
@@ -157,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

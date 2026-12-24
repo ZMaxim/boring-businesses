@@ -96,6 +96,39 @@ regions:
         note: Northern parks 95%-100% occupancy Memorial Day-Labor Day, 20%-30% Nov-Mar, often closed late
           Oct-Apr; Sunbelt winter snowbird peak flips pattern (Invest With Zac)
         source_url: https://www.investwithzac.com/post/why-rv-park-occupancy-hits-100-in-summer-but-sits-empty-in-winter
+    customer_acquisition:
+      discovery_channels:
+        text: 'RV Today magazine guide (2022) lists how RVers find/book sites: reservation platforms and directories
+          including Campspot, Hipcamp, Reserve America, Campendium, The Dyrt and ARVC''s Go Camping America,
+          plus booking directly on a known campground''s website or by phone.'
+        source_url: https://rvtoday.com/booking-campsites-how-to-find-campgrounds/
+        label: unlabeled
+      contract_length:
+        text: RJourney operator guide (2026) describes seasonal camping as renting one site for the entire
+          season, usually April through October, with current guests getting first right to renew; monthly
+          stays are month-to-month billing, often year-round, and transient stays are per-trip bookings.
+        source_url: https://rjourney.com/blog/what-is-seasonal-camping/
+        label: unlabeled
+      churn:
+        text: RJourney operator guide (2026) says seasonal-site turnover is low, most seasonal guests renew,
+          and a 200-site park might see only a handful of seasonal spots open in a given year, with waitlists
+          filling openings; this is qualitative seasonal-site retention at one operator network, not an annual
+          churn percentage.
+        source_url: https://rjourney.com/blog/what-is-seasonal-camping/
+        label: unlabeled
+      payment_terms:
+        text: RJourney guide (2026) says a single seasonal rate covers the full season, a deposit holds the
+          site, many parks split the balance into installments, and metered electric is often billed separately;
+          transient guests pay nightly/weekly rates per booking.
+        source_url: https://rjourney.com/blog/what-is-seasonal-camping/
+        label: unlabeled
+      collection_risk:
+        text: Pineland Camping Park (WI) 2025 seasonal agreement makes unpaid charges a lien against the camping
+          unit, with rights to detain the unit or place it for sale, a $25 late charge after 10 days, 1.5%
+          monthly interest after 30 days, and possible termination after 60 days unpaid; basis is one operator's
+          agreement.
+        source_url: https://pinelandcamping.com/wp-content/uploads/2024/08/2025-Pineland-Camping-Park-Seasonal-Agreement_Terms-and-Conditions.pdf
+        label: unlabeled
   CA:
     operators:
       count: 2920
@@ -157,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -91,6 +91,36 @@ regions:
         note: Peak April-June (prom/weddings) and November-December holidays, summer pedicure lift; slow January-February
           (SkipCalls seasonal call-volume guide for nail salons)
         source_url: https://skipcalls.com/resources/seasonal-calls/nail-salon
+    customer_acquisition:
+      discovery_channels:
+        text: 'Walk-in/phone and booking platforms: SiteBrite (website vendor) reviewed 24 US nail-salon sites
+          in Oct 2026 and found 15 said they take walk-ins, 14 had a booking link (Square/Vagaro/Fresha/GlossGenius/Acuity/Mindbody),
+          and Google reviews were used as testimonials; small vendor sample, not a consumer survey.'
+        source_url: https://sitebrite.app/help/nail-beauty-website
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no typical customer contract term was found; per-visit walk-in/booking and cancellation
+          rules in a small website sample are a proxy, not evidence of standard no-contract terms.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no nail-salon-specific customer churn/retention rate on a stated period and logo/revenue
+          basis was found; general salon vendor retention figures were not promoted to nail salons.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Pay at the register per visit, sometimes with a booking deposit: SiteBrite''s Oct 2026 sample
+          of 38 nail/beauty sites found 3 listed a lower cash and higher card price, booking add-ons can take
+          deposits, and regulars earn rewards from what they pay at the register/online.'
+        source_url: https://sitebrite.app/help/nail-beauty-website
+        label: unlabeled
+      collection_risk:
+        text: 'Evidenced risks are disputed price changes and late-cancel/no-show fees, not invoiced debt:
+          SiteBrite (2026) warns a price that changes at the till gets disputed, and among 11 of 38 mixed
+          nail/beauty sites stating a rule the common one was 24 hours'' notice and half price; no bad-debt/chargeback
+          rate found.'
+        source_url: https://sitebrite.app/help/nail-beauty-website
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -149,3 +179,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

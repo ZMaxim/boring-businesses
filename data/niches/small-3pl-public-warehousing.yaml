@@ -102,6 +102,40 @@ regions:
         note: 'Q4 holiday peak: Nov orders 64% above annual average, Dec 39% above, Feb trough 32% below in
           cited merchant analysis; 3PL peak surcharges Oct-Jan (PackLogica peak planning)'
         source_url: https://packlogica.com/peak-season-planning/
+    customer_acquisition:
+      discovery_channels:
+        text: Kearney consulting analysis (2025) says companies outsourcing warehousing navigate global leaders
+          to local niche providers by geography, service strengths and price, and selection typically relies
+          on a formal, detailed RFP process.
+        source_url: https://www.kearney.com/service/operations-performance/article/the-fine-print-of-3pl-warehousing-contracts
+        label: unlabeled
+      contract_length:
+        text: Slotted 3PL guide calls 12-24 months the industry standard (most 3PLs prefer 24 months), with
+          month-to-month rare and more common for small/new providers, 6-month auto-renewing trials sometimes
+          offered, and auto-renewal for another 12 months unless 60-90 days' notice is given; note Kearney
+          describes longer 1-7 year warehousing contracts (3-5 typical) for larger deals, a conflicting basis
+          by segment.
+        source_url: https://slotted.com/insights/standard-3pl-contract-length
+        label: estimate
+      churn:
+        text: 'unknown: no opened source gave a reliable US small-3PL client churn/retention rate with period
+          and logo/revenue basis; contract length and RFP re-bidding at renewal are the nearest proxies and
+          are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Kearney (2025) says most 3PL warehousing contracts span 15- to 90-day payment terms, with the
+          largest buyers getting the most favorable extended terms and early-payment discounts typically 0.5-1%
+          per 30-day reduction.
+        source_url: https://www.kearney.com/service/operations-performance/article/the-fine-print-of-3pl-warehousing-contracts
+        label: estimate
+      collection_risk:
+        text: Kearney (2025) notes 3PL contracts typically include financial penalties for breaches including
+          payment schedules and early terminations, and that chargeback governance for retailer chargebacks
+          attributable to 3PL errors (late shipping, order accuracy, unauthorized cuts) is a negotiated clause;
+          no bad-debt rate is stated.
+        source_url: https://www.kearney.com/service/operations-performance/article/the-fine-print-of-3pl-warehousing-contracts
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -162,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -97,6 +97,39 @@ regions:
         note: 'unknown: no sourced seasonal sales pattern found specific to independent natural/health food
           stores'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Trade survey (WholeFoods Magazine 2025 Annual Retailer Survey, 12 months ending June 2024,
+          US independent natural retailers): 69% advertise via social media, 52% in-store materials/events
+          (lectures, handouts, sampling, newsletters), 48% owned websites, 29% radio, 22% online ads, 21%
+          direct mail; word-of-mouth also reported. In-store shopping is the core format, with 59.5% not selling
+          online.'
+        source_url: https://www.wholefoodsmagazine.com/articles/print/17439-2025-47th-annual-wholefoods-magazine-retailer-survey
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no customer contract/membership term for independent natural/health food stores was
+          established in opened sources; the WholeFoods Magazine 2025 survey describes walk-in retail and
+          optional reward programs, which does not establish a no-contract norm or any term length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no customer churn/retention rate with period and logo or revenue basis was found for
+          independent natural/health food stores; same-store sales change and customer counts in the WholeFoods
+          Magazine survey are proxies only.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: store-specific payment timing/terms were not established in opened sources; nearest
+          proxy is general US consumer payment mix (Federal Reserve 2024 Diary via Payments Dive, 2025: credit
+          cards 35%, debit 30%, cash 14% of payments by number), which does not establish health-store checkout
+          or settlement terms.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no late-payment, bad-debt, chargeback or shrink-as-collection evidence specific to
+          independent natural/health food stores was found in opened sources.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -157,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

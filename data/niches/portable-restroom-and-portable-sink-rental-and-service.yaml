@@ -98,6 +98,38 @@ regions:
         note: Highest demand May-September, peak June-August weddings/festivals/construction; winter trough
           (Stahla Services summer planning guide)
         source_url: https://stahla.com/peak-season-planning-how-to-lock-premium-restroom-trailers-summer-2026
+    customer_acquisition:
+      discovery_channels:
+        text: 'PRO Monthly trade-press operator account (2016, updated 2026): municipal contracted work is
+          found by checking town/county/state purchasing/procurement webpages weekly, especially December-March
+          bid season in the Northeast; the author says nine of ten municipal contracts are won solely on price,
+          and visible park units then generate further customer awareness.'
+        source_url: https://www.promonthly.com/online_exclusives/2016/05/how_to_find_bid_work
+        label: unlabeled
+      contract_length:
+        text: 'Caribou Services operator terms: construction/seasonal rental term is 28 days from delivery
+          and special-event term up to 7 days; long-term cancellations may be received anytime but the first
+          28 days are non-refundable/non-adjustable for early termination.'
+        source_url: https://caribouservices.com/caribou-services/terms-conditions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US customer churn/retention rate with period and logo/revenue basis was
+          found in opened sources; rentals are largely project/event-duration driven, so unit returns at job
+          end are not equivalent to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'United Site Services published terms: if credit is approved invoices are due 10 days from invoice
+          date; if credit is not approved, payment by credit card is required before performance begins, and
+          fees for the full rental period are not prorated.'
+        source_url: https://www.unitedsiteservices.com/legal-terms-conditions/
+        label: unlabeled
+      collection_risk:
+        text: 'United Site Services terms: customer liable for all collection expenses including reasonable
+          attorneys'' fees plus 1.5% per month interest on overdue accounts; company may terminate and immediately
+          remove equipment if customer fails to pay when due or enters bankruptcy.'
+        source_url: https://www.unitedsiteservices.com/legal-terms-conditions/
+        label: unlabeled
   CA:
     operators:
       count: 400
@@ -161,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
