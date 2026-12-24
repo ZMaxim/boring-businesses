@@ -1,0 +1,60 @@
+slug: mobile-oil-changes
+name: Mobile oil changes
+aliases:
+- mobile oil change service
+- driveway oil change
+- fleet oil change service
+sector: Auto & transport
+skills:
+- scheduling
+- routing
+- payments & billing
+- mobile field app
+- CRM
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: the oil change is needed; the mobile premium is convenience
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on needed_not_wanted: the service is needed, the driveway format
+    is convenience'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no mobile-only US count found. IBISWorld counts 26,490 businesses in 2026 for Oil
+        Change & Other Automotive Maintenance overall, mostly fixed quick-lube shops; the mobile subset
+        is not separated out.'
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/oil-change-services/1696/
+      label: unknown
+    incumbent_software: Mobile Service Sync
+    pain_signals:
+    - text: 'Paraphrase of vendor claims, no operator complaint found: customers forget the next service
+        interval, operators do not know oil and filter stock per van, and fleet managers repeatedly ask
+        which trucks are due.'
+      urls:
+      - https://www.mobileservicesync.com/mobile-oil-change-software
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Used-oil generator and transporter rules apply (federal 40 CFR Part 279 plus state rules);
+        the 55-gallon self-haul threshold is the key operational limit.
+    recurring_revenue: partly
+    software_saturation: few

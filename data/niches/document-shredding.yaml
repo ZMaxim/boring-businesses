@@ -1,0 +1,67 @@
+slug: document-shredding
+name: Document shredding
+aliases:
+- secure document destruction
+- paper shredding service
+- mobile shredding
+sector: Waste & environmental
+skills:
+- scheduling
+- routing
+- compliance records
+- payments & billing
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: compliance-driven, recurring route service'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no shredding-only US count found. IBISWorld counts 1,193 businesses in 2026 for
+        the broader Document Management Services industry (records storage, secure document destruction
+        and data protection/recovery combined), so that figure is not a shredding-operator count.'
+      source_url: https://www.ibisworld.com/united-states/industry/document-management-services/5044/
+      label: unknown
+    incumbent_software: EZshred, O'Neil Shred, Q-Shred, Smart Service
+    pain_signals:
+    - text: 'Paraphrase: trade press reports shredding owners first look to software for routing, because
+        inefficient routing inflates labour and fuel costs and route managers spend time choosing which
+        day to run a job but little on stop order.'
+      urls:
+      - https://www.recyclingtoday.com/article/soft-ware--touch/
+      flags:
+      - paraphrase
+      - old
+    - text: 'Paraphrase: one Indianapolis shredding firm described switching routing software as painful;
+        its previous system lacked address validation, so a stop could be sequenced wrong and only surface
+        on the end-of-day ticket after the driver had passed it (reported 2012).'
+      urls:
+      - https://www.recyclingtoday.com/article/sdb0113-routing-software-operations/
+      flags:
+      - paraphrase
+      - old
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Destruction duties sit mainly on customers (HIPAA, FACTA Disposal Rule, GLBA Safeguards) and
+        flow down contractually; NAID AAA certification (i-SIGMA) is voluntary but often a required vendor
+        specification.
+    recurring_revenue: 'yes'
+    software_saturation: some

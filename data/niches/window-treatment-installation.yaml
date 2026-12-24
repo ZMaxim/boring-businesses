@@ -1,0 +1,61 @@
+slug: window-treatment-installation
+name: Window treatment installation
+aliases:
+- blinds installation
+- shade installation
+- drapery installation
+- window covering installation
+sector: Home & trade services
+skills:
+- estimates & quotes
+- scheduling
+- payments & billing
+- CRM
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: mild
+      reason: trade measuring/installing work sold with design and fabric consultation
+    needed_not_wanted:
+      result: mild
+      reason: privacy and light control are real, but the purchase is largely aesthetic and deferrable
+    steady_demand:
+      result: mild
+      reason: tied to home purchase, remodel and move cycles, with no recurring need
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Borderline
+  reason: 'Borderline: mildly short on unglamorous, needed_not_wanted and steady_demand - design-adjacent,
+    deferrable, housing-cycle demand'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no clean installer count found. NAICS 449122 covers window treatment retailers,
+        not installers: 5,212 establishments in the 2017 Economic Census (via SICCODE); many installers
+        work under retailers or handyman categories.'
+      source_url: https://siccode.com/naics-code/449122/window-treatment-retailers
+      label: unknown
+    incumbent_software: Quoterite (measure-and-quote for blinds companies); spreadsheets and generic CRM
+      at small shops; manufacturer ordering portals
+    pain_signals:
+    - text: 'Paraphrase of vendor-reported owner pain: measurements are double-entered from paper to spreadsheet
+        to order to invoice, mount deductions go wrong, quoting happens at night after the home visit
+        while a faster competitor wins, and supplier price lists go stale.'
+      urls:
+      - https://quoterite.com/blog/what-software-do-blinds-companies-use-to-measure-and-quote
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Product safety rather than installer licensing: the CPSC mandatory standard at 16 CFR Part
+        1260 for operating cords on custom window coverings has applied since 30 May 2023. https://www.law.cornell.edu/cfr/text/16/1260.1'
+    recurring_revenue: 'no'
+    software_saturation: some

@@ -1,0 +1,58 @@
+slug: locksmithing-and-key-cutting
+name: Locksmithing & key cutting
+aliases:
+- locksmith services
+- locksmiths
+- key cutting
+- automotive locksmith
+sector: Home & trade services
+skills:
+- scheduling
+- routing
+- payments & billing
+- mobile field app
+- AI / voice agent
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: emergency local trade, fragmented operator base'
+regions:
+  US:
+    operators:
+      count: 29620
+      text: '29,620 locksmith businesses in the US in 2026 (IBISWorld, highly fragmented, no company over
+        5% share). Not comparable with Census: only 3,961 employer establishments in NAICS 561622 (County
+        Business Patterns 2023), so most operators are nonemployer or one-person businesses.'
+      source_url: https://www.ibisworld.com/united-states/industry/locksmiths/4833/
+      label: unlabeled
+    incumbent_software: Housecall Pro, Jobber, Workiz, Kickserv, ServiceTitan
+    pain_signals:
+    - text: 'Paraphrase: a Kansas City-area locksmith owner reported in April 2026 documenting 84+ fraudulent
+        Google Business Profile listings in the metro, 53 confirmed removed by Google, with listings reinstating
+        within hours under new phone numbers and Local Services Ads still running after removal.'
+      urls:
+      - https://support.google.com/business/thread/429094285
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: light
+      note: Only 13 states license, register or permit locksmiths statewide (AL, CA, CT, IL, LA, MD, NV,
+        NJ, NC, OK, OR, TX, VA); a few cities add local licensing and most states have none. https://lockcommand.com/tools/locksmith-license
+    recurring_revenue: partly
+    software_saturation: crowded

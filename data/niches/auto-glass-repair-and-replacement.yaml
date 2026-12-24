@@ -1,0 +1,59 @@
+slug: auto-glass-repair-and-replacement
+name: Auto glass repair & replacement
+aliases:
+- windshield repair
+- windshield chip repair
+- auto windshield repair services
+sector: Auto & transport
+skills:
+- scheduling
+- routing
+- payments & billing
+- integrations
+- estimates & quotes
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five: breakage-driven, insurance-billed, local mobile work'
+regions:
+  US:
+    operators:
+      count: 6171
+      text: 6,171 businesses in Auto Windshield Repair Services in the US in 2026 (IBISWorld; operators
+        replace, repair and tint vehicle glass; largest company Belron, moderate concentration).
+      source_url: https://www.ibisworld.com/united-states/industry/auto-windshield-repair-services/5629/
+      label: unlabeled
+    incumbent_software: GlasPacLX, eDirectGlass, Omega EDI, GlassBiller, Mitchell Cloud Glass
+    pain_signals:
+    - text: 'Paraphrase: a competing vendor''s comparison says shops rarely leave Omega EDI over billing
+        failure but over metered costs (per user, per accepted EDI, per dispatch, per VIN lookup, per
+        text) and gaps for mobile work, ADAS calibration and fleet accounts; EDI rejects come from wrong
+        deductibles, invalid VINs and mismatched claim numbers.'
+      urls:
+      - https://bestfsm.com/articles/omega-edi-alternatives-auto-glass
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: State licensing is a patchwork; nine states can hold a glass shop to an ADAS calibration disclosure
+        duty, and no state licenses calibration technicians. https://theautobodydirectory.com/guides/adas-calibration-laws-by-state
+    recurring_revenue: 'no'
+    software_saturation: crowded

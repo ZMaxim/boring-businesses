@@ -1,0 +1,57 @@
+slug: handyman-services
+name: Handyman services
+aliases:
+- handyman
+- home repair and maintenance
+sector: Home & trade services
+skills:
+- scheduling
+- estimates & quotes
+- payments & billing
+- CRM
+- mobile field app
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: repair demand mixed with discretionary improvement work
+    steady_demand:
+      result: pass
+      reason: ''
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on needed_not_wanted: repair demand mixed with discretionary
+    improvement work'
+regions:
+  US:
+    operators:
+      count: 528883
+      text: 528,883 handyman-services businesses in the US as of 2026 (IBISWorld). Broad industry definition,
+        not a handyman-only Census count; no official handyman-only count found.
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/handyman-services/4069/
+      label: unlabeled
+    incumbent_software: Housecall Pro, Jobber, FieldPulse, Workiz, Service Fusion
+    pain_signals:
+    - text: 'Paraphrase: a secondary compilation attributes complaints from r/handyman and other field-service
+        communities to Jobber being overly complicated with unnecessary features for small operators;
+        the original thread could not be opened and no date is shown.'
+      urls:
+      - https://fluentive.app/en/blogs/comparisons/scheduling-software-too-complicated-small-business-complaints.html
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: No national handyman license; requirements vary by state, job value and work type, and electrical/plumbing
+        work still needs trade licensing. https://www.bizinsure.com/blog/handyman-license-requirements-state/
+    recurring_revenue: partly
+    software_saturation: crowded

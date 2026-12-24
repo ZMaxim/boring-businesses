@@ -1,0 +1,60 @@
+slug: chimney-sweeping-and-inspection
+name: Chimney sweeping & inspection
+aliases:
+- chimney cleaning
+- fireplace services
+- hearth services
+sector: Home & trade services
+skills:
+- scheduling
+- routing
+- compliance records
+- payments & billing
+- CRM
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: mild
+      reason: annual safety need but highly seasonal
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on steady_demand: annual safety inspection, highly seasonal'
+regions:
+  US:
+    operators:
+      count: 6313
+      text: 6,313 Fireplace Services businesses in the US as of 2024 (IBISWorld; down 1.8% from 6,428
+        in 2023). Covers fireplace and chimney cleaning/maintenance for multi-unit and single dwellings
+        - broader than chimney sweeping alone.
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/fireplace-services/6303/
+      label: unlabeled
+    incumbent_software: Jobber, Housecall Pro, Service Fusion, Workiz, ServiceTitan, Successware
+    pain_signals:
+    - text: 'Paraphrase: fall-rush call capture and annual rebooking are the deciding operational problems;
+        general job software does not answer phones in October or fill the June calendar, and missed fall
+        calls are lost inspections (vendor comparison page).'
+      urls:
+      - https://www.tableturnerr.com/guides/chimney-sweep-software-reviews
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: No state credential written for chimney sweeping in 50 of 51 jurisdictions in a 2026 50-state
+        comparison (Vermont excepted for public buildings/rentals); general contractor/home-improvement
+        licensing may apply to repairs. CSIA certification and NFPA 211 annual inspection are industry
+        standards, not a general government licence. https://www.chimney.services/rights
+    recurring_revenue: partly
+    software_saturation: some
