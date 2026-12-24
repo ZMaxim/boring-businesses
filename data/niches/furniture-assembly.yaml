@@ -1,0 +1,55 @@
+slug: furniture-assembly
+name: Furniture assembly (flat-pack)
+aliases:
+- flat-pack assembly
+- IKEA furniture assembly
+- ready-to-assemble furniture assembly
+sector: Home & trade services
+skills:
+- scheduling
+- payments & billing
+- estimates & quotes
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: mild
+      reason: furniture is needed, assembly is discretionary and DIY is a free substitute
+    steady_demand:
+      result: mild
+      reason: demand tracks furniture purchases, moves and housing turnover, with no recurring need
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Borderline
+  reason: 'Borderline: mildly short on needed_not_wanted and steady_demand - DIY substitute, demand tied
+    to purchases and moves'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no dedicated IBISWorld industry or NAICS category for flat-pack assembly services
+        was found. Nearest proxy, not this niche''s count: IBISWorld Handyman Services reports about 529,000
+        US businesses in 2026, covering general handyman work far broader than assemblers.'
+      source_url: https://www.ibisworld.com/united-states/industry/handyman-services/4069/
+      label: unknown
+    incumbent_software: Taskrabbit (booking/payment platform, including IKEA checkout integration)
+    pain_signals:
+    - text: 'Paraphrase: a Tasker posted a large prepaid IKEA assembly job in North Bergen, NJ (multiple
+        PAX wardrobes, 18 BILLY bookcases and more) paying $465.19, questioning the pay for work estimated
+        at 10-12 solo jobs; commenters largely agreed the flat rate was low for the scope (posted 2025-07-23).'
+      urls:
+      - https://www.facebook.com/groups/taskrabbitnationwide/permalink/1785789485350521/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: unknown
+      note: Installer licensing not verified on an opened official source.
+    recurring_revenue: 'no'
+    software_saturation: some

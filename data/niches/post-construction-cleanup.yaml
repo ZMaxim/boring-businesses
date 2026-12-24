@@ -1,0 +1,66 @@
+slug: post-construction-cleanup
+name: Post-construction cleanup
+aliases:
+- post-construction cleaning
+- builder clean
+- construction final clean
+sector: Home & trade services
+skills:
+- scheduling
+- estimates & quotes
+- payments & billing
+- documents & paperwork
+- compliance records
+boring:
+  checks:
+    unglamorous:
+      result: pass
+      reason: ''
+    needed_not_wanted:
+      result: pass
+      reason: ''
+    steady_demand:
+      result: mild
+      reason: every build needs it, but volume tracks the construction cycle
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: ''
+    run_by_operators:
+      result: pass
+      reason: ''
+  verdict: Boring
+  reason: 'Passes all five, mildly short on steady_demand: construction-cycle dependent'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no standalone post-construction cleanup count found. Proxy only, not this niche''s
+        count: IBISWorld Janitorial Services (NAICS 56172) reports 1,264,367 US businesses in 2026, covering
+        all janitorial and house-cleaning work and overlapping the residential-and-commercial-cleaning
+        entry.'
+      source_url: https://www.ibisworld.com/united-states/number-of-businesses/janitorial-services/1496/
+      label: unknown
+    incumbent_software: Jobber, Workiz
+    pain_signals:
+    - text: 'Paraphrase: the cleaner is last in line - building schedules slip and dates given weeks ahead
+        move, punch-list trades return and re-dirty finished rooms, and selling one clean when the builder
+        expected three phases means unpaid return visits.'
+      urls:
+      - https://theservicegeek.com/articles/how-to-start-a-post-construction-cleaning-business
+      flags:
+      - paraphrase
+    - text: 'Paraphrase: builders commonly pay about 30 days after invoice, sometimes only after the builder
+        is paid at closing, while helpers are paid weekly, so working capital is needed; the last trade
+        through the door is also first blamed for damage.'
+      urls:
+      - https://theservicegeek.com/articles/how-to-start-a-post-construction-cleaning-business
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Cleaning seldom requires a trade licence, but OSHA''s construction silica standard (29 CFR
+        1926.1153) restricts dry sweeping and compressed-air cleaning, and builders typically require
+        liability/workers-comp certificates, a signed subcontract and lien waivers. Silica standard: https://www.law.cornell.edu/cfr/text/29/1926.1153'
+    recurring_revenue: partly
+    software_saturation: crowded
