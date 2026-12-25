@@ -36,7 +36,7 @@ regions:
       text: 19,807 employer establishments (Census 2023); ~62,750 total locations (industry estimate)
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E811192
       label: estimate
-    incumbent_software: WashCentral, Rinsed, FlexWash; Everwash, DRB
+    incumbent_software: "WashCentral, Rinsed, FlexWash; Everwash, DRB"
     pain_signals:
     - text: Owners report ~10% membership fees plus card fees, contract lock-in and card-reader downtime
       urls:
@@ -52,7 +52,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: USD
       typical_ticket:
@@ -161,7 +161,7 @@ regions:
         and discharge rules, provincial environmental/water-taking approvals where applicable, zoning
         and business licences. Federal Fisheries Act can apply to deleterious discharges.
     recurring_revenue: 'yes'
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -445,7 +445,7 @@ regions:
         recycling, immission/noise limits, chemical storage rules and Land-level Sunday-opening restrictions;
         no Meisterpflicht for washing itself.'
     recurring_revenue: partly
-    software_saturation: few
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -515,7 +515,7 @@ regions:
         stations at end-FY2024, not all of which necessarily operate a wash and excluding standalone washes.'
       source_url: https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "DetailDesk, ポチコ, RESERVA"
     pain_signals:
     - flags:
       - paraphrase
@@ -534,7 +534,7 @@ regions:
         ordinances, plus Fire Service Act (消防法) and fuel-retail registration where the wash is at a service
         station.'
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: JPY
       typical_ticket:

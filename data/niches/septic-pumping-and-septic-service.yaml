@@ -41,7 +41,7 @@ regions:
         employees. Directory counts run 10,584–11,997 listings
       source_url: https://naicscodes.org/code/562991-septic-tank-and-related-services/
       label: unlabeled
-    incumbent_software: ServiceCore, Housecall Pro, Jobber
+    incumbent_software: "ServiceCore, Housecall Pro, Jobber"
     pain_signals:
     - text: 'Pumping business on r/septictanks (Oct 2025): the previous owner''s basic software prints
         a due-customer report, then "the labels are put onto reminder cards manually which are then sent
@@ -58,7 +58,7 @@ regions:
       level: unknown
       note: sanitation, regulation, recurring
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -141,7 +141,7 @@ regions:
         septic tank cleaning alongside cesspool cleaning, portable-toilet rental/pumping and sewer cleaning,
         and states no business-count information is available at that level; broader proxy not promoted
         to a septic-only count'
-    incumbent_software: ''
+    incumbent_software: "Jobber, Housecall Pro, ServiceTitan, Workiz (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
       - no-operator-complaint
@@ -159,7 +159,7 @@ regions:
         licence, pollution insurance, CVOR and MECP Environmental Compliance Approval, and records of
         quantity/type and addresses pumped (Ontario Onsite Wastewater Association guidance)'
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: CAD
       typical_ticket:
@@ -256,7 +256,7 @@ regions:
         is an MEI-permitted occupation under CNAE 3702-9/00, while truck fleets serving condominiums/industry/prefeituras
         operate as ME/EPP companies.
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -346,7 +346,7 @@ regions:
         excluded and need separate hazardous/effluent authorisation. PPE and vehicle hygiene/sealing rules
         apply, with fines and possible inhabilitación.
     recurring_revenue: partly
-    software_saturation: few
+    software_saturation: unknown
     economics:
       currency: ARS
       typical_ticket:
@@ -416,8 +416,7 @@ regions:
         so demand is a rural niche rather than a mass septic market'
       source_url: https://www.bundesumweltministerium.de/themen/wasser-und-binnengewaesser/statistik/statistik-abwasserentsorgung
       label: unknown
-    incumbent_software: DiWa (Digitales Wartungsprotokoll für Kleinkläranlagen) is evidenced in Germany
-      for digital maintenance protocols and remote monitoring of small treatment plants
+    incumbent_software: "DiWa (Digitales Wartungsprotokoll für Kleinkläranlagen) is evidenced in Germany for digital maintenance protocols and remote monitoring of small treatment plants"
     pain_signals:
     - text: No German operator complaint specific to septic pumping and septic service was found in free
         public search; other regions' pain was not reused
@@ -435,7 +434,7 @@ regions:
         approvals govern Kleinkläranlagen; maintenance by a Fachkundiger, effluent checks, sludge disposal
         and municipal Abwassersatzungen apply, while most homes are on Kanalisation
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: EUR
       typical_ticket:
