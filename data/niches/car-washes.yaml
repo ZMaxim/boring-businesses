@@ -165,61 +165,65 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$16.99 for a single Petro-Canada car wash ticket, varying by location (CarWashPrices reporting
+          Petro-Canada published prices, 2026); chain example, not an independent-wash average
+        source_url: https://mycarwashprices.com/petro-canada-car-wash-prices/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase interval was published for customers in this region'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were net or otherwise not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$150,000-CA$400,000 reported range for self-serve bays in Canada (How to Start Canada); in-bay
+          automatic and tunnel formats require materially more capital
+        source_url: https://howtostart.ca/guides/how-to-start-a-car-wash-business-in-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$20,500 working capital in a typical Canadian car wash startup budget (HumDays, 2026); based
+          on a small sample of verified washes
+        source_url: https://humdays.com/guides/car-wash/ca
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About CA$97,900 per year kept by a typical Canadian car wash still open after three years (HumDays,
+          2026); survivor sample, not a guarantee for new sites
+        source_url: https://humdays.com/guides/car-wash/ca
+        label: estimate
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Winter road salt drives demand for underbody and touchless rinses in Canada (Vindecoder Canada
+          car wash cost guide, 2026); memberships smooth slow months
+        source_url: https://vindecoder.ca/blog/car-wash-detailing-canada
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Site traffic and visibility, proven by traffic counts and turning room before signing a site
+          (How to Start Canada); format and location decide volume
+        source_url: https://howtostart.ca/guides/how-to-start-a-car-wash-business-in-canada/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly unlimited memberships sold beside single washes, from CA$29.99 plus tax per month at
+          an Etobicoke wash (Car Cost Canada price check, 2026); one wash per day, tied to one vehicle
+        source_url: https://car-cost.netlify.app/posts/car-wash-subscription-vs-pay-per-wash-cost-math
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Pay-per-wash for occasional customers and monthly membership billing for regulars (How to Start
+          Canada); most fixed washes run both models
+        source_url: https://howtostart.ca/guides/how-to-start-a-car-wash-business-in-canada/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
   BR:

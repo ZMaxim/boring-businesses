@@ -166,61 +166,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced Canadian micro-market basket or per-transaction ticket found'
         source_url: null
         label: unknown
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About 50% gross margin implied by cost of goods at about 50% of sales for a Canadian vending
+          machine (Feel Good Snacks cost calculator, 2026); vending proxy for micro-markets, before fees and
+          commissions
+        source_url: https://feelgoodsnacks.ca/vending-machine-cost-calculator/
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 4,000-6,500 all-in per machine including machine, first inventory, delivery and setup (Feel
+          Good Snacks Canada guide, 2026); vending-machine proxy, open-shelf micro-markets can cost more
+        source_url: https://feelgoodsnacks.ca/blog/how-to-start-vending-machine-business-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 250-350 starting inventory per machine (Feel Good Snacks Canada guide, 2026); initial fill
+          only, not full working capital
+        source_url: https://feelgoodsnacks.ca/blog/how-to-start-vending-machine-business-canada/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Host-location placement, with locator services charging per placement and hosts taking commission
+          or a flat fee (Virgo Advisory Canada, 2026); vending route example
+        source_url: https://www.virgoadvisory.com/blog/vending-machine-business-canada-start-small
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Card payment at the machine, with card-processing fees of roughly 5-6% of card sales (Feel Good
+          Snacks cost calculator, 2026); operator cost, consumer pays at purchase
+        source_url: https://feelgoodsnacks.ca/vending-machine-cost-calculator/
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

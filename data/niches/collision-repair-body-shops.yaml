@@ -164,63 +164,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: $5,172 average insurance-paid repair and $1,734 customer-pay per repair (Collision Repair Magazine
+          Pulse, 2025); high-performing centres sample
+        source_url: https://www.collisionrepairmag.com/business/article/15774623/uncharted-territory
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced repairs per customer frequency found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: $250,000 to $900,000 typical auto body shop startup (CanadaStartups, 2026); template range by
+          facility and equipment
+        source_url: https://www.canadastartups.org/template/business-plan-for-auto-body-shop/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: $75,000 to $250,000 working capital in template (CanadaStartups, 2026); template range not operator
+          actuals
+        source_url: https://www.canadastartups.org/template/business-plan-for-auto-body-shop/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Insurer-paid repair orders form core demand in Pulse data (Collision Repair Magazine, 2025);
+          referral share not stated
+        source_url: https://www.collisionrepairmag.com/business/article/15774623/uncharted-territory
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-repair order, cycle time reported in Pulse data (Collision Repair Magazine, 2025); no customer
+          contract term stated
+        source_url: https://www.collisionrepairmag.com/business/article/15774623/uncharted-territory
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Parts, labour and materials spent before insurer or customer pays at invoice (Slotora, 2026);
+          insurer days to pay vary
+        source_url: https://slotora.io/auto-detailing-software-canada/guides/start-a-collision-centre
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Working capital tied in open repairs until invoice paid (Slotora, 2026); bad-debt rate not quantified
+        source_url: https://slotora.io/auto-detailing-software-canada/guides/start-a-collision-centre
+        label: unlabeled
   BR:
     operators:
       count: null

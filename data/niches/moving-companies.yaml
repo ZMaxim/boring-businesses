@@ -181,61 +181,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 900-1,400 estimated for a local two-bedroom move in Canada, tax not added (MoverDash Canada
+          Moving Cost Index, 2026); calculated from published hourly rates
+        source_url: https://www.moverdash.ca/moving-cost-index/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 100,000-200,000 total investment range for a Canadian moving franchise, varying with truck
+          leasing versus purchase (FranchiseVoice, accessed 2026); franchise example
+        source_url: https://franchisevoice.com/franchise-lets-get-moving
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 20,000-40,000 recommended working capital for initial payroll and operating padding (FranchiseVoice,
+          accessed 2026); franchise example
+        source_url: https://franchisevoice.com/franchise-lets-get-moving
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Mover websites publishing hourly rates, read across Canadian moving markets (MoverDash, 2026);
+          only a minority of movers publish prices
+        source_url: https://www.moverdash.ca/moving-cost-index/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-job hourly booking with a median minimum booking of 2.5 hours (MoverDash, 2026); local moves,
+          long-distance priced differently
+        source_url: https://www.moverdash.ca/moving-cost-index/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Deposit included in the worked Toronto quote example alongside hourly rate and truck fee (MoverDash
+          quote checker, 2026); deposit practice varies by mover
+        source_url: https://www.moverdash.ca/tools/quote-check/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

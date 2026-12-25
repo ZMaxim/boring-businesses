@@ -170,61 +170,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada figure for this field was found in the sources checked'
         source_url: null
         label: unknown
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Regular repeat bookings or monthly contracts with care providers alongside one-off trips (MyNextBusiness
+          Canada, 2025); mix varies by payer
+        source_url: https://mynextbusiness.app/ca/ideas/accessible-transport-wheelchair-van/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 15,000-70,000 startup cost for a wheelchair-accessible van service, mainly van and ramp
+          or lift (MyNextBusiness Canada, 2025); small-start estimate
+        source_url: https://mynextbusiness.app/ca/ideas/accessible-transport-wheelchair-van/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Health-authority procurement and care-provider contracts, illustrated by a Shared Health solicitation
+          for non-emergency patient transportation (Bambi Manitoba guide, 2026); provincial payer structures
+          differ
+        source_url: https://www.hibambi.com/blog/how-to-start-nemt-in-manitoba
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: 60 months for a Shared Health non-emergency patient transportation solicitation in Manitoba
+          (Bambi Manitoba guide, 2026); one provincial procurement, not a national norm
+        source_url: https://www.hibambi.com/blog/how-to-start-nemt-in-manitoba
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-trip, per-kilometre or hourly waiting-time billing, plus monthly contracts with care providers
+          (MyNextBusiness Canada, 2025); payer timing not stated
+        source_url: https://mynextbusiness.app/ca/ideas/accessible-transport-wheelchair-van/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
   BR:

@@ -160,61 +160,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 199-600 for a full interior and exterior detail in Canada (RepairPrice Canada guide, 2026);
+          package and vehicle size drive the range
+        source_url: https://repairprice.ca/guide.php?slug=car-detailing-cost-canada
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Repeat schedule offered every 2, 4 or 8 weeks with a discount per visit (Done Detail Metro Vancouver,
+          accessed 2026); one operator schedule, not measured repeat rate
+        source_url: https://donedetail.ca/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 3,000-9,000 realistic lean startup total in BC including registration, insurance and gear
+          (Prontco BC guide, 2026); vehicle purchase treatment varies
+        source_url: https://prontco.ca/start-a-mobile-detailing-business/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Online package booking for service at the customer door (Done Detail Metro Vancouver, accessed
+          2026); single-operator example
+        source_url: https://donedetail.ca/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Scheduled repeat visits with no membership fee stated (Done Detail Metro Vancouver, accessed
+          2026); per-visit arrangement
+        source_url: https://donedetail.ca/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Nothing to pay when booking, e-Transfer once the job is done (Done Detail Metro Vancouver, accessed
+          2026); single-operator terms
+        source_url: https://donedetail.ca/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

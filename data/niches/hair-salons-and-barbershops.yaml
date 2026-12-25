@@ -165,61 +165,65 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Median C$50 listed price for haircut and beard trim across Canadian business websites (Uscp,
+          2026); barber combo, salon colour tickets higher
+        source_url: https://uscp.io/canada/prices/haircut-and-beard
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Recurring clientele on a 3-5 week visit cycle for barbershops (Hamodi Realty GTA guide, 2026);
+          barbershop framing
+        source_url: https://hamodirealty.com/opportunities/barbershop/scarborough
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 60%-70% typical gross margin for a well-run Canadian barbershop (Barberia Club Canada, 2026);
+          guide figure, definition not audited
+        source_url: https://www.barberiaclub.com/en/ca/how-much-does-it-cost-to-open-a-barbershop-in-canada/
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$25,000-C$75,000 small barbershop, C$75,000-C$160,000 medium in Canada (Barberia Club Canada,
+          2026); salon build-outs can exceed this
+        source_url: https://www.barberiaclub.com/en/ca/how-much-does-it-cost-to-open-a-barbershop-in-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$8,000-C$18,000 working capital for three months in Scarborough barbershop breakdown (Hamodi
+          Realty, 2026); local example
+        source_url: https://hamodirealty.com/opportunities/barbershop/scarborough
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$3,000-C$7,500 per month for an owner who also cuts in a small Canadian shop (Barberia Club
+          Canada, 2026); guide range
+        source_url: https://www.barberiaclub.com/en/ca/how-much-does-it-cost-to-open-a-barbershop-in-canada/
+        label: estimate
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Walk-in and same-day app bookings are common for barbershops (Handld Canada, 2026); local search
+          and booking platforms
+        source_url: https://handld.org/ca/hair-stylist/toronto/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-service pricing, one price per service at most barber shops (Uscp, 2026); no membership
+          contract in listed pricing
+        source_url: https://uscp.io/canada/prices/haircut-and-beard
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Price per service before tax, with customary tipping on top in Toronto (Ontario24, 2026); paid
+          at visit
+        source_url: https://ontario24.ca/haircut-prices-toronto/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   BR:

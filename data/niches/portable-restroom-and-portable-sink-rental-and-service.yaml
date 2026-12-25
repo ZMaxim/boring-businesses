@@ -170,63 +170,60 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Alberta portable toilet rentals CAD 150 to CAD 600 per month depending on unit type; standard
+          unit CAD 150 to CAD 200 per month including weekly servicing
+        source_url: https://fenceline.ca/how-much-does-a-porta-potty-rental-cost/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly rental with weekly servicing included in monthly rentals
+        source_url: https://fenceline.ca/how-much-does-a-porta-potty-rental-cost/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: A standard unit costs about CAD 1,300 in an operator job model; washroom trailers cost CAD 40,000
+          to CAD 120,000
+        source_url: https://www.operatorsfund.ca/perspectives/portable-sanitation-and-washroom-trailers
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Winter surcharge can add CAD 40 to CAD 60 to standard and jacketed unit rates in Alberta
+        source_url: https://fenceline.ca/how-much-does-a-porta-potty-rental-cost/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Rental operator quote pages for construction sites and events
+        source_url: https://fenceline.ca/how-much-does-a-porta-potty-rental-cost/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly rentals for construction; contract term sets equipment-rental tier at an Alberta operator
+        source_url: https://albertatoilets.ca/porta-potty-rental-cost-alberta
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Customer pays the first twenty-eight days up front in the operator model described
+        source_url: https://www.operatorsfund.ca/perspectives/portable-sanitation-and-washroom-trailers
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Lower on monthly rentals where the first period is paid up front, per the operator model described
+        source_url: https://www.operatorsfund.ca/perspectives/portable-sanitation-and-washroom-trailers
+        label: estimate
   BR:
     operators:
       count: null

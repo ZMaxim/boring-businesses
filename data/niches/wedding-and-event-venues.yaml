@@ -163,63 +163,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Most Canadian couples spend CAD 4,000 to CAD 15,000 on venue rental itself for a Saturday wedding
+          of around one hundred guests
+        source_url: https://weddinghelp.ca/blog/wedding-venue-cost-canada
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Venue is booked for a single wedding date, with popular Saturdays in peak season priced as the
+          reference case
+        source_url: https://weddinghelp.ca/blog/wedding-venue-cost-canada
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Winter wedding minimum spends differ at a Niagara-on-the-Lake venue, with winter offered November
+          to April
+        source_url: https://www.vintage-hotels.com/queens-landing/weddings-faq/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Couples tour the venue and build a custom quote from a wedding checklist at a Parksville farm
+          venue
+        source_url: https://weddinghelp.ca/blog/the-truffle-farm-parksville-wedding-venue
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Contract confirms the date and a CAD 2,000 non-refundable deposit holds it, balance due sixty
+          days before the wedding
+        source_url: https://weddinghelp.ca/blog/the-truffle-farm-parksville-wedding-venue
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: CAD 2,000 non-refundable deposit on signing and final balance sixty days before the wedding
+          at that venue
+        source_url: https://weddinghelp.ca/blog/the-truffle-farm-parksville-wedding-venue
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Non-refundable deposit and balance due well before the event limit collection exposure
+        source_url: https://weddinghelp.ca/blog/the-truffle-farm-parksville-wedding-venue
+        label: unlabeled
   BR:
     operators:
       count: 30338

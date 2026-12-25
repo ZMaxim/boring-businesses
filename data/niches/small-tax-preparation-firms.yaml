@@ -169,61 +169,63 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Simple personal tax return typically CAD 150-400 with a professional in Canada; self-employed
+          or rental returns CAD 400-900; small corporation return CAD 1,500-3,500
+        source_url: https://accountingjournal.ca/small-business-tax/accountant-fees-canada/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Personal and corporate tax returns are prepared per filing period, with monthly bookkeeping
+          packages commonly CAD 300-1,200 per month for small incorporated businesses in Canada
+        source_url: https://accountingjournal.ca/small-business-tax/accountant-fees-canada/
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Trans Canada Tax Service franchise total investment CAD 23,000-28,000 including CAD 4,000 franchise
+          fee
+        source_url: https://www.thefranchisemall.com/franchises/compare/12891-trans_canada_tax_service.htm
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Trans Canada Tax Service estimates working capital of about CAD 5,000 to cover rent, payroll
+          and utilities before revenue is generated
+        source_url: https://www.transcanadatax.com/franchising-tax-office.htm
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Personal filing deadline pressure concentrates work before the April deadline, with self-employed
+          filing later as described in Canadian tax cost guidance
+        source_url: https://www.findbizzy.com/guides/tax-accountant-filing-cost-canada
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Storefront franchise locations and branded tax offices are a client acquisition route in Canada,
+          as in the Trans Canada Tax Service franchise model
+        source_url: https://www.transcanadatax.com/franchising-tax-office.htm
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Engagement is per return for personal filing, or monthly for bookkeeping packages for small
+          businesses in Canada
+        source_url: https://accountingjournal.ca/small-business-tax/accountant-fees-canada/
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Canadian source found on standard payment terms for small tax firms'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Canadian source found on collection risk for small tax firms'
         source_url: null
         label: unknown
   BR:

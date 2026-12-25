@@ -172,63 +172,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Residential cleaning CAD 35 to CAD 48 per hour nationally; commercial janitorial CAD 0.12 to
+          CAD 0.22 per square foot
+        source_url: https://cleanflowmedia.com/research
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Recurring weekly or biweekly residential visits; commercial work on contract per square foot
+          monthly
+        source_url: https://cleanflowmedia.com/research
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Most cleaning operators launch for CAD 2,000 to CAD 5,000 covering registration, insurance,
+          supplies, website and software
+        source_url: https://flexmaid.ca/blog/ultimate-guide-cleaning-business-canada
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Average solo cleaner net take-home CAD 48,000 to CAD 72,000 per year in a Canadian cleaning
+          survey
+        source_url: https://cleanflowmedia.com/research
+        label: estimate
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable local seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Online booking, local operator sites and marketplace listings for recurring cleans
+        source_url: https://flexmaid.ca/blog/ultimate-guide-cleaning-business-canada
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Recurring residential plans priced by home size and frequency; commercial contracts priced per
+          square foot
+        source_url: https://flexmaid.ca/blog/ultimate-guide-cleaning-business-canada
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Invoice payable within three days with a credit card on file required before service at a Calgary
+          cleaning company
+        source_url: https://www.amcleaning.ca/_files/ugd/d5c82f_e3092933755144d092b07331bac5740b.pdf
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Card on file can be charged for outstanding amounts after the invoice window in the terms cited
+        source_url: https://www.amcleaning.ca/_files/ugd/d5c82f_e3092933755144d092b07331bac5740b.pdf
+        label: unlabeled
   BR:
     operators:
       count: 16046

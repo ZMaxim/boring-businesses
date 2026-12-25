@@ -178,63 +178,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$50-C$120 per standard CBSA brokerage entry, C$120-C$300 complex entry (Logistics Ottawa, 2026);
+          customs entry fee only, excludes freight
+        source_url: https://logisticsottawa.ca/freight-cost-guides/cross-border-brokerage-fees
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per-entry billing is default below roughly 40 shipments a month, retainers above that volume
+          (CanFlow Global, 2026); frequency depends on importer volume
+        source_url: https://www.canflow-global.com/en/insights/customs-broker-cost-in-canada-what-youre-paying-for/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting gross margin separately from net or operating profit'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source quantifying startup capital for a typical operator'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source quantifying working capital need'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Importers appoint a licensed broker in CBSA CARM or self-clear (HSCode.ca, 2026); referral and
+          compliance-led discovery
+        source_url: https://hscode.ca/en/guide/customs-broker-cost/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly retainers from about C$3,500-C$7,000 above 40-50 entries a month (CanFlow Global, 2026);
+          otherwise per-entry
+        source_url: https://www.canflow-global.com/en/insights/customs-broker-cost-in-canada-what-youre-paying-for/
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-entry fee plus line, agency and disbursement charges (HSCode.ca, 2026); payment timing not
+          stated
+        source_url: https://hscode.ca/en/guide/customs-broker-cost/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Brokers may advance duty and tax and charge a disbursement fee (HSCode.ca, 2026); collection
+          loss not quantified
+        source_url: https://hscode.ca/en/guide/customs-broker-cost/
+        label: unlabeled
   BR:
     operators:
       count: null

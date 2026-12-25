@@ -163,61 +163,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 90-160 per hour for a 60-minute registered massage therapy session, typical CAD 125 (Handld
+          Canada price guide, 2026); researched national range, not transaction data
+        source_url: https://handld.org/ca/costs/massage/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 32,000-93,000 total estimated initial investment for a solo practitioner with one to two
+          rooms (Gondaliya CPA Canada spa guide, accessed 2026); excludes buying an existing clinic
+        source_url: https://gondaliyacpa.ca/how-to-start-spa-and-wellness-clinic-in-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 5,000-15,000 working capital for the first three to six months for a solo practitioner (Gondaliya
+          CPA Canada spa guide, accessed 2026); guide estimate
+        source_url: https://gondaliyacpa.ca/how-to-start-spa-and-wellness-clinic-in-canada/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Appointment booking directly with a clinic, all visits by appointment at the cited Ontario clinic
+          (AuraWell Health, accessed 2026); single-operator example
+        source_url: https://aurawellhealth.ca/services/massage-therapy/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-session appointment pricing by session length, with no membership stated (AuraWell Health,
+          accessed 2026); membership clinics exist separately
+        source_url: https://aurawellhealth.ca/services/massage-therapy/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Private-pay per session plus HST, with provincial health insurance not covering massage therapy
+          at the cited clinic (AuraWell Health, accessed 2026); extended health reimbursement varies by plan
+        source_url: https://aurawellhealth.ca/services/massage-therapy/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

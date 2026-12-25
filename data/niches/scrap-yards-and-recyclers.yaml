@@ -166,61 +166,60 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Yard buy prices are per weight, e.g. Ontario steel HMS ranges about C$470-C$670 per tonne and
+          bare bright copper about C$12.90-C$14.84 per kg in the cited weekly survey
+        source_url: https://scraphub.ca/scrap-metal-prices
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced purchase-frequency figure found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin source found; net or profit figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'Estimated scrap-recycling startup components in Canada: equipment and machinery C$100,000-C$500,000+,
+          land and facility C$50,000-C$300,000+, registration and licences C$5,000-C$20,000'
+        source_url: https://incpass.ca/start-a-scrap-recycling-business-in-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Sellers bring metal to yards or mobile collectors pick up appliances and metal from people and
+          small businesses and resell to scrapyards
+        source_url: https://mynextbusiness.app/ca/ideas/scrap-metal-pickup-and-resale/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Spot per-weight purchases rather than term contracts for walk-in scrap
+        source_url: https://scraphub.ca/scrap-metal-prices
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Yards pay sellers by grade and weight at posted buy prices; reference prices are not guaranteed
+          offers
+        source_url: https://scraphub.ca/scrap-metal-prices
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced collection-risk evidence found'
         source_url: null
         label: unknown
   BR:

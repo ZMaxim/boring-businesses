@@ -176,61 +176,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$566 average amount paid per dealership service visit for vehicles aged four to twelve years
+          (JD Power Canada, 2026); mixes maintenance and repair work
+        source_url: https://www.jdpower.com/business/press-releases/2026-canada-customer-service-index-long-term-csi-lt-study
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 1.8 dealership service visits per year on average (JD Power Canada, 2026); frequency was unchanged
+          year over year
+        source_url: https://www.jdpower.com/business/press-releases/2026-canada-customer-service-index-long-term-csi-lt-study
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 60%-75% gross margin on service labour and 30%-45% on parts (DealerMate, Canada); vendor-published
+          ranges, not audited dealership accounts
+        source_url: https://www.dealermate.ca/blog/why-fixed-ops-pays-the-bills
+        label: unlabeled
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no standalone service-department startup cost was published; dealership entry is through
+          a franchised store rather than a separate service business'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: only profit per repair order was published, not owner earnings for a service department'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Profit per repair order typically declined in November and April despite higher demand, a pattern
+          linked to seasonal tire-change activity (Canadian Auto Dealer reporting Reynolds and Reynolds, 2026)
+        source_url: https://canadianautodealer.ca/2026/08/service-profits-climb-as-efficiency-takes-focus/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: 47% of dealership service customers cited prior experience with the service department as a
+          reason for choosing it (JD Power Canada, 2026); location and prior sales-department experience followed
+        source_url: https://www.jdpower.com/business/press-releases/2026-canada-customer-service-index-long-term-csi-lt-study
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: service is sold per visit and no standard customer contract term was published in
+          the sources reviewed'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no standard customer payment timing was published in the Canadian dealership sources
+          reviewed'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
   BR:

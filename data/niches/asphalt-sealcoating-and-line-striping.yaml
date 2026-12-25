@@ -162,61 +162,63 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$0.20-CA$0.50 per sq ft for seal-only parking-lot sealcoating in the Toronto area (Asphalt
+          WorkX); bundled crack filling and restriping prices higher
+        source_url: https://www.asphaltworkx.ca/parking-lot-sealcoating-cost-toronto/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase interval was published for customers in this region'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were net or otherwise not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$12,310 for a professional electric walk-behind line striper (Bolair Store, Canada); equipment
+          component only, excluding sealcoat tank, vehicle and trailer
+        source_url: https://www.bolair.ca/pavement-marking-maintenance.html
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings figure was found for a typical operator in this region'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Toronto sealcoating window generally runs late spring through early fall because application
+          and curing are weather-dependent (Asphalt WorkX)
+        source_url: https://www.asphaltworkx.ca/parking-lot-sealcoating-cost-toronto/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Direct quotes to property managers, business owners and commercial lot owners (Asphalt WorkX
+          Toronto guide); work is scoped and priced per lot
+        source_url: https://www.asphaltworkx.ca/line-painting-cost-toronto/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-project signed quotation before work begins (Black and Yellow Pavement Maintenance terms,
+          Ontario); no recurring contract in the published terms
+        source_url: https://www.blackandyellowpavement.ca/terms-and-conditions/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Commercial, industrial and municipal payment due within 30 days of completion (Black and Yellow
+          Pavement Maintenance terms, Ontario); residential work requires a deposit
+        source_url: https://www.blackandyellowpavement.ca/terms-and-conditions/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
   BR:

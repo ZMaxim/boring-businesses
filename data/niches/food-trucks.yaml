@@ -162,61 +162,63 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$20.75-C$25.95 per guest for Toronto food-truck catering menus (BBQ Gourmet, 2026); catering
+          ticket, not walk-up meal price
+        source_url: https://bbqgourmet.com/food-truck-catering-prices-2/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting repeat purchase frequency'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 55%-65% gross margin targeted by Canadian food-truck owners, food and supplies 28%-35% of revenue
+          (Kimecopak Canada guide, 2026); guide target, not audited
+        source_url: https://www.kimecopak.ca/blogs/f-b-business/how-to-open-a-food-truck
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$95,000-C$210,000 total startup using a used truck in Canada (Kimecopak Canada guide, 2026);
+          new fully equipped trucks cost more
+        source_url: https://www.kimecopak.ca/blogs/f-b-business/how-to-open-a-food-truck
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source quantifying working capital need'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Toronto outdoor season late spring to early fall drives festivals and crowds (On The Go Ads,
+          2026); winter demand weaker
+        source_url: https://www.onthegoads.ca/blog/cost-to-rent-a-food-truck-in-toronto
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: High-traffic locations, office lunch rush, summer festivals, farmers markets and campuses (Kimecopak
+          Canada guide, 2026); location-led discovery
+        source_url: https://www.kimecopak.ca/blogs/f-b-business/how-to-open-a-food-truck
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-event catering with a C$2,000 minimum food order in Toronto example (BBQ Gourmet, 2026);
+          no ongoing contract in that offer
+        source_url: https://bbqgourmet.com/food-truck-catering-prices-2/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-guest catering price plus tax, gratuity and mileage in Toronto example (BBQ Gourmet, 2026);
+          deposit terms not stated
+        source_url: https://bbqgourmet.com/food-truck-catering-prices-2/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   BR:

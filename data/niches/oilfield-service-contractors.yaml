@@ -172,63 +172,65 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per-job or per-day service fees plus consumables for pressure pumping and completions (KoalaGains
+          Trican analysis, 2026); no Canadian per-job price stated
+        source_url: https://koalagains.com/stocks/TSX/TCW/business-and-moat
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 20-35% gross margins for integrated frac-sand suppliers in Canada (KoalaGains Source Energy
+          analysis, 2026); proppant subsegment only, not all oilfield services
+        source_url: https://koalagains.com/stocks/TSX/SHLE/business-and-moat
+        label: unlabeled
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Demand tied to wells drilled and completed and commodity cycles rather than calendar season
+          (KoalaGains Source Energy analysis, 2026); cyclicality, not pure seasonality
+        source_url: https://koalagains.com/stocks/TSX/SHLE/business-and-moat
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Direct selling to large exploration and production clients in the Western Canadian Sedimentary
+          Basin (KoalaGains Trican analysis, 2026); concentrated enterprise buyers
+        source_url: https://koalagains.com/stocks/TSX/TCW/business-and-moat
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Limited long-term take-or-pay protection for frac-sand supply, with volumes falling when activity
+          slows (KoalaGains Source Energy analysis, 2026); subsegment basis
+        source_url: https://koalagains.com/stocks/TSX/SHLE/business-and-moat
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-job or per-day service fees alongside consumable sales (KoalaGains Trican analysis, 2026);
+          invoice terms not stated
+        source_url: https://koalagains.com/stocks/TSX/TCW/business-and-moat
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Customer base includes large investment-grade producers for the cited sand supplier (KoalaGains
+          Source Energy analysis, 2026); concentration risk remains
+        source_url: https://koalagains.com/stocks/TSX/SHLE/business-and-moat
+        label: unlabeled
   BR:
     operators:
       count: 903

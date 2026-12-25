@@ -162,61 +162,63 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 1,957-4,784 per summer season for seasonal slips by size, plus tax (Harbour West Marina,
+          2026); single Ontario marina rate card, storage and services extra
+        source_url: https://www.harbourwest.ca/wp-content/uploads/2026/01/2026-Rates.pdf
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Seasonal slip sold for the May to October summer season, with winter storage sold separately
+          for November to April (Harbour West Marina, 2026); frequency is seasonal rather than per visit
+        source_url: https://www.harbourwest.ca/wp-content/uploads/2026/01/2026-Rates.pdf
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 1,799,000 asking price for a 110-plus slip marina with commercial units in Sooke, BC (LandQuest
+          listing, accessed 2026); acquisition of an existing marina, not greenfield build cost
+        source_url: https://www.landquest.com/listings/110-slip-marina-commercial-units-sooke-harbour-resort-and-marina/download_brochure
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Summer slips run May to October and winter storage November to April at the cited Ontario marina
+          (Harbour West Marina, 2026); coastal marinas may differ
+        source_url: https://www.harbourwest.ca/wp-content/uploads/2026/01/2026-Rates.pdf
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Direct marina application, with a waitlist for indoor storage at one Ontario marina (Crysler
+          Park Marina, accessed 2026); example operator channel, not a market share
+        source_url: https://www.cryslerparkmarina.com/to-do/dock-your-boat/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Seasonal term covering the summer slip season, with winter storage as a separate season (Harbour
+          West Marina, 2026); exact renewal terms not stated
+        source_url: https://www.harbourwest.ca/wp-content/uploads/2026/01/2026-Rates.pdf
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Deposit on booking with balance before haul-out, and some yards require the full season upfront
+          (BoatParking.ca Canada guide, 2026); guide summary of yard practice
+        source_url: https://boatparking.ca/guides/boat-storage-cost-canada/
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

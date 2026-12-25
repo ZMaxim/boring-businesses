@@ -165,63 +165,59 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Private non-medical home care CAD 30-45 per hour, reaching CAD 50-55 per hour in major urban
+          centres or overnight care
+        source_url: https://www.comforcare.ca/blog/paying-for-non-medical-home-care-canada-costs-programs-funding/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada figure for this field was found in the sources checked'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Many agencies aim for a gross margin of 30-40% on each care hour
+        source_url: https://truenorthhomecareco.ca/home-care-business-cost-canada/
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Small non-medical home care agency launch roughly CAD 10,000-40,000 independently
+        source_url: https://truenorthhomecareco.ca/home-care-business-cost-canada/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: HeartNest Care franchise required working capital CAD 25,000-40,000
+        source_url: https://franchisevoice.com/franchise-heartnest-care
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Franchise brand and local agency marketing, including brochures, events and ads in startup budgets
+        source_url: https://truenorthhomecareco.ca/home-care-business-cost-canada/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Private-pay hourly billing; payroll runway is needed before clients pay
+        source_url: https://truenorthhomecareco.ca/home-care-business-cost-canada/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Private-pay families fund care out of pocket, with tax credits offsetting part of the cost
+        source_url: https://www.comforcare.ca/blog/paying-for-non-medical-home-care-canada-costs-programs-funding/
+        label: unlabeled
   BR:
     operators:
       count: 1167
