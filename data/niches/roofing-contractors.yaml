@@ -328,3 +328,283 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de techistas/empresas de techado e impermeabilización
+        de cubiertas, rubro disperso entre construcción, zinguería e impermeabilización. Proxy más cercano,
+        no es el conteo del nicho: el Directorio de empresas por rubro (diciembre de 2026) lista 13.084
+        empresas de construcción/reforma residencial, 5.665 no residencial y 1.243 de actividades especializadas
+        de construcción n.c.p., sin separar techos; excluye techistas informales y cuentapropistas sin empresa
+        en el directorio (unknown: no Argentine count of roofing contractors was found; closest proxies
+        are residential/non-residential construction and specialised-construction directory counts with
+        no roofing split, excluding informal roofers).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Sin software argentino específico para techistas verificado en página abierta; Emplag,
+      plataforma genérica de servicios técnicos que lista construcción entre sus rubros (visitas, rutas,
+      inventario, facturación AFIP), verificada en su página abierta (generic technical-services platform
+      listing construction, labelled as such) https://emplag.com/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Un trabajador informal que instalaba una estructura metálica a tres metros de altura sin elementos
+        de seguridad en Cutral Co, Neuquén, cayó y sufrió fracturas vertebrales con 37,5 % de incapacidad;
+        la Justicia condenó a la empresa contratista y al municipio a indemnizarlo con $43 millones (paraphrased;
+        height-work informality and safety risk in related construction trades).
+      urls:
+      - https://tn.com.ar/policiales/2026/11/27/trabajaba-a-3-metros-de-altura-sin-elementos-de-seguridad-se-cayo-y-la-justicia-lo-indemnizo-con-43000000/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Inscripción fiscal ARCA/monotributo y habilitación municipal si hay local; trabajo en altura
+        regulado por Ley 19.587, Decreto 911/96 y Resolución SRT 61/2023 (anclajes/líneas de vida calculados,
+        permisos diarios, capacitación, aptitud médica), ART para empleados, aviso/programa de seguridad
+        según obra y códigos de edificación municipales para cubiertas (height-work regulation, ART, safety
+        programme and municipal building codes).
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 15269
+      text: 'ZVDH fact sheet (June 2024), citing ZDH/SOKA-DACH: 15,269 Dachdeckerbetriebe (Dachdeckerhandwerk)
+        registered in the Handwerksrolle at 31 December 2023, including solo self-employed and 30 branch
+        establishments (Nebenbetriebe); this roll count is higher than a Destatis enterprise count because
+        it includes registered solo operators regardless of VAT/employee filings.'
+      source_url: https://dachdecker.org/download/abnn8h0kplnpolnni6rid6lv39n/zvdh_Steckbrief_Juni_2024-final.pdf
+      label: verified
+    incumbent_software: Generic Handwerkersoftware marketed to Dachdecker includes HERO and STREIT; no Germany-specific
+      roofing-only incumbent was evidenced in free public search.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: SOKA-DACH describes a widely lamented skilled-worker shortage (Fachkräftemangel) in roofing,
+        driven by weather/cycle-related employment instability, high attrition and sickness in an ageing
+        workforce, with many leaving the trade early for health reasons.
+      urls:
+      - https://soka-dach.de/service-hilfe/broschuere-fachkraefte-halten-arbeit-gestalten/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Dachdecker is Anlage A of the Handwerksordnung (Meisterpflicht, Handwerksrolle via HWK), with
+        sector minimum wages via SOKA-DACH and strict fall-protection rules.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 56807
+      text: 56,807 operators held a roofing-works construction licence (屋根工事業) at the end of March 2025,
+        per the MLIT construction-licence survey as tabulated with that source; this counts licence holders
+        including multi-trade general contractors and excludes small roofers doing only minor works below
+        the licence threshold.
+      source_url: https://simplefast.jp/yane-koji-kaigyou/
+      label: unlabeled
+    incumbent_software: 見積棟梁 外装版 covers roof-painting and exterior estimates in Japan; general construction
+      job-management tools are also marketed to roofing and renovation firms.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Roofing employers face the construction-wide shortage and ageing of skilled workers, making
+        crews for weather-dependent roof work hard to staff.
+      urls:
+      - https://news.jp/i/1486116495105049456
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Roofing works (屋根工事業) need a Construction Business Act licence (建設業許可) above the minor-works
+        threshold; asbestos-containing roofing materials trigger survey and licensed-removal rules, and
+        work at height is tightly regulated.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

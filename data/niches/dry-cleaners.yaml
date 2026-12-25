@@ -308,3 +308,278 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of neighbourhood dry cleaners (tintorerías) and laundries
+        (lavanderías) was found in free public search. Proxy only, not this niche''s count: Infobae in December
+        2020 quoted the president of the Cámara Nacional de Lavanderías de Hotelería y Gastronomía saying
+        52 firms employing 750 people served hotels nationwide before 15 closed during the pandemic; that
+        definition excludes neighbourhood dry cleaners and laundries, and informal operators would understate
+        any formal count.'
+      source_url: https://infobae-infobae-staging.web.arc-cdn.net/economia/2020/12/05/la-pandemia-de-covid-19-puso-en-jaque-a-los-lavaderos-y-estan-en-riesgo-20000-fuentes-de-trabajo/
+      label: unknown
+    incumbent_software: Tambor, LavaSoft and Sistema Tintorería 1.5 (sistemas de gestión para tintorerías
+      y lavanderías), evidenced on Argentine vendor pages with order tracking and ARCA electronic invoicing
+      (facturación electrónica)
+    pain_signals:
+    - text: Argentine laundry operators (lavaderos y tintorerías) sought state help in 2020 as rent (alquileres),
+        washing inputs (insumos) and utility bills (servicios) rose while activity was almost nil; the hotel-laundry
+        chamber president said firms had had no income for eight months and were selling vehicles and machines
+        to survive.
+      urls:
+      - https://infobae-infobae-staging.web.arc-cdn.net/economia/2020/12/05/la-pandemia-de-covid-19-puso-en-jaque-a-los-lavaderos-y-estan-en-riesgo-20000-fuentes-de-trabajo/
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Mainly municipal commercial licensing (habilitación comercial) and tax registration; industrial
+        laundries (lavaderos industriales) can face additional provincial/municipal environmental and workplace
+        rules for effluent, chemicals and transport of work clothing (ropa de trabajo), as in the City of
+        Buenos Aires registry for industrial laundries.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 3600
+      text: 3600 companies in Germany in 2024 in the broader textile-service sector (Textilreinigung, Wäscherei,
+        Trockenreinigung, Textilservice) per DTV; not retail dry-cleaning shops only, and includes industrial
+        laundry/textile leasing firms, mostly SMEs.
+      source_url: https://www.lobbyregister.bundestag.de/media/ca/f5/359580/Stellungnahme-Gutachten-SG2409300003.pdf
+      label: verified
+    incumbent_software: ''
+    pain_signals:
+    - text: German laundry and textile-cleaning (Textilreinigung) operators say energy is a large share
+        of costs, electricity and total energy costs have risen sharply since the start of the decade, and
+        exclusion from industrial electricity relief threatens closures and cross-border competition.
+      urls:
+      - https://www.lobbyregister.bundestag.de/media/ac/07/812115/Stellungnahme-Gutachten-SG2607130001.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Chemical cleaning (Textilreinigung) faces solvent, emissions, waste-water and workplace-safety
+        rules plus trade registration; no single professional licensing regime like health care.
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 64305
+      text: 'MHLW cleaning-industry overview from the Report on Public Health Administration: 64305 licensed
+        cleaning premises (営業許可施設) in Japan at end-March 2026; premises, not companies, and includes drop-off
+        shops (取次所) that do no washing as well as washing plants. Excludes coin laundries as a separate
+        form.'
+      source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei03/07.html
+      label: verified
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: An MHLW-commissioned digitalisation manual for cleaners cites surveys where difficulty passing
+        purchase-price and labour-cost rises to prices, falling customer numbers and securing staff are
+        leading management problems.
+      urls:
+      - https://www.mhlw.go.jp/content/001296819.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: notification/licensing, hygienist (クリーニング師) and hygiene duties under the Cleaning Business
+        Act (クリーニング業法), solvent and wastewater environmental rules, and consumer compensation standards
+        for damaged garments.'
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

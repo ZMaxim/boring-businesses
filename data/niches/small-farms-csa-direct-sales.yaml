@@ -319,3 +319,285 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of CSA-style subscription farms exists; the US CSA form has no
+        direct equivalent registry in Argentina, where the closest local forms are agricultura familiar
+        (family farming) selling through ferias, bolsones (produce boxes), nodos de consumo and circuitos
+        cortos de comercialización (short supply chains). Proxy only, not this niche''s count: INTA cites
+        RENAF 2022 figures of about 450,000 agricultores/as de la agricultura familiar campesina e indígena
+        with registered work, and family farming at roughly 60% of explotaciones agropecuarias (EAP); only
+        a small, uncounted share sells direct/subscription, and informal direct sales are understated.'
+      source_url: https://cartera.inta.gob.ar/proyectos/2023-PE-L06-I065/es
+      label: unknown
+    incumbent_software: Chasqui (e-commerce platform from Universidad Nacional de Quilmes/INTA for agricultura
+      familiar virtual stores and collective/node buying) verified on an opened FONTAGRO page; Agrojusto
+      (direct-sale platform for small producers/cooperatives) was found in Spanish search but not verified
+      on an opened page.
+    pain_signals:
+    - text: CAME's regional-economies director said in December 2026 that producers receive only about a
+        fifth of the final shelf price, blaming logistics, provincial Ingresos Brutos tax and intermediarios
+        (intermediaries) for the gap between campo (farm) and góndola (shelf) prices.
+      urls:
+      - https://diariosanrafael.com.ar/productores-reciben-apenas-el-213-del-precio-que-pagan-los-consumidores-a-lo-que-se-suma-la-baja-del-consumo-y-la-apertura-indiscriminada-de-la-importacion/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: SENASA/RENSPA registration for production, provincial/municipal bromatología (food-safety) habilitación
+        for processed/packaged foods and feria permits for direct sale; Ley 27.118 recognises agricultura
+        familiar and RENAF registration, and many small producers operate under monotributo social. Rules
+        vary by province/municipality.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 35456
+      text: FiBL analysis of the official Agrarstrukturerhebung 2023 counted 35,456 agricultural businesses
+        (landwirtschaftliche Betriebe) in Germany that also marketed products directly (Direktvermarktung),
+        out of 255,010 farms in that survey; this covers direct sales of all farm sizes rather than only
+        small farms, the survey has a five-hectare capture threshold, and CSA/Solidarische Landwirtschaft
+        (Solawi) farms are not separated in this figure.
+      source_url: https://orgprints.org/id/eprint/57512/1/wirz-etal-2026-OEL-Nr2-p42-43.pdf
+      label: unlabeled
+    incumbent_software: CSA Admin (Solawi member/share administration, SEPA direct debit and farm-shop add-ons,
+      used in Germany); OpenOlitor (open-source CSA/Solawi subscription and member administration with German
+      hosting community); Farmerino is a direct-sales platform/marketplace for farm shops, not back-office
+      software
+    pain_signals:
+    - text: German farm and horticulture associations warn that a planned mandatory cash-register regime
+        and longer record-retention periods would add disproportionate cost and administration to farm shops,
+        market stalls, pick-your-own and other short-season direct-sales formats that currently use open
+        tills under strict daily reconciliation rules.
+      urls:
+      - https://www.freshplaza.de/article/9858369/direktvermarktung-nicht-ausbremsen/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Direct sales (Direktvermarktung/Hofladen) trigger food-law registration and hygiene supervision,
+        labelling and allergen rules, possible Gewerbeanmeldung and IHK membership once trading goes beyond
+        primary production, cash-register/TSE and GoBD record duties, and SVLFG cover; slaughter/processing
+        and organic (Bio) claims add sector-specific approvals and certification.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: US-style CSA is not counted as a distinct category in Japan; the closest forms are
+        farm direct-sales outlets (農産物直売所) and subscription vegetable boxes (定期便/野菜セット). Proxy only, not
+        this niche''s count: MAFF''s sixth-industrialisation survey reported 20,960 farm direct-sales entities
+        in FY2024, including co-operative and seasonal outlets, not only small farms or CSA.'
+      source_url: https://kankobusiness.com/guides/food/local-food-tourism/
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: A national survey of farm direct-sales outlets found ageing shippers, falling shipment volume/frequency
+        and difficulty securing staff were leading operator problems.
+      urls:
+      - https://www.kouryu.or.jp/service/pdf/marketsurvey2018.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: Food Sanitation Act (食品衛生法) permits for processed foods, food-labelling rules, and local
+        rules for direct-sales premises; raw-produce farm sales are lighter than processed-food sales.'
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

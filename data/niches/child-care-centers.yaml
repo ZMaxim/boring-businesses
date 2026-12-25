@@ -323,3 +323,282 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 5000
+      text: 'Unlabeled reported figure, 2020: La Nación reported in April 2020 that at least 40% of the
+        5,000 establishments of this type in Argentina risked closing during COVID quarantine, in context
+        of private jardines maternales (roughly 45 days to 3 years) dependent on family fees without state
+        subsidy; Buenos Aires City alone had 250 such jardines. No methodology was labelled. Excludes public
+        jardines maternales, many jardines de infantes for ages 3–5, informal home childcare, employer salas,
+        and post-2020 openings/closures, so it is not a current verified census.'
+      source_url: https://www.lanacion.com.ar/sociedad/coronavirus-argentina-estamos-deriva-jardines-maternales-reclaman-nid2352530/
+      label: unlabeled
+    incumbent_software: 'Gestión Inicial by Polinux (Argentine SaaS for jardines maternales/de infantes
+      verified on its opened page: child records, medical/allergy/pickup authorisations, attendance, daily
+      reports, family communication, fees/billing/arrears). Other systems found in search include Basmart
+      and My Nursery Manager for Argentina/LatAm.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: During COVID closures in 2020, a private jardín maternal owner said only 30% of families had
+        paid fees (half of those only partly) while about 85% of monthly revenue went to salaries and social
+        charges, with rent, holidays, aguinaldos, materials and certificates still due and no state subsidy
+        for private maternal jardines (paraphrased; COVID-era context).
+      urls:
+      - https://www.lanacion.com.ar/sociedad/coronavirus-argentina-estamos-deriva-jardines-maternales-reclaman-nid2352530/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: provincial/municipal education and commercial habilitation (in CABA, Dirección General
+        de Educación de Gestión Privada and the Registro de Instituciones Educativas Asistenciales, RIEA),
+        staff ratios/qualifications (e.g. one teacher per five babies cited for private settings), premises
+        safety, child health records, authorised pickup, and food rules where meals are provided.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 60951
+      text: 'Destatis Kinder- und Jugendhilfestatistik: 60951 day-care facilities (Kindertageseinrichtungen/Kitas)
+        in Germany at 1 March 2026, a full census of facilities (not providers/Träger); excludes childminders
+        (Kindertagespflege) counted separately.'
+      source_url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Soziales/Kindertagesbetreuung/Tabellen/tageseinrichtungen-beschaeftigte-tagespflegepers-kinder.html
+      label: verified
+    incumbent_software: KigaRoo, Stay Informed, Famly, Kitalino and stepfolio (Kita administration, parent
+      communication and observation documentation in Germany)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: German Kita directors surveyed by the Bertelsmann Stiftung report staff shortages forcing posts
+        to be filled below the needed qualification level, putting care quality at risk.
+      urls:
+      - https://www.gew.de/aktuelles/detailseite/alarmstufe-rot
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Germany: Kitas need a Betriebserlaubnis under SGB VIII from the Land youth-welfare authority,
+        qualified staff and staff-child ratios (Fachkraftquote/Personalschlüssel) set by Land Kita laws,
+        plus building, hygiene and child-protection requirements; funding and fees are heavily Land/municipality
+        regulated.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 39805
+      text: Children and Families Agency count of childcare facilities (保育所等) in Japan, 39805 at 1 April
+        2024; facilities, not operating companies. Includes authorised nurseries, certified kodomoen and
+        community-based childcare (small-scale, home-based, workplace and home-visit types); excludes unlicensed
+        childcare outside the scheme and kindergartens without childcare certification.
+      source_url: https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4ddf7d00-3f9a-4435-93a4-8e6c204db16c/82ad22fe/20240829_policies_hoiku_torimatome_r6_02.pdf
+      label: verified
+    incumbent_software: コドモン (CoDMON), ルクミー (Lookmee by Unifa) and other Japanese childcare ICT systems
+      for attendance, records, parent communication and billing
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese sector analysis describes childcare operators struggling to secure qualified staff
+        by place, age group and hours even where national capacity is spare, with vacancies limiting real
+        intake capacity.
+      urls:
+      - https://zukan365.com/childcare/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: authorisation and standards under the Child Welfare Act (児童福祉法) and Children and Child-rearing
+        Support Act (子ども・子育て支援法), staff ratios and qualifications, municipal allocation and fee/subsidy
+        rules, safety and abuse-prevention duties.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

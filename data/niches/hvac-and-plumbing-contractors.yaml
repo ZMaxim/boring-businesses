@@ -331,3 +331,293 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 669
+      text: 'A December 2026 Argentine business directory lists 669 firms under instalaciones de gas, agua,
+        sanitarios y de climatización, con sus artefactos conexos (gas, water, sanitary and air-conditioning
+        installations with connected appliances) out of 298,424 firms in 300 rubros (categories). This is
+        the closest formal-firm category to HVAC/plumbing contractors, but it is a directory count, not
+        an INDEC/OEDE/ARCA official total: it excludes the very large informal and cuenta propia (self-employed)
+        plomero/gasista (plumber/gas fitter) workforce and firms classified under general construction or
+        electrical installation (1,959 firms in that adjacent category).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unlabeled
+    incumbent_software: 'Staberman''s opened Argentine page offers home-services software specialised for
+      plomería, gas, limpieza y mantenimiento (plumbing, gas, cleaning and maintenance): technician agenda,
+      price-book quotes, work orders with photos/signature, collections and maintenance plans. Emplag''s
+      opened page likewise targets plomería, aires acondicionados (air conditioning) and technical services
+      with AFIP/MercadoPago invoicing. Marketplaces Muovi/HomeSolution/Clickie also route jobs, per Muovi''s
+      opened comparison.'
+    pain_signals:
+    - text: The Cámara Argentina de Instalaciones para Fluidos (CAIF, Argentine fluid-installations chamber)
+        warned there are almost no young people entering plumbing and the deficit already affects construction;
+        its legal adviser said that since Obras Sanitarias was deregulated there is no matriculación (licensing)
+        of plomeros/instaladores sanitarios (plumbers/sanitary installers), nor regulation/inspection of
+        work, pushing quality down and competition toward whoever charges least.
+      urls:
+      - https://www.linkedin.com/posts/caif-44b800129_plomeros-advierten-que-casi-no-hay-j%C3%B3venes-activity-7439340820790456320-MOD0
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Split regime: gas work requires a gasista matriculado (licensed gas installer) registered through
+        the local gas distribuidora (distributor) under ENARGAS rules (Base Unificada Nacional de Instaladores
+        Matriculados, Resolución 219/2022; categories and personal-accident insurance), and only matriculados
+        can sign/habilitate internal gas installations. Water plumbing (plomero/instalador sanitario) has
+        no equivalent national matrícula (licence) since deregulation, though some municipalities/water
+        utilities require habilitated installers for connections; electrical and refrigerant work, municipal
+        habilitación (permits) and consorcio (building) rules add layers.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 42332
+      text: Destatis Handwerkszählung 2024 counted 42,332 plumbing and heating installer (Installateur und
+        Heizungsbauer, Anlage A) craft enterprises in Germany — the core of the SHK trade (Sanitär, Heizung,
+        Klima/SHK-Handwerk). Definition excludes related SHK trades counted separately (e.g. Klempner, Kälteanlagenbauer,
+        Ofen- und Luftheizungsbauer), so the wider SHK-Handwerk as reported by the ZVSHK association is
+        larger; only enterprises with VAT filings and/or employees in the reference year are included.
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: verified
+    incumbent_software: 'SHK-specific German trades software: Labelwin/Label, pds, STREIT V.1 and kwp-bnWin.net
+      (maintenance contracts, wholesale/DATANORM-IDS interfaces), plus cloud/generic HERO, ToolTime and
+      plancraft for smaller SHK firms.'
+    pain_signals:
+    - text: German SHK operators, via the ZVSHK, complain that bureaucracy and documentation duties stay
+        high, orders and investment are being postponed amid unreliable policy frameworks, and around half
+        of firms still report open skilled-worker vacancies (Fachkräftemangel) despite easing demand.
+      urls:
+      - https://www.linkedin.com/posts/zentralverband-sanit%C3%A4r-heizung-klima_zvshk-ish-activity-7533485590252732416-oB8W
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Installateur und Heizungsbauer, Klempner and Kälteanlagenbauer are Anlage A Meisterpflicht trades
+        with Handwerkskammer (HWK) registration; work is further governed by the Gebäudeenergiegesetz (GEG),
+        Trinkwasserverordnung (drinking-water rules), F-gas/refrigerant rules and utility/network-operator
+        approvals.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 90483
+      text: 'Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) construction licence survey
+        (建設業許可業者数調査), 31 March 2025: 90,483 firms held a plumbing and piping works licence (管工事業), the Japanese
+        licence covering plumbing, heating, air-conditioning piping and sanitation works; firms are counted
+        once per licence type held, and small works below the licence threshold are excluded.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: verified
+    incumbent_software: 'Japanese construction management software (施工管理アプリ): ANDPAD, SPIDERPLUS and ダンドリワーク
+      for schedules, drawings, photos and subcontractor orders.'
+    pain_signals:
+    - text: 'Paraphrase: Japanese construction software comparisons describe schedule changes, photo and
+        drawing management across general contractors and specialist subcontractors as a core administrative
+        burden that site-management apps target.'
+      urls:
+      - https://kenteku.jp/compare/sekou-kanri-hikaku-kino/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Construction Business Act (建設業法) licence for plumbing works (管工事業, a designated trade); water-supply
+        work needs designated contractor status (指定給水装置工事事業者), gas work qualified gas technicians, and refrigerant
+        handling registration under the Fluorocarbons Act (フロン排出抑制法).
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

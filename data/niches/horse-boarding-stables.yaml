@@ -311,3 +311,285 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of pensionados equinos (horse boarding stables) was found; the US-style
+        standalone boarding barn is not separately counted in Argentina, where the closest local forms are
+        pensionados/caballerizas inside clubes hípicos, haras and centros ecuestres. Proxy only, not this
+        niche''s count: INDEC''s 2018 agricultural census, reported in 2020, counted 78,574 explotaciones
+        agropecuarias (EAP) dedicated to ganadería equina (equine livestock) with 908,288 animals, a far
+        broader farm category that excludes many urban/peri-urban pensionados and understates informal boarding.'
+      source_url: https://www.somospymes.com.ar/item/47831-argentina-tiene-mas-de-130-mil-establecimientos-de-ganaderia-vacuna.html
+      label: unknown
+    incumbent_software: Galop.ar (Argentine equestrian-club software with pensiones/pupilaje, boxes and
+      monthly charges) was verified on its opened site; no other Argentine boarding-specific system was
+      verified on an opened page.
+    pain_signals:
+    - text: A vendor post recounting a visit to an Argentine campo hípico said members only learned of extra
+        caballeriza (stable) charges on top of the monthly pensión at month-end, turning opaque stable billing
+        into a trust problem (2026, vendor-reported operator anecdote).
+      urls:
+      - https://www.linkedin.com/posts/claudiopazzano_hace-poco-estuvimos-en-el-campo-h%C3%ADpico-y-activity-7514338998794739714-7p_9
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Municipal habilitación for the establishment plus SENASA animal-health rules: RENSPA registration,
+        equine identification/sanitary documentation and vaccination requirements for horses in clubes hípicos/caballerizas;
+        veterinary care is by matriculated professionals. Tax registration (monotributo/responsable inscripto)
+        applies as for other Argentine businesses.'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no credible Germany-wide count of boarding stables (Pensionsställe) alone was found;
+        boarding is usually combined with riding schools, breeding, clubs or farming and is not separately
+        registered. Proxy only, not this niche''s count: the Deutsche Reiterliche Vereinigung (FN) Sportentwicklungsbericht
+        Pferdesport 2020 recorded 3,575 horse businesses (Pferdebetriebe) organised in the federation in
+        its reference year, excluding non-organised, purely private and many part-time yards and including
+        non-boarding horse businesses.'
+      source_url: https://www.pferd-aktuell.de/relaunch/assets/filePush.php?id=4312&name=Sportentwicklungsbericht_Pferdesport_2020.pdf
+      label: unknown
+    incumbent_software: horsemanager+ (German stable management for Pensionsställe, contracts, boxes and
+      pension invoicing); Stallverwaltung (stallverwaltung.online, box plan, boarder contracts and monthly
+      pension billing); iQUEST (stable/boarder management and pension invoicing)
+    pain_signals:
+    - text: German horse-business operators report persistent difficulty recruiting and retaining grooms,
+        stable staff and riding instructors, with physically demanding, weekend and round-the-clock animal-care
+        work making standard working-time expectations hard to meet and threatening service quality.
+      urls:
+      - https://www.drfv.de/wp-content/uploads/2024/02/Maerz-V.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Commercial boarding (Pensionspferdehaltung) needs Gewerbeanmeldung or agricultural status depending
+        on structure, animal-welfare compliance under the Tierschutzgesetz (possible §11 permission for
+        commercial keeping/trading activities), building/land-use and manure/water rules in the Außenbereich,
+        SVLFG Berufsgenossenschaft cover and, for commercial non-agricultural activity, IHK membership;
+        no Meisterpflicht for boarding itself, but qualified Pferdewirt/Pferdewirtschaftsmeister staff are
+        the formal training route.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no credible count of standalone horse-boarding stables in Japan was found; the closest
+        local form is a riding club (乗馬クラブ) offering horse boarding (預託) alongside lessons, and association
+        membership does not isolate boarding-only operators.'
+      source_url: https://jouba.nrca.or.jp/assets/pdf/about/2026/r7_houkoku.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: A small Okinawa riding club said rising horse-feed costs and keeping specialist staff while
+        its partner hotel was closed made operations financially difficult.
+      urls:
+      - https://camp-fire.jp/projects/839257/view
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: animal-handling business registration under the Act on Welfare and Management of Animals
+        (動物愛護管理法) where applicable, plus local land-use, manure/waste and animal-health rules; no single
+        boarding-stable licence was verified.'
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

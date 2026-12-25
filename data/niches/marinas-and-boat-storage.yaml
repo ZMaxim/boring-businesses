@@ -314,3 +314,284 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of marinas/guarderías náuticas (boat-storage yards) was
+        found in INDEC/OEDE/ARCA/CAME/Prefectura or association sources in free search. Proxy only, not
+        this niche''s count: La Capital reported in 2013 that the Rosario metropolitan area had about 13
+        guarderías and almost 20 clubes náuticos, with 11,000 Prefectura-registered motor/sail craft plus
+        9,500 kayaks/piraguas stored in clubs and guarderías; that local definition excludes the Buenos
+        Aires delta and the rest of the country, club-only storage, informal shore storage and unregistered
+        craft, so it cannot be scaled nationally.'
+      source_url: https://www.lacapital.com.ar/la-ciudad/el-parque-nautico-rosario-ya-suma-veinte-mil-embarcaciones-n428078.html
+      label: unknown
+    incumbent_software: 'MiBarco.Online (Argentine, verified on its opened site: guarderías/marinas/amarraderos,
+      camas and amarras, monthly charges, electronic invoicing, debtor/access control; vendor claims 26
+      guardería clients and 6,761 camas/amarras) https://tindat-technologies.com.ar/MiBarcoOnline/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Rosario operators and authorities described storage capacity lagging a fast-growing fleet:
+        about 13 guarderías and almost 20 nautical clubs served some 20,500 registered and paddle craft
+        in the metropolitan area in 2013, with Prefectura stepping up documentation, safety-kit and alcohol
+        controls (paraphrased).'
+      urls:
+      - https://www.lacapital.com.ar/la-ciudad/el-parque-nautico-rosario-ya-suma-veinte-mil-embarcaciones-n428078.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación for the yard/club plus Prefectura Naval Argentina navigation, safety
+        and registration rules for craft and operators; waterfront/fondeadero concessions, fire and environmental
+        rules and local safety-signage ordinances can apply depending on jurisdiction. Tax registration
+        (ARCA/monotributo or responsable inscripto) as for other businesses.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 1597
+      text: Wasserkarte directory lists 1597 yacht harbours (Yachthäfen/Marinas) in Germany for which it
+        holds further information (no reference year stated on the page); the list includes sailing, motorboat
+        and angling clubs and small jetties, not only commercial marina operators, and the subset offering
+        boat storage (Winterlager) is not separated.
+      source_url: https://wasserkarte.net/gids/alle-jachthafen-in-Deutschland.php
+      label: unlabeled
+    incumbent_software: German marina/harbour software (Hafenverwaltung) such as ITN Marina Management for
+      berths, seasonal contracts, crane and winter storage; other marina tools are generic/international.
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to marinas and boat storage was found in free public search;
+        other regions' pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Water law (Wasserrecht/WHG and state water acts), building/planning law (Bauordnung/Bebauungsplan)
+        for jetties and halls, harbour waste-reception and environmental rules for fuel, antifouling and
+        sewage; state sport-boat harbour ordinances (Sportboothafenverordnungen) apply in places.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japan-wide count of marina and boat-storage operators was found; public and private
+        facilities across port, river and fishing-port waters are not in one operator registry. Proxy only,
+        not this niche''s count: MLIT and the Fisheries Agency counted 503 mooring/storage facilities (係留・保管施設,
+        public marinas, boat parks, pleasure-boat spots, river marina-type facilities including private
+        ones, and fisherinas) in FY2022 in their national pleasure-boat survey, excluding many private marinas
+        in port and fishing-port areas.'
+      source_url: https://www.mlit.go.jp/kowan/content/001733433.pdf
+      label: unknown
+    incumbent_software: Marine Compass shared-master system (マリンコンパス, moored-boat departure/arrival and
+      position management for marinas and mooring facilities)
+    pain_signals:
+    - text: MLIT reports marina-type facility capacity shrinking as facilities close while abandoned/unpermitted
+        boats remain, with a mismatch between where boat owners live and where spare mooring capacity exists.
+      urls:
+      - https://www.mlit.go.jp/kowan/content/001733433.pdf
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Use of port, river and fishing-port water areas needs permission from the relevant administrator
+        under the Port and Harbour Act (港湾法), River Act (河川法) or Fishing Port and Grounds Improvement Act
+        (漁港漁場整備法); local ordinances designate no-mooring zones, and fuel, waste and small-vessel safety
+        rules also apply. No single national marina-operator licence.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

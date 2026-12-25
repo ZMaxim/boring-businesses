@@ -320,3 +320,289 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 526
+      text: 'A December 2026 Argentine business directory lists 526 firms under servicios de jardinería
+        y mantenimiento de espacios verdes (gardening and green-space maintenance services) out of 298,424
+        firms in 300 rubros (categories). This is the closest formal-firm category, but it is a directory
+        count, not an INDEC/OEDE/ARCA official total: it excludes informal jardineros (gardeners), cuenta
+        propia (self-employed) crews, viveros (nurseries) that also landscape, and paisajistas (landscape
+        designers) classified under architecture/engineering.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unlabeled
+    incumbent_software: Arbora Grounds' opened Argentine site shows a client portal/plataforma (platform)
+      with site inventory, visit history, photos, requests and reports for barrios, clubes e instituciones
+      (neighbourhoods, clubs and institutions) under monthly abono (retainer) contracts. No widely adopted
+      Argentine landscaping/lawn-care SaaS was verified; generic (labelled generic) Emplag technical-services
+      software was verified on its opened page.
+    pain_signals:
+    - text: In Tandil in November 2026 the municipality said its own crews could not keep up (no damos abasto)
+        with grass cutting and urban tree care after El Niño rains, private prestadores (providers) also
+        had full agendas, and it moved to contracting many local firms/cooperatives at once instead of one
+        central contractor.
+      urls:
+      - https://www.eleco.com.ar/ecotv/el-municipio-lanzara-un-concurso-de-precios-para-sumar-cuadrillas-y-atender-la-demanda-de-corte-de-pasto
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No national landscaper licence was found. Municipal habilitación (permit), tax registration
+        and labour rules apply; formal green-space employers sit under CCT 653/12 with the Sindicato de
+        Jardineros y Parquistas (gardeners'/park-keepers' union) and Cámara Empresaria de Espacios Verdes
+        (green-spaces business chamber). Poda (tree pruning) of public trees, phytosanitary product application,
+        irrigation/water rules and consorcio/barrio (building/gated-community) rules are local and can require
+        permits or matriculated agronomists for design/plant-health sign-off.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 19898
+      text: Bundesverband Garten-, Landschafts- und Sportplatzbau (BGL) industry statistics counted 19,898
+        garden, landscape and sports-ground construction (Garten-, Landschafts- und Sportplatzbau/GaLaBau)
+        businesses in Germany in 2025, members and non-members combined (4,254 member businesses). Definition
+        covers GaLaBau firms including maintenance/development care; pure solo lawn-care/garden-help (Gartenpflege)
+        side businesses outside the GaLaBau definition may be excluded.
+      source_url: https://www.galabau.de/2025-galabau-statsitsik-extern.pdfx
+      label: verified
+    incumbent_software: 'GaLaBau-specific German software: DATAflor BUSINESS, KS21 GaLaOffice and Greenware
+      Greengala (calculation, plant/material catalogues, site billing), plus generic/cloud HERO for smaller
+      firms.'
+    pain_signals:
+    - text: German GaLaBau firms complain that securing skilled workers (Fachkräftemangel) has become pressing
+        — many desperately seek staff and sometimes cannot accept orders because positions stay unfilled
+        — alongside frustration that bureaucracy reduction has not materialised.
+      urls:
+      - https://www.galabau-homepage.de/en/blog/finding-staff-for-landscaping-businesses/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: GaLaBau is not an Anlage A Meisterpflicht trade in the same way as SHK/Metallbau, but firms
+        face training/qualification expectations, plant-protection (Pflanzenschutz), tree-work safety, waste/soil
+        (Ersatzbaustoffverordnung), nature-conservation and state building-code rules depending on the work.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 24396
+      text: 'Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) construction licence survey
+        (建設業許可業者数調査), 31 March 2025: 24,396 firms held a landscaping works licence (造園工事業); this covers
+        licensed landscaping construction and maintenance, excludes unlicensed gardeners (植木屋) doing only
+        small works below the licence threshold, and firms are counted once per licence type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: verified
+    incumbent_software: 'Japanese landscaping tools: 植木ナビ.com for customer and job management, Formia landscaping
+      app (造園・植木屋向け) for maintenance contracts and tree ledgers, and O7CAD for exterior and garden design.'
+    pain_signals:
+    - text: 'Paraphrase: the Japan Landscape Contractors Association (日本造園建設業協会) newsletter calls securing
+        and training workers the industry''s key issue and links falling numbers of licensed landscaping
+        firms, especially sole traders, to lack of successors.'
+      urls:
+      - http://www.jalc.or.jp/monthly/pdf/597.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) landscaping licence (造園工事業, a designated trade) above the small-works
+        threshold; pesticide application, tree work at height and waste disposal (剪定枝) have their own rules.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

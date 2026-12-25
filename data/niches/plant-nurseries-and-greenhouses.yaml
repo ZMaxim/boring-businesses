@@ -318,3 +318,280 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 805
+      text: '805 viveros (nurseries) registered and current in INASE''s Registro Nacional de Comercio y
+        Fiscalización de Semillas (RNCyFS), reported by Argentina.gob.ar/INASE on 2023-09-05: 506 in the
+        viveros identificadores category and 375 viveros certificadores (categories overlap, so they do
+        not sum to 805). This counts registered plant-production nurseries, not every retail vivero/invernadero
+        (greenhouse) or informal seller, so the informal and purely retail segment is excluded and the true
+        operator total is higher.'
+      source_url: https://www.argentina.gob.ar/noticias/se-acerca-el-iii-congreso-nacional-de-viveros-inase-unahur
+      label: verified
+    incumbent_software: 'Commercy (Argentine sistema para viveros: stock by species/pot size, POS, online
+      catalogue, ARCA invoicing) verified on its opened site; INASE also runs an online management system
+      for viveros citrícolas (citrus nurseries) for lot registration/certification, and INTA''s Guarán cost
+      tool for small viveristas was found in search.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to plant nurseries & greenhouses was found in free
+        public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Producer nurseries register with INASE (RNCyFS) and SENASA (RENFO phytosanitary registry and
+        RENSPA), with DTV-e plant-transit documents and inspections for propagation material; retail premises
+        also need municipal habilitación. Phytosanitary rules are stricter for citrus and other regulated
+        species.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no single credible count covering both plant nurseries (Baumschulen) and greenhouse
+        nurseries (Gärtnereien) without overlap was found; Destatis surveys ornamental production and tree
+        nurseries separately and businesses can appear in both. Proxy only, not this niche''s count: Destatis
+        counted 2,821 horticultural businesses (Gartenbaubetriebe) growing flowers and ornamental plants
+        in Germany in 2025, a definition that excludes tree-nursery-only and purely retail garden-centre
+        activity.'
+      source_url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/11/PD25_417_41213.html
+      label: unknown
+    incumbent_software: MOS'aik-GaLa PRO Baum by Dataverde (business software for Baumschulen and perennial
+      nurseries, stock/quarter management, labelling and invoicing); UNITRADE ERP for garden centres and
+      the green sector (plants/living goods, purchasing, stock and till)
+    pain_signals:
+    - text: German production horticulture complains about expensive and unreliable energy for greenhouses,
+        scarce seasonal labour and rigid working-time rules at seasonal peaks, shrinking plant-protection
+        options and the cost of switching away from peat substrates.
+      urls:
+      - https://www.bmleh.de/SharedDocs/Interviews/DE/2025/2025-10-17-taspo.html
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Production nurseries sit between Landwirtschaft/Gartenbau and trade: Gewerbeanmeldung for retail/trading
+        parts, IHK or Landwirtschaftskammer depending on status, plant-health rules and Pflanzenpass for
+        regulated plants, Pflanzenschutz Sachkunde for professional pesticide use, greenhouse building/energy
+        and water permits, and SVLFG cover; Gärtner is a formal Ausbildungsberuf but there is no general
+        Meisterpflicht to run a production nursery.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no credible count covering all plant nurseries and greenhouses in Japan was found.
+        Proxy only, not this niche''s count: the Forestry Agency counted 878 forest-seedling producers in
+        FY2024, excluding ornamental, vegetable and most greenhouse nurseries.'
+      source_url: https://www.rinya.maff.go.jp/j/kanbatu/syubyou/attach/pdf/syubyou-72.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No operator complaint specific to Japanese plant nurseries/greenhouses was found in the sources
+        searched.
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: Plant Variety Protection and Seed Act (種苗法) labelling for seed/seedling sellers, Plant
+        Protection Act (植物防疫法) import/quarantine rules, and pesticide/fertiliser and greenhouse building
+        rules as applicable.'
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

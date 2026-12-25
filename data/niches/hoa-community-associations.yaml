@@ -324,3 +324,291 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: CABA consorcios only: an August 2026 survey of
+        Buenos Aires City''s Registro Público de Administradores consulted 8,505 matrículas, obtained 7,823
+        fichas (5,379 with at least one consorcio declared, 2,444 with zero, 682 without a returned ficha)
+        and found 52,174 consorcios de propietarios declared in those fichas. That counts declared propiedad-horizontal
+        consorcios in CABA only — the HOA analogue — excluding the rest of Argentina, countries/barrios
+        cerrados under other regimes, undeclared consorcios and self-administered buildings not in administrator
+        fichas; informal administration is not captured.'
+      source_url: https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
+      label: unknown
+    incumbent_software: Crowded Argentine consorcio-administration software verified on an opened December
+      2026 comparison of 13 active systems (PropietarIA, CONSO, Adminia Manager, ConsorcioAbierto, Octopus,
+      AdminProp, KM44, Consorcix, ExpensasFlow, Redconar, Consorcios en Red, e-Consorcio, Urbian) covering
+      liquidación de expensas, cobranza online, conciliación, encargado sueldos (SUTERyH/F.931), WhatsApp/AI
+      resident attention and votaciones, mostly priced per unidad funcional per month.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'CABA coverage in 2026 highlighted expensas transparency conflict: 796 administrators concentrated
+        52.1% of surveyed consorcios, 385 sanctioning dispositions against administrators were published
+        in 2025, and owners often skip asambleas then question spending when expensas jump — trust, documentation
+        and control pain in consorcios (2026, registry survey via press).'
+      urls:
+      - https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Consorcios de propietarios are propiedad-horizontal entities under the Código Civil y Comercial
+        (asambleas, reglamento, expensas ordinarias/extraordinarias); administrators are regulated provincially
+        — CABA Ley 941 created the Registro Público de Administradores with matrícula, annual filings, liquidación
+        format and sanctions, and Buenos Aires province has its own registry under Ley 14.701. Encargado
+        employment follows CCT 589/10 (SUTERyH).
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no current official count of Wohnungseigentümergemeinschaften (WEG, the German HOA
+        equivalent) was found. Proxy only, not this niche''s count: a 2016 Bundestag motion stated WEG existed
+        in over 1.5 million buildings in Germany, alongside about 9 million owner-occupied flats; buildings
+        are not a verified count of associations, and professional WEG-Verwaltung by Hausverwaltungen is
+        a separate operator layer.'
+      source_url: https://dserver.bundestag.de/btd/18/080/1808084.pdf
+      label: unknown
+    incumbent_software: 'German Hausverwaltung/WEG software: DOMUS, Immoware24 and Haufe/Aareon PowerHaus
+      for WEG Jahresabrechnung, Wirtschaftsplan, Hausgeld and owner meetings, plus casavi for owner/tenant
+      communication.'
+    pain_signals:
+    - text: VDIV's Branchenbarometer reports most Immobilienverwaltungen overloaded by staff shortages,
+        with many dropping unprofitable small-WEG mandates or refusing new ones, leaving small Eigentümergemeinschaften
+        struggling to find a professional Verwalter.
+      urls:
+      - https://www.verbandsbuero.de/immobilienverwaltung-2025-branchenbarometer-zu-fachkraeftemangel-und-digitalisierung/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: WEG are statutory communities under the Wohnungseigentumsgesetz (WEG-Gesetz, reformed by WEMoG);
+        professional managers (Hausverwaltung/WEG-Verwalter) need a GewO §34c permit, continuing training,
+        and since the WEG reform owners can demand a certified manager (zertifizierter Verwalter, IHK exam)
+        — more formalised than a typical US HOA, though self-management remains possible for small WEG.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US-style HOA is not the standard Japanese form and no national count of the closest
+        local form was found; that form is the condominium management association (管理組合) of unit owners,
+        usually supported by a condominium management company (マンション管理会社), while detached-home neighbourhood
+        associations (自治会・町内会) are a different institution. Proxy only, not this niche''s count: MLIT estimated
+        7.131 million condominium units (分譲マンション戸数) at end-2024, as reported in a secondary source; units
+        are not associations, and one association may cover one building or several blocks.'
+      source_url: https://www.nomu.com/news/20250806_2.html
+      label: unknown
+    incumbent_software: Management-company core systems such as 日本ハウズイング Hou-NeT for condominium management
+      operations; associations themselves often rely on their manager's systems, paper and general tools,
+      and no evidenced association-facing Japanese incumbent was found
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Management associations face ageing residents and buildings, repair-reserve (修繕積立金) shortfalls
+        against long-term repair plans, member apathy and arrears, and dependence on their management company
+        for accounts and meeting administration.
+      urls:
+      - https://liv-plus.jp/column/after_buying_condo3/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: condominium associations operate under the Act on Building Unit Ownership (区分所有法) and
+        standard management bylaws (管理規約), with the Act on Proper Management of Condominiums (マンション管理適正化法)
+        registering management companies and licensing condominium managers (マンション管理士・管理業務主任者) where applicable.'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

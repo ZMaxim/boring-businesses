@@ -323,3 +323,291 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of independent Argentine waste haulers was found; Argentina has
+        no consolidated official statistics on industrial-waste generation/treatment, and hauling is split
+        between municipal/concessioned urban collection, volquete firms, and habilitated hazardous/industrial
+        transportistas registered province by province, with informal haulers outside registers. Proxy only,
+        not this niche''s count: the Observatorio de Residuos Peligrosos UBA-UNR first 2026 report (Jan-Feb
+        2026, reported Aug 2026) surveys 37 firms associated with CATRIES and CAITPA operating 47 plants,
+        and estimates 393,130 active industrial-waste-generating firms of which 33,183 contract specialised
+        services; the 37 are members-only treatment/transport firms, not all independent haulers.'
+      source_url: https://economiasustentable.com/noticias/mas-del-90-por-ciento-residuos-industriales-no-se-trata-como-deberia-en-argentina/
+      label: unknown
+    incumbent_software: SIMEL (national Dirección de Residuos electronic manifiesto system for hazardous
+      waste, verified on its opened official page) is the mandatory incumbent for regulated streams; miResiduo
+      and similar waste-traceability platforms were found in search for generators/transportistas, plus
+      generic fleet/route and ARCA invoicing tools (labelled generic).
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CATRIES' president, also a Grupo Pelco director, said in 2026 that over 90% of industrial waste
+        that should be treated stays outside the formal circuit, that weak control/fiscalisation removes
+        the incentive to contract habilitated firms, and that without a consolidated national/provincial
+        database the sector invests effectively blind (paraphrased from interview).
+      urls:
+      - https://n23.online/2026/09/15/claudia-kalinec-la-gestion-de-residuos-tiene-que-ocupar-un-lugar-central-en-la-agenda-ambiental-ys2l8cknbsfu2drg2r1rr8rk
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'For hazardous/industrial streams: Ley 24.051 requires registration in the Registro de Generadores
+        y Operadores, annual Certificado Ambiental as a precondition for habilitación of transport, manifiesto
+        documenting generator-transportista-destination, vehicle/container lists, emergency-response proof,
+        insurance, driver special licence for dangerous substances and spill procedures; provinces run parallel
+        registers/certificates and municipalities habilitate volquete/urban collection and disposal sites.
+        Ley 25.916 covers household-waste management; informal dumping carries sanctions and generator liability.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no count separating independent private haulers (Entsorgungsunternehmen) from kommunale
+        Abfallwirtschaft, large chains and dual-system contractors was found. Proxy only, not this niche''s
+        count: Statista excerpt reported 1870 enterprises in the waste collection industry in Germany in
+        2024, without that independent-versus-municipal split'
+      source_url: https://www.statista.com/statistics/386417/number-of-enterprises-in-waste-collection-in-germany/
+      label: unknown
+    incumbent_software: Insert BMS (Abfallsammlung, Tourenplanung) and tegos enwis) are German Entsorgungssoftware
+      for waste collection, container management and route planning
+    pain_signals:
+    - text: German waste and recycling firms surveyed by BDE for 2021/2022 cited exploding energy costs,
+        severe skilled-labour and driver shortages, and excessive bureaucracy with slow administrative digitalisation
+        as central burdens
+      urls:
+      - https://www.bde.de/presse/bde-mitgliederumfrage-branche-startet-mit-zuversicht-in-2022/
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Kreislaufwirtschaftsgesetz, Entsorgungsfachbetrieb certification under EfbV, Anzeige/Erlaubnis
+        for collecting and transporting waste, Abfallnachweisverordnung/eANV for hazardous waste, Gewerbeabfallverordnung
+        separation duties, and municipal Satzungen/dual-system contracts shape residential and commercial
+        routes; household waste is largely a kommunale responsibility, often contracted out
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of independent waste haulers as such was found; permit holders include construction,
+        manufacturing and disposal firms that may not actively haul for others. Proxy only, not this niche''s
+        count: unique industrial-waste operators (産業廃棄物処理業者, collection/transport and disposal) numbered
+        120,836 as of 31 August 2026 in the permit-information system statistics, excluding municipal general-waste
+        haulers and not distinguishing independents from in-house or group fleets.'
+      source_url: https://alb.www2.sanpainet.or.jp/sanpai/statistics.pdf
+      label: unknown
+    incumbent_software: JWNET (electronic manifest system, 電子マニフェスト); e-reverse.com (electronic manifest
+      and waste-compliance system used by collectors and disposers); Mr.Dust (collection route/reporting
+      system); DXE Station (order, manifest and invoicing system)
+    pain_signals:
+    - text: Paper manifests and permit-expiry tracking across many prefectures create heavy compliance administration
+        that electronic-manifest vendors pitch automation against.
+      urls:
+      - https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Industrial-waste collection/transport (産業廃棄物収集運搬業) requires permits from each prefecture/designated
+        city of loading and unloading under the Waste Management Act (廃棄物処理法), with vehicle, manifest (マニフェスト),
+        contract and reporting duties and periodic renewal; general waste needs municipal permits, and trucking
+        itself needs freight licences.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

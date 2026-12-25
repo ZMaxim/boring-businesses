@@ -321,3 +321,287 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: the US-style notary loan-signing agent category does not exist as a separate counted
+        occupation in Argentina; mortgage/property signing is done by escribanos, law graduates who matriculate
+        in a provincial Colegio de Escribanos and must win a state-granted registro notarial by concurso
+        público, with territorial competence. Proxy only, not a national count: Córdoba''s colegio president
+        said in June 2026 the province had 700-750 escribanos; that excludes the other 23 jurisdictions,
+        adscriptos'' separate status is not broken out, and informal signing intermediaries are not a legal
+        category.'
+      source_url: https://puntoapunto.com.ar/lasagna-la-tecnologia-cambia-los-procesos-pero-no-reemplaza-la-funcion-del-escribano
+      label: unknown
+    incumbent_software: 'Argentine escribanía systems verified on opened pages: Notari (presupuestos with
+      provincial sellos/Registro/Caja/honorarios, escritura tracking to inscripción, ARCA invoicing, UIF
+      reporting) markets to escribanías nationwide; search also surfaced iNOTARY and Legal GHITS for notarial
+      document/AI workflows. These serve escribanos, not loan-signing agents, who are absent as a category.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine notarial-software vendor pitches against missed certificate expiries and the 45-day
+        deadline to present escrituras to the Registro, plus manual fee/stamp calculations by province —
+        vendor-described deadline and calculation pain in escribanías (2026, vendor page).
+      urls:
+      - https://notari.ar/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Escribanos exercise fe pública delegated by the state: law degree, matriculation in the provincial
+        Colegio de Escribanos, access to a registro notarial only by concurso público, territorial competence,
+        protocol/folio rules, provincial fee scales, and UIF anti-money-laundering duties as sujetos obligados.
+        There is no light-touch notary-public commission as in the US.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: the US-style notary loan signing agent trade does not exist in Germany; authentication
+        (Beurkundung) is done by state-appointed Notare, not freelance signing agents. Proxy only, not this
+        niche''s count: 6,534 Notare (Notarinnen und Notare) were appointed on 1 January 2024 (1,700 full-time
+        Nur-Notare and 4,834 Anwaltsnotare), per Bundesnotarkammer (BNotK) statistics.'
+      source_url: https://www.bnotk.de/fileadmin/user_upload_bnotk/deutscheNotarZeitschrift/2024/DNotZ_2024_04.pdf
+      label: unknown
+    incumbent_software: 'For the German substitute, Notare: RA-MICRO Kanzleisoftware with Notariat module
+      (deed registers, GNotKG billing, eNoVA/XNP interfaces) and comparable law-firm/notary suites; no signing-agent
+      software niche evidenced.'
+    pain_signals:
+    - text: No German operator complaint specific to notary loan signing agents was found in free public
+        search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Notare are state-appointed holders of a public office under the Bundesnotarordnung (BNotO) and
+        Beurkundungsgesetz; appointment is needs-based and capped by Land justice administrations, fees
+        are statutory (GNotKG), and there is no free market entry as a signing agent.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US notary loan signing agent does not exist as a Japanese occupation; the closest
+        local forms are the notary public (公証人), a Minister of Justice appointee who prepares notarised
+        deeds (公正証書) and authenticates documents, and the judicial scrivener (司法書士), who handles real-estate
+        registration, settlement identity checks and related documents. Proxy only, not this niche''s count:
+        the Ministry of Justice (法務省) states there are about 500 notaries and about 300 notary offices nationwide;
+        these are public appointees, not loan-signing agents.'
+      source_url: https://www.moj.go.jp/MINJI/minji30.html
+      label: unknown
+    incumbent_software: 'For the closest form, judicial-scrivener offices: サムポローニアライトCloud, kintone-based
+      case management and registration-application software; no loan-signing-agent software exists because
+      the occupation does not.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+      text: 'Closest-form pain only: judicial-scrivener offices carry many stalled inheritance-registration
+        cases awaiting family-register documents, heir seals and client replies against statutory deadlines,
+        making deadline and document tracking the operational burden.'
+      urls:
+      - https://bestplanner.co.jp/shiho-shoshi-anken-kanri-tool/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: notaries operate under the Notary Act (公証人法) with statutory fees, judicial scriveners
+        under the Judicial Scrivener Act (司法書士法), and unauthorised legal work is restricted by the Attorney
+        Act (弁護士法); identity-verification and anti-money-laundering duties apply to settlement work.'
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

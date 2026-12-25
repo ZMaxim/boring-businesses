@@ -317,3 +317,284 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: sector information reported in August 2026 put
+        agrimensores in Argentina at around 4,000 professionals nationally. That counts individual surveying
+        professionals (mensuras, parcel limits, catastro, topographic/geodetic surveys), not surveying firms/estudios,
+        employees, technicians or informal/unmatriculated operators; several professionals may work in one
+        firm and others are salaried or public-sector, so the firm count is not established.'
+      source_url: https://agendapopular.com.ar/sociedad/la-unlam-suma-ingenieria-en-agrimensura-para-impulsar-el-desarrollo-territorial
+      label: unknown
+    incumbent_software: 'CAD/GIS and provincial catastro filing tools, evidenced on opened Argentine pages:
+      Córdoba''s Dirección General de Catastro digital mensura guide requires AutoCAD Map 2000 or later
+      plus its Mensura Digital/SIT modules to download antecedentes, draw parcels, validate and file mensuras
+      online. No Argentine surveying-firm CRM/job-management package was verified; generic CAD/GIS (AutoCAD/Civil
+      3D/QGIS-type tools) plus provincial portals appear to be the stack, labelled generic/adjacent.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Sector voices in 2026 described roughly 4,000 agrimensores as clearly insufficient for Argentina's
+        territory and for urban-growth, infrastructure and land-administration demand, with training access
+        concentrated in a few cities — capacity/scarcity pain for surveying practices (2026, sector via
+        press).
+      urls:
+      - https://agendapopular.com.ar/sociedad/la-unlam-suma-ingenieria-en-agrimensura-para-impulsar-el-desarrollo-territorial
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Provincially regulated profession: university agrimensura degree and matriculation in the provincial
+        colegio/consejo profesional de agrimensura (e.g. Consejo Profesional de Agrimensura bonaerense)
+        for reserved acts such as mensuras and cadastral plans, plus provincial catastro filing rules that
+        vary by jurisdiction. No single national licence.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 1114
+      text: 1,114 individual members of BDVI (Bund der Öffentlich bestellten Vermessungsingenieure) on 19
+        May 2025, per its Bundestag lobby-register entry; this counts association-member publicly appointed
+        surveyors (ÖbVI, Vermessungsbüros), not all surveying firms, and excludes non-ÖbVI engineering/surveying
+        offices and non-members.
+      source_url: https://www.lobbyregister.bundestag.de/suche/R002078/57707?backUrl=%2Fsuche%3Fpage%3D8%26pageSize%3D50%26filter%255Bfieldsofinterest%255D%255BFOI_REGINAL_PLANNING%257CFOI_RP_OTHER%255D%3Dtrue%26filter%255Bfieldsofinterest%255D%255BFOI_SOCIAL_SECURITY%257CFOI_SS_UNEMPLOYMENT%255D%3Dtrue%26sort%3DREGISTRATION_DESC
+      label: verified
+    incumbent_software: GEOgraf (HHK/Trimble) geodetic CAD/GIS for ÖbVI and cadastral work, and rmDATA GeoDesigner/rmGEO
+      surveying CAD/GIS used in Germany; generic AutoCAD/Civil 3D also present.
+    pain_signals:
+    - text: German surveying/engineering associations complain that experienced staff are being poached
+        by public authorities while too few engineers are trained to replace retirees, leaving private offices
+        short of successors and specialists (Fachkräftemangel).
+      urls:
+      - https://www.vdv-online.de/landesverbaende/landesverband-mecklenburg-vorpommern.html
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Cadastral/official surveying (amtliche Vermessung) is reserved to state surveying authorities
+        and publicly appointed, sworn surveyors (ÖbVI) under Land Vermessungsgesetze/ÖbVI laws (Beleihung);
+        private engineering surveying outside reserved acts is freer, but ÖbVI appointment, supervision
+        and fee rules are strict.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 10924
+      text: 'Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) survey of construction-related
+        registered businesses, FY2025: 10,924 registered surveying businesses (測量業登録業者) at FY2025 year-end,
+        registered under the Survey Act (測量法); this counts registered businesses, not every firm doing any
+        measurement, and boundary/registration surveying by land and house investigators (土地家屋調査士) is a
+        separate profession.'
+      source_url: https://www.mlit.go.jp/report/press/content/002018733.pdf
+      label: verified
+    incumbent_software: Fukui Computer TREND-ONE, TREND-POINT and TREND-CORE (survey CAD, point-cloud and
+      BIM/CIM workflows) and FIELD-POCKET field software
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Surveying firms are small and ageing, struggle to recruit licensed technicians, and must absorb
+        public-work documentation plus the shift to 3D measurement and i-Construction deliverables.
+      urls:
+      - https://construction-dx.manual-of-takuchizosei.com/trend-point-core-one-fukui-computer/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: basic and public surveying require business registration under the Survey Act (測量法)
+        and licensed surveyors (測量士) or assistant surveyors (測量士補) in each office, with renewal and public-procurement
+        rules.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

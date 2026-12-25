@@ -329,3 +329,292 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 2536
+      text: 'Dir.ar''s Argentine database (2026 base, v96) lists 2,536 cerrajeros tradicionales (traditional
+        locksmiths: cerrajerías with premises plus 24-hour services, car opening and copia de llaves/key
+        cutting) across the 24 jurisdictions, within a wider 3,677-contact base that also includes alarmas
+        (595), herrajes y cerraduras (341, hardware/locks) and portones automáticos (205, automatic gates).
+        It is a commercial directory compiled from buscadores, Maps, Páginas Amarillas and similar sources,
+        not an official INDEC/ARCA or Cámara de Cerrajerías total, and it excludes locksmiths with no findable
+        listing and informal mobile operators.'
+      source_url: https://dir.ar/producto/base-cerrajeros-y-afines-argentina/
+      label: unlabeled
+    incumbent_software: 'No Argentine cerrajería (locksmith)-specific management system was verified on
+      an opened page; Dir.ar markets its database to proveedores de insumos, maquinaria, software y servicios
+      (suppliers of inputs, machinery, software and services) for the trade. Generic (labelled generic):
+      Emplag technical-services software (visits, inventory, AFIP invoicing) was verified on its opened
+      page.'
+    pain_signals:
+    - text: 'Argentine consumer guides warn that emergency cerrajería (locksmithing) has a bait-price pattern:
+        a low advertised desde (from) price changes by phone or at the door, the operator refuses a total,
+        arrives unidentified, proposes breaking the cerradura (lock) without trying non-destructive opening,
+        demands advance payment and gives no factura (invoice).'
+      urls:
+      - https://www.oficiogo.com/guias/te-quedaste-afuera-cerrajero/
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No national cerrajero (locksmith) matrícula (licence) was found, unlike gasistas matriculados
+        (licensed gas installers). A cerrajería premises needs municipal habilitación (business permit)
+        for the rubro (category, e.g. cerrajería, venta y reparación), tax registration and consumer-protection
+        compliance (written presupuesto/quote, factura/invoice); reputable operators verify the customer's
+        right to enter (DNI/address proof). The Cámara de Cerrajerías de Buenos Aires exists as a trade
+        chamber, not a licensing body.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no official count for locksmiths/key-cutting (Schlüsseldienste/Schlüsselfachgeschäfte)
+        was found; Schlüsseldienst is not a protected title or standalone Handwerk in Germany and providers
+        range from metal builders (Metallbauer) and security-technology shops (Sicherheitstechnik) to unregistered
+        emergency services. Proxy only, not this niche''s count: Destatis Handwerkszählung 2024 counted
+        19,242 metal-builder (Metallbauer, Anlage A) craft enterprises in Germany, most not primarily locksmiths
+        and excluding non-Metallbauer Schlüsseldienste.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: Few Germany-targeted niche tools evidenced, e.g. TürPilot (emergency call-out protocol/invoicing
+      for Schlüsseldienste); otherwise generic trades/field-service software (HERO, ToolTime, RO App-style
+      job apps).
+    pain_signals:
+    - text: Reputable German locksmiths complain that the unprotected Schlüsseldienst title and rip-off
+        emergency providers (Abzocke, fake local listings) damage the whole trade's image, alongside staff
+        shortages and dependence on online reviews for consumer jobs.
+      urls:
+      - https://www.leadscraper.de/en/branchen/locksmiths-lead-generation
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Schlüsseldienst is not a protected title and not an Anlage A Handwerk, so entry is light (business
+        registration, price-transparency and consumer-protection law); Metallbauer work is Anlage A Meisterpflicht,
+        and VdS recognition for mechanical security installers is a voluntary higher bar.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese register counts locksmiths (鍵屋) or key-cutting shops; the trade ranges
+        from street key shops to 24-hour call-out chains. Proxy only, not this niche''s count: about 740
+        member firms of the Japan Lock Security Cooperative (日本ロックセキュリティ協同組合), the national trade body for
+        lock dealers, excluding non-member locksmiths and key cutters.'
+      source_url: https://www.lock.co.jp/pickup/20210402/index.html
+      label: unknown
+    incumbent_software: Demand platforms and chain call-centre dispatch systems; no dominant dedicated locksmith
+      software evidenced.
+    pain_signals:
+    - text: No operator complaint found; a Japanese call-out locksmith's guide says customers face so many
+        locksmiths they cannot choose, and warns about overcharging and unnecessary work by rogue operators,
+        indicating trust and price-transparency problems in the market.
+      urls:
+      - https://kagi-lt.jp/recommend/detail/10088/
+      flags:
+      - no-operator-complaint
+      - customer-side
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No locksmith licence in Japan; the trade cooperative runs voluntary certification and ethics
+        training under police oversight, and general consumer-protection law applies to call-out pricing.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

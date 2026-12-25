@@ -321,3 +321,281 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 2000
+      text: LA NACION (2014) reported no official figures and quoted SoloCampings, a camping guide site,
+        saying its guide listed cerca de 2,000 campings across Argentina; definition is guide-listed campings
+        of all types (organizados, agrestes and others), not a registry of RV parks, and it excludes informal/free
+        camping spots and unlisted municipal or club sites while possibly retaining closed listings, so
+        it is an old directory-based estimate rather than a verified operator census.
+      source_url: https://www.lanacion.com.ar/otros/libertad-buena-vista-y-el-mejor-cielo-nid02032014/
+      label: estimate
+    incumbent_software: 'CampingPro by Kaelco (Rosario, Argentina, verified on its opened site: reservas,
+      cabañas/parcelas availability, huéspedes, estadías, cobros and turnos) https://kaelco.com.ar/campingpro/campingpro.html'
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to RV parks and campgrounds was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Provincial tourism habilitación/categorisation and municipal habilitación for campings, with
+        sanitation, water, fire and safety requirements varying by province; sites in or near national parks
+        face Administración de Parques Nacionales rules, and casas rodantes/motorhomes remain subject to
+        transit and municipal permanence rules.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 3157
+      text: Destatis (Monatserhebung im Tourismus) counted 3157 open holiday campsites (geöffnete Campingplätze
+        für Urlaubscamping) in Germany as of July 2025, summed across Länder from its state table; only
+        sites with at least 10 pitches (Stellplätze) are in scope, so small sites and standalone motorhome
+        pitches (Wohnmobilstellplätze) outside campsites are excluded, and sites rather than distinct operators
+        are counted.
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/454*/table/45412-0024
+      label: verified
+    incumbent_software: Campsite software (Campingplatz-Verwaltungssoftware) used in Germany includes Camping.care,
+      CompuSoft, Grondia, MyCampSoft, Camping-Digital and CruiseCamp PRO, with portal links to PiNCAMP/ACSI/Booking.com
+      (platforms).
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: A Bundestag tourism-committee report paraphrased industry calls to cut bureaucratic hurdles
+        in approving motorhome pitches (Reisemobil-Stellplätze), noting the land-use planning procedure
+        is very time-consuming and regularly requires numerous expert reports.
+      urls:
+      - https://dserver.bundestag.de/btd/20/044/2004454.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: State camping/weekend-site ordinances (Camping- und Wochenendplatzverordnungen), building/planning
+        law (Bauordnung/Bebauungsplan) for sites and Stellplätze, guest-registration (Meldeschein) and local
+        visitor tax (Kurtaxe), plus hygiene, fire and water/sewage rules.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 769
+      text: Japan RV Association (日本RV協会, JRVA) certified car-camping sites (RVパーク) nationwide at end-November
+        2026, including convenience-store RV Parks; this counts certified overnight-parking sites, not operators,
+        and excludes non-certified campgrounds (キャンプ場), roadside stations (道の駅) and other car-camping spots.
+        The US-style full-hookup RV park is rare; Japanese RV Parks are mainly overnight parking with toilets
+        and sometimes power.
+      source_url: https://www.sankei.com/pressrelease/prtimes/RTI6J7XB5NKOVKTHBHJCYOQKQY/
+      label: unlabeled
+    incumbent_software: nap (なっぷ, campground search/booking platform with reservation management for campgrounds);
+      RV-Park.jp (JRVA certified-site listing/booking)
+    pain_signals:
+    - text: Campground operators still juggle phone and online reservations, creating double-booking risk
+        that booking-platform vendors pitch unified inventory management against.
+      urls:
+      - https://mr59fqlw.user.webaccel.jp/static/pages/nap_plan/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Campgrounds and paid overnight stays can fall under the Inns and Hotels Act (旅館業法) depending
+        on facilities/services, plus local ordinances, fire, food-hygiene and land-use rules; JRVA RV Park
+        certification is voluntary industry certification, not a licence, and sleeping in vehicles at roadside
+        stations is generally treated as rest, not lodging.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -321,3 +321,287 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 35000
+      text: L'Oréal Argentina's 2016 Beauty Report, reported by InfoNegocios and reviewed in a 2026 sector
+        analysis, put peluquerías (hair salons) at around 35,000 in Argentina with no published methodology;
+        the same review notes competing figures of over 31,000 salons (2007) and over 78,000 (CAPA/UPA,
+        2020), none with published method, and that INDEC's 2020-2021 economic census and ARCA's CLAE 960201
+        code do not publish a salon count. Definition is salons, not individual hairdressers; chair-rental,
+        home-based and at-home informal operators are likely undercounted, and barbershops are not separately
+        counted.
+      source_url: https://rodolfourrea.com/2026/11/23/el-sector-que-no-se-mide-por-que-la-peluqueria-argentina-opera-a-ciegas/
+      label: estimate
+    incumbent_software: AgendaPro, Turnito, Gendu, Fresha, Booksy and Tricosense are all offered to Argentine
+      peluquerías/barberías (hair salons/barbershops) with online booking, reminders, till and per-professional
+      commissions, compared on an opened Argentine page with peso pricing checked November 2026 https://trico-sense.com/blog/mejores-sistemas-de-gestion-para-peluquerias-y-barberias/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Argentine salon owners operate without sector data: no official count of salons, no published
+        price or density benchmarks, so owners set prices by copying neighbours without calculating chair-hour
+        costs, in a mostly informal, atomised trade of one-person salons, chair rental and home work (2026
+        sector analysis, paraphrased).'
+      urls:
+      - https://rodolfourrea.com/2026/11/23/el-sector-que-no-se-mide-por-que-la-peluqueria-argentina-opera-a-ciegas/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Argentina: municipal habilitación comercial (commercial licensing) for the premises and ARCA
+        tax registration; no national professional licence or colegio for hairdressers was found. Products
+        used/sold must be ANMAT-registered cosmetics from habilitated establishments (Resolución 155/98),
+        and employed staff fall under the peluquería collective agreements.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 80118
+      text: 80,118 hair salons (Friseursalons, Friseurhandwerk) entered in the Handwerksrolle across Germany
+        at end-2025, per Zentralverband des Deutschen Friseurhandwerks (ZV); register entries, not VAT-liable
+        firms (53,516 in 2024) and not a separate barbershop count, and including solo/small salons and
+        chains as registered businesses.
+      source_url: https://friseurhandwerk.de/wp-content/uploads/2026/06/PM2026_06_Wirtschaftliche-Lage-im-Friseurhandwerk.pdf
+      label: verified
+    incumbent_software: Shore (German salon booking/POS with TSE), Planity (platform), Fresha (platform),
+      Treatwell (platform), Salonized and studiolution for Friseursalons in Germany
+    pain_signals:
+    - text: German hairdressing operators, via their central association, say personnel, product, operating
+        and energy costs plus a persistent skilled-worker shortage (Fachkräftemangel) squeeze margins, and
+        warn that weakening legal mini-job employment could push more work into undeclared work (Schwarzarbeit).
+      urls:
+      - https://www.friseur.com/news/branchen-news/stellungnahme-des-zentralverbands-des-deutschen-friseurhandwerks-zur-zukunft-der
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Friseure are a licensed craft (Handwerksordnung Anlage A) with Meisterpflicht for independent
+        operation, plus Handwerksrolle entry, hygiene, minimum-wage and, since the hair/beauty trade was
+        added to the Schwarzarbeitsbekämpfungsgesetz catalogue, immediate-notification, hours-recording
+        and ID duties.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single sourced count of distinct hair-salon and barbershop operators in Japan was
+        found, because official statistics count licensed facilities by licence type rather than businesses.
+        Proxy only, not this niche''s count: the Ministry of Health, Labour and Welfare (厚生労働省) FY2024 hygiene
+        administration report (衛生行政報告例), at end-March 2025, counted 107,995 barber shops (理容所) and 277,752
+        beauty salons (美容所), with 381 facilities registered as both; facilities are not necessarily distinct
+        operators and one operator may run several.'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/24/dl/kekka3.pdf
+      label: unknown
+    incumbent_software: SALON BOARD (サロンボード, Recruit's reservation, customer, shift and register system
+      tied to Hot Pepper Beauty), Reservia (リザービア, multi-channel booking aggregation across Hot Pepper Beauty,
+      minimo, Google, LINE and phone)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Salons taking bookings through portals, LINE and phone risk double-booking and manual reconciliation,
+        which is why multi-channel reservation aggregation is marketed to them; small shops also depend
+        heavily on portal traffic for new customers.
+      urls:
+      - https://salon.jitty.jp/articles/salonboard-what-is/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: barbering and cosmetology are licensed trades under the Barbers Act (理容師法) and Cosmetologists
+        Act (美容師法); practitioners must be licensed, facilities must be notified to and inspected by the
+        local health centre (保健所), and hygiene and manager requirements apply.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

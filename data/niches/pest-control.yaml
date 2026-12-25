@@ -328,3 +328,283 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional oficial (INDEC/OEDE/ARCA/CAME/asociación) de empresas
+        argentinas de control de plagas urbanas. Proxy más cercano, no es el conteo del nicho: Dir.ar, base
+        2026 (v96) compilada de Google Maps, Páginas Amarillas, directorios de cámaras, OpenStreetMap y
+        relevamiento propio, lista 569 contactos de fumigación y control de plagas (desinfección, desratización,
+        hogares/comercios/industria) en las 24 jurisdicciones; excluye operadores informales sin presencia
+        en esas fuentes y puede contener datos erróneos o antiguos, según la propia Dir.ar (unknown: no
+        official Argentine national count was found; closest proxy only is Dir.ar''s 2026 directory base
+        listing 569 fumigation/pest-control contacts, excluding informal operators absent from its sources).'
+      source_url: https://dir.ar/producto/base-limpieza-y-ambiental-argentina/
+      label: unknown
+    incumbent_software: 'Rupipest, software específico de control de plagas con página para Argentina abierta:
+      visitas/rutas GPS, app offline, certificados con QR y firma del responsable técnico, stock de biocidas
+      y portal del cliente, adaptado a constancias CABA/APRA y registro ANMAT de productos https://www.rupipest.com/software-control-de-plagas/argentina
+      ; Emplag y Persat son plataformas genéricas de servicios técnicos (generic field-service platforms,
+      labelled as such) https://emplag.com/'
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to Pest control was found in free public search; US/Canada
+        pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Habilitación/inscripción jurisdiccional (provincial y/o municipal según jurisdicción; en Provincia
+        de Buenos Aires inscripción como aplicadora urbana, Ley 10.699, y en CABA nómina/constancias APRA),
+        responsable/director técnico matriculado, uso solo de domisanitarios registrados en ANMAT con número
+        RNPUD, certificados de servicio y habilitación municipal del local/depósito; inscripción fiscal
+        ARCA/monotributo según escala (jurisdictional licensing, matriculated technical director, ANMAT-registered
+        products only, service certificates).
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no national count of pest-control firms (Schädlingsbekämpfung) was found; the trade
+        is not a separate Handwerkszählung branch. Proxy only, not this niche''s count: the Deutscher Schädlingsbekämpfer-Verband
+        (DSV) reported 270 members, all legal entities/partnerships/organisations, on 1 April 2025 in the
+        Bundestag lobby register, which excludes non-member firms and solo operators who are not members.'
+      source_url: https://www.lobbyregister.bundestag.de/suche/R005929/67848?backUrl=%2Fsuche%3Fpage%3D11%26pageSize%3D50%26filter%255Bfieldsofinterest%255D%255BFOI_ECONOMY%257CFOI_ECONOMY_FINANCE%255D%3Dtrue%26filter%255Bfieldsofinterest%255D%255BFOI_OTHER%255D%3Dtrue%26filter%255Blegalform%255D%255BLF_EV%255D%3Dtrue%26filter%255Blegalform%255D%255BLF_KGAA%255D%3Dtrue%26filter%255Blegalformtype%255D%255BJURISTIC_PERSON%255D%3Dtrue%26sort%3DREGISTRATION_ASC
+      label: unknown
+    incumbent_software: PestScan, Pestsoft, DEBUXX, TrapMap and PestDesk are marketed in Germany for pest-control
+      monitoring, audit documentation (HACCP/IFS), tours and invoicing.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'German pest-control firms face a very thin training pipeline: only 66 new apprenticeship contracts
+        for Schädlingsbekämpfer/in were recorded nationwide in 2025, so small firms depend heavily on a
+        few technicians and compete for trainees with every other occupation.'
+      urls:
+      - https://geschaftundunternehmen.de/eigene-firma/schaedlingsbekaempfer-ausbilden-wie-ein-betrieb-nachwuchs-findet-schult-und-haelt/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Biocide use is governed by the Gefahrstoffverordnung (GefStoffV) with Sachkunde (competence)
+        requirements for pest control, plus a separate official permit and Befähigungsschein for fumigation
+        (Begasung); no Handwerksordnung Meisterpflicht as such, but chemical competence rules are strict.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count or general business registration for pest-control operators (ペストコントロール業)
+        was found; the Japan Pest Control Association told the Consumer Commission on 28 February 2025 that
+        membership is voluntary. Proxy only, not this niche''s count: the association had 967 member companies
+        belonging to prefectural associations, excluding non-member and micro operators.'
+      source_url: https://www.cao.go.jp/consumer/iinkai/2025/454/doc/20250228_shiryou2-1.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: The industry association says Japan has no public qualification or general business-registration
+        system for pest control, so municipalities cannot identify who is operating and rogue internet-advertised
+        operators undercut legitimate firms that carry higher labour costs.
+      urls:
+      - https://www.cao.go.jp/consumer/iinkai/2025/454/doc/20250228_shiryou2-1.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No general pest-control licence; voluntary prefectural registration exists for rodent/insect
+        control (建築物ねずみ・昆虫等防除業) in specified buildings under the Building Sanitation Act (建築物衛生法), while
+        pesticide, wildlife-capture and consumer-contract rules apply by job type.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

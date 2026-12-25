@@ -319,3 +319,280 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine used-cooking-oil (aceite vegetal usado, AVU) collectors
+        was found; collection is done by a few large habilitated collector/processors (e.g. DH-SH, RBA Ambiental,
+        BIOILS, Sodir) with municipal convenios and networks of local recolectores, plus informal circuits,
+        and there is no national AVU law or register. Proxy only, not this niche''s count: San Luis province
+        reported in July 2025 that DH-SH had more than 400 puntos verdes in 11 provinces and more than 130
+        municipal convenios nationally; that is one firm''s network, not the number of collector firms.'
+      source_url: https://ambiente.sanluis.gov.ar/aceite-vegetal-usado-una-oportunidad-para-los-municipios-de-san-luis/
+      label: unknown
+    incumbent_software: No Argentine AVU-collection-specific software was verified on an opened page; evidenced
+      incumbents are manifiesto/traceability paperwork required by municipal convenios and generic route/collection
+      and ARCA invoicing tools (labelled generic).
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: RBA Ambiental's head told Unidiversidad that AVU recycling cannot scale because each jurisdiction
+        decides its own rules with no ordering national legislation, citizen awareness is low, and informal
+        collection circuits adulterate the oil, leaving plant capacity underused (paraphrased from interview).
+      urls:
+      - https://www.unidiversidad.com.ar/entre-la-conciencia-y-la-falta-de-legislacion-el-camino-para-reciclar-el-aceite-vegetal-usado-en-mendoza
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No national AVU-specific law; municipal ordenanzas and convenios require large gastronomic generators
+        to store AVU in provided drums and hand it only to habilitated recolectores with manifiesto, on
+        weekly/quincenal collection, and collectors/processors need provincial/municipal habilitación for
+        transport and industrial processing (biodiesel/export traceability and ISCC-type certification for
+        some). AVU is generally not classified hazardous, but dumping to sewers is prohibited and effluent
+        rules apply.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no German count of used-cooking-oil collection operators (Altspeiseöl/Altspeisefett)
+        was found; collection is done by specialist UCO firms, general certified waste firms and municipal
+        schemes, with no register separating restaurant pickup'
+      source_url: null
+      label: unknown
+    incumbent_software: German Entsorgungssoftware such as Insert BMS and tegos enwis) supports container
+      exchange and tour planning for waste collectors (generic); no UCO-specific operator product was evidenced
+    pain_signals:
+    - text: No German operator complaint specific to used cooking oil collection was found in free public
+        search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Altspeisefett is waste code 20 01 25 under Kreislaufwirtschaftsgesetz/Gewerbeabfallverordnung
+        separation and documentation duties, EfbV certification for collectors, animal-by-products rules
+        for kitchen waste, and RED II/III sustainability proof (including Nabisy) when UCO becomes Biokraftstoff
+        feedstock
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: used-cooking-oil (廃食用油) collectors are not accurately counted nationally. Proxy only,
+        not this niche''s count: the national federation (全国油脂事業協同組合連合会) told a 2023 MAFF standards meeting
+        that collectors are said to number 200-300 companies, with the exact number not grasped, excluding
+        a precise registry and including firms that also process oil.'
+      source_url: https://www.maff.go.jp/j/jas/kaigi/230210_gijiroku.html
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: Competition for used cooking oil from SAF, biodiesel, feed, chemical and export buyers is intensifying,
+        so collectors must win on price, quality control and stable contracts while household oil remains
+        hard to collect.
+      urls:
+      - https://www.kotora.jp/c/225541/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Business used cooking oil (廃食用油) is generally industrial waste unless traded as a valuable resource,
+        so collection/transport and processing can need permits under the Waste Management Act (廃棄物処理法);
+        food-recycling law (食品リサイクル法) duties fall on dischargers, and JAS standards now cover recycled-oil
+        process management for fuel/feed quality.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

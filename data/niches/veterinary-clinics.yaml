@@ -309,3 +309,289 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 8500
+      text: 'MOTIVAR (2011, relevamiento iniciado en 2010 con colegios/consejos provinciales y Asociación
+        de Ideas SRL): estimación de cerca de 8.500 comercios veterinarios con atención y venta al público
+        en Argentina; es una estimación sectorial antigua, no un registro oficial vigente, y puede incluir
+        pet shops con atención (MOTIVAR, 2011, survey begun in 2010 with provincial colleges/councils and
+        Asociación de Ideas SRL: an estimate of about 8,500 veterinary businesses serving and selling to
+        the public in Argentina; an old sector estimate, not a current official register, and may include
+        pet shops with care services).'
+      source_url: https://www.motivar.com.ar/2011/02/los-medicos-veterinarios-tambien-tuvieron-su-censo-2/amp
+      label: estimate
+    incumbent_software: 'VetPanel — veterinarias argentinas: turnos, historia clínica, stock y factura ARCA
+      (Argentine veterinary clinics: appointments, clinical history, stock and ARCA invoicing) https://www.vetpanel.com.ar/;
+      Aturna VET — gestión veterinaria hecha en Argentina: turnos, historias, internaciones y stock (veterinary
+      management made in Argentina: appointments, records, hospitalisation and stock) https://www.aturna-vet.com.ar/;
+      ItuVetCRM — clínicas veterinarias: agenda, historia clínica, stock y facturación ARCA (veterinary
+      clinics: scheduling, clinical history, stock and ARCA invoicing) https://www.ituvetcrm.com.ar/software-para-clinicas-veterinarias;
+      ClubPet — gestión veterinaria argentina con factura ARCA y app del dueño (Argentine veterinary management
+      with ARCA invoicing and owner app) https://clubpet.ar/negocios/veterinarias'
+    pain_signals:
+    - text: La cámara de la industria veterinaria Caprove señaló la inflación y las restricciones a las
+        importaciones como desafíos que presionan precios y rentabilidad del sector (veterinary-industry
+        chamber Caprove cited inflation and import restrictions as challenges pressuring sector prices and
+        profitability).
+      urls:
+      - https://mundoagrocba.com.ar/inflacion-y-restricciones-los-desafios-de-la-industria-veterinaria/
+      flags: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Matrícula en colegio/consejo veterinario provincial, habilitación municipal del local y normas
+        sanitarias; SENASA regula productos veterinarios, enfermedades y actividades acreditadas, sin que
+        eso equivalga a una habilitación nacional única de clínicas (provincial veterinary college/council
+        licence, municipal premises licensing and sanitary rules; SENASA regulates veterinary products,
+        diseases and accredited activities, which is not a single national clinic licence).
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 10348
+      text: 'Bundestierärztekammer (BTK) statistics at 31 December 2024, summed across the state veterinary
+        chambers: 10,348 veterinary practices (Tierarztpraxen); several chamber figures are marked as estimated
+        (Angaben geschätzt) and one chamber excludes chain locations, so the total is an estimate and excludes
+        veterinary clinics (Tierkliniken) counted separately.'
+      source_url: https://www.bundestieraerztekammer.de/btk/statistik/downloads/2024.pdf
+      label: estimate
+    incumbent_software: 'German veterinary practice software (Tierarztpraxis-Software): Vetera, easyVET
+      (VetZ), vetpraxis.de, inBehandlung and debevet, with GOT fee-schedule billing, pharmacy and laboratory
+      links.'
+    pain_signals:
+    - text: 'Paraphrase: practising-vet associations warned that fewer vets are setting up their own practices,
+        practice numbers are falling in most chamber districts, and the GOT fee schedule must realistically
+        cover rising energy, staff, material and bureaucracy costs to keep rural cover viable.'
+      urls:
+      - https://vetline.de/lohnt-sich-die-eigene-tierarztpraxis-noch
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Licensed profession (Approbation under the Federal Veterinary Surgeons' Code, Bundestierärzteordnung),
+        state chamber registration of practices, the statutory fee schedule (Gebührenordnung für Tierärzte,
+        GOT), and veterinary-medicines and antibiotic-reporting duties.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 13046
+      text: 'Ministry of Agriculture, Forestry and Fisheries (農林水産省), notifications of opening of veterinary
+        care facilities for kept animals (飼育動物診療施設の開設届出状況), 31 December 2025: 13,046 facilities for small
+        animals and others (小動物、その他), i.e. mainly dog and cat clinics; excludes 4,154 industrial-animal
+        (産業動物) facilities in the same table, and counts notified facilities, not owning companies, so chains
+        are counted per site.'
+      source_url: https://www.maff.go.jp/j/tokei/kouhyou/animal/attach/pdf/index-14.pdf
+      label: verified
+    incumbent_software: 'Japanese veterinary electronic medical record systems (動物病院向け電子カルテ): A''alda Vet360,
+      iWan Cloud/Desktop, アニレセクラウド, Vetty, ミニイク and Ahmics, with pet-insurance claim (レセプト) and laboratory
+      links.'
+    pain_signals:
+    - text: 'Paraphrase: Japanese veterinary association commentary describes maldistribution of veterinarians
+        by field and region, and the new national qualification for veterinary nurses (愛玩動物看護師) enabling
+        task-sharing as clinics face rising care expectations.'
+      urls:
+      - https://media.equall.jp/archives/32706
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Veterinarians Act (獣医師法) licensing, Veterinary Care Act (獣医療法) facility notification to prefectures
+        and restrictions on corporate practice, plus medicines and rabies-prevention duties.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

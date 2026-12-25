@@ -319,3 +319,279 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 1500
+      text: Federación Argentina de Entidades de Servicio Fúnebre y Afines (Fadedsfya) estimates reported
+        by Página/12 in 2012 put the sector at cerca de 1,500 empresas funerarias (funeral firms/cocherías,
+        mostly family SMEs) plus over 400 private cemeteries, handling over 26,000 services a month; no
+        newer INDEC/ARCA/association national count was found, so this dated estimate excludes informal/unregistered
+        providers and may not reflect later consolidation.
+      source_url: https://www.pagina12.com.ar/diario/sociedad/3-202202-2012-08-30.html
+      label: estimate
+    incumbent_software: 'GEFU (Argentine gestión funeraria SaaS verified on its opened page: single expediente
+      per service, salas, traslados/flota, documentación, previsión/seguros y parcelas, ARCA e-invoicing)
+      https://gefu.com.ar/ ; SFUN also markets Argentine funeraria/cochería software in search results.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Rising input, fuel, premises and municipal-fee costs have pushed a basic Argentine sepelio to
+        around ARS 2 million, so about 60% of families now choose direct cremation and short 'express' wakes,
+        squeezing the traditional velatorio/cochería model (sector reporting, paraphrased).
+      urls:
+      - https://diarioelnorte.com.ar/morir-en-argentina-cuanto-cuesta-hoy-un-sepelio-basico/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: municipal habilitación for casas velatorias/cocherías, Registro Civil death certification
+        and municipal inhumation/cremation/transfer permits per service, vehicle and premises rules; firms
+        selling previsión/sepelio insurance fall under SSN (Superintendencia de Seguros de la Nación) oversight
+        of seguros de sepelio.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 3300
+      text: About 3,300 funeral companies (Bestattungsunternehmen) represented through its Land bodies by
+        Bundesverband Deutscher Bestatter (BDB) as of April 2026, with 5,037 branches, said to be about
+        92% of German funeral directors; this is represented companies, excluding non-represented firms
+        and counting branches separately.
+      source_url: https://www.lobbyregister.bundestag.de/suche/R001173
+      label: verified
+    incumbent_software: Rapid Data PowerOrdo/Rapid Next, Pacemo Flow, CleverOne, Revean, bestattungs.app,
+      BestattungONE and LUMO for German Bestattungsunternehmen case, document, Trauerdruck and billing workflows
+    pain_signals:
+    - text: No German operator complaint specific to funeral homes was found in free public search; other
+        regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Bestattungsgesetze of the Länder govern death registration, transport/transfer deadlines, burial/cremation
+        timing, Friedhofszwang and hygiene; Bestatter is a craft trade without a current general Meisterpflicht
+        for founders (BDB advocates one), plus price-indication and consumer-contract rules.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 8070
+      text: 'Statistics Bureau/METI 2021 Economic Census (令和3年経済センサス‐活動調査), service-industry tabulation:
+        8,070 private establishments in the funeral business (葬儀業) at 1 June 2021, counting establishments
+        rather than companies, excluding sole proprietors (個人経営) and establishments without the necessary
+        reported data, and excluding ceremonial mutual-aid associations (冠婚葬祭互助会), which are classified
+        separately.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: verified
+    incumbent_software: ブリッジ葬儀, FN Cloud, CEREX, MUSUBYS, 葬儀支援システムCOMP, よりそうクラウド and similar funeral-home
+      case, estimate, inventory and follow-up systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Funeral firms face labour shortages and round-the-clock urgent intake while handling estimates,
+        orders, inventory and memorial-date follow-up, alongside pressure for price transparency as smaller
+        family funerals grow.
+      urls:
+      - https://www.funeral-system.com/list/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: there is no general funeral-home licence, but burial/cremation procedures under the
+        Act on Graveyards, Burial, etc. (墓埋法), crematorium and cemetery rules, consumer-contract law, instalment/mutual-aid
+        regulation where applicable, and hygiene/transport rules apply.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

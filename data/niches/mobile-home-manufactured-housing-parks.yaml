@@ -323,3 +323,288 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: the US-style mobile-home/manufactured-housing park appears absent as a counted category
+        in Argentina; no national count was found. Closest local forms are casas rodantes/motorhomes parked
+        in campings or recreational lots, tiny houses on private lots, and barrios cerrados/countries, none
+        of which is a manufactured-housing park. Proxy only, qualitative: LA NACION reported in 2025 that
+        Argentina has no national law specifically regulating living in a casa rodante, municipalities generally
+        allow them only temporarily in habilitated campings/recreational spaces, and residence in a barrio
+        cerrado depends on its internal reglamento and is not habitual; informal/permanent occupation on
+        unhabilitated land would be excluded from any formal count.'
+      source_url: https://www.lanacion.com.ar/propiedades/es-legal-vivir-en-una-casa-rodante-nid24062025/
+      label: unknown
+    incumbent_software: 'No Argentine mobile-home-park-specific system was verified. Generic, labelled generic:
+      NextGestion (Argentine, verified on its opened site for consorcios, countries/barrios cerrados and
+      alquileres: expensas by lot, access control, amenities reservations, owner/tenant accounts) https://nextgestion.ar/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: 'People living in casas rodantes in Argentina face a legal grey zone: a motorhome is a registrable
+        movable good, not an inmueble, so it cannot by itself fix a legal domicile for DNI/ANSES-type procedures,
+        and municipalities apply disparate rules that can sanction long stays on unhabilitated land (paraphrased,
+        2025).'
+      urls:
+      - https://www.lanacion.com.ar/propiedades/es-legal-vivir-en-una-casa-rodante-nid24062025/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'No national mobile-home-park regime was found: Ley Nacional de Tránsito 24.449 governs casa
+        rodante circulation/dimensions/technical conditions, the Civil and Commercial Code treats it as
+        a movable registrable good rather than an inmueble, and municipal ordenanzas, urban/building codes
+        and barrio-cerrado reglamentos decide where it may stay, with hygiene/waste and service-connection
+        rules; a commercial site would still need municipal habilitación.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: US-style mobile-home/manufactured-housing parks barely exist in Germany; Mobilheime
+        usually sit as rental units or on long-term pitches (Dauerstellplätze) inside Campingplätze, and
+        no register of standalone parks was found. Proxy only, not this niche''s count: Destatis counted
+        3157 open holiday campsites (Campingplätze, at least 10 pitches, as of July 2025, summed across
+        Länder), the sites within which mobile homes and permanent pitches are typically located.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/454*/table/45412-0024
+      label: unknown
+    incumbent_software: No standalone German mobile-home-park software found; campsite PMS such as Camping.care,
+      CompuSoft, Grondia and CruiseCamp PRO handle Mobilheime, Dauercamper and long-term pitches within
+      Campingplatz software.
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to mobile home / manufactured housing parks was found
+        in free public search; other regions' pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Building/planning law (Baurecht, Bauordnung, Bebauungsplan) and state camping/weekend-site ordinances
+        (Camping- und Wochenendplatzverordnungen) govern Mobilheime and Dauerstellplätze; permanent residence
+        on campsites is generally restricted, so the form stays holiday/second-home use rather than manufactured
+        housing.
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US form of mobile-home/manufactured-housing parks (residents owning manufactured
+        homes on rented park lots) is essentially absent in Japan and has no registry or count. The closest
+        local forms are trailer houses (トレーラーハウス) used for lodging, shops and disaster temporary housing,
+        and small prefabricated/tiny houses on owned or leased land; these are sold or sited individually,
+        not as resident-owned-home parks, so no count is forced.'
+      source_url: https://www.parkhomes.jp/column/knowledge/2610_building/
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: Whether a trailer house counts as a building under the Building Standards Act depends on size,
+        form and installation, and local authorities judge it differently, so siting a unit long-term carries
+        legal uncertainty.
+      urls:
+      - https://www.parkhomes.jp/column/knowledge/2610_building/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: A trailer house (トレーラーハウス) that can be moved at any time is treated as not a building under
+        the Building Standards Act (建築基準法) per the former Ministry of Construction notice, but fixed utility
+        connections, stairs/decks or long-term siting can make it a building needing confirmation; road-traffic
+        rules govern towing, and land-use, fire and lodging rules apply by use.
+    recurring_revenue: unknown
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

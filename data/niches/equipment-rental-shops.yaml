@@ -317,3 +317,285 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: directory category: a December 2026 Argentine
+        business directory listed 818 empresas under ''Alquiler de maquinaria y equipo n.c.p., sin personal''
+        among 298,424 companies in 300 rubros. That covers machinery/equipment rental without operator as
+        a primary registered activity; it excludes rental with operator, event/medical/vehicle rental counted
+        in other rubros, dealers who rent as a side line, and informal tool-rental operators, and the directory''s
+        registry basis is unstated on the opened page.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'Argentine rental systems verified on opened pages: Alquires (Paraná, Entre Ríos)
+      is a web system for maquinaria/herramientas rental firms — reservas, disponibilidad por fecha, entregas/devoluciones,
+      tarifas, mantenimiento state and ARCA CAE invoicing for pymes with dozens to hundreds of equipos;
+      search also surfaced FLAP Alquileres and generic Odoo rental, so several options exist.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine rental-software vendor pitches against not knowing whether equipment is free on
+        the requested date, what each client has rented, whether returned equipment is clean/maintained
+        and ready to go out, and what tariff applies to each company — vendor-described availability and
+        asset-state pain (2026, vendor page).
+      urls:
+      - https://alquires.com.ar/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación comercial/depósito, ARCA invoicing and rental-contract/guarantee practice;
+        heavier rules attach to the equipment itself — SRT safety and operator certification for machinery
+        rented with operator, transport/road rules for moving plant, and insurance/liability for damage
+        or injury. No national equipment-rental licence was found.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no official count of equipment rental shops (Baumaschinenvermietung/Gerätevermietung)
+        in Germany was found. Proxy only, not this niche''s count: the bbi association member directory
+        listed 157 members in its construction machinery/equipment branch, which is association membership,
+        not the market total.'
+      source_url: https://www.bbi-online.org/mvz-branche-baumaschinen.html
+      label: unknown
+    incumbent_software: German rental ERPs such as Softengine rentERP for Baumaschinenvermietung and Rentsoft
+      rental software (booking calendar, contracts, invoicing, DATEV/Lexware interfaces); generic ERP/accounting
+      also used by dealer-rental firms.
+    pain_signals:
+    - text: No German operator complaint specific to equipment rental shops was found in free public search;
+        other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Equipment rental (Baumaschinenvermietung) needs trade registration and compliance with machine
+        safety, inspection (UVV/DGUV), transport, insurance and environmental rules for the fleet; no sector
+        entry licence for ordinary rental.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no clean count of independent equipment-rental shops in Japan was found; the closest
+        major form is construction-equipment rental (建機レンタル) within broader industrial machinery rental.
+        Proxy only, not this niche''s count: a secondary summary of the 2021 Economic Census (経済センサス) counted
+        10,892 private establishments in industrial machinery and equipment rental (産業用機械器具賃貸業) in 2021,
+        including non-construction equipment and counting establishments rather than companies or independent
+        shops.'
+      source_url: https://zukan365.com/construction-equipment-rental/
+      label: unknown
+    incumbent_software: i-Rent Plus, レンタル百貨, レンタル・マネージャー・クラウド, KAREN-CORE, アラジンオフィス, ZAIKA and similar rental
+      systems tracking machine history, utilisation, repair, inspection deadlines, delivery/return and billing
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Rental firms must keep fleet utilisation up across regions while tracking maintenance and statutory
+        inspection deadlines, transport costs, damage/return checks and capital renewal against cyclical
+        construction demand.
+      urls:
+      - https://www.aspicjapan.org/asu/article/27276
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: there is no single rental-shop licence, but machinery safety and periodic self-inspection
+        (特定自主検査), vehicle rules, operator qualifications, construction-machinery registration where applicable,
+        insurance and contract liability apply.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
