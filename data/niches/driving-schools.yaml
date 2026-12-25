@@ -48,10 +48,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The driving school owner buys school-management software; Zutobi's US driving schools page offers its Instructor platform for driving school owners and administrators from $99/month."
+      source_url: https://zutobi.com/us/driving-schools
+      label: estimate
     regulation:
       level: unknown
       note: licensing requirement, local
@@ -153,10 +153,10 @@ regions:
       urls:
       - https://www.auditor.on.ca/en/content/annualreports/arreports/en23/AR_drivertraining_en23.pdf
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Driving school owner in Canada: DriveOS serves Canada (Ontario, BC, Alberta), prices by school size and features an owner testimonial from Thompson Driving Academy, implying the school owner buys."
+      source_url: https://driveos.ca/
+      label: estimate
     regulation:
       level: moderate
       note: Provincial licensing of schools/instructors; Ontario BDE schools are licensed, must deliver
@@ -246,10 +246,10 @@ regions:
       urls:
       - https://fatorrrh.com.br/novas-regras-da-cnh-provocam-100-mil-demissoes-e-viram-alvo-de-acao-no-stf/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The CFC owner (proprietário de CFC) decides; iCFC addresses proprietário de CFC/gestores on client acquisition and sells its autoescola management system for lessons, DETRAN data and finance."
+      source_url: https://icfc.com.br/
+      label: estimate
     regulation:
       level: heavy
       note: CONTRAN/SENATRAN sets the licensing process (Resolution 1,020/2025 removed minimum theory hours,
@@ -343,10 +343,10 @@ regions:
       - paraphrase
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The school owner: GENESIS's Argentine autoescuela/motoescuela system sends WhatsApp buttons to alumno, instructor 'y al dueño' (and the owner), and sells course scheduling, deposits and balances to the school (GENESIS)."
+      source_url: https://genesismarketing.app/software-moto-escuela
+      label: estimate
     regulation:
       level: moderate
       note: Local (municipal/provincial/CABA) habilitación, ANSV framework including RENATEDU registration
@@ -437,10 +437,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The Fahrschulinhaber (driving-school owner): German comparisons of Fahrschulverwaltung software address Fahrschulinhaber directly as the users/choosers of systems such as ClickClickDrive, FADATA and FAHRSCHULOFFICE, including their DATEV/tax-adviser setup (beste-fuehrerschein-app.org)."
+      source_url: https://beste-fuehrerschein-app.org/software/
+      label: estimate
     regulation:
       level: heavy
       note: 'Driving schools (Fahrschulen) are strictly licensed under the Fahrlehrergesetz and Fahrschüler-Ausbildungsordnung:
@@ -527,10 +527,10 @@ regions:
       urls:
       - https://www8.cao.go.jp/koutu/taisaku/r07kou_haku/zenbun/genkyo/h1/h1b1s2_3.html
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The driving-school owner/management decides and pays: an integrated driving-school system proposal is addressed to the owner/management (経営者様), and such contracts are per school, not paid by learners."
+      source_url: https://profiter.jp/wp/wp-content/uploads/2026/04/2026_PROFITER_AI%E7%B5%B1%E5%90%88%E6%95%99%E7%BF%92%E6%89%80%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0WEB%E3%81%9D%E3%81%AE%E4%BB%96_20260415_1.pdf
+      label: verified
     regulation:
       level: heavy
       note: 'Japan: designation by prefectural public safety commissions under the Road Traffic Act (道路交通法),

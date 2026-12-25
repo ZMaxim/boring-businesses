@@ -59,10 +59,10 @@ regions:
       flags:
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Operations managers buy forwarding software; Topickz's Magaya review lists operations managers as the top user role at SMB-to-mid-market freight forwarders of roughly 5-200 staff."
+      source_url: https://topickz.com/software/magaya-com/?review=1
+      label: estimate
     regulation:
       level: unknown
       note: trade paperwork and customs compliance, operator-run
@@ -164,10 +164,10 @@ regions:
       urls:
       - https://www.descartes.com/resources/knowledge-center/descartes-canadian-customs-brokerage
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Customs brokerage/forwarder management in Canada: Descartes' Near North Customs Brokers (Ontario) story describes the company adopting Descartes Canadian Customs Brokerage and ACI filing, quoted via its Sudbury Branch Lead, implying management-level purchase."
+      source_url: https://www.descartes.com/resources/knowledge-center/customer-success-story-near-north-customs-canadian-cross-border
+      label: estimate
     regulation:
       level: heavy
       note: Federal CBSA licensing for customs brokers, Customs Act/CARM accounting, ACI/e-manifest, release/accounting
@@ -257,10 +257,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The autonomous customs broker (despachante aduaneiro autônomo) or brokerage owner buys; Logcomex LogDespachante explicitly targets despachantes autônomos and comissárias, integrated with Portal Único Siscomex for DUIMP/CE Mercante."
+      source_url: https://logcomex.com/produtos/logdespachante
+      label: verified
     regulation:
       level: heavy
       note: 'Customs broker (despachante aduaneiro) is a federally regulated individual profession: Receita
@@ -350,10 +350,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the despachante's estudio: Alpha 2000's Sintia.NET is pitched as 'todo tu estudio de comercio exterior, en una sola plataforma' for estudios de despachantes de aduana working with ARCA's Kit Malvina (Alpha 2000 / Sintia.NET)."
+      source_url: https://www.sintia.com.ar/
+      label: estimate
     regulation:
       level: heavy
       note: 'Customs Code (Código Aduanero) and ARCA/Customs: registration as a customs transport agent
@@ -447,10 +447,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The Geschäftsführer of the Spedition, often family-run: LIS WinSped references quote Geschäftsführer Arno Brucker (fourth generation) and Andreas Vortkamp (second generation) on relying on WinSped for disposition (LIS)."
+      source_url: https://www.lis.eu/referenz/spedition-brucker-gmbh-2/
+      label: estimate
     regulation:
       level: moderate
       note: 'Germany: Gewerbeanmeldung and IHK membership for forwarding (Spedition); customs work via ATLAS
@@ -538,10 +538,10 @@ regions:
       urls:
       - https://www.mlit.go.jp/seisakutokatsu/freight/content/001911628.pdf
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The forwarder/customs-broker company decides and pays: NACCS access is contracted by domestic Japanese user companies and service providers, so the operator company contracts and pays for access to the national system."
+      source_url: https://bbs.naccscenter.com/afr/faq_naccs.html
+      label: estimate
     regulation:
       level: heavy
       note: 'Japan: customs-broker permit from the Minister of Finance under the Customs Brokerage Act (通関業法)

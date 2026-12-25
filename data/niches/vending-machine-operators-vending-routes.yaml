@@ -53,10 +53,10 @@ regions:
       - https://www.reddit.com/r/vending/comments/1dthxmo/inventory_management_solutions/
       flags: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The vending route operator decides: Cysoro maps VendSoft to most operators at $19/month for five machines, Cantaloupe Seed to large operators on Cantaloupe readers and Nayax to cashless-first operators; the location host does not buy it."
+      source_url: https://www.cysoro.com/blog/best-vending-machine-software/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -156,10 +156,10 @@ regions:
       urls:
       - https://vendingcanada.ca/the-complete-guide-to-vending-services-in-canada-2026-edition/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Canadian vending route operator business: Vending Canada reports Cantaloupe ePort/Seed widely deployed across Canadian vending operations and relevant to Canadian operators using it day-to-day."
+      source_url: https://vendingcanada.ca/an-848-million-deal-reshapes-the-cashless-payment-backbone-behind-canadian-vending/
+      label: estimate
     regulation:
       level: light
       note: No federal vending-operator licence evidenced; provincial/municipal business, food-handling,
@@ -249,10 +249,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The machine operator (operador de máquinas) running the route buys; VendMaster is built 'por operador' for Brazilian vending/recreational machine operators with routes, collections (sangrias), stock and commissions."
+      source_url: https://vendmaster.com.br/
+      label: estimate
     regulation:
       level: light
       note: Company registration, municipal licence (alvará) for the operator/base, sanitary/food-hygiene
@@ -343,10 +343,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The vending operator/entrepreneur decides: Foschia Vending, an Argentine manufacturer, sells expendedoras with firmware/software adapted to local legislation as a way to 'emprender' and generate passive income or complement an existing business (Foschia)."
+      source_url: https://expendedoras-automaticas.com.ar/tienda/expendedoras/expendedora-combo-36-touch/
+      label: estimate
     regulation:
       level: light
       note: No specific national vending-operator licence was found; municipal commercial licensing (habilitación
@@ -433,10 +433,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The Automatenbetreiber (vending operator/owner) decides and pays for telemetry/payment software (NayaxVend management suite lets Betreiber delegate machine control; German-language operator offer)."
+      source_url: https://www.nayax.com/de/solution/nayaxvend-management-suite/
+      label: estimate
     regulation:
       level: light
       note: Trade registration, Lebensmittelhygiene for food/drink machines, product-safety and cash-register/payment
@@ -526,10 +526,10 @@ regions:
       - https://www.softbank.jp/corp/news/press/sbkk/2024/20240312_01/?sbpr=info
       - https://www.asahi.com/articles/ASV2F0FS7V2FOXIE00SM.html?iref=pc_rellink_03
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: institution
+      text: "The beverage-maker head office decides: Kirin Beverage announced it had decided to introduce SoftBank's Vendy AI vending-operation service across about 80,000 machines managed by its group companies nationwide (Kirin Beverage release)."
+      source_url: https://www.kirinholdings.com/jp/newsroom/release/2024/0312_03.pdf
+      label: verified
     regulation:
       level: moderate
       note: 'Japan: food hygiene and labelling for food/drink machines, tobacco/alcohol age-verification

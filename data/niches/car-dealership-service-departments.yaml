@@ -54,10 +54,10 @@ regions:
       - vendor-seeded
       - customer-side
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The dealership service manager is the deciding buyer for service-department software; myKaarma's service and parts page addresses service managers making data-driven decisions, while advisors and technicians are the day-to-day users."
+      source_url: https://mykaarma.com/solutions/service-and-parts/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -161,10 +161,10 @@ regions:
       urls:
       - https://www.autoserviceworld.com/aia-canada-prioritizes-right-to-repair-skilled-labour-and-research-in-2027/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Franchise dealership owner/dealer principal in Canada: ReadyHub's Canadian DMS guide describes PBS Systems (Calgary) and Serti (Montreal) sold to Canadian franchise dealerships covering service, parts, sales and accounting, implying dealership-level purchase."
+      source_url: https://readyhub.ca/blog/2025/11/top-5-canadian-dms-providers-for-automotive-dealerships/
+      label: estimate
     regulation:
       level: moderate
       note: Provincial dealer regulation (e.g. Ontario OMVIC under Motor Vehicle Dealers Act 2002, Alberta
@@ -258,10 +258,10 @@ regions:
       urls:
       - https://www.linkedin.com/posts/ulissessoarescosta_automotivo-posvenda-gestaoautomotiva-activity-7460072288286203905-qIyz
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Dealership-group directors and area managers decide: in Linx's Grupo Canadá case, the director describes a team of managers from all business areas setting requirements and unanimously choosing Linx DMS for the concessionárias."
+      source_url: https://linx.com.br/cases/grupo-canada-moderniza-estrutura-e-digitaliza-negocios/
+      label: verified
     regulation:
       level: moderate
       note: Dealer-manufacturer concessions are governed by the Lei Renato Ferrari (Law 6,729/79) and brand
@@ -355,10 +355,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The gerente de taller y postventa (workshop/after-sales manager) is the operating decision-maker: an Argentine official-dealership job ad for that role requires leading the whole workshop/after-sales area and handling dealership management systems (DMS) (MiPleo job posting, Villa Devoto)."
+      source_url: https://ar.mipleo.com/ofertas-de-trabajo/oferta-de-trabajo-en-capital-federal/gerente-de-taller-y-postventa-para-concesionaria-646118.html
+      label: unlabeled
     regulation:
       level: moderate
       note: Municipal habilitación for salón/taller, manufacturer (terminal) franchise standards for posventa,
@@ -451,10 +451,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The dealership owner / Geschäftsführung (management): hellomateo, whose messaging/service-reminder tool targets Autohäuser (dealerships), offers its consultation explicitly as 'Ein Termin für Inhaber und Geschäftsführung' (an appointment for owners and management) (hellomateo)."
+      source_url: https://www.hellomateo.de/ressourcen/blog/kundenbindung-software
+      label: verified
     regulation:
       level: heavy
       note: Dealership service departments operate under Meisterpflicht for Kraftfahrzeugtechniker (Anlage
@@ -541,10 +541,10 @@ regions:
       urls:
       - https://www.hkd.mlit.go.jp/ky/jg/gijyutu/dcmh0u0000001hvo-att/k5m5qg00000009e5.pdf
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The dealership owner/management decides and pays: a Japanese dealer service-system guide explicitly addresses dealership service-department owners (経営者), service front staff and workshop managers as its audience."
+      source_url: https://www.ribbon-crm.com/knowledge/dealer-service-management-system/
+      label: verified
     regulation:
       level: heavy
       note: 'Japan: specified-maintenance certification and, for in-house inspections, designated-factory

@@ -60,7 +60,7 @@ regions:
       - paraphrase
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for US'
+      text: "unknown: no US source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -159,10 +159,10 @@ regions:
       urls:
       - https://www.ikea.com/ca/en/customer-service/knowledge/articles/e904d87a-7e06-4d05-900a-9154bacbaafc.html
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: franchise-hq
+      text: "Platform/head-office buyer, not the individual assembler: IKEA Canada partners with Taskrabbit for assembly booking in Canada, connecting independent Taskers to customers, so the operator software/platform is chosen by IKEA/Taskrabbit."
+      source_url: https://www.ikea.com/ca/en/customer-service/services/assembly
+      label: estimate
     regulation:
       level: light
       note: No federal/provincial furniture-assembly trade licence found; general business/consumer rules
@@ -254,7 +254,7 @@ regions:
       - paraphrase
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -354,7 +354,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -445,7 +445,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -534,10 +534,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The assembly seller/owner-operator decides and pays: くらしのマーケット sellers/operators pay the booking commission and payment-related fees for jobs including furniture assembly."
+      source_url: https://hp-hikaku.net/shokunin/curama/
+      label: estimate
     regulation:
       level: light
       note: No licence for furniture assembly; consumer-contract and product-liability law apply, and paid

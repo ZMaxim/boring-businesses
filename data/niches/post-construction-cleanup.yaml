@@ -63,10 +63,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The solo/small operator decides: CleanBizStack says Jobber Core covers a solo post-construction operator, with per-job estimating for GC/developer clients."
+      source_url: https://www.cleanbizstack.com/business-types/post-construction-cleaning
+      label: estimate
     regulation:
       level: moderate
       note: 'Cleaning seldom requires a trade licence, but OSHA''s construction silica standard (29 CFR
@@ -176,10 +176,10 @@ regions:
       urls:
       - https://www.northraas.ca/insights/the-canadian-labour-shortage-and-what-it-means-for-facility-cleaning/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "Small cleaning/contracting owner-operator in Canada: Endeavor Canada describes Edmonton/Toronto Jobber customers as mostly owner-operators (teams of one to twenty) including cleaners and contractors; post-construction cleanup buyer inferred from that Canada-based vendor targeting."
+      source_url: https://canada.endeavor.org/profiles/jobber/
+      label: estimate
     regulation:
       level: light
       note: No federal cleaning licence; provincial workers' compensation/occupational health and safety,
@@ -271,7 +271,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -362,10 +362,10 @@ regions:
         search; US/Canada pain was not reused
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "For Argentine cleaning companies generally (no post-construction-specific source found), FGNTech's system has a 'Panel del dueño' where the dueño sees the whole business and approves cotizaciones and sueldos (FGNTech)."
+      source_url: https://www.fgntech.com.ar/proyectos/empresa-de-limpieza
+      label: estimate
     regulation:
       level: light
       note: Habilitación comercial municipal e inscripción fiscal ARCA/monotributo; personal en obra bajo
@@ -454,10 +454,10 @@ regions:
         search; other regions' pain was not reused
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The Geschäftsführer of the Gebäudereinigungsbetrieb (generic cleaning, not Bauendreinigung-specific): PlanD's German cleaning software carries a Geschäftsführer Benjamin Volk testimonial on replanning staff and orders (PlanD)."
+      source_url: https://pland.app/software-gebaeudereinigung?utm_source=ig&utm_medium=social&utm_content=link_in_bio
+      label: estimate
     regulation:
       level: moderate
       note: Gebäudereiniger is Anlage B1 (zulassungsfrei, no Meisterpflicht) under the Handwerksordnung,
@@ -544,10 +544,10 @@ regions:
       urls:
       - https://news.jp/i/1486116495105049456
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The cleaning owner-operator decides: Senkyaku's Japanese cleaning-industry app (scheduling, estimates, invoicing, management data) states sole proprietors as well as companies can use it, matching small post-construction cleaning operators (Senkyaku)."
+      source_url: https://senkyaku.jp/industries/house-cleaning
+      label: estimate
     regulation:
       level: light
       note: No specific licence for post-construction cleaning; building-cleaning registration under the

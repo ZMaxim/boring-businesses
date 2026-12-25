@@ -46,10 +46,10 @@ regions:
       - https://www.notarycoalition.org/news/industry-watch-q2
       flags: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: institution
+      text: "Title/escrow and signing-service institutions pay, not the individual signing agent: Signbrief says SigningOrder is order-management software sold to title companies running their own signing-agent networks, and Snapdocs is a marketplace where title/escrow is the counterparty."
+      source_url: https://signbrief.com/blog/signing-service-platforms-compared-2026
+      label: verified
     regulation:
       level: unknown
       note: loan closings require a notary, compliance
@@ -156,7 +156,7 @@ regions:
       - https://enotarypublic.ca/resources/mortgage-documents-signing
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -250,10 +250,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: institution
+      text: "Institutions decide, not individual signing agents: CNJ made e-Notariado mandatory for all Brazilian tabeliães de notas, the platform is maintained by Colégio Notarial do Brasil (CNB/CF), and tabeliães pay per-use platform costs."
+      source_url: https://www.cnj.jus.br/cartorios-de-notas-de-todo-o-brasil-terao-que-emitir-documentos-digitais/
+      label: verified
     regulation:
       level: heavy
       note: 'Heavy: tabeliães/notários are law professionals approved by concurso público and exercise a
@@ -345,10 +345,10 @@ regions:
       urls:
       - https://notari.ar/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The escribano (notary) owner-operator decides: Notari.ar's Argentine escribanía software has a basic plan for an escribano working with one trusted person, with titular/adscripto plans and escribano/secretaría/administración roles (Notari.ar)."
+      source_url: https://notari.ar/
+      label: estimate
     regulation:
       level: heavy
       note: 'Escribanos exercise fe pública delegated by the state: law degree, matriculation in the provincial
@@ -436,10 +436,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "For the German substitute, the Notar who owns the Notariatskanzlei: RA-MICRO Kanzleisoftware with Notariat/GNotKG modules is sold for Anwalts- und Notariatskanzleien in Germany, i.e. the notary-office owner decides (Red Group / RA-MICRO)."
+      source_url: https://www.red-group.de/ra-micro-online/
+      label: estimate
     regulation:
       level: heavy
       note: Notare are state-appointed holders of a public office under the Bundesnotarordnung (BNotO) and
@@ -533,7 +533,7 @@ regions:
       - https://bestplanner.co.jp/shiho-shoshi-anken-kanri-tool/
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
+      text: "unknown: no Japan source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:

@@ -59,10 +59,10 @@ regions:
       - vendor-seeded
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The pumping company owner buys route/service software; ServiceCore's grease trap pumping page says it fits dispatchers, bookkeepers, owners and field technicians from one-truck operations to large fleets, with the owner as buyer."
+      source_url: https://servicecore.com/grease-trap-pumping-software/
+      label: estimate
     regulation:
       level: unknown
       note: FOG and fire-code compliance, recurring
@@ -160,10 +160,10 @@ regions:
       urls:
       - https://greasetraplocator.com/grease-trap-compliance-canada/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Grease trap pumping company owner in Canada: ServiceCore says it is trusted by liquid waste companies across the U.S. and Canada and built for grease trap pumping companies, listing owners among its users."
+      source_url: https://servicecore.com/grease-trap-pumping-software/
+      label: estimate
     regulation:
       level: moderate
       note: 'Mostly provincial plumbing/building/fire codes plus municipal sewer bylaws: e.g. Toronto
@@ -254,7 +254,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -350,7 +350,7 @@ regions:
       urls: []
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -442,7 +442,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -533,7 +533,7 @@ regions:
       - customer-side
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
+      text: "unknown: no Japan source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:

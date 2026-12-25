@@ -67,7 +67,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -149,10 +149,10 @@ regions:
     incumbent_software: ''
     pain_signals: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for GB'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The hoist-hire company owner decides: UK operator High Reach Systems Ltd hires truck-mounted furniture hoists always with its own trained operator from London/Brighton offices to households and removal firms, so booking/dispatch software would be bought by that small hire business, not the hirer or removal firm (High Reach Systems)."
+      source_url: https://highreachsystems.co.uk/hoist-hire/furniture-hoist/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -229,10 +229,10 @@ regions:
     incumbent_software: ''
     pain_signals: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for IL'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The separate hoist-company owner decides: Israeli guidance stresses furniture-hoist service is provided by an external professional unrelated to the moving company, paid separately and directly to the hoist company, with hundreds of such hoist firms to choose from (Levi Haramot)."
+      source_url: https://leviharamot.co.il/%d7%9e%d7%a0%d7%95%d7%a3-%d7%a7%d7%98%d7%9f/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -311,7 +311,7 @@ regions:
     pain_signals: []
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for US'
+      text: "unknown: no US source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -408,7 +408,7 @@ regions:
       - https://simplexmoving.ca/en/services/specialty-moving/crane-moving/
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -501,7 +501,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -587,7 +587,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -674,10 +674,10 @@ regions:
         searched.
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The small operator/store owner decides and pays: a Japanese marketplace listing by a named store manager/operator offers furniture moving with paid hoisting options, implying the operator uses and pays for the platform."
+      source_url: https://curama.jp/rearranging-furniture/SER315433893/
+      label: estimate
     regulation:
       level: moderate
       note: 'Japan: freight-transport permits under the Motor Truck Transportation Business Act (貨物自動車運送事業法)

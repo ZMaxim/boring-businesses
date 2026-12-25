@@ -48,10 +48,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: association-board
+      text: "The HOA board (often the treasurer) buys association software in self-managed communities; PayHOA's self-managed communities page addresses boards and treasurers with per-unit pricing, while management companies are the alternative buyer for managed associations."
+      source_url: https://www.payhoa.com/solutions/self-managed-communities/
+      label: estimate
     regulation:
       level: unknown
       note: association compliance and dues, recurring
@@ -157,10 +157,10 @@ regions:
       urls:
       - https://www.mycoridor.com/solutions/condo-management-canada
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: association-board
+      text: "Condo/strata corporation board (with property manager): MyCoridor Canada markets to Canadian condo/strata corporations and property managers, with AGM/board governance tools and a board president testimonial."
+      source_url: https://www.mycoridor.com/ca
+      label: estimate
     regulation:
       level: heavy
       note: 'No federal HOA law; provincial regimes govern: Ontario Condominium Act 1998/CAO/CAT and CMRAO
@@ -250,10 +250,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The condominium management company (administradora de condomínios) contracts the platform, exceptionally a self-managed condominium through its síndico; Superlógica/Gruvi terms state contracting by Administradoras and, exceptionally, Condomínios de Autogestão na pessoa do seu Síndico."
+      source_url: https://transparencia.superlogica.com/arquivos/termos_de_uso_gruvi.pdf
+      label: verified
     regulation:
       level: moderate
       note: 'Moderate: condomínios are governed by Código Civil arts. 1.331-1.358 (convenção, assembleia,
@@ -345,10 +345,10 @@ regions:
       urls:
       - https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The administrador de consorcios contracts and pays: FORUX states 'Lo contratás vos, como administrador' (you contract it, as administrator) and that, if agreed with the consorcio, it can be charged as a building administration expense (FORUX)."
+      source_url: https://www.forux.com.ar/administracion-de-consorcios
+      label: verified
     regulation:
       level: moderate
       note: Consorcios de propietarios are propiedad-horizontal entities under the Código Civil y Comercial
@@ -440,10 +440,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The Geschäftsführer of the professional Hausverwaltung (WEG-Verwalter firm), not the owners' board: a Haufe PowerHaus case study profiles DOMUS Hausverwaltung Leipzig, whose Geschäftsführer Rainer Hummelsheim uses the software to manage ~6,000 units including Wohnungseigentumsanlagen (Haufe)."
+      source_url: https://cdn.prod.website-files.com/645224237dd89d1a436b6791/65156d08782ca3f0cffbccf0_HRE_Erfolgsgeschichte_DomusGmbH (2).pdf
+      label: verified
     regulation:
       level: moderate
       note: WEG are statutory communities under the Wohnungseigentumsgesetz (WEG-Gesetz, reformed by WEMoG);
@@ -535,10 +535,10 @@ regions:
       urls:
       - https://liv-plus.jp/column/after_buying_condo3/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The condominium management company decides and pays: Nihon Housing built and operates Hou-NeT for management work entrusted by associations, so associations rely on the manager's system rather than buying association-facing software themselves."
+      source_url: https://atmarkit.itmedia.co.jp/ait/spv/2102/02/news002.html
+      label: estimate
     regulation:
       level: moderate
       note: 'Japan: condominium associations operate under the Act on Building Unit Ownership (区分所有法) and

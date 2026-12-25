@@ -51,10 +51,10 @@ regions:
       flags:
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "StatWharf states buyers are usually owners and managers of phone, computer and electronics repair shops, from a single counter to chains, franchises and authorized service centres, covering RepairDesk, RepairShopr and RepairQ."
+      source_url: https://statwharf.com/best/repair-shop-software/
+      label: unlabeled
     regulation:
       level: unknown
       note: ''
@@ -152,10 +152,10 @@ regions:
       urls:
       - https://toolboxpos.ca/blog/right-to-repair-canada
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Phone/electronics repair shop owner in Canada: Ontario-based ToolboxPOS charges Canadian stores $60 CAD/month per store (chains/franchises custom), built with working phone store owners."
+      source_url: https://toolboxpos.ca/pricing
+      label: estimate
     regulation:
       level: light
       note: No federal repair-shop licence; federal Copyright Act ss.41.12/41.121 repair/interoperability
@@ -247,10 +247,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The repair-shop owner (assistência técnica) buys; Brazilian assistência técnica systems market service orders, parts and finance to the repair business rather than its technicians."
+      source_url: https://gestbox.com.br/segmentos/assistencia-tecnica
+      label: estimate
     regulation:
       level: light
       note: 'Mainly municipal: business licence (alvará) via Redesim viability check and consumer-protection
@@ -340,10 +340,10 @@ regions:
       urls:
       - https://www.examedia.com.ar/portada/post/88080827
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The repair-shop owner-operator decides: FASTaller's Argentine repair-shop SaaS has a basic plan for independent workers/entrepreneurs with '1 Usuario (Dueño)' (Reparando/FASTaller)."
+      source_url: https://www.reparando.com.ar/index.php
+      label: estimate
     regulation:
       level: light
       note: 'Argentina: mainly municipal commercial habilitation and ARCA/tax registration, plus Consumer
@@ -431,10 +431,10 @@ regions:
         public search; other regions' pain was not reused
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The repair-shop owner-operator: RepairCMS (Frankfurt-hosted, German e-invoice/Lexware) prices its Starter plan for 'You work on your own, check devices in and write your invoices yourself', including smartphone repair (RepairCMS)."
+      source_url: https://repaircms.com/pricing/
+      label: estimate
     regulation:
       level: light
       note: 'Germany: mainly Gewerbeanmeldung and IHK membership for independent Handyreparatur shops; no
@@ -522,10 +522,10 @@ regions:
       urls:
       - https://repairkarte.com/for/smartphone
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The shop administrator (店舗管理者) controls payment: Repair Karte's Japanese manual states only the shop admin can change user management, contract/payment (契約・お支払い) and online-payment settings, while staff accounts cannot (Repair Karte manual)."
+      source_url: https://repairkarte.com/manual/settings
+      label: verified
     regulation:
       level: moderate
       note: 'Japan: repairing radio equipment such as phones touches the Radio Act (電波法); MIC registered

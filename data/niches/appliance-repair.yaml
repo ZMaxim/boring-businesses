@@ -46,10 +46,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The appliance repair business owner buys field-service software such as Workiz; Workiz's appliance repair page markets to US/Canada repair businesses with testimonials from owners and a manager at Instafix Appliance Repair, indicating the owner decides with manager input."
+      source_url: https://www.workiz.com/industries/appliance-repair/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -140,10 +140,10 @@ regions:
         US pain was not reused
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "Owner-operator of a small Canadian home-service business: Endeavor Canada describes Edmonton/Toronto-based Jobber's customers as mostly owner-operators running teams of one to twenty across 50+ industries; appliance repair is a Jobber field-service trade, so buyer is inferred from that Canada-based vendor targeting."
+      source_url: https://canada.endeavor.org/profiles/jobber/
+      label: estimate
     regulation:
       level: moderate
       note: No single Canadian appliance-repair licence; provincial gas/electrical regulators apply to
@@ -235,10 +235,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the appliance technical-assistance firm (assistência técnica) decides and pays; Gestbox markets its system to assistência de eletrodomésticos firms for service orders, parts and finance, addressing the business rather than its technicians."
+      source_url: https://gestbox.com.br/segmentos/assistencia-tecnica
+      label: estimate
     regulation:
       level: light
       note: Mainly municipal alvará/inscrição municipal and zoning for a workshop (oficina), consumer-protection
@@ -334,10 +334,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The workshop owner decides: TallerOS markets repair-shop software explicitly for electrodomésticos (appliances) workshops in Argentina (peso billing via Mercado Pago) with team roles dueño/técnico/viewer, i.e. the owner holds the top role (TallerOS)."
+      source_url: https://talleros.io/
+      label: estimate
     regulation:
       level: light
       note: Habilitación comercial municipal y reglas de defensa del consumidor sobre presupuesto, garantía
@@ -428,10 +428,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The Inhaber (owner) of the repair business: RepairCMS writes for an Inhaber who repairs equipment and employs several Techniker, and its German app covers repairs from coffee machines to TVs for Werkstätten und Servicecenter, pointing to the owner-operator (RepairCMS)."
+      source_url: https://repaircms.com/de/reparaturannahme-protokoll-mit-foto/
+      label: estimate
     regulation:
       level: light
       note: No master-craftsman licence (Meisterpflicht) for appliance repair as such, but electrical-safety
@@ -520,10 +520,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The repair-shop owner-operator decides and pays: Repair Karte is sold per shop to Japanese repair businesses including appliance repair, implying the shop owner is the buyer."
+      source_url: https://repairkarte.com/
+      label: estimate
     regulation:
       level: light
       note: No general appliance-repair licence; electrical work may need a licensed electrician (電気工事士),
