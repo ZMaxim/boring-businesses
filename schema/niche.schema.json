@@ -95,6 +95,27 @@
         "reason": { "type": "string" }
       }
     },
+    "buyer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "text", "source_url", "label"],
+      "properties": {
+        "role": {
+          "enum": ["owner-operator", "business-owner", "manager", "franchise-hq", "institution", "association-board", "unknown"],
+          "description": "Who decides on and pays for software used by the operator in this region."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Buyer specifics: exact title, size threshold, single vs multi-site. Unknown starts with 'unknown'."
+        },
+        "source_url": { "type": ["string", "null"], "pattern": "^https?://" },
+        "label": {
+          "enum": ["verified", "estimate", "unlabeled", "unknown"],
+          "description": "verified: checked on a source stating the buyer directly. estimate: inferred from vendor targeting/pricing. unlabeled: sourced, certainty not established. unknown: not researched."
+        }
+      }
+    },
     "region": {
       "type": "object",
       "additionalProperties": false,
@@ -114,7 +135,7 @@
         "note": { "type": "string", "description": "Optional. Say when software or pain evidence was not recorded for this region." },
         "incumbent_software": { "type": "string", "description": "Software products operators use in this region, as written, with prices where known. Empty if none was recorded for this region." },
         "pain_signals": { "$ref": "#/$defs/pain_signals" },
-        "buyer": { "type": "string", "description": "Who pays for software in this niche in this region. Empty means not yet researched." },
+        "buyer": { "$ref": "#/$defs/buyer" },
         "regulation": {
           "type": "object",
           "additionalProperties": false,

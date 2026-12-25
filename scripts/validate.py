@@ -39,6 +39,14 @@ CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
 RESULTS = ["pass", "mild", "fail", "unrecorded"]
 VERDICTS = ["Boring", "Borderline", "Not boring"]
 LABELS = ["verified", "estimate", "unlabeled", "unknown"]
+BUYER_ROLES = ["owner-operator", "business-owner", "manager", "franchise-hq",
+               "institution", "association-board", "unknown"]
+UNNAMED_SOURCE = re.compile(
+    r"\b(another|other|some) (guide|guides|summary|summaries|source|sources|study|studies)\b|\belsewhere\b",
+    re.IGNORECASE)
+FIGURE = re.compile(
+    r"[$€£₪]\s?\d|\d+(?:\.\d+)?\s?%|\b\d+(?:\.\d+)?x\b|\b\d{1,3}(?:,\d{3})+\b|\b\d+\s?[-–]\s?\d+\b")
+FIGURE_ALLOWLIST = re.compile(r"\bItem (?:7|19)\b|\b3PL\b|\bB2B\b", re.IGNORECASE)
 BANNED_KEYS = {"fit", "fit_reason", "score", "rating", "rank", "priority", "suitability"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 URL = re.compile(r"^https?://\S+$")
@@ -287,6 +295,32 @@ def check_customer_acquisition(path, acq, where):
             err(path, f"{mw} has a claim but no source_url")
 
 
+def check_buyer(path, buyer, where):
+    if not keys(path, buyer, ["role", "text", "source_url", "label"], where):
+        return
+    one_of(path, buyer.get("role"), BUYER_ROLES, f"{where}.role")
+    text(path, buyer.get("text"), f"{where}.text")
+    url_or_none(path, buyer.get("source_url"), f"{where}.source_url")
+    one_of(path, buyer.get("label"), LABELS, f"{where}.label")
+    body = buyer.get("text") if isinstance(buyer.get("text"), str) else ""
+    if UNNAMED_SOURCE.search(body):
+        err(path, f"{where}.text cites an unnamed source; drop the claim or link the source in this file")
+    if buyer.get("label") == "unknown":
+        if buyer.get("role") != "unknown":
+            err(path, f"{where}.label is unknown but role is not unknown")
+        if buyer.get("source_url"):
+            err(path, f"{where}.label is unknown but source_url is set")
+        if body and not body.startswith("unknown"):
+            err(path, f"{where}.label is unknown but text does not start with 'unknown'")
+        if FIGURE.search(FIGURE_ALLOWLIST.sub("", body)):
+            err(path, f"{where}.text embeds a figure in an unknown field with no source_url")
+    elif buyer.get("label") in LABELS:
+        if not buyer.get("source_url"):
+            err(path, f"{where} has a buyer claim but no source_url")
+        if buyer.get("role") == "unknown":
+            err(path, f"{where}.label is not unknown but role is unknown")
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
     if not keys(path, block, REGION, where, REGION_OPTIONAL):
@@ -296,7 +330,7 @@ def check_region(path, region, block):
     check_pains(path, block.get("pain_signals"), f"{where}.pain_signals")
     if "note" in block:
         text(path, block.get("note"), f"{where}.note", allow_empty=True)
-    text(path, block.get("buyer"), f"{where}.buyer", allow_empty=True)
+    check_buyer(path, block.get("buyer"), f"{where}.buyer")
     reg = block.get("regulation")
     if keys(path, reg, ["level", "note"], f"{where}.regulation"):
         one_of(path, reg.get("level"), ["light", "moderate", "heavy", "unknown"], f"{where}.regulation.level")
