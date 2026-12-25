@@ -53,6 +53,46 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $12,900 average cost per wedding reception venue booking (The Knot Real Weddings Study, couples
+          married 2025, via HoneyBook); all-inclusive packages upwards of $40,000
+        source_url: https://www.honeybook.com/blog/wedding-venue-profit-margin
+        label: unlabeled
+      purchase_frequency:
+        text: One-off per couple/event; venue cadence benchmark 25-35 weddings/year for stable operation (HoneyBook
+          guide)
+        source_url: https://www.honeybook.com/blog/wedding-venue-profit-margin
+        label: estimate
+      gross_margin:
+        text: 'unknown: gross margin not reported; nearest proxy is venue profit margin, not promoted to gross'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Leasing venue under $100,000; renovating existing space $250,000-$1,500,000+; building from
+          scratch $400,000-$3,000,000 incl. property/build costs as stated (HoneyBook guide)
+        source_url: https://www.honeybook.com/blog/wedding-venue-profit-margin
+        label: estimate
+      working_capital:
+        text: Cash buffer 10%-20% of startup budget for surprises (VenueTransform guide, industry-guide estimate)
+        source_url: https://venuetransform.com/blog/how-to-start-a-wedding-venue/
+        label: estimate
+      owner_earnings:
+        text: $60,000-$180,000 profit/year derived in source from $600,000 revenue benchmark at 10%-30% margin,
+          basis venue profit not SDE (HoneyBook guide)
+        source_url: https://www.honeybook.com/blog/wedding-venue-profit-margin
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no wedding-venue-specific sold multiple found; nearest BizBuySell category banquet
+          halls is adjacent mix often incl. real estate, not promoted'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: Peak wedding months Sep-Oct and May-Jun (Oct most popular, 17% of weddings per The Knot via
+          venue guide); winter Jan-Mar trough, Saturdays scarce May-Oct
+        source_url: https://www.loftlucia.com/post/chicago-event-space-availability-by-season
   CA:
     operators:
       count: null
@@ -77,3 +117,37 @@ regions:
         rules where catering is in-house, and provincial marriage-licence rules for ceremonies.
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

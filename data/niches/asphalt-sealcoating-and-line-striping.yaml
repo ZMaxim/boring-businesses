@@ -56,6 +56,47 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Sealcoating $0.15-$0.35 per sq ft and restriping $5-$12 per stall, typical US commercial ranges
+          2026 (Goose paving cost guide); 30,000 sq ft lot roughly $4,500-$10,500 before crack sealing/striping
+        source_url: https://goose.pm/guides/cost/paving
+        label: estimate
+      purchase_frequency:
+        text: Sealcoating every 2-5 years; striping every 18-36 months (VF Paving maintenance guide)
+        source_url: https://vfpaving.com/parking-lot-maintenance-cost/
+        label: estimate
+      gross_margin:
+        text: 'unknown: no defined gross-margin benchmark found; nearest proxies are material-cost shares and
+          operating-margin claims from operator guides, not promoted to gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $3,000-$25,000 solo sealcoating startup, itemized rig/tools/material/trailer (Honestly Profitable
+          guide)
+        source_url: https://honestlyprofitable.com/businesses/sealcoating-business/
+        label: estimate
+      working_capital:
+        text: 'unknown: no cash-buffer/months-expenses figure found; seasonal winter income gap is the main
+          proxy, unquantified'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: Solo operator realistic monthly earnings $3,000-$15,000/month in season, beginners less (Honestly
+          Profitable); basis/expenses not defined, not SDE
+        source_url: https://honestlyprofitable.com/businesses/sealcoating-business/
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no sourced sale multiple with transaction basis found; illustrative heuristic multiples
+          on aggregator pages are not promoted'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: Season roughly late spring to early fall / Apr-Oct in most of US, sealer needs warm dry weather;
+          little/no winter income in cold climates (Honestly Profitable)
+        source_url: http://honestlyprofitable.com/businesses/sealcoating-business/
   CA:
     operators:
       count: null
@@ -81,3 +122,37 @@ regions:
         licence evidenced
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

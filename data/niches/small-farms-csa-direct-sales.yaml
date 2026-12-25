@@ -54,6 +54,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $680-$1,200 per full CSA share per 20-22 week season ($32-$55/week); half share $380-$700/season
+          (GardenROI, citing USDA NASS Local Food Marketing Practices Survey 2019 ranges)
+        source_url: https://gardenroi.com/roi/csa-vs-home-garden/
+        label: estimate
+      purchase_frequency:
+        text: One share purchase per season, paid upfront or in 2-4 installments, with weekly boxes over a
+          20-22 week season (GardenROI, citing USDA NASS 2019)
+        source_url: https://gardenroi.com/roi/csa-vs-home-garden/
+        label: estimate
+      gross_margin:
+        text: 25%-35% gross margin after direct costs as a pricing target suggested by CSA software vendor
+          Local Line, reported in Sage Grow Mentor guide; vendor suggestion, not measured industry margin
+        source_url: https://sagegrowmentor.com/resources/guides/running-a-csa-shares-prices-packing-and-keeping-members
+        label: estimate
+      startup_capex:
+        text: $8,000-$60,000 to start a market garden/CSA farm on leased land, excluding land purchase (Honestly
+          Profitable guide)
+        source_url: https://honestlyprofitable.com/businesses/market-farm-business/
+        label: estimate
+      working_capital:
+        text: 'Prepaid shares fund the season: illustrative example of 50 families paying $500-$700 each before
+          planting gives $25,000-$35,000 working capital; example only, not a typical-range figure (US Farm
+          Trail CSA guide)'
+        source_url: https://www.usfarmtrail.com/learn/csa-community-supported-agriculture
+        label: estimate
+      owner_earnings:
+        text: $25,000-$50,000 net in a good year for an experienced solo or two-person market-garden operation
+          after several seasons, basis not stated as SDE (Honestly Profitable guide)
+        source_url: https://honestlyprofitable.com/businesses/market-farm-business/
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no public sale-multiple benchmark found for small CSA/direct-sales farms; farmland
+          value dominates many farm sales and is not a business-earnings multiple'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: Most CSAs run late spring through early fall, roughly June-October, with weekly harvest boxes;
+          winter is off-season for most regions (US Farm Trail CSA guide)
+        source_url: https://www.usfarmtrail.com/learn/csa-community-supported-agriculture
   CA:
     operators:
       count: null
@@ -82,3 +125,37 @@ regions:
         still matter
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -48,6 +48,45 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $150-$250 average transaction per visit (Tailwerks valuation benchmarks)
+        source_url: https://tailwerks.com/tools-resources/how-much-is-my-vet-practice-worth/
+        label: estimate
+      purchase_frequency:
+        text: Typical patient visits 2-3 times per year (Tailwerks benchmarks)
+        source_url: https://tailwerks.com/tools-resources/how-much-is-my-vet-practice-worth/
+        label: estimate
+      gross_margin:
+        text: 70%-80% gross margin, defined as (net revenue minus cost of goods sold)/net revenue; COGS typically
+          20%-30% of net revenue in general practice (Animal Hospital Finance)
+        source_url: https://animalhospitalfinance.com/veterinary-practice-profit-margins-and-break-even-points
+        label: estimate
+      startup_capex:
+        text: $412,000-$1,035,000 total for new clinic incl. leasehold improvements, equipment and 6 months
+          working capital, excluding real-estate purchase (PracticeOwnerPro, 2026 guide)
+        source_url: https://www.practiceownerpro.com/guides/vet/how-to-write-a-business-plan-for-a-new-vet-clinic/
+        label: estimate
+      working_capital:
+        text: $100,000-$200,000 working capital for 6 months of expenses in new-clinic budget (PracticeOwnerPro,
+          2026)
+        source_url: https://www.practiceownerpro.com/guides/vet/how-to-write-a-business-plan-for-a-new-vet-clinic/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no typical SDE range found; nearest proxy is average-practice EBITDA margin, which does
+          not give an owner-earnings dollar range'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: Single-doctor practices 2.5x-4.5x SDE; $1M-$3M EBITDA practices 6.5x-9.5x EBITDA (CT Acquisitions
+          closed deals 2024-early 2026 via Dealright)
+        source_url: https://dealright.ai/resources/veterinary-practice-valuation
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal pattern quantified in sources opened'
+        source_url: null
   CA:
     operators:
       count: 4328
@@ -78,3 +117,37 @@ regions:
         apply to drugs, controlled substances, animal health/reportable diseases and food-animal practice.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

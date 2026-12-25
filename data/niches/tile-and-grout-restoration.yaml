@@ -65,6 +65,50 @@ regions:
         controls. https://theservicegeek.com/articles/how-to-start-a-tile-and-grout-cleaning-business
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $285-$677 per tile/grout cleaning project, average $481; cleaning $0.50-$3/sq ft, cleaning plus
+          sealing $0.75-$5/sq ft (2026, Angi cost guide, 7,656 projects)
+        source_url: https://www.angi.com/articles/how-much-does-cleaning-tile-and-grout-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Grout cleaning once or twice a year, grout sealed after every cleaning, tile sealed about every
+          three years (Angi maintenance guidance)
+        source_url: https://www.angi.com/articles/how-much-does-cleaning-tile-and-grout-cost/il/chicago
+        label: estimate
+      gross_margin:
+        text: 64.5% average gross profit for Sir Grout franchisees as reported in franchisor marketing citing
+          Item 19 of its 2026 FDD (franchise/vendor figure; gross-profit definition not stated, not an independent
+          industry benchmark)
+        source_url: https://sirgroutfranchise.com/investment
+        label: unlabeled
+      startup_capex:
+        text: $128,310-$198,655 total initial investment for a Sir Grout franchise (franchise model, single
+          territory, home-based/mobile), including $60,000 franchise fee (2026 FDD Item 7 summary, FreeFDDs)
+        source_url: https://freefdds.com/fdd/sir-grout
+        label: estimate
+      working_capital:
+        text: $13,650-$19,650 additional funds for the first 3 months, Sir Grout franchise Item 7 (2026 FDD
+          summary, FreeFDDs)
+        source_url: https://freefdds.com/fdd/sir-grout
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no credible tile/grout-restoration-specific SDE dataset found; franchisor Item 19
+          revenue/gross-profit marketing is not owner earnings, and general cleaning sale data is only a mixed-category
+          proxy'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no tile/grout-restoration-specific sale multiple found; general cleaning multiples
+          should not be promoted to this niche'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: No credible source found quantifying seasonal demand for tile/grout restoration specifically;
+          indoor work suggests limited weather exposure but that is not sourced, so level left unknown
+        source_url: null
   CA:
     operators:
       count: null
@@ -88,3 +132,37 @@ regions:
         scope rather than cleaning alone
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

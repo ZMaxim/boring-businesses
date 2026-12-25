@@ -63,6 +63,40 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
   GB:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for the UK.
@@ -79,6 +113,40 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: GBP
+      typical_ticket:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for GB; figures from other regions are not copied across'
+        source_url: null
   IL:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for Israel.
@@ -95,6 +163,40 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: ILS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for IL; figures from other regions are not copied across'
+        source_url: null
   US:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for the US.
@@ -112,6 +214,45 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $350-$900 per ordinary item to a low-floor window/balcony, $600-$1,500 oversized/mid-rise, $1,500-$5,000+
+          crane/high-rise (2026 planning guide, Moving-Calculator.net; editorial bands, not a national average)
+        source_url: https://Moving-Calculator.net/guides/furniture-hoisting-cost-2026.html
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: barely a standalone US trade; no frequency data found, jobs are typically one-off
+          tied to a move/delivery, nearest proxy is moving frequency which is not promoted here'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no US gross-margin source found for standalone furniture hoist operators; moving-company
+          margins are a proxy only'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no US startup-cost source found for a standalone hoist business; crane/hoist equipment
+          is usually rented or held by movers/riggers, European figures not imported'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no public source found; no standalone operator financials identified'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public SDE/owner-earnings source found for this niche in the US'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no sale-multiple source found; businesses rarely transact standalone in the US'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no hoist-specific seasonality source found; demand likely follows moving season but
+          that proxy is not promoted to a level'
+        source_url: null
   CA:
     operators:
       count: null
@@ -137,3 +278,37 @@ regions:
         when a crane stands on street/sidewalk
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

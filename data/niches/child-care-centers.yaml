@@ -55,6 +55,49 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'Full-time center care average annual price per child: infant $15,611/year, toddler $14,173/year,
+          4-year-old $12,578/year, simple average of state averages (Child Care Aware of America 2024 Price
+          of Care, via summary)'
+        source_url: https://babydaycares.com/daycare-cost/how-much-does-daycare-cost/
+        label: unlabeled
+      purchase_frequency:
+        text: Weekly or monthly tuition for year-round full-day care; families typically stay from infancy
+          through preschool years (How-To-Start daycare guide)
+        source_url: https://how-to-start.com/guides/us/education/how-to-start-a-daycare
+        label: estimate
+      gross_margin:
+        text: 25%-45% gross margin before overhead (planning range); stable net margin 3%-12% after rent,
+          insurance, debt service and owner compensation (How-To-Start daycare guide)
+        source_url: https://how-to-start.com/guides/us/education/how-to-start-a-daycare
+        label: estimate
+      startup_capex:
+        text: $79,000-$130,000 taking over already-compliant space for ~30 children; $260,000-$520,000 new
+          build-out for ~60 children; excl. real-estate purchase (2027 planning figures, How-To-Start guide)
+        source_url: https://how-to-start.com/guides/us/education/how-to-start-a-daycare
+        label: estimate
+      working_capital:
+        text: $50,000-$250,000+ working-capital reserve, 3-6 months of operating expenses (How-To-Start daycare
+          guide)
+        source_url: https://how-to-start.com/guides/us/education/how-to-start-a-daycare
+        label: estimate
+      owner_earnings:
+        text: Median owner earnings/SDE $132,779/year (lower quartile $86,740, upper $224,440) for day care/child
+          care centers sold 2021-2025, n=425 (BizBuySell benchmark)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/day-care-child-care
+        label: unlabeled
+      sale_multiple:
+        text: 2.72x median SDE multiple (average 3.27x, quartiles 1.94x-4.03x), 0.66x median revenue multiple,
+          for centers sold 2021-2025 (BizBuySell benchmark)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/day-care-child-care
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Enrollment peaks around September school-year start, softens in summer as families use camps/travel/reduce
+          days; infant/toddler stickier than preschool/school-age (daycare seasonality guide)
+        source_url: https://byzfunder.com/resources/daycare/daycare-enrollment-seasonality-working-capital
   CA:
     operators:
       count: 14523
@@ -80,3 +123,37 @@ regions:
         and reporting conditions for participating centres, with rules varying by province.
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

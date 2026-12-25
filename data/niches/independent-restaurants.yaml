@@ -52,6 +52,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Blended average about $54 per dine-in check and $38 per takeout order, 2024-2025 compilation;
+          by segment QSR $11-$18 per person, fast-casual $15-$22, upscale casual $30-$65 (RestaurantVelocity
+          spending trends, citing NRA/USDA/BLS sources)
+        source_url: https://restaurantvelocity.com/blog/restaurant-consumer-spending-statistics/
+        label: estimate
+      purchase_frequency:
+        text: Average American eats out roughly 5 times per month, based on 2024 survey data; all restaurants,
+          not a single independent (RestaurantVelocity compilation)
+        source_url: https://restaurantvelocity.com/blog/restaurant-consumer-spending-statistics/
+        label: estimate
+      gross_margin:
+        text: 60-70% gross margin usually; net margin 6-10% in same benchmark set (BizMetricsHQ independent
+          restaurant benchmarks, 680+ US restaurants 2025-2026)
+        source_url: https://www.bizmetricshq.com/industries/restaurant/
+        label: estimate
+      startup_capex:
+        text: '$275,000-$750,000 startup cost per location, excl. real-estate purchase (BizMetricsHQ restaurant
+          benchmarks); conflict: RestaurantOwner.com survey median $475,500 to open a full-service restaurant,
+          cited by Investopedia, sits inside this range'
+        source_url: https://www.bizmetricshq.com/industries/restaurant/
+        label: estimate
+      working_capital:
+        text: Roughly 2-3 months of fixed operating expenses held as working capital, 3+ months for seasonal
+          concepts (Dinero Para Mi Negocio restaurant working-capital guide, lender marketing content)
+        source_url: https://dineroparaminegocio.com/moneyforyourbusiness/how-much-working-capital-does-your-restaurant-need/
+        label: estimate
+      owner_earnings:
+        text: $50,000-$130,000 SDE for an owner-operated independent doing $700,000-$1.2M in sales, owner
+          working full time (WholeSMB restaurant owner earnings guide)
+        source_url: https://www.wholesmb.com/acquire/how-much-do-restaurant-owners-make
+        label: estimate
+      sale_multiple:
+        text: '1.5x-3.0x SDE generally for restaurants (Investopedia buying-a-restaurant guide); conflict:
+          BizMetricsHQ puts independent restaurants at 1.8x-3.2x SDE, median 2.4x'
+        source_url: https://www.investopedia.com/articles/investing/040715/how-much-would-buying-local-restaurant-cost.asp
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: National Census food services sales peak in May and trough in January/February; Jan per-day
+          index 88.0 vs May 103.8, 2023-2025 average (Till Post analysis of Census/FRED series MRTSSM722USN)
+        source_url: https://tillpost.com/restaurant-sales-by-month-census-seasonality/
   CA:
     operators:
       count: null
@@ -79,3 +123,37 @@ regions:
         mandatory sales-recording for covered establishments
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

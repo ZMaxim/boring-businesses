@@ -59,6 +59,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $1,000-$5,000 per single burial plot for most families, $3,000-$8,000 once other cemetery charges
+          are added; coastal metro memorial parks $15,000-$25,000 all-in (GetCostPrice burial-plot guide from
+          2025-2026 fee schedules)
+        source_url: https://getcostprice.com/family-life/funeral-end-of-life/burial-plot-cost/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no sourced typical purchase cadence found; interment rights are typically a one-time/pre-need
+          purchase per person or family plot, but no public frequency benchmark was found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 32-36% cemetery gross margin for large operator Service Corporation International at scale (News
+          Nest cemetery economics article); independent-cemetery gross margin not established by this figure
+        source_url: https://news-nest.com/2026/05/19/the-economics-of-owning-a-cemetery/
+        label: unlabeled
+      startup_capex:
+        text: $1,000,000-$5,000,000 planning range to develop a new 20-50 acre private cemetery before first
+          plot sale, including land acquisition ($400,000-$2,000,000) and site development (BusinessPlanFirm,
+          2026)
+        source_url: https://businessplanfirm.com/cemetery-business-plan
+        label: estimate
+      working_capital:
+        text: Perpetual-care trust deposit typically 10-20% of gross plot selling price must be set aside
+          in most states, principal restricted to maintenance income (LegalHelp cemetery funding guide)
+        source_url: https://legalhelp.us/how-cemeteries-are-funded-and-who-pays-for-upkeep/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no public median SDE/owner-earnings series found for cemetery management; large-operator
+          segment margins are not owner earnings and are not promoted to a figure'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 4x-8x EBITDA in the majority of cemetery sales (Foresight Companies/ICCFA Magazine cemetery
+          valuation column, 2017; older source, EBITDA basis not SDE)
+        source_url: https://www.theforesightcompanies.com/blog/cemetery-impossible-how-can-you-tell-if-your-cemetery-is-priced-right/
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: 'At-need interments follow mortality: December-February deaths run about 15% higher per day
+          than June-August, January busiest (ObituaryMonitor/CDC data 2023-2025 via Kaggle dataset summary)'
+        source_url: https://www.kaggle.com/datasets/obituarymonitor/us-obituary-seasonality-by-state-and-county
   CA:
     operators:
       count: null
@@ -85,3 +129,37 @@ regions:
         by province, many cemeteries municipal, religious or volunteer-run.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

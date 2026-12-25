@@ -51,6 +51,49 @@ regions:
       note: loan closings require a notary, compliance
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $75-$125 per signing via signing services and $125-$200 or more direct with title/escrow (The
+          Notary Next guide via NotaryBizStart)
+        source_url: https://notarybizstart.com/how-much-do-loan-signing-agents-make/
+        label: estimate
+      purchase_frequency:
+        text: 'Per loan closing: borrower typically buys once per purchase/refinance signing; repeat volume
+          comes from title/escrow and signing-service relationships, not borrower repeat purchase (American
+          Notary USA guide)'
+        source_url: https://www.americannotaryusa.com/how-much-do-notaries-make
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no standard gross-margin definition/series; per-signing net after mileage/printing
+          is modelled by guides but is not a gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $500-$1,500 total to first signing incl. commission, training/certification, background check,
+          E&O and dual-tray printer, excl. vehicle (Signing Agent HQ 2026 breakdown)
+        source_url: https://notary-signing-agent.pages.dev/signing-agent-startup-costs-2026
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced cash-buffer benchmark; low fixed costs and per-job mileage/printing are
+          proxies only'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: $30,000-$80,000 per year commonly reported for notaries running mobile/loan-signing as a business,
+          higher end from direct title/escrow clients (American Notary USA, reported range)
+        source_url: https://www.americannotaryusa.com/how-much-do-notaries-make
+        label: unlabeled
+      sale_multiple:
+        text: 'unknown: solo signing practices are largely a job/commission and client relationships; no credible
+          public sale-multiple series found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: 'Tied to mortgage/home-buying volume: spring buying surge vs quieter winter months (Capital
+          Lending News citing Freddie Mac application patterns)'
+        source_url: https://capitallendingnews.com/seasonal-home-buying-patterns-mortgage-rate-changes/
   CA:
     operators:
       count: null
@@ -79,3 +122,37 @@ regions:
         profession; land registration/closing reserved to lawyers in Ontario and most provinces.'
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

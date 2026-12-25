@@ -58,6 +58,46 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $50-$150 per hour, average project $554, most projects $252-$876 (Angi Sep 2026, 2,927 projects,
+          via Hello Cleaners summary); Thumbtack typical project around $380 noted as lower platform figure
+        source_url: https://hellocleaners.us/learn/organizing-decluttering-cost
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: project-based work with no credible public repeat-purchase frequency found; maintenance/return
+          visits are offered but unquantified'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no public gross-margin series for independent organizers; hourly price minus travel/supplies
+          is not a published margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'Franchise: $24,950-$30,050 total investment for 2B Organized hands-on organizing franchise
+          (home-organization franchise comparison); independent startup and custom-closet manufacturing franchises
+          cost materially differently'
+        source_url: https://homedecorideasdiy.com/home-organization-franchise/
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced working-capital benchmark for independent organizers found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no SDE/owner-earnings series found; hourly/project prices are revenue, not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no credible public sale-multiple series for small organizing firms found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Peaks around January resolutions, spring cleaning/house-selling and fall; search demand highest
+          Oct/Jan/Mar and lowest in summer in one US data pull (Buttermilk Local)
+        source_url: https://buttermilklocal.com/for/professional-organizers
   CA:
     operators:
       count: null
@@ -83,3 +123,37 @@ regions:
         and general business, privacy, consumer and tax rules apply.
     recurring_revenue: partly
     software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

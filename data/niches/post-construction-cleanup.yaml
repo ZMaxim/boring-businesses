@@ -70,6 +70,52 @@ regions:
         liability/workers-comp certificates, a signed subcontract and lien waivers. Silica standard: https://www.law.cornell.edu/cfr/text/29/1926.1153'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $274-$707 per residential post-construction cleaning project, national average $477, around
+          $0.25/sq ft (2026, Angi cost guide, based on 3,079 Angi projects); large commercial jobs price far
+          higher
+        source_url: https://www.angi.com/articles/how-much-does-it-cost-clean-construction-site.htm
+        label: estimate
+      purchase_frequency:
+        text: Project-based, once per build or renovation rather than a recurring consumer cadence; repeat
+          work comes through general-contractor/builder relationships (Opora niche guide)
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/cleaning-business-niche-selection
+        label: estimate
+      gross_margin:
+        text: 55-70% gross margin per Opora niche guide; a second guide (PulseRevOps) puts a well-run operation
+          at roughly 48-62% after crew labor, so treat as a wide guide range, not a benchmark dataset
+        source_url: https://www.oporasupply.com/blogs/opora-field-guide/cleaning-business-niche-selection
+        label: estimate
+      startup_capex:
+        text: $18,000-$55,000 all-in startup budget including van, HEPA vacuums, sprayers, ladders, insurance
+          and working capital (PulseRevOps guide; weak single-source guide figure)
+        source_url: https://pulserevops.com/knowledge/q2117
+        label: estimate
+      working_capital:
+        text: Builders/GCs typically pay net-30 to net-90, so the startup budget must include real working
+          capital to carry crew payroll until payment (PulseRevOps guide); no separate cash-buffer amount
+          established
+        source_url: https://pulserevops.com/knowledge/q2117
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no post-construction-cleanup-specific SDE dataset found; nearest proxy is general
+          cleaning-business sale data, which mixes residential, commercial, franchise and window cleaning
+          and should not be promoted to this niche'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no post-construction-cleanup-specific sale multiple found; general cleaning multiples
+          are only a proxy across mixed cleaning categories'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: 'Demand follows home-building completions: single-family starts peak in May-June and trough
+          in January-February (NAHB analysis of Census data, Builder Magazine), with cleanup work lagging
+          starts; warmer regions swing less'
+        source_url: https://www.builderonline.com/money/crowe-in-a-seasonal-business-spring-is-king_o/
   CA:
     operators:
       count: null
@@ -98,3 +144,37 @@ regions:
         as not requiring an RBQ contractor licence.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

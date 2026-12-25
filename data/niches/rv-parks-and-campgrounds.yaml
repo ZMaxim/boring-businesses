@@ -54,6 +54,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $45-$80 per night full-hookup private RV park, $35-$65/night average private park (2025, RV Park
+          Rates citing Campendium/KOA data)
+        source_url: https://rvparkrates.com/blog/average-rv-park-cost-per-night
+        label: estimate
+      purchase_frequency:
+        text: Nightly/weekly transient stays plus monthly/seasonal long-term sites; mix varies, commonly nightly
+          or monthly billing (RV Park Rates 2024-2025)
+        source_url: https://rvparkrates.com/blog/average-rv-park-cost-per-night
+        label: estimate
+      gross_margin:
+        text: 'unknown: no gross-margin benchmark found; sources found report NOI-basis margins, which are not
+          gross margin and are not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $15,000-$50,000 per site development depending on infrastructure; total new campground $100,000-$2M,
+          most viable private parks $300,000-$800,000 (LegalClarity; land treatment varies)
+        source_url: https://legalclarity.org/are-campgrounds-profitable-margins-costs-roi/
+        label: estimate
+      working_capital:
+        text: 'unknown: no reliable public dollar buffer found; seasonal parks must carry fixed costs through
+          closed winter months'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: $140,000-$220,000 owner cash flow on average campground grossing about $560,000, 25%-40% of
+          gross revenue (LegalClarity, industry accounting data cited)
+        source_url: https://legalclarity.org/are-campgrounds-profitable-margins-costs-roi/
+        label: estimate
+      sale_multiple:
+        text: 7.14% median cap rate on NOI for 2025 RV park sales, 5%-15% by tier; median $33,258 per site
+          (Yale Realty via Campground Investor, July 2026)
+        source_url: https://campgroundinvestor.com/blog/campground-valuation-methods/
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Northern parks 95%-100% occupancy Memorial Day-Labor Day, 20%-30% Nov-Mar, often closed late
+          Oct-Apr; Sunbelt winter snowbird peak flips pattern (Invest With Zac)
+        source_url: https://www.investwithzac.com/post/why-rv-park-occupancy-hits-100-in-summer-but-sits-empty-in-winter
   CA:
     operators:
       count: 2920
@@ -81,3 +123,37 @@ regions:
         liquor/retail and accommodation-tax rules that vary by province/municipality
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

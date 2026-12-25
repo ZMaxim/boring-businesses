@@ -69,6 +69,51 @@ regions:
         and utility locating is required before digging. https://www.wexfordins.com/post/do-i-need-a-license-or-certification-to-operate-a-fence-contracting-business'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $1,860-$4,837 per fence installation project, average $3,272 for a typical 150-foot fence; $20-$60
+          per linear foot installed (HomeAdvisor, updated Dec 3, 2024, 36,742 member projects)
+        source_url: https://www.homeadvisor.pro/cost/fencing/install-a-fence/
+        label: estimate
+      purchase_frequency:
+        text: One-off install per property; material lifespans cited at 15-50 years wood, 20-30 vinyl, 15-20
+          chain link, so replacement is decadal, with repair episodic (HomeGuide lifespans via StrategicEra
+          guide)
+        source_url: https://strategicera.com/guides/fence-installation/
+        label: estimate
+      gross_margin:
+        text: Average gross profit margin over 41% among Superior Fence & Rail franchisees, average sale over
+          $7,600 (franchisor marketing page, 2026); franchise figure, not industry average
+        source_url: https://fencefranchise.superiorfenceandrail.com/the-cost-of-our-fence-company-for-sale-and-all-it-gets-you/
+        label: unlabeled
+      startup_capex:
+        text: Independent start $3,260-$6,050+ excluding truck, plus $5,000-$30,000+ if buying a truck (Jobber
+          guide, updated Nov 25, 2024); Superior Fence & Rail franchise total initial investment $130,500-$206,800
+          (franchisor marketing)
+        source_url: https://www.getjobber.com/academy/fencing/how-to-start-a-fencing-company/
+        label: estimate
+      working_capital:
+        text: 'Franchise basis: Superior Fence & Rail lists three months'' reserves of $20,000-$30,000 within
+          its franchise investment (franchisor marketing page)'
+        source_url: https://fencefranchise.superiorfenceandrail.com/the-cost-of-our-fence-company-for-sale-and-all-it-gets-you/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no credible SDE/owner-earnings range found; Jobber''s illustrative two-jobs-a-week
+          profit math is a hypothetical, not observed earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 1.6x-2.8x SDE (25th-75th percentile), median 2.2x SDE, for 69 fencing-company transactions in
+          BVR DealStats pulled Oct 1, 2026, via Summit Succession (Premium Business Lenders guide); broker
+          bands run higher
+        source_url: https://www.premiumbusinesslenders.com/guides/business-funding-for-fencing-companies
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Peak demand March-June/summer, lowest December-February; northern installs largely shut down
+          with frozen ground, southern winter is workable off-season (FenceCalc seasonal guide)
+        source_url: https://fencecalc.co/blog/best-time-to-buy-a-fence-seasonal-guide
   CA:
     operators:
       count: null
@@ -95,3 +140,37 @@ regions:
         apply locally.
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

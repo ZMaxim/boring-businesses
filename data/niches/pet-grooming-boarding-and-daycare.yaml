@@ -56,6 +56,53 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: Full-service dog groom $40-$90 per visit for small/medium dogs ($90-$200+ large), boarding about
+          $40 per night and daycare about $40 per day (Pupline 2026 US pet-care prices from Rover/HomeGuide/Thumbtack
+          and others)
+        source_url: https://www.pupline.app/research/pet-care-cost
+        label: estimate
+      purchase_frequency:
+        text: Professional grooming every 4-8 weeks for most dogs, coat-dependent (4-6 weeks curly/long coats,
+          8-12 weeks short coats) (RunyePet grooming guide); boarding/daycare cadence is travel/work-driven
+          and not covered by this figure
+        source_url: https://runyepet.com/blogs/news/how-often-groom-dog
+        label: estimate
+      gross_margin:
+        text: 45-65% gross margin for a standalone commercial dog boarding/daycare facility (How-To-Start
+          dog boarding guide, 2027 figures)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-dog-boarding-business
+        label: estimate
+      startup_capex:
+        text: $110,000-$570,000 total startup for a standalone commercial boarding/daycare facility with about
+          30 runs in leased space, excluding real-estate purchase; home operators $7,000-$22,000 (How-To-Start,
+          2027 figures)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-dog-boarding-business
+        label: estimate
+      working_capital:
+        text: Six months working capital of $40,000-$120,000 included in the 30-run facility startup range
+          (How-To-Start dog boarding guide, 2027 figures)
+        source_url: https://how-to-start.com/guides/us/pet/how-to-start-a-dog-boarding-business
+        label: estimate
+      owner_earnings:
+        text: Median owner earnings (SDE) $81,687 for pet grooming businesses sold 2021-2025 on median revenue
+          $314,016; boarding/daycare is a separate, larger BizBuySell category not included in this figure
+          (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/pet-grooming
+        label: unlabeled
+      sale_multiple:
+        text: 1.38x-2.51x SDE (lower-to-upper quartile, median 1.89x) for pet grooming businesses sold 2021-2025;
+          boarding/daycare multiples are separate and not included (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/pet-grooming
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Boarding peaks Thanksgiving, Christmas-New Year, July 4, spring break and summer vacation, with
+          quiet ordinary winter weekdays; grooming peaks Halloween-New Year (Coast2Coast pet-boarding funding
+          guide, 2026)
+        source_url: https://www.coast2coastfastfunding.com/blog/business-funding-for-pet-boarding-companies
   CA:
     operators:
       count: 5749
@@ -83,3 +130,37 @@ regions:
         licensing, zoning and noise by-laws that vary by municipality.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

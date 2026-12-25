@@ -53,6 +53,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: HVAC repair $130-$2,000 per job, national average $350 (Angi, updated Oct 31, 2026); full system
+          replacement is a separate, much larger ticket
+        source_url: https://www.angi.com/articles/how-much-hvac-repair-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Repair/replacement episodic, plus optional annual maintenance contracts $150-$500 per year typically
+          including two tune-ups, spring AC and fall furnace (Fixr/Angi via Houseler guide)
+        source_url: https://houseler.com/blog/seasonal-pricing-home-service-business
+        label: estimate
+      gross_margin:
+        text: 36.3% gross margin for plumbing, heating and air-conditioning contractor corporations, IRS Statistics
+          of Income tax year 2023, 86,269 returns (SkillMammoth arithmetic on IRS data); published target
+          bands run higher and conflict with tax-return figure
+        source_url: https://skillmammoth.com/blog/contractor-profit-margins
+        label: unlabeled
+      startup_capex:
+        text: Solo HVAC operator initial capital $30,000-$75,000 including used vehicle, tools, certification,
+          licensing, insurance and three months working capital; two-truck operation crosses $150,000 (VantaInsights
+          analysis, 2026)
+        source_url: https://vantainsights.com/insights/how-to-start-an-hvac-business
+        label: estimate
+      working_capital:
+        text: 'unknown: solo startup range above bundles three months working capital without a separable
+          dollar amount in sources read'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: Median SDE $304,309 on median revenue $1,482,016 for HVAC businesses sold on BizBuySell 2021-2025
+          (562 sales, via GoClaver); plumbing median SDE margin 26.5% in same dataset
+        source_url: https://goclaver.com/tools/service-business-valuation-calculator
+        label: unlabeled
+      sale_multiple:
+        text: HVAC 1.99x-3.33x SDE (25th-75th percentile), median 2.58x, 562 BizBuySell sales 2021-2025; plumbing
+          median 2.24x SDE, 1.66x-3.15x middle half, 226 sales (via GoClaver)
+        source_url: https://goclaver.com/tools/service-business-valuation-calculator
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Residential HVAC peaks June-August cooling and December-February heating with spring/fall shoulder
+          troughs; plumbing demand is steadier (Manuall seasonal planning guide, Dec 2026)
+        source_url: https://manuall.app/library/universal-seasonal-business-planning
   CA:
     operators:
       count: 29100
@@ -87,3 +131,37 @@ regions:
         and trade competency rules.'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

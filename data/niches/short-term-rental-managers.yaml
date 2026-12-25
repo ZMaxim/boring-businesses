@@ -54,6 +54,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 18%-30% of gross rental revenue for full-service management where rate published; median printed
+          full-service rate 20% (2026, STR Select tracked 244 managers, 42 publishing)
+        source_url: http://strselect.com/guides/str-management-fees/
+        label: estimate
+      purchase_frequency:
+        text: Ongoing management contract paid as percentage of each booking's gross revenue, settled monthly
+          in typical models; guest bookings nightly (STR Select/AirROI fee guides)
+        source_url: https://www.airroi.com/glossary/management-fee
+        label: estimate
+      gross_margin:
+        text: 'unknown: no gross-margin benchmark found; sources found report net/SDE margins, which are not
+          gross margin and are not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $5,000-$40,000 startup heuristic independent (BizBite estimate)
+        source_url: https://www.bizbite.io/businesses/str-property-management
+        label: estimate
+      working_capital:
+        text: $35,000-$75,000 working capital not needed back for 24 months advised; 90-day working capital
+          $8,000-$15,000 solo co-host to $60,000-$95,000 at 20 units (PulseRevOps 2027 guide, vendor/operator
+          guide)
+        source_url: http://pulserevops.com/franchises/fr0586
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no public SDE range for STR-only managers; nearest proxy is BizBuySell property-management
+          median SDE, which mixes long-term and vacation managers'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 1.99x-3.23x SDE, median 2.58x, BizBuySell property management sales 2021-2025 as proxy - no
+          STR-only published multiple (Munera Capital, 2026)
+        source_url: https://www.muneracapital.com/learn/sell/str-management
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: US peak July RevPAR highest, January trough; Jersey Shore Aug occupancy ~75% vs <30% Oct example
+          (AirDNA seasonality, 2026); ski markets winter peak
+        source_url: https://www.airdna.co/blog/short-term-rentals-reshaping-seasonality-trends
   CA:
     operators:
       count: null
@@ -82,3 +124,37 @@ regions:
         model does not exist in this form.'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

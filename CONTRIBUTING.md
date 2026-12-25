@@ -13,7 +13,7 @@ Contributions are welcome: new niches, better sources, corrections, extra region
 To add a niche, follow `skills/add-business/SKILL.md`. Agents can use it directly. Other skills, if added later, live in `skills/<skill-name>/SKILL.md`.
 
 ## Regions
-Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list or pain signal from one region into another.
+Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list, pain signal or economics figure from one region into another.
 
 ## Evidence rules
 - Every number needs a source link in the same file.
@@ -21,12 +21,13 @@ Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (
 - A pain signal may cite several pages; put every link in `urls`.
 - Label a count `verified` only when it was checked on the cited source and is not a modeled or secondary figure. A source page using the word "verified" is not enough. Label a count `estimate` only when the source text itself says estimate. Use `unlabeled` when there is a sourced figure but certainty was not established. Use `unknown` when there is no credible figure.
 - If software or pain evidence was not recorded for a specific region, keep it at the top level and say so in the region `note`. Do not copy it into each region.
+- Economics figures follow the same rule as counts: every figure needs a source link in the same file, and the text must state the range, unit, year, definition/basis and source name. Label a guide/range/planning figure `estimate`, a sourced figure of unestablished certainty `unlabeled`, and use `unknown` (text starting with "unknown", `source_url: null`) when no defensible figure exists. Say in the text when a figure is franchise-based, vendor-published, from a public company, or from a broader category than the niche. Do not average or combine sources into a synthetic figure. Seasonality needs a source too, unless its level is `unknown`.
 - Subreddits must exist and be verified before listing; label `audience` honestly (operators, mixed, customers, unknown), note who actually posts there, and record no subscriber counts.
 - Do not invent numbers, software names, quotes or links. Use `unknown`, `null` or an empty value.
 - Use free public sources, read by hand. No bulk scraping, sign-ups, paid sources or contacting people.
 
 ## Neutral entries
-Entries describe the niche, not whether it suits anyone in particular. Do not add suitability scores, rankings or personal judgments. Fill `skills`, and each region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation`, only from evidence.
+Entries describe the niche, not whether it suits anyone in particular. Do not add suitability scores, rankings or personal judgments. Fill `skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation` and `economics`, only from evidence.
 
 ## Boring or not
 Record all five boring checks. Borderline and Not boring niches may be listed too, with the checks they fail, so readers can judge for themselves. Leave a check `unrecorded` rather than inventing a reason.

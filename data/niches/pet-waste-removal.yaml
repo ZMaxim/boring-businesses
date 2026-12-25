@@ -65,6 +65,52 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $15-$30 per weekly visit for one dog, roughly $50-$90 per month; initial cleanup $40-$150 (TradeOwner
+          guide from 2026 cost guide and published DoodyCalls franchise price lists)
+        source_url: https://thetradeowner.com/how-much-to-charge-for-pet-waste-removal/
+        label: estimate
+      purchase_frequency:
+        text: Weekly or twice-weekly recurring visits, billed monthly; every-other-week also offered at a
+          higher per-visit price (DoodyCalls Denver/Jacksonville published price lists via TradeOwner, checked
+          Oct 2026)
+        source_url: https://thetradeowner.com/how-much-to-charge-for-pet-waste-removal/
+        label: estimate
+      gross_margin:
+        text: Gross margins expanding from 50% to 65%+ at scale with route optimization, technician wages
+          35-45% of revenue as COGS (Deal Sheet pet-waste analysis citing IBISWorld 2024; solo-operator figures
+          excluding own labor would be higher and are not used)
+        source_url: https://thedealsheet.co/industries/pet-waste-removal
+        label: estimate
+      startup_capex:
+        text: Independent start $564-$940 for tools, bags, LLC and basic insurance excluding a vehicle; franchise
+          alternative DoodyCalls total initial investment $50,000-$80,000 in the same comparison (HomePro
+          Systems guide citing 2024-2025 FDDs/franchise materials)
+        source_url: https://www.homepro.systems/blog/franchise-alternative-poop-scoop/
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced cash-buffer benchmark found; monthly recurring billing is documented but
+          no months-of-expenses or payment-terms figure was found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'Operator-reported anecdotal example: about $31,500 net in year 2 on about $55,000 revenue with
+          50 weekly clients run part-time (ScoopPro operator-reported figures, 2024-2026; not a median)'
+        source_url: https://www.scoopprocrm.com/start/how-much-do-pooper-scoopers-make
+        label: unlabeled
+      sale_multiple:
+        text: 'unknown: no closed-sale multiple series found for pet waste removal specifically; modeled/indicative
+          multiples in screening guides are assumptions, not observed sales, and are not promoted to a figure'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Spring cleanup rush after snowmelt (waiting lists reported) and winter as second-busiest quarter
+          in cold markets for one national operator; summer DIY dip (ScoopStart/Swoop Scoop winter operations
+          guide)
+        source_url: https://scoopstart.com/winter-operations/
   CA:
     operators:
       count: null
@@ -90,3 +136,37 @@ regions:
         where applicable and provincial workers'' compensation (e.g. WSIB in Ontario) for employees.'
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

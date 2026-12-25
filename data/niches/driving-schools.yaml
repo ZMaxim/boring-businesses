@@ -53,6 +53,48 @@ regions:
       note: licensing requirement, local
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $400-$800 per teen driver-education package (classroom plus required driving hours) and $60-$120
+          per hour for individual behind-the-wheel lessons (Robin TMS 2026 guide)
+        source_url: https://robintms.com/blog/how-to-start-a-driving-school-in-2026-licensing-costs-and-first-students
+        label: estimate
+      purchase_frequency:
+        text: One teen package per student as the core purchase, with individual lessons sold per hour; no
+          repeat-purchase cadence stated (Robin TMS 2026 pricing structures)
+        source_url: https://robintms.com/blog/how-to-start-a-driving-school-in-2026-licensing-costs-and-first-students
+        label: estimate
+      gross_margin:
+        text: 50%-70% gross margin per lesson for a brick-and-mortar driving school with one dual-control
+          car (2027 planning guide, How to Start)
+        source_url: https://how-to-start.com/guides/us/education/how-to-start-a-driving-school
+        label: estimate
+      startup_capex:
+        text: $15,000-$45,000 to launch most solo driving schools, vehicle and insurance dominating, excluding
+          real-estate purchase (Robin TMS 2026 guide)
+        source_url: https://robintms.com/blog/how-to-start-a-driving-school-in-2026-licensing-costs-and-first-students
+        label: estimate
+      working_capital:
+        text: 'unknown: guides include a working-capital reserve inside startup totals without separating
+          a typical amount or months of expenses'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: solo-school gross revenue ranges found, but no sourced owner-earnings/SDE range for
+          driving schools; gross revenue is not promoted to earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2x-3.5x SDE for an owner-operated driving school after a real director wage, directional broker
+          range, not a transaction dataset (Bridge Point Business Brokers guide)
+        source_url: https://www.bridgepointbb.com/blog/buying-or-selling-a-driving-school-the-complete-guide
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Search demand peaks March and June-July for summer lessons, slow September and November-December
+          (Beyaoshy analysis of Google Keyword Planner US searches, Oct 2025-Sep 2026)
+        source_url: https://beyaoshy.com/industries/driving-schools
   CA:
     operators:
       count: null
@@ -81,3 +123,37 @@ regions:
         face audits/complaints and possible licence revocation
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -53,6 +53,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $68.29 median average order value per online order for health & beauty brands (25th-75th percentile
+          $50.01-$97.19, Triple Whale Labs rolling 90 days to Sep 2026, via MetricUno)
+        source_url: https://www.metricuno.com/beauty-ecommerce-benchmarks
+        label: unlabeled
+      purchase_frequency:
+        text: Average skincare reorder interval 104 days; beauty repeat purchase 25-30% within 90 days and
+          30-45% annually (Metrilo/Mage Loyalty benchmarks via FoundryCRO, 2025-2026)
+        source_url: https://foundrycro.com/blog/dtc-beauty-marketing-benchmarks-2026/
+        label: estimate
+      gross_margin:
+        text: 70-80% target gross margin for DTC skincare (3.5-5x COGS) and 40-50% for wholesale to retailers
+          (AJ Cosmo Labs, a contract-manufacturer/vendor guide; targets, not observed averages)
+        source_url: https://ajcosmolabs.com/p/how-to-start-my-own-skincare-brand-with-no-experience
+        label: estimate
+      startup_capex:
+        text: $5,000-$15,000 for a minimal viable private-label launch of 1-3 SKUs including formulation,
+          testing, packaging, first production run and initial marketing; excludes real estate (AF Commerce
+          guide, 2026)
+        source_url: https://afcommerce.com/private-label/cosmetics
+        label: estimate
+      working_capital:
+        text: 'unknown: no public benchmark found for cash buffer or inventory months for independent cosmetics
+          brands; nearest proxies are first-production-run/MOQ costs in startup guides, which do not establish
+          a working-capital figure'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public median SDE/owner-earnings series found for independent cosmetics brands;
+          public-company operating margins and DTC benchmarks are not owner earnings and are not promoted
+          to a figure'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.0x-3.0x SDE for beauty brands under $1M revenue and 2.5x-4.0x SDE at $1M-$5M revenue (Aurevia
+          Lashes beauty-brand valuation guide, 2026; generic beauty, not cosmetics-only closed sales)
+        source_url: https://aurevialashes.com/blog/lash-brand-valuation-exit-strategy-2026
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Holiday gifting peak in November-December; beauty merchant transactions rose 18% in the week
+          before Christmas vs Thanksgiving week in 2025 (Deluxe data via Digital Commerce Insight)
+        source_url: https://digitalcommerceinsight.com/articles/final-week-holiday-surge-favors-beauty-and-apparel-sellers
   CA:
     operators:
       count: null
@@ -80,3 +125,37 @@ regions:
         add requirements'
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

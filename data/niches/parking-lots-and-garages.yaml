@@ -49,6 +49,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $204 per month average monthly parking, $27/day, $11/hour across 50 big US cities (2026, Park
+          Graph rate table)
+        source_url: https://parkgraph.com/resources/hourly-vs-daily-vs-monthly-parking
+        label: estimate
+      purchase_frequency:
+        text: Hourly/daily transient or monthly pass; monthly wins at 8+ days/month at average rates (2026,
+          Park Graph)
+        source_url: https://parkgraph.com/resources/hourly-vs-daily-vs-monthly-parking
+        label: estimate
+      gross_margin:
+        text: 30%-40% profit margin for a well-run surface lot (LegalClarity guide) - profit margin, definition
+          not fully specified; garages lower due to capital/maintenance
+        source_url: https://legalclarity.org/is-a-parking-lot-business-profitable-costs-and-returns/
+        label: estimate
+      startup_capex:
+        text: Surface lot $3,000-$5,000 per space paving/striping, $4,500-$8,000 with payment/security tech,
+          excl. land; above-grade garage $18,000-$35,000 per space, underground $30,000-$65,000 (LegalClarity)
+        source_url: https://legalclarity.org/is-a-parking-lot-business-profitable-costs-and-returns/
+        label: estimate
+      working_capital:
+        text: 'unknown: no reliable public figure found; revenue is largely prepaid monthly/transient but
+          no sourced buffer'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no public SDE range for small lots/garages found; nearest proxy is cap-rate/NOI pricing,
+          not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: Cap rates about 5%-10% on NOI in 2026 broker/operator figures, surface lots mid-range (Tzvi
+          LLC parking loans guide); garages 5%-8% per LegalClarity
+        source_url: https://tzvi.llc/financing/parking-loans/
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Downtown commercial weekday occupancy 10%-20% lower in summer; retail/holiday and event surges
+          Nov-Dec and holiday weekends; airport peaks holiday travel (Parking Professional seasonal planning)
+        source_url: https://parkingprofessional.com/operations/parking-operations-seasonal-planning/
   CA:
     operators:
       count: 391
@@ -77,3 +119,37 @@ regions:
         and building/fire-code rules for garages'
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

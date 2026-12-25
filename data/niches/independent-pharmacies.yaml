@@ -49,6 +49,50 @@ regions:
       note: prescriptions, regulation, recurring
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $79.20 average charge per prescription, average independent dispensed 65,795 prescriptions in
+          2025 (NCPA Digest figures via Premium Business Lenders pharmacy guide)
+        source_url: https://www.premiumbusinesslenders.com/guides/pharmacy-funding
+        label: unlabeled
+      purchase_frequency:
+        text: Long-term medication refills every month or every three months, depending on fill length (Cambridge
+          Health Alliance medication management guide, January 2025)
+        source_url: https://www.challiance.org/file%20library/get%20healthy/us%20healthcare%20resources/cha-med-management--3---1---2-.pdf
+        label: unlabeled
+      gross_margin:
+        text: 20.9% average independent pharmacy gross margin in 2025, up from 18.2% in 2024 (NCPA 2026 Digest
+          via Zarla pharmacy plan guide)
+        source_url: https://www.zarla.com/business-plans/pharmacy
+        label: unlabeled
+      startup_capex:
+        text: $204,150-$452,181 typical US range to start a pharmacy, leasehold improvements and opening inventory
+          biggest lines, excl. real-estate purchase (Zarla pharmacy business plan guide, updated November
+          2026)
+        source_url: https://www.zarla.com/business-plans/pharmacy
+        label: estimate
+      working_capital:
+        text: 'Payment-terms gap: wholesalers typically demand payment in 14-30 days while PBM reimbursement
+          lags 30-60 days, with final settlement taking months (Premium Business Lenders pharmacy funding
+          guide); no single cash-buffer figure stated'
+        source_url: https://www.premiumbusinesslenders.com/guides/pharmacy-funding
+        label: unlabeled
+      owner_earnings:
+        text: Median owner earnings (SDE) $150,000 per year, pharmacies sold on BizBuySell 2021-2025 on median
+          revenue $1.33M (BizBuySell benchmarks via WorthAccelerator)
+        source_url: https://www.worthaccelerator.com/industries/pharmacy-valuation
+        label: unlabeled
+      sale_multiple:
+        text: 1.69x-3.75x SDE (middle half, median 2.45x), pharmacies sold 2021-2025, inventory may be on
+          top (BizBuySell benchmarks via WorthAccelerator)
+        source_url: https://www.worthaccelerator.com/industries/pharmacy-valuation
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Cold/flu season busy period, typically peaking December-February, with higher prescription volume
+          and vaccination appointments from September (SingleCare pharmacy flu-season guide, citing CDC)
+        source_url: https://www.singlecare.com/blog/how-to-prepare-your-pharmacy-for-cold-and-flu-season/
   CA:
     operators:
       count: null
@@ -76,3 +120,37 @@ regions:
         and public drug-plan billing vary by province.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

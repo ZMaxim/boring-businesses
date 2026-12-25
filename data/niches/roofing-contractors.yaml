@@ -53,6 +53,53 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $5,910-$13,392 per roof replacement, average $9,612 (Angi data as reported by HomeMews); asphalt
+          shingles installed $5,800-$20,000 in the same guide, and larger/premium roofs price well above this
+          average
+        source_url: https://homemews.com/blog/best-way-to-budget-for-roof-replacement/
+        label: estimate
+      purchase_frequency:
+        text: Asphalt shingle roof replacement every 20-30 years (basic 3-tab 15-20 years, architectural 25-30
+          years) per DwellPulse guide; repairs and maintenance occur more often
+        source_url: https://www.dwellpulse.com/blog/when-does-a-roof-need-replacing-8-warning-signs-and-lifespan-by-material-2026/
+        label: estimate
+      gross_margin:
+        text: 35-40% typical gross margin, subtracting job costs including materials, crew/subcontractor labor
+          and sales commissions (HomeYou citing Profitability Partners benchmarks)
+        source_url: https://www.homeyou.com/pro/blog/article/roofing-profit-margins
+        label: estimate
+      startup_capex:
+        text: $31,500-$82,000 to start a small residential roofing company including used truck/van, tools/safety
+          gear, licensing/bonds, first-year insurance, marketing and working capital; dump trailer extra (Delta
+          Capital Group citing GAF guide)
+        source_url: https://deltacapitalgroup.com/how-much-does-it-cost-to-start-a-roofing-company/
+        label: estimate
+      working_capital:
+        text: $10,000-$20,000 working capital included in the startup budget to cover materials before first
+          payments clear (Delta Capital Group citing GAF guide)
+        source_url: https://deltacapitalgroup.com/how-much-does-it-cost-to-start-a-roofing-company/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no clean roofing-specific median SDE/owner-earnings distribution found in BizBuySell/DealStats-style
+          public summaries; deriving earnings from a multiple and assumed revenue would be synthetic'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: Median 2.2x SDE, 25th-75th percentile 1.6x-3.1x, median 3.3x EBITDA, across 200+ completed US
+          roofing/exteriors transactions (Legacy Roofing Business Broker analysis of DealStats/BVR data; broker
+          source)
+        source_url: https://legacyroofingbusinessbroker.com/roofing-business-insights/what-is-my-roofing-business-worth-in-2026
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Roofing contractor employment/demand index peaks in July (=100) and troughs in January (89.5),
+          about a 10.5% peak-to-trough swing, staying high through October/November (Roofing Brief analysis
+          of BLS Current Employment Statistics, NAICS 238160, 2022-2025; employment is a proxy for booked
+          crews)
+        source_url: https://theroofingbrief.com/cheapest-month-to-replace-a-roof/
   CA:
     operators:
       count: 8604
@@ -77,3 +124,37 @@ regions:
         including solo operators), municipal permits/business licences'
     recurring_revenue: 'no'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

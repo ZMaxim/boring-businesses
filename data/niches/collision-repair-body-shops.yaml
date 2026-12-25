@@ -50,6 +50,50 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $4,768 average total collision repair cost per repair order through Q3 2025 (CCC data reported
+          by BPLAN AI review)
+        source_url: https://ideas.bplan.ai/review/auto-body-repair
+        label: unlabeled
+      purchase_frequency:
+        text: 'unknown: no sourced typical interval between collision repairs per vehicle owner found; demand
+          is accident/insurance-claim driven rather than repeat-purchase cadence'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 37%-40% contribution margin after parts, paint materials, production labor and sublet work,
+          planning assumption in BPLAN AI model, not a measured national gross margin
+        source_url: https://ideas.bplan.ai/review/auto-body-repair
+        label: estimate
+      startup_capex:
+        text: $330,000-$930,000 for a leased, production-ready collision shop, excluding real-estate purchase
+          (BPLAN AI planning range)
+        source_url: https://ideas.bplan.ai/review/auto-body-repair
+        label: estimate
+      working_capital:
+        text: Insurers often pay 30-45 days after repair completion, sometimes longer with supplements, so
+          shops float parts and payroll; line of credit sized to about a month of parts and payroll suggested
+          (iAdvance Now financing guide, vendor source)
+        source_url: https://www.iadvancenow.com/resources/auto-body-shop-financing
+        label: estimate
+      owner_earnings:
+        text: $182,133 median owner earnings (SDE) for broader auto repair and service shops sold on BizBuySell
+          2021-2025, a category that includes but is not limited to body shops, on $819,431 median revenue
+          (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/auto-repair-and-service
+        label: unlabeled
+      sale_multiple:
+        text: 1.70x-3.26x SDE middle half, median 2.31x, for broader auto repair and service shops sold on
+          BizBuySell 2021-2025, not collision-only (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/auto-repair-and-service
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Winter is busy season in snow country from ice/snow collisions and holiday traffic, with January
+          queues; regional, single-shop source (Heck's Collision Center, Show Low AZ)
+        source_url: https://www.heckscollision.com/blog/why-winter-is-the-busiest-season-in-collision-repair-and-why-scheduling-ahead-matters
   CA:
     operators:
       count: 4858
@@ -75,3 +119,37 @@ regions:
         environmental paint/waste and workplace-safety rules. No single federal collision-shop licence.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

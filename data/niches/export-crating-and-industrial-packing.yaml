@@ -56,6 +56,46 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $600-$2,000+ per oversized/heavy-equipment crate and $80-$180 per small basic crate, with export
+          ISPM-15 compliance adding about 15%-25% (Movers-Map industrial crating quote guide)
+        source_url: https://www.movers-map.com/guides/the-crates-and-crating-industrial-quote-decoded-reading-an-estimate-like-an-insider/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: priced per crate/job, but no sourced repeat-order cadence for commercial crating customers
+          found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no sourced gross-margin range found for export crating/industrial packing; franchise
+          FDD summaries disclose costs and royalties, not margins'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $207,000-$390,000 to open a Craters & Freighters franchise per 2026 FDD Item 7, including $35,000-$45,000
+          franchise fee; franchise-based, leased warehouse model (FranchiseVerdict 2026 FDD summary)
+        source_url: https://franchiseverdict.com/brand/craters-freighters
+        label: estimate
+      working_capital:
+        text: $40,000-$60,000 additional funds for first three months in Craters & Freighters 2026 FDD Item
+          7; franchise-based (FranchiseVerdict 2026 FDD summary)
+        source_url: https://franchiseverdict.com/brand/craters-freighters
+        label: estimate
+      owner_earnings:
+        text: 'unknown: Craters & Freighters 2026 FDD makes no Item 19 financial performance representation,
+          so no sales/profit or owner-earnings figure is disclosed'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no public sale-multiple benchmark found for crating/industrial packing businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal pattern found for export crating demand'
+        source_url: null
   CA:
     operators:
       count: null
@@ -83,3 +123,37 @@ regions:
         and customs/export documentation rules also apply by job
     recurring_revenue: 'no'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

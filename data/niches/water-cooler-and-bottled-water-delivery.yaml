@@ -46,6 +46,46 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $8.49 per 5-gallon bottle plus $14.99 per delivery fee, Primo Water Chicago listing (Sep 2026,
+          Verde Springs comparison of public listings); cooler rental extra
+        source_url: https://verdesprings.com/how-much-does-water-delivery-cost-in-chicago-a-2026-value-comparison/
+        label: unlabeled
+      purchase_frequency:
+        text: Primo recommends two 5-gallon bottles every two weeks for 1-2 people, four for 3-4 people (via
+          Verde Springs 2026 comparison)
+        source_url: https://verdesprings.com/how-much-does-water-delivery-cost-in-chicago-a-2026-value-comparison/
+        label: unlabeled
+      gross_margin:
+        text: 30.3% consolidated gross margin in 2025 for Primo Brands (bottling+retail+delivery, not delivery-route-only;
+          ThePricer summary of 2025 filing)
+        source_url: https://www.thepricer.org/how-much-does-bottled-water-cost-to-produce/
+        label: unlabeled
+      startup_capex:
+        text: $76,000-$229,000 founder cash, about $134,000 typical, one-route independent delivery (no bottling),
+          North Dakota planning model 2026, excl. real-estate purchase (BusinessByState)
+        source_url: https://businessbystate.com/blogs/business-ideas/bottled-water-delivery-service-business-guide-north-dakota
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced general working-capital buffer found; bottle deposits/cooler inventory
+          are nearest proxies, not promoted'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no niche SDE/owner-earnings range from sale data found'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no niche sale multiple from closed-sale data found in free public sources'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Water delivery sales generally higher during warmer months; working capital fluctuates with
+          seasonal volume (Primo Water Q3 2024 10-Q)
+        source_url: https://app.quotemedia.com/data/downloadFiling?webmasterId=101020&ref=672d1416f651134e202de9ab&type=PDFC&symbol=PRMW%3ACA&companyName=Primo+Water+Corporation&formType=002-002-001097-001004&formDescription=MD%26A&dateFiled=2024-11-07
   CA:
     operators:
       count: null
@@ -73,3 +113,37 @@ regions:
         and other requirements'
     recurring_revenue: 'yes'
     software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

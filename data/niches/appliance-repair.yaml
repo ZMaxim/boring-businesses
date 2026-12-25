@@ -51,6 +51,47 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $100-$250 for most appliance repairs per visit, labor $50-$150/hour (Angi, updated May 2026)
+        source_url: https://www.angi.com/articles/appliance-repair-tips.htm
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: episodic breakdown-driven purchase; no sourced typical repeat interval per household
+          found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 45%-55% gross margin on service work commonly aimed for (Housecall Pro Aug 2026 via Zarla);
+          parts/labor definitions vary
+        source_url: https://www.zarla.com/guides/how-much-to-charge-for-appliance-repair
+        label: estimate
+      startup_capex:
+        text: 'Franchise: Mr. Appliance estimated initial investment $147,750-$273,175 incl. $63,750 franchise
+          fee, excl. real estate (2026 FDD via TrueFranchiseCost)'
+        source_url: https://truefranchisecost.com/franchise/mr-appliance
+        label: estimate
+      working_capital:
+        text: 'Franchise: $20,000-$50,000 additional funds for 3 months in Mr. Appliance 2026 FDD Item 7 (via
+          TrueFranchiseCost)'
+        source_url: https://truefranchisecost.com/franchise/mr-appliance
+        label: unlabeled
+      owner_earnings:
+        text: 'unknown: no typical SDE dollar range found; franchisor discloses gross sales per job only,
+          not owner profit'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.0x-3.5x SDE advisor benchmark band Q2 2026, no public closed-deal count located (Acquidex);
+          other advisor guides quote higher, conflict noted
+        source_url: https://acquidex.com/intel/appliance-repair/playbook
+        label: estimate
+      seasonality:
+        level: moderate
+        note: August busiest, February quietest; Aug 55% busier than Feb, 39.1% of requests May-Aug in 67,657
+          requests 2023-2026 (Bozmanfix first-party data, FL/GA)
+        source_url: https://bozmanfix.com/when-appliances-break/
   CA:
     operators:
       count: 980
@@ -74,3 +115,37 @@ regions:
         licensing, and federal refrigerant-handling rules
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

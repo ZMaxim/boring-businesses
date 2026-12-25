@@ -64,6 +64,46 @@ regions:
         the 55-gallon self-haul threshold is the key operational limit. https://www.govinfo.gov/content/pkg/CFR-2024-title40-vol29/xhtml/CFR-2024-title40-vol29-part279.html
     recurring_revenue: partly
     software_saturation: few
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $65-$125 per full-synthetic oil change, $35-$75 conventional (Kelley Blue Book ranges via Utah
+          Auto Help, checked Oct 2026; general oil-change pricing, mobile premium not separately stated)
+        source_url: https://utahautohelp.com/oil-change/
+        label: estimate
+      purchase_frequency:
+        text: Every 7,500-10,000 miles or 12 months for full synthetic, 3,000-5,000 miles conventional (Rose
+          District Auto Repair guide)
+        source_url: https://rosedistrictauto.com/engines/oil-and-filter-changes/
+        label: estimate
+      gross_margin:
+        text: 40-50% gross margin per job target (2026 guide, JIM; parts marked up 100-200% in same guide)
+        source_url: https://www.jim.com/blog/how-to-start-a-mobile-oil-change-business
+        label: estimate
+      startup_capex:
+        text: $13,000-$34,000 independent launch excl. real-estate purchase, incl. used service van $10,000-$25,000
+          (2026 guide, JIM; franchise models cost materially more and are not this figure)
+        source_url: https://www.jim.com/blog/how-to-start-a-mobile-oil-change-business
+        label: estimate
+      working_capital:
+        text: Keep enough cash to cover first six months; oil/filters/fuel paid before customer pays and fleet
+          accounts may pay on terms, dollar amount not stated (Trackara guide citing JIM)
+        source_url: https://pro.trackara.app/blog/how-to-start-a-mobile-oil-change-business
+        label: estimate
+      owner_earnings:
+        text: $25,000-$70,000 owner profit in disciplined Year 1, basis not defined as SDE (2027 guide, PulseRevOps)
+        source_url: https://pulserevops.com/knowledge/q2067
+        label: estimate
+      sale_multiple:
+        text: 'unknown: no public sale multiple found for mobile oil-change businesses; quick-lube shop multiples
+          are a different, fixed-site segment'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Oil-change search demand peaks July, low December, ~1.26x peak-to-trough, mild seasonality (Clickem
+          Google Trends analysis)
+        source_url: https://clickem.io/auto-repair-shop-marketing/
   CA:
     operators:
       count: null
@@ -88,3 +128,37 @@ regions:
         AMVIC) but no mobile-oil-specific federal licence found
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

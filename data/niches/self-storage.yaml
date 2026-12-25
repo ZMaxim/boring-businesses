@@ -48,6 +48,48 @@ regions:
       note: ''
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $132 per month national average unit street rate Oct 2024; $135 Jan 2024 (RentCafe self-storage
+          reports, all unit sizes)
+        source_url: https://www.rentcafe.com/blog/self-storage/self-storage-report-november-2024/
+        label: unlabeled
+      purchase_frequency:
+        text: Month-to-month rent; average tenant stay 18.5 months in 2026, 60% expect >1 year (YourCAIO citing
+          Storable/industry data)
+        source_url: https://www.yourcaio.co/news/self-storage-tenant-length-of-stay-2026-operating-model
+        label: estimate
+      gross_margin:
+        text: 'unknown: no gross-margin benchmark found; sources found report NOI margins, which are not gross
+          margin and are not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Single-story construction $40-$70/sq ft, multi-story climate-controlled $85-$125/sq ft; 100
+          units from scratch about $750,000-$1.25M including land and site work (SBA Feasibility Study blog,
+          2026)
+        source_url: https://www.sba-feasibility-study.com/blog/how-much-car-wash-gas-station-self-storage-make
+        label: estimate
+      working_capital:
+        text: 'unknown: no reliable public buffer figure; lease-up period to stabilization is the main cash
+          need but no sourced months/dollars for independents'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no audited independent owner-earnings range; nearest proxy is an illustrative model-derived
+          owner profit, explicitly not observed'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: Cap rates 5%-7.5% on NOI in 2026, tightest Class A primary markets (SBA Feasibility Study blog)
+        source_url: https://www.sba-feasibility-study.com/blog/how-much-car-wash-gas-station-self-storage-make
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Peak leasing May-Aug, June busiest reservation month, December typically lowest occupancy (MMCG
+          Invest / SpareFoot data summary)
+        source_url: https://www.mmcginvest.com/post/micro-market-demand-and-seasonal-occupancy-trends-in-u-s-self-storage
   CA:
     operators:
       count: null
@@ -73,3 +115,37 @@ regions:
         for tenant protection plans and property-tax assessment.
     recurring_revenue: 'yes'
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

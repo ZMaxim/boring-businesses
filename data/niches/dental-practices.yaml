@@ -48,6 +48,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $180-$320 typical encounter value for a dental practice; major treatment $1,500-$6,000 (BizMetricsHQ
+          optometry vs dental comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/optometry-vs-dentistry/
+        label: estimate
+      purchase_frequency:
+        text: 1.8-2.3 annual visits per patient for a solo dental practice (BizMetricsHQ solo vs group dental
+          comparison, 2025-2026)
+        source_url: https://www.bizmetricshq.com/comparisons/solo-vs-group-dental-practice/
+        label: estimate
+      gross_margin:
+        text: 75-80% gross margin typical, net 30-40% in same template benchmarks; overhead target 59-65%
+          of collections (Stackrows dental practice financial model, vendor template)
+        source_url: https://stackrows.com/templates/financial-model/dental-practice
+        label: estimate
+      startup_capex:
+        text: $450,000-$650,000 all-in for a dental startup in a mid-size market, including buildout, equipment,
+          working capital and pre-open expenses, excl. real-estate purchase (Dentalpreneur Podcast buying
+          vs starting guide)
+        source_url: https://dentalpreneurpodcast.com/buying-vs-starting-a-dental-practice/
+        label: estimate
+      working_capital:
+        text: $80,000-$120,000 accessible working capital beyond the buildout loan for a 2026 dental startup,
+          due to credentialing/collections lag (Dentalpreneur Podcast cash-flow guide)
+        source_url: https://dentalpreneurpodcast.com/dental-practice-cash-flow-first-year/
+        label: estimate
+      owner_earnings:
+        text: Owner compensation $260,000-$420,000 per year for a solo dental practice (BizMetricsHQ solo
+          vs group dental comparison, 2025-2026; compensation basis, not pure SDE)
+        source_url: https://www.bizmetricshq.com/comparisons/solo-vs-group-dental-practice/
+        label: estimate
+      sale_multiple:
+        text: 1.60x-3.37x SDE interquartile range for closed sales 2021-2025 (BizBuySell data via Palmstone
+          Capital dental valuation guide); DSO/PE buyers pay higher EBITDA multiples for larger practices
+        source_url: https://www.palmstone-capital.com/valuation/dental-practice-valuation
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Summer peak from children's appointments before school, year-end surge as insurance benefits
+          expire, January restorative surge as annual maximums reset (Stackrows dental benchmarks)
+        source_url: https://stackrows.com/templates/financial-model/dental-practice
   CA:
     operators:
       count: null
@@ -74,3 +117,37 @@ regions:
         alongside provincial health-privacy law.
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -49,6 +49,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $150-$400 per day for mini excavator (1.5-4 tons), $400-$700 per day small excavator, weekly/monthly
+          tiers lower per day (DOZR 2026 quote data via Drexur)
+        source_url: https://www.drexur.com/a/en_us/construction-equipment-rental-rates-and-cost
+        label: estimate
+      purchase_frequency:
+        text: Per rental contract priced daily/weekly/monthly, weekly typically 3x-4x daily and monthly 8x-10x
+          daily (FieldEx rental guide)
+        source_url: https://www.fieldex.com/en/blog/how-do-equipment-rental-companies-make-money
+        label: estimate
+      gross_margin:
+        text: 'unknown: no clean gross-margin series for small shops; public-company adjusted EBITDA margins
+          are scale EBITDA, not small-shop gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: About $70,000 for small tool rental shop, about $325,000 for compact construction yard, excl.
+          real-estate purchase (Requiply 2026 startup guide, Nov 2026 listings/filings)
+        source_url: https://requiply.com/blog/how-to-start-equipment-rental-business
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced months-of-expenses benchmark for small rental shops found; fleet debt/maintenance
+          reserves vary by fleet'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: Median SDE about $294,600 for listed equipment rental businesses (Regalis Capital summary of
+          market listings, asking-side)
+        source_url: https://learn.regaliscapital.com/what-is-my-equipment-rental-company-worth/
+        label: unlabeled
+      sale_multiple:
+        text: 2.00x-3.80x SDE (median 2.58x), middle half of equipment rental/dealer businesses sold 2021-2025
+          (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/equipment-rental-dealers
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Demand lower in winter, warmer months higher; northern earthwork/paving slows or stops in winter
+          (Quipli State of Rental 2026 / United Rentals seasonality disclosure summary)
+        source_url: https://www.quipli.com/resources/state-of-rental-report-2026/
   CA:
     operators:
       count: 296
@@ -75,3 +117,37 @@ regions:
         licensing/zoning and federal/provincial tax and transport rules where applicable
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -71,6 +71,48 @@ regions:
         specification. https://legalclarity.org/shredding-standards-din-66399-hipaa-and-facta-rules/
     recurring_revenue: 'yes'
     software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $0.99-$1.50 per pound retail drop-off, about $30-$53 per 30-35 lb banker's box; mobile on-site
+          $100-$175 per visit for 3-10 boxes in cited guides (Augusta Data Storage / DocuVault via MyCompanyIsGreen,
+          2026)
+        source_url: https://www.augustadatastorage.com/how-much-do-paper-shredding-services-cost/
+        label: estimate
+      purchase_frequency:
+        text: Recurring console service weekly, bi-weekly, monthly or quarterly; most offices monthly/bi-monthly,
+          high-volume weekly/bi-weekly (MedWaste/OnTime Shredding service guide)
+        source_url: https://medwastesolution.com/recurring-shredding/
+        label: unlabeled
+      gross_margin:
+        text: About 40% gross margin for mobile shredding per franchise/startup guides, owner net/SDE margin
+          modeled 22%-38% base 30% (BizBite recheck July 2026, niche estimate)
+        source_url: https://www.bizbite.io/businesses/document-shredding
+        label: estimate
+      startup_capex:
+        text: $75,000-$350,000 startup widened for mobile trucks, bins, optional plant (BizBite estimate)
+        source_url: https://www.bizbite.io/businesses/document-shredding
+        label: estimate
+      working_capital:
+        text: 'unknown: franchise FDD includes working capital in total investment but no separate sourced
+          buffer for independents'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: $50,000-$150,000 per year owner earnings once established, before paying themselves (1000BusinessIdeas
+          cost guide, unsourced typical range)
+        source_url: https://www.1000businessideas.com/cost/document-shredding
+        label: estimate
+      sale_multiple:
+        text: About 2x-4x yearly earnings for established small shredding businesses, $100,000-$600,000 sale
+          price (1000BusinessIdeas)
+        source_url: https://www.1000businessideas.com/cost/document-shredding
+        label: estimate
+      seasonality:
+        level: unknown
+        note: 'unknown: recurring compliance service suggests low seasonality but no sourced seasonal level
+          found'
+        source_url: null
   CA:
     operators:
       count: null
@@ -95,3 +137,37 @@ regions:
         chain-of-custody and certificates of destruction are central
     recurring_revenue: 'yes'
     software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

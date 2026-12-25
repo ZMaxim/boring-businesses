@@ -53,6 +53,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'unknown: no current US average transaction value found for nurseries/garden centers; nearest
+          proxies are household annual garden spend and non-US transaction values, not promoted to a figure'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: no sourced US visits-per-year figure found for nursery/garden-center customers; spring
+          concentration is documented under seasonality but is not a purchase-frequency figure'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 40%-60% gross margin on plants and 50%-60% on pots/accessories (Avvale plant-store business-plan
+          guide, citing industry ranges)
+        source_url: https://avvale.co.uk/pages/plant-store-business-plan-template
+        label: estimate
+      startup_capex:
+        text: $75,000-$500,000 to start a US plant nursery, from small retail lot on leased land to full growing
+          operation with greenhouses on owned acreage; includes a land lease/purchase and site-prep line,
+          so real-estate purchase may be included at the high end (BusinessPlanFirm 2026 guide)
+        source_url: https://businessplanfirm.com/plant-nursery-business-plan
+        label: estimate
+      working_capital:
+        text: $10,000-$50,000 working-capital reserve for 3-6 months of operating expenses for a small retail
+          nursery (IdeaCrystal 2026 startup-cost guide)
+        source_url: https://ideacrystal.com/en/startup-costs/plant-nursery
+        label: estimate
+      owner_earnings:
+        text: $204,361 median owner earnings (discretionary earnings/SDE basis) for nursery and garden center
+          businesses sold on BizBuySell, five years 2021-2025, on $1,021,316 median revenue (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/nursery-garden
+        label: unlabeled
+      sale_multiple:
+        text: 1.88x-4.00x owner discretionary earnings (SDE), median 2.74x, for nursery and garden center
+          businesses sold on BizBuySell 2021-2025 (BizBuySell)
+        source_url: https://www.bizbuysell.com/learning-center/valuation-benchmarks/nursery-garden
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Spring (typically March-May) often delivers 40%-60%+ of annual revenue for traditional garden
+          centers; winter is the trough (RetailHardHat opening guide)
+        source_url: https://retailhardhat.com/garden-center-plant-nursery-opening-guide/
   CA:
     operators:
       count: null
@@ -79,3 +122,37 @@ regions:
         and environmental rules, plus temporary foreign worker program compliance for many growers
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

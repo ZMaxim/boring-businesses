@@ -52,6 +52,48 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $4-$9 per recycled 48x40 GMA pallet and $9-$16 per new GMA pallet, usually quoted per pallet
+          with truckload volume discounts (Pallet Union FAQ)
+        source_url: https://palletunion.com/faq
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no public benchmark for order cadence; nearest proxy is truckload order size, which
+          is not frequency'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no reliable gross-margin percentage found; per-pallet price spreads in guides depend
+          on core cost, grade mix and freight and were not converted into a synthetic margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $50,000-$250,000 to start a pallet recycling business depending on scale and equipment, yard/basic
+          tools/used forklift/truck at low end (Pallet Union FAQ); excludes real-estate purchase as described
+        source_url: https://palletunion.com/faq
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced working-capital buffer or payment-terms benchmark found for small pallet
+          yards'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no median SDE series found for small pallet recycling/manufacturing yards; individual
+          broker listings are single-business figures, not a range'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 2.61x-5.80x owner earnings (SDE), median 3.71x, asking-price multiples for BizBuySell lumber
+          and wood products manufacturers including pallet manufacturers (broader proxy category)
+        source_url: https://www.bizbuysell.com/lumber-and-wood-products-manufacturers-for-sale/
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Peak late summer through fall as retailers/distributors stock for holidays; post-holiday winter
+          lull, spring rise with agriculture/construction (Cincinnati Pallet, Midwest)
+        source_url: https://www.cincinnatipallet.com/blog/seasonal-pallet-demand
   CA:
     operators:
       count: 310
@@ -77,3 +119,37 @@ regions:
         lighter.
     recurring_revenue: partly
     software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -45,10 +45,11 @@ Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 count
 | regulation | `{level: light \| moderate \| heavy \| unknown, note}` |
 | recurring_revenue | `yes`, `partly`, `no` or `unknown`: whether operators earn recurring revenue |
 | software_saturation | `few`, `some`, `crowded` or `unknown`: how many established products serve the niche |
+| economics | `{currency, typical_ticket, purchase_frequency, gross_margin, startup_capex, working_capital, owner_earnings, sale_multiple, seasonality}`. Each metric is `{text, source_url, label}`: text states range, unit, year, definition/basis and source name; label is `estimate` (guide/range/planning figure), `unlabeled` (sourced, certainty unestablished) or `unknown` (text starts with "unknown", `source_url: null`). `seasonality` is `{level: none\|moderate\|strong\|unknown, note, source_url}`. Say in the text when a figure is franchise-based, vendor-published, public-company or broader-category. Never average sources into a synthetic figure, and never copy economics from another region. |
 
 Pain flags: `paraphrase`, `old`, `vendor-seeded`, `customer-side`, `no-operator-complaint`, `mostly-positive`.
 
-Do not copy a figure, software list or pain signal from one region into another. If software or pain evidence was recorded without a country, put it at the top level and add a region `note` saying it is not confirmed for that region. If you only researched one region, add only that region key.
+Do not copy a figure, software list, pain signal or economics figure from one region into another. If software or pain evidence was recorded without a country, put it at the top level and add a region `note` saying it is not confirmed for that region. If you only researched one region, add only that region key.
 
 ## Boring test
 A boring business is an old, unglamorous service business that customers pay for out of need, with steady demand, run by operators. Check a niche against five points:
@@ -66,7 +67,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 - Flag a thread `vendor-seeded` if the poster or a commenter promotes their own product, or the text is vendor-authored. Flag it `old` if it is more than about two years old, and give its date in the text.
 - Customer complaints are not operator complaints. If you use one, add the `customer-side` flag.
 - Never invent numbers, software names, quotes or links. Leave the field empty, `null` or `unknown`.
-- Neutral fields (`skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation`) are filled only when the evidence in the entry supports them.
+- Neutral fields (`skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation`, `economics`) are filled only when the evidence in the entry supports them. Economics figures are planning-grade estimates: name the source and basis in the text, and leave a metric `unknown` rather than using a figure you cannot source.
 
 ## Allowed sources
 - Free public pages, read one at a time like a person.
@@ -88,10 +89,11 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 4. **Software.** Find the products operators use in that region, from vendor pages, comparison pages or owner threads.
 5. **Pain.** Find an owner complaint, a workaround, or a bad software review. Prefer owner voice over vendor copy. Open the linked page and copy the quote exactly if you can. If the note cites several threads, record every link in `urls`.
 6. **Subreddits.** Find the subreddit(s) where operators of this business actually talk, verifying each exists; label `audience` honestly (operators, mixed, customers, unknown) and note caveats. No subscriber counts. Leave empty if none exists rather than inventing one.
-7. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.
-8. **Write one file** `data/niches/<slug>.yaml` using the format above. Do not change existing files unless the requester asks, or you are adding a region to an existing niche.
-9. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
-10. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
+7. **Economics.** For the region you researched, look for typical ticket (with unit), purchase frequency, gross margin (with definition), startup capex (franchise vs independent, real estate in or out), working capital, owner earnings/SDE, sale multiple (basis stated) and seasonality. Business-sale benchmarks, cost guides, franchise disclosure summaries, trade associations and public filings are typical sources. Record each figure's text with range, unit, year, basis and source name, labelled `estimate` or `unlabeled`; leave it `unknown` when no defensible figure exists. Do not combine sources into an average.
+8. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.
+9. **Write one file** `data/niches/<slug>.yaml` using the format above. Do not change existing files unless the requester asks, or you are adding a region to an existing niche.
+10. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
+11. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
 
 ## Final checklist
 - [ ] Checked the catalog for the niche and its synonyms first.
@@ -102,6 +104,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 - [ ] Pain signals list every cited page in `urls`; quotes are verbatim; paraphrases, old threads, vendor-seeded threads and customer reviews are flagged.
 - [ ] All five boring checks recorded; verdict matches the checks; `boring.reason` names any failed or mild checks.
 - [ ] Neutral fields filled only from evidence; nothing invented.
+- [ ] Every economics figure has a source link, unit, year and basis in its text, or is `unknown`; franchise/vendor/public-company/category-proxy figures say so.
 - [ ] No suitability rating or personal judgment in the entry.
 - [ ] Only free public pages read by hand; no sign-ups, paid credits, bulk scraping or contacting people.
 - [ ] Index regenerated; validator passes; existing files unchanged except for an added region when that was the task.

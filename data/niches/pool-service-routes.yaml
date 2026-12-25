@@ -50,6 +50,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $120-$250 per month for weekly residential full service including chemicals, most markets $140-$200/month
+          (Pool Pro guide); note Angi/HomeGuide tables conflict on whether a similar range is per week or
+          per month
+        source_url: https://pool-pro.app/guides/is-a-pool-service-business-profitable/
+        label: estimate
+      purchase_frequency:
+        text: Weekly residential service visits, billed monthly (Pool Pro guide); biweekly and monthly plans
+          also exist
+        source_url: https://pool-pro.app/guides/is-a-pool-service-business-profitable/
+        label: estimate
+      gross_margin:
+        text: 30-40% gross margin target for a healthy residential route after direct route costs (labor,
+          chemicals, drive time, supplies, callbacks), PoolDial guide
+        source_url: https://www.pooldial.com/resources/articles/business/pool-service-profit-margin
+        label: estimate
+      startup_capex:
+        text: $88,695-$213,171 total initial investment for an America's Swimming Pool Company (ASP) franchise
+          (franchise model; high end reflects larger/multi-territory), franchise fee $40,000-$90,000 by territory
+          (2026 FDD, ASP franchising site)
+        source_url: https://www.aspfranchising.com/investment/
+        label: estimate
+      working_capital:
+        text: $16,000 additional funds in ASP franchise Item 7, described as covering about 6 months; owner
+          living expenses during startup not included (2026 FDD, ASP franchising site)
+        source_url: https://www.aspfranchising.com/investment/
+        label: estimate
+      owner_earnings:
+        text: 'unknown: no marketplace publishes closed-sale owner earnings (SDE) for pool routes specifically;
+          nearest proxies are worked route examples and route sale prices, which mix owner-operator labor
+          assumptions and should not be promoted to a typical earnings figure'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: Median 10x monthly recurring service revenue, middle half 9.4x-11.4x, across 2,893 sold routes
+          (PoolDial/poolrates.fyi data); broker-posted sold-list prices, final terms/holdbacks not shown
+        source_url: https://www.pooldial.com/resources/articles/business/pool-route-valuation-guide
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: Seasonal markets earn 75-80% of annual revenue April-September; even year-round markets (e.g.
+          Florida/Arizona) swing 30-40% between peak summer and winter (Pool Founder)
+        source_url: https://www.poolfounder.com/pool-service-seasonal-revenue-patterns
   CA:
     operators:
       count: null
@@ -78,3 +123,37 @@ regions:
         daily records, health-unit inspection; BC Pool Regulation similarly), plus chemical-handling safety.'
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

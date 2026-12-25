@@ -65,6 +65,46 @@ regions:
         industry credential (CSIA C-DET) exists but was not evidenced as legally required.
     recurring_revenue: partly
     software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $104-$188 per cleaning, national average $145 (Angi 2026, 15,385 verified projects); roof vents
+          $150-$250
+        source_url: https://www.angi.com/articles/how-much-does-dryer-vent-cleaning-cost.htm
+        label: estimate
+      purchase_frequency:
+        text: Clean vent pipe at least once a year, more often if drying slows (NFPA tip sheet via CheckedLab);
+          some makers say every 1-2 years
+        source_url: https://www.checkedlab.com/guides/how-often-to-clean-a-dryer-vent/
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no defined gross-margin benchmark found; franchise FDDs disclose sales, not profit'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'Franchise: Dryer Vent Wizard $84,900-$163,400 total investment incl. $49,900 franchise fee
+          (2026 FDD via FDD Exchange summary)'
+        source_url: https://fddexchange.com/fdd/dryer-vent-wizard-2026/
+        label: unlabeled
+      working_capital:
+        text: 'Franchise: 3 months additional working capital $5,000-$40,000 in Dryer Vent Wizard 2026 FDD
+          Item 7 (via FDD Exchange)'
+        source_url: https://fddexchange.com/fdd/dryer-vent-wizard-2026/
+        label: unlabeled
+      owner_earnings:
+        text: 'unknown: no owner-earnings/SDE range found; FDD Item 19 discloses sales/per-job figures, not
+          profit'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no sourced sale multiple for standalone dryer vent cleaning businesses found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonal peak/trough pattern found; often sold as off-season filler for
+          chimney/HVAC trades'
+        source_url: null
   CA:
     operators:
       count: null
@@ -88,3 +128,37 @@ regions:
         if undertaken
     recurring_revenue: partly
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

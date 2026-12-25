@@ -55,6 +55,51 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $2.50-$3.50 gross revenue per loaded mile for owner-operators (2026 BusinessPlanFirm guide citing
+          industry ranges)
+        source_url: https://businessplanfirm.com/trucking-company-business-plan
+        label: estimate
+      purchase_frequency:
+        text: Per-load spot/contract cadence, not consumer repeat purchase; typical owner-operator runs about
+          95,000 miles/year (BusinessPlanFirm guide)
+        source_url: https://businessplanfirm.com/trucking-company-business-plan
+        label: estimate
+      gross_margin:
+        text: 'unknown: gross margin not reported for small carriers; nearest proxy is sector operating margin,
+          not promoted to gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $50,000-$120,000 upfront capital for one-truck owner-operator with used tractor (down payment,
+          not full truck price) plus trailer, first-year insurance and reserves; excl. real estate (2026 BusinessPlanFirm
+          guide)
+        source_url: https://businessplanfirm.com/trucking-company-business-plan
+        label: estimate
+      working_capital:
+        text: $20,000-$45,000 fuel and working-capital reserve for 3 months of operations, included in startup
+          range (BusinessPlanFirm guide)
+        source_url: https://businessplanfirm.com/trucking-company-business-plan
+        label: estimate
+      owner_earnings:
+        text: Average owner-operator net income $71,808 in 2025 (ATBS tax-return data via BusinessPlanFirm);
+          guide range $60,000-$120,000 net at ~95,000 miles/year after fuel, insurance, maintenance and debt
+          service
+        source_url: https://businessplanfirm.com/trucking-company-business-plan
+        label: unlabeled
+      sale_multiple:
+        text: 3.00x average earnings (SDE/cash flow) multiple, 0.66x revenue, median sale price $1,100,000
+          for trucking companies sold Q3 2021-Q2 2026 (BizBuySell); sold mix is larger fleets than one-truck
+          carriers
+        source_url: https://www.bizbuysell.com/learning-center/industry-valuation-multiples
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Peaks in produce season (Apr-Jul, reefer), back-to-school (Aug-Sep) and Q4 holiday freight (Oct-Dec);
+          trough Jan-Feb post-holiday (FleetOwner seasonal freight guide)
+        source_url: https://www.fleetowner.com/fleets-explained/article/55420277/fleets-explained-seasonal-for-hire-truck-demand-patterns
   CA:
     operators:
       count: null
@@ -83,3 +128,37 @@ regions:
         vehicle inspection, insurance and IFTA where applicable
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

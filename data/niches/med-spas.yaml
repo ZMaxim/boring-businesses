@@ -52,6 +52,49 @@ regions:
       note: ''
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $300-$800 average revenue per patient visit depending on service mix; Botox-only visits cluster
+          $400-$600 and filler visits $700-$1,200 (MedSpa Standards guide, 2026 estimates)
+        source_url: https://medspastandards.com/blog/cost-to-open-a-med-spa
+        label: estimate
+      purchase_frequency:
+        text: Neurotoxin (Botox) maintenance every 3-4 months for most patients, i.e. about 3-4 visits/year;
+          facials often monthly (Dolce Aesthetics NY med-spa guide)
+        source_url: https://dolceaestheticsny.com/blog/how-often-should-you-visit-a-med-spa-for-botox-and-facials-a-brooklyn-and-queens-client-guide/
+        label: estimate
+      gross_margin:
+        text: About 60-75% gross margin after consumables blended across an injectables-heavy menu; 45-60%
+          on retail/GLP-1-heavy menus (MedSpa Standards, 2026 estimates)
+        source_url: https://medspastandards.com/blog/cost-to-open-a-med-spa
+        label: estimate
+      startup_capex:
+        text: $150,000-$300,000 all-in for a standard physician-led startup (2-3 treatment rooms, leased space,
+          one IPL/laser device); $50,000-$120,000 bootstrap solo and $400,000-$1,000,000+ premium; includes
+          three months operating reserve, excludes real-estate purchase (MedSpa Standards, 2026)
+        source_url: https://medspastandards.com/blog/cost-to-open-a-med-spa
+        label: estimate
+      working_capital:
+        text: Three months of operating reserve included in the all-in startup figures above as the buffer
+          most operators forget to budget (MedSpa Standards, 2026)
+        source_url: https://medspastandards.com/blog/cost-to-open-a-med-spa
+        label: estimate
+      owner_earnings:
+        text: Median owner earnings (SDE) $106,792 for spas sold 2021-2025, but BizBuySell blends beauty,
+          day and med spas and does not split med spas out (BizBuySell via Spa Acquisitions)
+        source_url: https://www.spaacquisitions.com/how-much-is-a-spa-business-worth
+        label: unlabeled
+      sale_multiple:
+        text: 1.40x-2.78x SDE (median 2.08x) for blended beauty/day/med spas sold 2021-2025 (BizBuySell via
+          Spa Acquisitions); larger med-spa EBITDA multiples are a different basis and not comparable
+        source_url: https://www.spaacquisitions.com/how-much-is-a-spa-business-worth
+        label: unlabeled
+      seasonality:
+        level: moderate
+        note: Injectables year-round on a 3-4 month cycle; laser/peel demand shifts to fall-winter when sun
+          exposure is lower (MiraStart med-spa seasonal guide)
+        source_url: https://www.mirastart.com/blog/med-spa-seasonal-demand
   CA:
     operators:
       count: null
@@ -76,3 +119,37 @@ regions:
         where applicable
     recurring_revenue: partly
     software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

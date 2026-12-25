@@ -58,6 +58,46 @@ regions:
       note: regulated waste pickup, recurring route
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'Restaurant is often paid, not charged: $0.10-$0.75 per gallon rebate to restaurant (Eazy Grease
+          guide); low-volume kitchens may get free pickup only (Polar Environmental, NH/MA)'
+        source_url: https://eazygrease.com/how-do-i-sell-my-restaurants-used-oil-a-complete-guide/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: scheduled route pickup cadence varies by fryer volume/container size; no sourced typical
+          frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: spread between restaurant rebate and yellow-grease resale is commodity-driven; no
+          credible gross-margin % with definition found, resale/rebate proxies not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $80,000-$150,000 startup capital for real collection operation incl. collection truck $65,000-$120,000
+          and pumping/container systems, excl. real-estate purchase (BeanCount bookkeeping guide, 2026)
+        source_url: https://beancount.io/blog/2026/07/16/used-cooking-oil-collection-business-bookkeeping-guide
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced cash-buffer/payment-terms figure found; oil inventory awaiting resale is
+          nearest proxy, not promoted'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no niche SDE/owner-earnings range from sale data found; modeled route profits not
+          promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no niche sale multiple from closed-sale data found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: restaurant generation year-round, no sourced seasonal peak/trough found'
+        source_url: null
   CA:
     operators:
       count: null
@@ -80,3 +120,37 @@ regions:
         not national)
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null

@@ -60,6 +60,48 @@ regions:
       note: food storage and cold-chain compliance
     recurring_revenue: unknown
     software_saturation: unknown
+    economics:
+      currency: USD
+      typical_ticket:
+        text: $24-$30 per pallet per month cooler and $32-$42 per pallet per month freezer, Q2 2026 averages
+          before handling (WarehousingCosts cold-storage benchmarks)
+        source_url: https://warehousingcosts.com/tools/cold-storage-cost-calculator
+        label: estimate
+      purchase_frequency:
+        text: Monthly storage billing, benchmarked on 12-month contract with 500-1,000 pallet positions (WarehousingCosts
+          Q2 2026 benchmarks)
+        source_url: https://warehousingcosts.com/tools/cold-storage-cost-calculator
+        label: estimate
+      gross_margin:
+        text: 32% gross margin for Lineage, large public REIT/operator, last fiscal year (Multiples.vc public
+          comps); not an independent-warehouse figure
+        source_url: https://multiples.vc/public-comps/lineage-valuation-multiples
+        label: unlabeled
+      startup_capex:
+        text: $130-$350 per sq ft construction cost for new cold storage vs $85-$150 dry warehouse (Newmark
+          estimate via Gitnux); land/real-estate purchase excluded from per-sq-ft build figure as presented
+        source_url: https://gitnux.org/cold-storage-real-estate-industry-statistics/
+        label: estimate
+      working_capital:
+        text: 'unknown: no public working-capital benchmark for independent public refrigerated warehouses
+          found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no SDE/owner-earnings median for independent warehouses found; public REIT EBITDA
+          is not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 4.5x-8x EBITDA (median 6x) middle-market cold storage, advisor database table (Aria); real estate
+          often priced separately on cap rate/per pallet position
+        source_url: https://www.aria.net/industries/cold-storage-warehousing
+        label: estimate
+      seasonality:
+        level: moderate
+        note: Demand shifts with harvest/agricultural cycles and holiday food build, e.g. fall fruit/vegetable
+          loading (ColdChain3PL seasonal guide)
+        source_url: https://coldchain3pl.com/seasonal-cold-storage-demand-warehousing-strategies/
   CA:
     operators:
       count: 269
@@ -84,3 +126,37 @@ regions:
         licence need is activity-dependent
     recurring_revenue: 'yes'
     software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        source_url: null
