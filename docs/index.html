@@ -118,7 +118,7 @@ const SOURCES = [
   "../data/index.json", "data/index.json", "./index.json"
 ];
 const KNOWN = new Set(["slug","name","aliases","sector","region","operator_count",
-  "operator_label","skills","buyer","regulation","recurring_revenue","software_saturation",
+  "operator_label","skills","buyer","buyer_label","regulation","recurring_revenue","software_saturation",
   "boring_verdict","subreddits","file","check_unglamorous","check_needed_not_wanted",
   "check_steady_demand","check_physical_local_recurring_or_compliance","check_run_by_operators"]);
 const CHECKS = [["check_unglamorous","Unglamorous"],["check_needed_not_wanted","Needed"],
@@ -127,7 +127,7 @@ const CHECKS = [["check_unglamorous","Unglamorous"],["check_needed_not_wanted","
 const FILTERS = [
   ["region","Region"],["boring_verdict","Verdict"],["sector","Sector"],
   ["recurring_revenue","Recurring revenue"],["regulation","Regulation"],
-  ["software_saturation","Software saturation"],["skill","Software skill"]
+  ["software_saturation","Software saturation"],["buyer","Buyer"],["skill","Software skill"]
 ];
 let rows = [];
 const state = { q:"", sort:"name" };
@@ -217,7 +217,7 @@ function card(r){
       <dt>Recurring revenue</dt><dd>${val(r.recurring_revenue)}</dd>
       <dt>Regulation</dt><dd>${val(r.regulation)}</dd>
       <dt>Software market</dt><dd>${val(r.software_saturation)}</dd>
-      ${r.buyer ? `<dt>Buyer</dt><dd>${esc(r.buyer)}</dd>` : ""}
+      ${r.buyer && r.buyer !== "unknown" ? `<dt>Buyer</dt><dd>${esc(r.buyer)}</dd>` : ""}
       ${extra}
     </dl>
     <div class="checks">${checks}</div>
