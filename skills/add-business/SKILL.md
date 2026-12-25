@@ -120,6 +120,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 - [ ] Customer-acquisition fields are sourced or `unknown`; churn carries period and basis and no proxy was converted into a churn rate.
 - [ ] No suitability rating or personal judgment in the entry.
 - [ ] Only free public pages read by hand; no sign-ups, paid credits, bulk scraping or contacting people.
+- [ ] If this adds a region: the whole region row is researched, including per-niche `economics` (region currency) and `customer_acquisition`; those blocks are not all `unknown`, and no figure was copied from another region.
 - [ ] Index regenerated; validator passes; existing files unchanged except for an added region when that was the task.
 
 ## Adding a region
