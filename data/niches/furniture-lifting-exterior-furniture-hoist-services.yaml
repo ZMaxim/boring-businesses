@@ -48,24 +48,35 @@ boring:
   reason: 'Passes all five: physical trade service for moves and deliveries'
 regions:
   DE:
-    note: Software and pain evidence for this niche was recorded without a country. It is stored at the
-      top level and is not confirmed for Germany.
     operators:
       count: null
-      text: 'unknown: no public count found. Common specialist trade in Germany (Möbellift/Umzugslift).'
-      source_url: null
+      text: 'unknown: no credible standalone count of furniture-lifting/exterior hoist operators (Möbellift-/Außenaufzug-Anbieter)
+        in Germany was found; in Germany this is usually an add-on or rental-with-operator service of moving
+        companies (Umzugsunternehmen), clearance firms or equipment renters rather than a separately counted
+        trade. Proxy only, not this niche''s count: AMÖ described about 750 member firms from furniture/special
+        logistics and adjacent markets in its lobby-register entry, most of which are movers, not hoist-only
+        operators.'
+      source_url: https://www.lobbyregister.bundestag.de/suche/R006650
       label: unknown
     incumbent_software: ''
-    pain_signals: []
+    pain_signals:
+    - text: No German operator complaint specific to furniture-lifting/exterior furniture hoist services
+        was found in free public search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
     buyer:
       role: unknown
       text: 'unknown: software buyer not yet researched for DE'
       source_url: null
       label: unknown
     regulation:
-      level: unknown
-      note: ''
-    recurring_revenue: unknown
+      level: moderate
+      note: 'Germany: Gewerbeanmeldung, equipment safety/inspection and operator competence for the Möbellift/Außenaufzug,
+        liability insurance, and municipal traffic/parking-suspension permits (Halteverbotszone/Sondernutzung)
+        when set up on public streets; if combined with removals over the truck-weight threshold, GüKG rules
+        can also apply'
+    recurring_revenue: 'no'
     software_saturation: unknown
     economics:
       currency: EUR

@@ -410,3 +410,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no credible count of independent used-car dealers only (freie Gebrauchtwagenhändler)
+        in Germany was found in official/association sources checked; dealers overlap with workshops and
+        franchise trade in the available counts. Proxy only, not this niche''s count: ZDK reported 21,980
+        non-franchise-bound motor-trade firms (nicht fabrikatsgebundene Betriebe) for 2024 among firms with
+        turnover from 100,000 euros, including independent workshops as well as dealers.'
+      source_url: https://www.kfzgewerbe.de/kfz-gewerbe-individuelle-mobilitaet-darf-nicht-zum-luxus-werden
+      label: unknown
+    incumbent_software: 'Dealer software evidenced for free dealers (freie Händler) in Germany: carcuro,
+      Autaxo, AUTOMANAGER, CAR OFFICE and Autrado (stock, contracts, margin taxation under section 25a UStG,
+      DATEV); mobile.de and AutoScout24 are marketplaces/platforms, not back-office software'
+    pain_signals:
+    - text: The association of free motor dealers (BVfK) complained in 2026 about increasingly ruinous competition
+        through bait offers with hidden mandatory costs distorting price rankings and squeezing correct
+        dealers' margins
+      urls:
+      - https://www.bvfk.de/wp-content/uploads/2026/09/BVfK-Pressemeldung_17-9-2026_BVfK-beklagt-zunehmend-ruinoesen-Wettbewerb.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Germany: Gewerbeanmeldung and IHK membership; consumer warranty and distance-selling duties,
+        margin taxation (Differenzbesteuerung), anti-money-laundering records for cash deals, price-display
+        rules, and Meisterpflicht/HWK rules only if the dealer also runs a repair workshop; GoBD/E-Rechnung
+        applies'
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

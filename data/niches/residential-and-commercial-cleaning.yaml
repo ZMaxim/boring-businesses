@@ -430,3 +430,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 34289
+      text: 'Destatis Handwerkszählung 2024: 34,289 Gebäudereiniger (building cleaning) enterprises in Germany,
+        Anlage B1 zulassungsfrei; only enterprises with VAT returns and/or socially insured or marginal
+        (Minijob) employees in the reporting year, of whom 469,883 marginal employees were recorded in the
+        trade, so solo operators without such filings and undeclared work (Schwarzarbeit) are excluded.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: verified
+    incumbent_software: PlanD, Mendato, fortytools and CleanManager are German building-cleaning (Gebäudereinigung)
+      software for scheduling, time recording, payroll preparation and invoicing; generic Handwerkersoftware
+      such as HERO also targets cleaning firms.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'The BIV employers'' side justified its restrained wage offer by strained company finances:
+        declining orders, customers cutting services and rising social-security contributions, with most
+        surveyed firms reporting order declines in autumn 2026.'
+      urls:
+      - https://en.handwerksblatt.de/operational-management/gebaeudereiniger-tarifstreit-spitzt-sich-zu
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Gebäudereiniger is Anlage B1 (zulassungsfrei, Meister voluntary) under the Handwerksordnung
+        with HWK registration, but a generally binding Branchenmindestlohn above the statutory minimum and
+        extensive Minijob/social-insurance compliance apply.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
