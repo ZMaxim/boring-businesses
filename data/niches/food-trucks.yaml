@@ -257,61 +257,60 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazil figure for this field was found in the sources checked'
         source_url: null
         label: unknown
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting repeat purchase frequency'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazil figure was found in the sources checked; the only source found was not directly verifiable'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About R$150,000 to set up with a new vehicle, per Sebrae business-idea sheet (InfinitePay, 2026);
+          used-vehicle builds cost less
+        source_url: https://www.infinitepay.io/blog/food-truck
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$30,000-R$45,000 working-capital reserve, 20%-30% of investment per Sebrae recommendation (InfinitePay,
+          2026); reserve guidance
+        source_url: https://www.infinitepay.io/blog/food-truck
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Street, event and food-park locations (InfinitePay, 2026); location and event-led discovery
+        source_url: https://www.infinitepay.io/blog/food-truck
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-item street and event sales, with event participation fees in some formats (Serasa, 2026);
+          no customer contract
+        source_url: https://www.serasa.com.br/renda-extra/renda-extra-food-truck/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment mix example split across Pix, debit and credit with a blended payment fee (InfinitePay,
+          2026); point-of-sale payment
+        source_url: https://www.infinitepay.io/blog/food-truck
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   AR:

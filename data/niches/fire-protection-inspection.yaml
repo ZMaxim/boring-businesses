@@ -275,61 +275,64 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$35-R$45 level-II maintenance for common ABC extinguishers in a Belo Horizonte public tender
+          schedule (PNCP TJMG, 2026); per extinguisher, public-sector ceiling prices
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/21154554000113/compras/2026/313/arquivos/2
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Second-level extinguisher maintenance is annual and third-level generally every five years per
+          INMETRO (Ja Calculei, 2026); inspection cycle, recharge intervals vary
+        source_url: https://www.jacalculei.com.br/contabilidade-online/abrir-empresa-de-extintores/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 50%-70% gross margin on extinguisher recharge and maintenance (Tudo Facil, 2026); guide figure,
+          inputs cheap relative to service
+        source_url: https://tudofacil.app.br/app/bombeiro-facil
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$60,000-R$200,000 initial investment for fire-safety company, lean model R$60,000-R$90,000
+          (Tudo Facil, 2026); own INMETRO workshop at upper end
+        source_url: https://tudofacil.app.br/app/bombeiro-facil
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Working capital for four to six months should be 25%-30% of total investment (Tudo Facil, 2026);
+          guide guidance
+        source_url: https://tudofacil.app.br/app/bombeiro-facil
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Public tenders publish itemised extinguisher maintenance schedules (PNCP TJMG, 2026); institutional
+          procurement channel
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/21154554000113/compras/2026/313/arquivos/2
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Continued service contract for extinguisher and hose maintenance over a multi-month tender term
+          (PNCP TJMG, 2026); public contract example
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/21154554000113/compras/2026/313/arquivos/2
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Unit prices set in tender schedule per extinguisher type and service level (PNCP TJMG, 2026);
+          payment timing not stated in excerpt
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/21154554000113/compras/2026/313/arquivos/2
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   AR:
