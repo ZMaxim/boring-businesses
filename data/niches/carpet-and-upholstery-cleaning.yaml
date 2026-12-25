@@ -314,3 +314,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional de empresas de limpieza de alfombras y tapizados;
+        proxy no contado: 42 resultados en Páginas Amarillas para limpieza de tapizados, directorio incompleto
+        que mezcla tapizados de autos y empresas generales de limpieza, con oferta informal a domicilio
+        fuera del registro (unknown: no national count of carpet and upholstery cleaning firms was found;
+        uncounted proxy: 42 Páginas Amarillas results for upholstery cleaning, an incomplete directory mixing
+        car upholstery and general cleaning firms, with informal home-based supply outside it).'
+      source_url: https://www.paginasamarillas.com.ar/b/limpieza-de-tapizados
+      label: unknown
+    incumbent_software: 'Gremio Software — empresas de limpieza genérico argentino: abonos, turnos y facturación,
+      no específico de alfombras/tapizados (generic Argentine cleaning-company software: subscriptions,
+      shifts and invoicing, not carpet/upholstery-specific) https://gremiosoftware.lat/ar/software-para-empresas-de-limpieza/'
+    pain_signals:
+    - text: Una empresa argentina de limpieza reportó que en un día cualquiera falta cerca del 12 % de su
+        personal por vacaciones, enfermedad u otros motivos, obligando a cubrir reemplazos para no cortar
+        el servicio (an Argentine cleaning firm reported about 12% of staff absent on any given day for
+        holidays, illness or other reasons, forcing replacement cover to keep service running).
+      urls:
+      - https://www.limpro.com.ar/guias/personal-de-limpieza-propio-o-tercerizado/
+      flags:
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Habilitación comercial municipal, reglas laborales/convenio de maestranza si hay personal en
+        relación de dependencia y manejo seguro de productos químicos; no se evidenció licencia específica
+        del rubro (municipal business licensing, labour/cleaning-agreement rules if staff are employed and
+        safe chemical handling; no specific trade licence was evidenced).
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

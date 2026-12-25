@@ -316,3 +316,104 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional de contratistas eléctricos; proxy provincial no
+        contado: 33.660 instaladores electricistas habilitados en el registro ERSeP de Córdoba en 2020 (18.600
+        categoría I, 3.600 II y 11.460 III), cifra de personas habilitadas en una provincia, no de empresas
+        del país, con oferta informal fuera de registros (unknown: no national count of electrical contractors
+        was found; uncounted provincial proxy: 33,660 authorised electrical installers in Córdoba''s ERSeP
+        register in 2020, 18,600 category I, 3,600 II and 11,460 III, a headcount of authorised people in
+        one province, not firms nationally, with informal supply outside registers).'
+      source_url: https://www.lavoz.com.ar/ciudadanos/cordoba-en-tres-anos-electricistas-habilitados-certificaron-mas-de-300-mil-conexiones/
+      label: unknown
+    incumbent_software: 'COMERZO Oficios — plomería, gas y electricidad genérico de oficios: agenda, presupuestos,
+      órdenes y cobros (generic trades for plumbing, gas and electrical: scheduling, quotes, work orders
+      and payments) https://comerzo.com.ar/oficios; ServiPro — presupuestos y órdenes para electricistas
+      y técnicos, disponible en Argentina (quotes and work orders for electricians and technicians, available
+      in Argentina) https://servipro.ngsistemas.com/; BelloPOS — fontaneros/electricistas y reparaciones
+      del hogar genérico, versión Argentina (generic plumbers/electricians and home repairs, Argentina version)
+      https://bellopos.app/es-ar/industries/home-services/'
+    pain_signals:
+    - text: La escasez de trabajadores técnicos calificados, incluidos electricistas matriculados, eleva
+        costos y tiempos de los servicios del hogar mientras la oferta informal amplía la dispersión de
+        precios (shortages of qualified technical workers, including licensed electricians, raise home-service
+        costs and waits while informal supply widens price dispersion).
+      urls:
+      - https://www.infobae.com/economia/2026/02/01/la-escasez-de-trabajadores-tecnicos-calificados-eleva-los-costos-de-servicios-basicos-para-el-hogar/?outputType=amp-type
+      flags: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Regulación provincial/municipal y de distribuidoras: registros de instaladores habilitados
+        como el ERSeP de Córdoba bajo la Ley 10.281 de seguridad eléctrica, certificación de instalaciones
+        y habilitaciones de obra; no se evidenció una matrícula nacional única (provincial/municipal and
+        distributor regulation: authorised-installer registers such as Córdoba ERSeP under electrical-safety
+        Law 10,281, installation certification and works permits; no single national licence was evidenced).'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

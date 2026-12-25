@@ -315,3 +315,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of escuelas/academias de manejo (driving schools) was found, and
+        informal instruction is widespread so authorised lists understate the market. Proxy only, not this
+        niche''s count: ACACOBA (Asociación de Academias de Conductores de Buenos Aires) counted about 400
+        unlicensed (''truchas'') schools around Buenos Aires in 2017 against 39 recognised/authorised in
+        CABA at that time.'
+      source_url: https://www.cronista.com/autos/la-informalidad-en-las-escuelas-de-conducir-un-tema-que-preocupa/
+      label: unknown
+    incumbent_software: 'GENESIS (La Plata agency system for autoescuelas/motoescuelas: cursos split into
+      turnos by instructor/vehicle, señas/saldos, WhatsApp AI) verified on its opened site; no other Argentine
+      driving-school system was verified on an opened page, and generic scheduling tools are not counted
+      here.'
+    pain_signals:
+    - text: The Buenos Aires driving-academy association and road-safety specialists complained in 2017
+        that unlicensed escuelas de manejo proliferate without basic teaching regulation, while authorised
+        academies must meet habilitación, instructor-matrícula, dual-control vehicle and insurance requirements.
+      urls:
+      - https://www.cronista.com/autos/la-informalidad-en-las-escuelas-de-conducir-un-tema-que-preocupa/
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Local (municipal/provincial/CABA) habilitación, ANSV framework including RENATEDU registration
+        of escuelas de seguridad vial, instructor matrícula with aptitude exam renewed periodically, dual-command
+        vehicles with teaching insurance and periodic technical inspection; enforcement and curricula vary
+        by jurisdiction.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

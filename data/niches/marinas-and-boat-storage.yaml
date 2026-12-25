@@ -314,3 +314,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of marinas/guarderías náuticas (boat-storage yards) was
+        found in INDEC/OEDE/ARCA/CAME/Prefectura or association sources in free search. Proxy only, not
+        this niche''s count: La Capital reported in 2013 that the Rosario metropolitan area had about 13
+        guarderías and almost 20 clubes náuticos, with 11,000 Prefectura-registered motor/sail craft plus
+        9,500 kayaks/piraguas stored in clubs and guarderías; that local definition excludes the Buenos
+        Aires delta and the rest of the country, club-only storage, informal shore storage and unregistered
+        craft, so it cannot be scaled nationally.'
+      source_url: https://www.lacapital.com.ar/la-ciudad/el-parque-nautico-rosario-ya-suma-veinte-mil-embarcaciones-n428078.html
+      label: unknown
+    incumbent_software: 'MiBarco.Online (Argentine, verified on its opened site: guarderías/marinas/amarraderos,
+      camas and amarras, monthly charges, electronic invoicing, debtor/access control; vendor claims 26
+      guardería clients and 6,761 camas/amarras) https://tindat-technologies.com.ar/MiBarcoOnline/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: 'Rosario operators and authorities described storage capacity lagging a fast-growing fleet:
+        about 13 guarderías and almost 20 nautical clubs served some 20,500 registered and paddle craft
+        in the metropolitan area in 2013, with Prefectura stepping up documentation, safety-kit and alcohol
+        controls (paraphrased).'
+      urls:
+      - https://www.lacapital.com.ar/la-ciudad/el-parque-nautico-rosario-ya-suma-veinte-mil-embarcaciones-n428078.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación for the yard/club plus Prefectura Naval Argentina navigation, safety
+        and registration rules for craft and operators; waterfront/fondeadero concessions, fire and environmental
+        rules and local safety-signage ordinances can apply depending on jurisdiction. Tax registration
+        (ARCA/monotributo or responsable inscripto) as for other businesses.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

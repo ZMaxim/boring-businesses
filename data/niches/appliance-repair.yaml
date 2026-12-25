@@ -306,3 +306,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional específico de talleres/técnicos de reparación de
+        electrodomésticos en fuentes oficiales, OEDE/ARCA o cámaras; el rubro amplio comercio y reparaciones
+        y los servicios técnicos autorizados por marca son proxies no contados y gran parte del oficio puede
+        ser informal o a domicilio (unknown: no specific national count of appliance-repair shops/technicians
+        was found in official, OEDE/ARCA or chamber sources; broad commerce-and-repairs and brand-authorised
+        services are uncounted proxies and much of the trade may be informal or home-based).'
+      source_url: null
+      label: unknown
+    incumbent_software: 'SST 2.5 — servicio técnico genérico aplicable a electrodomésticos: órdenes, stock,
+      caja y factura ARCA (generic repair-shop system applicable to appliances: work orders, stock, cash
+      and ARCA invoicing) https://www.ts-sistemas.com.ar/tecnico/sistema-para-taller.html; PuntoOut — servicio
+      técnico y talleres genérico: órdenes, repuestos, turnos y factura ARCA (generic repair shops: orders,
+      parts, appointments and ARCA invoicing) https://puntoout.com.ar/soluciones/servicio-tecnico-y-talleres;
+      FASTaller — talleres de reparación genérico, incluye electrodomésticos (generic repair workshops,
+      including appliances) https://www.reparando.com.ar/index.php'
+    pain_signals:
+    - text: No Argentine operator complaint specific to Appliance repair was found in free public search;
+        US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Habilitación comercial municipal y reglas de defensa del consumidor sobre presupuesto, garantía
+        del servicio y repuestos; trabajos de gas/electricidad y servicios autorizados de marca pueden exigir
+        matrícula o autorización específica (municipal business licensing and consumer rules on quotes,
+        service warranty and parts; gas/electrical work and brand-authorised service may require specific
+        licensing or authorisation).
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

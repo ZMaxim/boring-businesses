@@ -316,3 +316,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 12000
+      text: 'Alberto Príncipe, head of the Chamber of Automotive Commerce (Cámara del Comercio Automotor),
+        quoted in October 2021: the used-car market is made up of 12,000 agencies across the country; the
+        figure is for agencies and excludes sales between private parties and informal resale without premises,
+        with no published methodology.'
+      source_url: https://www.nortecorrientes.com/172180-asimetrias-que-llegan-sobre-ruedas
+      label: unlabeled
+    incumbent_software: deConcesionarias, an Argentine platform for independent multi-brand used-car agencies
+      (agencias multimarca de usados) with pricing by licence plate, multi-posting on more than 20 channels
+      including Mercado Libre, lead e-CRM from WhatsApp and portals, digital inspection and administration/processing
+      of the deal https://deconcesionarias.com.ar/agencias-multimarca.html
+    pain_signals:
+    - text: The Chamber of Automotive Commerce (Cámara del Comercio Automotor) noted at the end of 2025
+        that, despite record used-car sales, financing remains outside adequate levels and improving access
+        to credit at appropriate rates is the main challenge for agencies.
+      urls:
+      - https://www.ellitoral.com/economia/autos-usados-cca-mercadoautomotor-ventas-financiacion-volkswagengol-record_0_PyST3avzyB.html
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal commercial licensing of the showroom, ARCA tax registration and registration as a
+        habitual trader in the purchase and sale of used motor vehicles (comerciante habitualista en compraventa
+        de automotores usados) with ARCA/DNRPA, registry transfer of each unit and statutory consumer-protection
+        warranty on the used car sold.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

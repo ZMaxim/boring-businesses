@@ -312,3 +312,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of food-truck operators (emprendimientos gastronómicos
+        móviles) was found; licensing is municipal/provincial, so no single registry was located. Proxy
+        only, not this niche''s count: AMEGAM, the Mendoza mobile-gastronomy association (Asociación de
+        Emprendimientos Gastronómicos Móviles), says on its current association page that it groups more
+        than 30 food trucks in Mendoza province alone; that excludes non-members, other provinces and informal
+        carts (carritos informales), which would understate a national total.'
+      source_url: https://www.amegam.org.ar/la-asociacion
+      label: unknown
+    incumbent_software: Quinube, SimpleBar and OMBU FoodTruck POS (punto de venta para food trucks), evidenced
+      on Argentine vendor pages aimed at food trucks and small food businesses (negocios gastronómicos)
+    pain_signals:
+    - text: In Buenos Aires City, food-truck operators (rodados gastronómicos) were reported in 2020 to
+        hold permits for closed public/private events but not for trading on the public street (vía pública),
+        despite the 2016 Law 5707 framework; the association president linked weak neighbourhood demand
+        to customers tiring of the same offer.
+      urls:
+      - https://www.conozcabuenosaires.com.ar/noticias2020/food_tracks.html
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal/provincial food-vehicle licensing (habilitación de vehículos gastronómicos), food-handler
+        training (curso de manipulación de alimentos), vehicle inspection (VTV) and, for street trading,
+        a separate precarious public-space use permit (permiso particular de uso precario); in Buenos Aires
+        City this is Law 5707/2016, and other municipalities may restrict trucks to fairs, events or private
+        sites.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

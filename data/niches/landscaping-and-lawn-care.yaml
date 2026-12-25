@@ -320,3 +320,104 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 526
+      text: 'A December 2026 Argentine business directory lists 526 firms under servicios de jardinería
+        y mantenimiento de espacios verdes (gardening and green-space maintenance services) out of 298,424
+        firms in 300 rubros (categories). This is the closest formal-firm category, but it is a directory
+        count, not an INDEC/OEDE/ARCA official total: it excludes informal jardineros (gardeners), cuenta
+        propia (self-employed) crews, viveros (nurseries) that also landscape, and paisajistas (landscape
+        designers) classified under architecture/engineering.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unlabeled
+    incumbent_software: Arbora Grounds' opened Argentine site shows a client portal/plataforma (platform)
+      with site inventory, visit history, photos, requests and reports for barrios, clubes e instituciones
+      (neighbourhoods, clubs and institutions) under monthly abono (retainer) contracts. No widely adopted
+      Argentine landscaping/lawn-care SaaS was verified; generic (labelled generic) Emplag technical-services
+      software was verified on its opened page.
+    pain_signals:
+    - text: In Tandil in November 2026 the municipality said its own crews could not keep up (no damos abasto)
+        with grass cutting and urban tree care after El Niño rains, private prestadores (providers) also
+        had full agendas, and it moved to contracting many local firms/cooperatives at once instead of one
+        central contractor.
+      urls:
+      - https://www.eleco.com.ar/ecotv/el-municipio-lanzara-un-concurso-de-precios-para-sumar-cuadrillas-y-atender-la-demanda-de-corte-de-pasto
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No national landscaper licence was found. Municipal habilitación (permit), tax registration
+        and labour rules apply; formal green-space employers sit under CCT 653/12 with the Sindicato de
+        Jardineros y Parquistas (gardeners'/park-keepers' union) and Cámara Empresaria de Espacios Verdes
+        (green-spaces business chamber). Poda (tree pruning) of public trees, phytosanitary product application,
+        irrigation/water rules and consorcio/barrio (building/gated-community) rules are local and can require
+        permits or matriculated agronomists for design/plant-health sign-off.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

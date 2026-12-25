@@ -310,3 +310,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no current national count of lavaderos de autos (car washes) was found, and the sector
+        has a large informal segment that registries understate. Proxy only, not this niche''s count: CALAMA
+        (Cámara Argentina de Lavado Automático y Manual de Autos) put about 800 locales in CABA plus Gran
+        Buenos Aires in 2018, a metropolitan figure that excludes the rest of the country and informal/street
+        washing.'
+      source_url: https://www.iprofesional.com/actualidad/280405-lavar-el-auto-en-tiempos-de-crisis-sector-afectado-por-la-suba-de-tarifas
+      label: unknown
+    incumbent_software: 'Several Argentine lavadero systems evidenced: Washfy (Argentine app for turnos,
+      caja and lavador commissions) verified on its opened comparison page, which also lists Washa, Carwash360,
+      MI Lavadero, Aquapp, Izath and Control Carwash; WashPro was found in Spanish search.'
+    pain_signals:
+    - text: CALAMA's manager complained in 2018 that formal lavaderos compete with unregistered home/street
+        washers who charge no factura, pay no taxes or utility tariffs and skip waste-disposal rules, while
+        most formal sites themselves keep staff off the books (personal en negro).
+      urls:
+      - https://www.iprofesional.com/actualidad/280405-lavar-el-auto-en-tiempos-de-crisis-sector-afectado-por-la-suba-de-tarifas
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Municipal habilitación as a comercio/lavadero, with local rules on water use, drainage/efluentes
+        (effluent, oil interceptors) and waste; labour and tax registration are the main formalisation burden.
+        No national licence.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

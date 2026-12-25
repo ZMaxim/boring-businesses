@@ -317,3 +317,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of talleres metalmecánicos/tornerías doing job-shop work was found;
+        they sit inside the broader metalmecánica industry. Proxy only, not this niche''s count: CAMIMA
+        (Cámara de la Pequeña y Mediana Industria Metalúrgica Argentina), reported September 2026, put active
+        empresas metalmecánicas at 11,983 in April 2026 (234,100 jobs), down 4.1% year on year — all metalworking
+        firms including autopartes, agricultural machinery, appliances and structural metal, so job shops
+        are an unstated subset; the article does not state the registry basis, and informal/unregistered
+        talleres are not captured.'
+      source_url: https://elmonterizo.com/el-305-de-caida-en-un-sector-clave-de-la-metalurgica-que-esta-pasando-con-los-empleos
+      label: unknown
+    incumbent_software: 'Generic industrial ERP, verified on an opened Argentine page: Aries Consulting
+      implements Odoo for fábricas y pymes industriales including metalúrgicas (órdenes de fabricación,
+      work-centre operations, costing, ARCA e-invoicing). No job-shop/tornería-specific Argentine package
+      was verified; quoting and machine scheduling appear served by generic ERP/MRP plus spreadsheets.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CAMIMA figures reported in 2026 show metalmecánica pyme production down 10.9% year on year in
+        the first seven months of 2026 and the active-firm count falling, with weak internal demand and
+        import competition squeezing prices — the demand environment Argentine job shops sell into (2026,
+        chamber data via press).
+      urls:
+      - https://elmonterizo.com/el-305-de-caida-en-un-sector-clave-de-la-metalurgica-que-esta-pasando-con-los-empleos
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal/provincial habilitación industrial (zoning, fire safety), SRT occupational-risk rules
+        for machinery, and provincial environmental requirements for metalworking effluents, oils and scrap;
+        UOM metalworkers' collective agreement applies to employees. No national job-shop licence, but industrial
+        habilitación is a real gate.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

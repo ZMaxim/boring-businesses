@@ -326,3 +326,106 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de pileteros ni de empresas de mantenimiento
+        de piscinas con rutas. Proxy más cercano, no es el conteo del nicho: Dir.ar, base 2026 (v96) de
+        fuentes públicas (Maps, Páginas Amarillas, cámaras, OpenStreetMap, relevamiento propio), lista 347
+        empresas B2B de limpieza cuyos servicios incluyen piscinas junto a oficinas, consorcios, limpieza
+        industrial y tanques; no separa pileteros, excluye al piletero informal/estacional típico que trabaja
+        por abono mensual sin empresa visible y puede contener datos antiguos (unknown: no Argentine count
+        of pool-service route operators was found; closest proxy is 347 B2B cleaning firms whose services
+        include pools, excluding informal seasonal pileteros).'
+      source_url: https://dir.ar/producto/base-limpieza-y-ambiental-argentina/
+      label: unknown
+    incumbent_software: Sin software argentino específico de rutas de pileteros verificado en página abierta;
+      Rio es un sistema en español específico para empresas de mantenimiento de piscinas (contratos, programación/rutas,
+      lecturas de agua, portal del cliente) sin evidencia argentina en su página abierta (Spanish-language
+      pool-specific system, no Argentine evidence on opened page, labelled generic/non-AR) https://riocare.app/es
+      ; PoolXpert de Piscina Natural (Quilmes) automatiza dosificación/monitoreo de la pileta, no gestiona
+      rutas de servicio.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: La AFIP detectó en el Operativo Verano 2023 un 45 % de empleo informal en parques acuáticos
+        y piletas de la Costa Atlántica bonaerense (27 de 62 empleados relevados con irregularidades) y
+        más informalidad en piletas del oeste bonaerense, señal de la precariedad estacional del trabajo
+        en piletas (paraphrased; pool-sector labour informality, related to piletero routes).
+      urls:
+      - https://grupolaprovincia.com/amp/51850/la-afip-detecto-informalidad-laboral-en-parques-acuaticos-y-piletas-de-la-costa-
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Principalmente inscripción fiscal ARCA/monotributo y habilitación municipal si hay local; piletas
+        públicas/comerciales y de consorcios suman normas provinciales/municipales de sanidad, seguridad
+        y guardavidas para el establecimiento, y el manejo de cloro/químicos exige recaudos de higiene y
+        seguridad laboral (mainly tax registration and municipal licensing; public/commercial pools add
+        provincial/municipal health and safety rules for the facility).
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

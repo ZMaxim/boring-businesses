@@ -311,3 +311,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of limousine and private-chauffeur operators (operadores
+        de limusinas y chofer privado) was found; that form is marginal and the closest equivalent is the
+        remís agency (agencia de remises) — car-with-driver hire licensed by each municipality, grouped
+        in ATAR, CAAR and Farem — with no consolidated national register, with executive transfers and app
+        drivers outside the remís register.'
+      source_url: https://www.ambito.com/informacion-general/remiseros-piden-mas-controles-las-apps-viajes-y-alertan-las-licencias-conductores-n6178001
+      label: unknown
+    incumbent_software: Colaby, an Argentine SaaS platform for taxi and remís dispatch centres (centrales
+      de taxis y remises) with its own app for passengers and drivers, dispatch and assignment of vehicles,
+      GPS, WhatsApp and corporate accounts with monthly settlement https://www.colaby.com.ar/software-taxis-remises-argentina
+    pain_signals:
+    - text: ATAR, CAAR and Farem denounced in 2025 illegal competition from apps that use unregistered private
+        cars and unlicensed drivers, aggravated by the increase in fuel and inputs and high interest rates
+        for renewing units, and asked for controls to be reactivated and licensing sped up.
+      urls:
+      - https://www.ambito.com/informacion-general/remiseros-piden-mas-controles-las-apps-viajes-y-alertan-las-licencias-conductores-n6178001
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Municipal/provincial regulation of the remís: licensing of the agency, the vehicle and the
+        driver — in CABA, the RUREM register and remís ordinance with vehicle age and specification requirements
+        — professional driving licence, passenger-transport insurance and tax registration; interjurisdictional
+        and airport transfers add jurisdictional controls.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

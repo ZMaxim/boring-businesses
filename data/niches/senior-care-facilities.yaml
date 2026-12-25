@@ -334,3 +334,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 3800
+      text: 'LA NACION (2020), citando al defensor de la Tercera Edad Eugenio Semino: unas 3.800 residencias
+        para mayores con existencia visible en Argentina y una estimación de otras 2.000 funcionando sin
+        permisos; excluye del conteo esas estimadas sin habilitación y no es un registro oficial nacional
+        (LA NACION, 2020, citing older-adults ombudsman Eugenio Semino: about 3,800 visible senior residences
+        in Argentina plus an estimated 2,000 operating without permits; the count excludes those estimated
+        unlicensed homes and is not an official national register).'
+      source_url: https://www.lanacion.com.ar/sociedad/coronavirus-argentina-advierten-que-como-otras-partes-nid2354921/
+      label: estimate
+    incumbent_software: 'MUBA GCS — gestión de residencias geriátricas argentinas: residentes, camas, enfermería,
+      facturación y cobros (Argentine senior-residence management: residents, beds, nursing, billing and
+      collections) https://muba.app/; Gentrix — software argentino para residencias geriátricas, reportes
+      PAMI/IOMA (Argentine senior-residence software, PAMI/IOMA reports) https://www.gentrix.ar/; Inforint
+      AM — residencias de adultos mayores, historia clínica, medicación y factura ARCA (senior residences,
+      clinical history, medication and ARCA invoicing) https://www.inforintam.com.ar/'
+    pain_signals:
+    - text: Un hogar de Paraná reclamó a PAMI una recomposición arancelaria de emergencia del 50 % porque
+        salarios y servicios absorben sus ingresos y acumula un déficit mensual, con cámaras del sector
+        considerando insuficientes los aumentos otorgados (a Paraná home sought a 50% emergency PAMI fee
+        increase because wages and services absorb its income and it runs a monthly deficit, with sector
+        chambers calling granted increases insufficient).
+      urls:
+      - https://0343.com.ar/parana/las-consecuencias-del-ajuste-el-hogar-san-vicente-de-paul-reclama-al-pami-un-aumento-del-50-para-evitar-su-cierre_1797490680
+      flags: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Habilitación y controles provinciales/municipales de salud pública, inspecciones, dotación y
+        registros de enfermería/medicación; ser prestador PAMI suma convenios, auditoría y aranceles fijados
+        nacionalmente (provincial/municipal public-health licensing and inspections, staffing and nursing/medication
+        records; PAMI provider status adds contracts, audit and nationally set fees).
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

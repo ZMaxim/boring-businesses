@@ -321,3 +321,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: the US-style notary loan-signing agent category does not exist as a separate counted
+        occupation in Argentina; mortgage/property signing is done by escribanos, law graduates who matriculate
+        in a provincial Colegio de Escribanos and must win a state-granted registro notarial by concurso
+        público, with territorial competence. Proxy only, not a national count: Córdoba''s colegio president
+        said in June 2026 the province had 700-750 escribanos; that excludes the other 23 jurisdictions,
+        adscriptos'' separate status is not broken out, and informal signing intermediaries are not a legal
+        category.'
+      source_url: https://puntoapunto.com.ar/lasagna-la-tecnologia-cambia-los-procesos-pero-no-reemplaza-la-funcion-del-escribano
+      label: unknown
+    incumbent_software: 'Argentine escribanía systems verified on opened pages: Notari (presupuestos with
+      provincial sellos/Registro/Caja/honorarios, escritura tracking to inscripción, ARCA invoicing, UIF
+      reporting) markets to escribanías nationwide; search also surfaced iNOTARY and Legal GHITS for notarial
+      document/AI workflows. These serve escribanos, not loan-signing agents, who are absent as a category.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine notarial-software vendor pitches against missed certificate expiries and the 45-day
+        deadline to present escrituras to the Registro, plus manual fee/stamp calculations by province —
+        vendor-described deadline and calculation pain in escribanías (2026, vendor page).
+      urls:
+      - https://notari.ar/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Escribanos exercise fe pública delegated by the state: law degree, matriculation in the provincial
+        Colegio de Escribanos, access to a registro notarial only by concurso público, territorial competence,
+        protocol/folio rules, provincial fee scales, and UIF anti-money-laundering duties as sujetos obligados.
+        There is no light-touch notary-public commission as in the US.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

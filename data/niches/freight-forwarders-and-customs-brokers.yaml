@@ -327,3 +327,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: for the combined niche, Infobae (2024) reported that AAACI had more than 325 registered
+        members and that an estimated more than 500 international cargo agents (agentes de carga internacional)
+        operate in the country, many informally; that proxy excludes customs brokers (despachantes de aduana)
+        as separate professionals, whom the Centre of Customs Brokers (Centro de Despachantes de Aduana)
+        put at more than 5,000 in 2024, so it is not the count for the combined niche.'
+      source_url: https://www.infobae.com/movant/2024/12/19/freight-forwarders-reinventarse-o-desaparecer/
+      label: unknown
+    incumbent_software: Alpha 2000, an Argentine ecosystem for customs brokers (despachantes) and foreign
+      trade with a connection to Customs' MARIA/MALVINA System (Sistema MARIA/MALVINA de la Aduana), tariff
+      classification, clearance automation, electronic invoicing and digital archiving of files for 10 years,
+      as a provider authorised by ARCA https://alpha2000.com.ar/seccioncomex
+    pain_signals:
+    - text: The Centre of Customs Brokers (Centro de Despachantes de Aduana) warned in 2024 that Decree
+        70/2023 (DNU 70/2023), by allowing importers and exporters to declare without a customs broker,
+        reduces the activity to its minimum expression and leaves the title empty, despite maintaining their
+        character as auxiliaries of the customs service, and filed an amparo (injunction).
+      urls:
+      - https://www.rionegro.com.ar/economia/preocupacion-alertan-que-una-profesion-podria-desaparecer-a-causa-del-dnu-de-milei-3341588/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Customs Code (Código Aduanero) and ARCA/Customs: registration as a customs transport agent
+        (agente de transporte aduanero) for the forwarder, licence (matrícula) and competency exam for the
+        customs broker, guarantees, books and liability as an auxiliary of the customs service and as a
+        reporting subject before the UIF; since Decree 70/2023 (DNU 70/2023), the importer/exporter may
+        also declare on their own behalf or through an authorised person, which deregulated mandatory intervention
+        without eliminating the registers.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

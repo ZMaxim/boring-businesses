@@ -320,3 +320,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: there is no separate Argentine tax-preparer registry;
+        tax liquidation (IVA, Ganancias, Bienes Personales, Ingresos Brutos, Monotributo) is done by contadores/estudios
+        contables. FACPCE was reported in December 2026 as representing more than 170,000 matriculated economic-sciences
+        professionals (contadores, economistas, administradores, actuarios) across the 24 provincial consejos
+        — a floor for licensed individuals, not small tax-preparation firms; it includes non-tax and salaried
+        professionals and excludes unmatriculated gestores/informal preparers.'
+      source_url: https://ahoracalafate.com.ar/amp/68302/el-calafate-reunira-a-los-consejos-profesionales-de-ciencias-economicas-de-todo-
+      label: unknown
+    incumbent_software: 'Same crowded Argentine contable stack as accounting firms, verified on an opened
+      page: Tango Gestión, Bejerman ERP, Xubio and Colppy cover liquidación de impuestos, ARCA facturación
+      electrónica, libros IVA and sueldos for estudios contables and pymes, alongside ARCA''s own filing
+      applications. No separate consumer tax-prep software category was verified.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine estudio contable describes tax work as monthly calculation and presentation before
+        each vencimiento plus annual declaraciones juradas, with intimaciones/requerimientos from ARCA or
+        provincial rentas to answer and annual filings often charged outside the monthly abono — deadline
+        and scope pain (2026, vendor page).
+      urls:
+      - https://calim.com.ar/que-hace-estudio-contable/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Tax advice/filing is not a separately licensed preparer trade; reserved signing (balances/certificaciones)
+        requires a contador público matriculated in the provincial Consejo Profesional, filings are made
+        to ARCA (ex AFIP) and provincial rentas under the taxpayer's clave fiscal or authorised contador,
+        and monotributo/recategorización rules drive much small-client work.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -317,3 +317,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no public count of active local courier and last-mile operators (operadores de mensajería
+        local y última milla) in Argentina was found; there is a register of postal providers (prestadores
+        postales) with ENACOM, but since Decree 1005/2024 and ENACOM Resolution 935/2025 registration is
+        a free sworn declaration with no prior licensing and individuals may also carry out urban messaging,
+        so the active universe — including informal and platform couriers — does not emerge from a published
+        register.'
+      source_url: https://www.argentina.gob.ar/noticias/el-gobierno-moderniza-el-regimen-postal-mas-simple-digital-y-transparente
+      label: unknown
+    incumbent_software: QuadMinds, SimpliRoute, Drivin and Zipnova, route-optimisation and last-mile delivery
+      management platforms used in Argentina, with dispatch planning, real-time tracking, driver app and
+      proof of delivery https://www.quadminds.com/blog/mejores-apps-logistica-entrega-argentina/
+    pain_signals:
+    - text: The Association of Mail Companies (Asociación de Empresas de Correo) reported that its cost
+        indices rose on average 150.6% in 2024, above inflation, with last mile growing 145.7% and labour
+        182.2%, and warned that postal deregulation increases competition and forces companies to review
+        their sustainability.
+      urls:
+      - https://aaaci.org.ar/logistica-impacto-en-los-costos-logisticos-de-la-ultima-milla/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Since 2024/2025, free declarative registration as a postal provider (prestador postal) with
+        ENACOM via Remote Procedures (Trámites a Distancia), with no requirement for facilities, vehicles
+        or declared staff, with annual statistical reporting, an obligation to compensate for loss or damage
+        and ARCA tax registration; urban messaging may be carried out by an individual and freight transport
+        by vehicle adds cargo licensing depending on jurisdiction.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

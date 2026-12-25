@@ -335,3 +335,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de empresas de poda/extracción de árboles
+        ni de arboristas; los registros de podadores autorizados son municipales. Proxy más cercano, no
+        es el conteo del nicho: el Directorio de empresas por rubro (diciembre de 2026) lista 526 empresas
+        de servicios de jardinería y mantenimiento de espacios verdes, sin separar poda de altura/arboricultura;
+        excluye podadores informales y municipales/contratistas de arbolado público no clasificados como
+        jardinería (unknown: no Argentine national count of tree-service firms was found, as authorised-pruner
+        registers are municipal; closest proxy is 526 gardening/green-space firms with no tree-work split,
+        excluding informal pruners).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Sin software argentino específico de poda/arboricultura verificado en página abierta;
+      Emplag, plataforma genérica de servicios técnicos (visitas, rutas, inventario, facturación AFIP),
+      verificada en su página abierta (generic technical-services platform, labelled as such) https://emplag.com/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: La Municipalidad de Salta advirtió que podar o extraer árboles de la vía pública sin autorización
+        municipal (Ordenanza 15.675) expone a multas desde $170.000 para personas físicas y desde $3,4 millones
+        para empresas, y que el trabajo debe hacerlo personal idóneo del registro de podadores autorizados
+        (paraphrased; permit/fine friction for tree work).
+      urls:
+      - https://prensa.municipalidadsalta.gob.ar/las-multas-por-poda-o-extraccion-de-arboles-no-autorizada-arrancan-desde-los-170-mil/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Ordenanzas/leyes provinciales y municipales de arbolado público: autorización previa para poda/extracción
+        en vía pública, registro municipal de podadores autorizados con capacitación, temporadas y límites
+        técnicos de poda en varias jurisdicciones, multas elevadas, más inscripción fiscal ARCA, ART/seguros
+        y seguridad en altura con motosierra (municipal/provincial urban-tree rules, authorised-pruner registers,
+        permits, seasonal limits, fines, ART and height/chainsaw safety).'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

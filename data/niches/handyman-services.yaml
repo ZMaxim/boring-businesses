@@ -328,3 +328,105 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of handyman/arreglos generales (general-repairs) operators was
+        found; the trade is labelled mantenimiento del hogar (home maintenance), arreglos generales (general
+        repairs) or pequeños arreglos (small repairs) and overlaps plomeros, electricistas, pintores y carpinteros
+        (plumbers, electricians, painters and carpenters). Proxy only, not this niche''s count: a December
+        2026 Argentine business directory lists 1,390 firms under servicios relacionados con la construcción
+        (construction-related services) out of 298,424 firms in 300 rubros (categories); it is broader than
+        handyman work and excludes informal cuenta propia (self-employed) operators, who dominate small
+        home repairs.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Muovi's opened 2026 Argentine comparison lists Muovi, HomeSolution, Clickie and
+      MercadoLibre Servicios as channels for mantenimiento del hogar (home maintenance), with photo-based
+      requests, quotes, reviews and, on Muovi, identity/background/matrícula (licence) badges and PDF quotes/invoices.
+      Staberman and Emplag (opened pages) sell generic home/technical-services management software; no handyman-only
+      Argentine back-office standard was verified.
+    pain_signals:
+    - text: Muovi's Argentine guide for mantenimiento del hogar (home maintenance) says a twenty-minute
+        arreglo (repair) does not justify a long trip, so the day only pays if several small jobs are bundled
+        into one visit, and operators must choose hourly-with-minimum versus fixed-per-repair pricing to
+        cover travel, tools and dead time.
+      urls:
+      - https://www.muovi.com.ar/blog-pro/apps-para-conseguir-clientes-mantenimiento-del-hogar/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'No general handyman licence was found. Tax registration and consumer-protection rules apply,
+        but regulated sub-trades keep their own rules inside a handyman visit: gas only by gasista matriculado
+        (licensed gas installer), electrical sign-off/habilitation where the jurisdiction requires it, and
+        municipal habilitación (permit) for premises. Platforms may verify identity, antecedentes (background)
+        and matrícula (licence) where applicable.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

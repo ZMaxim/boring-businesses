@@ -329,3 +329,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 54661
+      text: 'SSN (Superintendencia de Seguros de la Nación) Canales de Venta report for exercise 2024-2025,
+        reported May 2026: 53,545 Productores Asesores de Seguros (PAS) personas físicas plus 1,116 sociedades
+        de productores (producer companies/brokers) registered, summed here to 54,661 independent intermediaries;
+        definition excludes direct insurer sales and agentes institorios (banks etc.), and registered PAS
+        include some with minimal production.'
+      source_url: https://100seguro.com.ar/pas-y-brokers-siguen-dominando-la-venta-de-seguros-concentran-el-70-del-mercado/
+      label: unlabeled
+    incumbent_software: 'Woker (Argentine multicotizador/gestor de cartera for productores y brokers), PASAP,
+      Risk AI, Portal PAS and AseguraSimple all target Argentine PAS/brokers with multi-insurer quoting,
+      policy/renewal/collections management and SSN Rúbrica support, evidenced in Spanish search results;
+      Woker page: https://woker.ar'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: An Argentine productor only earns commission when the insurer actually collects the premium,
+        so every rejected debit means lost income and a client at risk of losing cover, forcing constant
+        cuota-chasing and monthly commission reconciliation across insurers (Ley 22.400 practice, paraphrased).
+      urls:
+      - https://portalpas.com/guias/comisiones-productor-de-seguros
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Argentina: SSN-regulated under Ley 22.400 — matrícula in the SSN register after course and
+        competency exam, annual derecho, continuing training (PCC), digital Rúbrica records of operations
+        and collections, premium-remittance deadlines, UIF duties for life/savings lines, and sanctions
+        up to cancellation of registration.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

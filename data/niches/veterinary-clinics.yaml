@@ -309,3 +309,105 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 8500
+      text: 'MOTIVAR (2011, relevamiento iniciado en 2010 con colegios/consejos provinciales y Asociación
+        de Ideas SRL): estimación de cerca de 8.500 comercios veterinarios con atención y venta al público
+        en Argentina; es una estimación sectorial antigua, no un registro oficial vigente, y puede incluir
+        pet shops con atención (MOTIVAR, 2011, survey begun in 2010 with provincial colleges/councils and
+        Asociación de Ideas SRL: an estimate of about 8,500 veterinary businesses serving and selling to
+        the public in Argentina; an old sector estimate, not a current official register, and may include
+        pet shops with care services).'
+      source_url: https://www.motivar.com.ar/2011/02/los-medicos-veterinarios-tambien-tuvieron-su-censo-2/amp
+      label: estimate
+    incumbent_software: 'VetPanel — veterinarias argentinas: turnos, historia clínica, stock y factura ARCA
+      (Argentine veterinary clinics: appointments, clinical history, stock and ARCA invoicing) https://www.vetpanel.com.ar/;
+      Aturna VET — gestión veterinaria hecha en Argentina: turnos, historias, internaciones y stock (veterinary
+      management made in Argentina: appointments, records, hospitalisation and stock) https://www.aturna-vet.com.ar/;
+      ItuVetCRM — clínicas veterinarias: agenda, historia clínica, stock y facturación ARCA (veterinary
+      clinics: scheduling, clinical history, stock and ARCA invoicing) https://www.ituvetcrm.com.ar/software-para-clinicas-veterinarias;
+      ClubPet — gestión veterinaria argentina con factura ARCA y app del dueño (Argentine veterinary management
+      with ARCA invoicing and owner app) https://clubpet.ar/negocios/veterinarias'
+    pain_signals:
+    - text: La cámara de la industria veterinaria Caprove señaló la inflación y las restricciones a las
+        importaciones como desafíos que presionan precios y rentabilidad del sector (veterinary-industry
+        chamber Caprove cited inflation and import restrictions as challenges pressuring sector prices and
+        profitability).
+      urls:
+      - https://mundoagrocba.com.ar/inflacion-y-restricciones-los-desafios-de-la-industria-veterinaria/
+      flags: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Matrícula en colegio/consejo veterinario provincial, habilitación municipal del local y normas
+        sanitarias; SENASA regula productos veterinarios, enfermedades y actividades acreditadas, sin que
+        eso equivalga a una habilitación nacional única de clínicas (provincial veterinary college/council
+        licence, municipal premises licensing and sanitary rules; SENASA regulates veterinary products,
+        diseases and accredited activities, which is not a single national clinic licence).
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
