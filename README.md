@@ -1,5 +1,7 @@
 # boring-businesses
 
+**Browse and search the catalog: [zmaxim.github.io/boring-businesses](https://zmaxim.github.io/boring-businesses/)** — filter by region, sector, regulation and more, or sort by operator count. The site is a searchable view of the entries in this repo.
+
 A sourced, agent-readable catalog of boring service businesses. Entries are files in this repo, not a database.
 
 ## What it is
