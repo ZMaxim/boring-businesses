@@ -329,3 +329,280 @@ regions:
         text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: independent (non-bank) ATM deployers do exist in Argentina — the BCRA authorised cajeros
+        automáticos operados por empresas no financieras in 2017 — but no count of operator companies was
+        found, and the niche is concentrated in a few networks rather than many small deployers. Proxy only,
+        not an operator count: November 2025 coverage put non-bank terminals at roughly 10% of the installed
+        ATM park, with Red Link reporting about 800 non-bank cajeros, Banelco about 300 active and Octagon
+        about 300 installed in 22 provinces, alongside Plus Pagos and Exa; Link and Banelco are bank-owned
+        networks, host comercios/estaciones de servicio are locations not operators, and terminal figures
+        overlap in definition so they cannot be summed into an operator total.'
+      source_url: https://www.iproup.com/finanzas/60929-cajeros-automaticos-no-bancarios-crecen-115-en-la-argentina-y-llegan-a-estos-negocios
+      label: unknown
+    incumbent_software: 'Proprietary network/switch infrastructure, not packaged SaaS: Octagon runs its
+      own transactional switch and Link/Banelco run their bank-network platforms (opened coverage); no independent
+      ATM-operator software product sold to Argentine deployers was verified.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Octagon's general manager told iProUP in 2025 that the main limiter on non-bank ATM transactions
+        is the low cash-withdrawal limit banks impose on cards (cited as $60,000), capping transaction value
+        at independent terminals (2025, operator executive via press).
+      urls:
+      - https://www.iproup.com/finanzas/60929-cajeros-automaticos-no-bancarios-crecen-115-en-la-argentina-y-llegan-a-estos-negocios
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'BCRA-regulated: non-financial ATM operators work under BCRA cajeros automáticos rules (authorised
+        2017, Comunicación A 6483/2018 interconnection duty), must disclose the full price before the transaction
+        with the legend that the operation might be free at a financial institution, interconnect with Link/Banelco
+        networks (often via an administering financial entity), and meet BCRA security/homologation and
+        payment-service-provider reporting requirements.'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no count of independent ATM deployers was found, and the form barely exists as a small-operator
+        niche in Germany because most cash machines (Geldautomaten) are bank-owned. Proxy only, not this
+        niche''s count: Bundesbank payment statistics report 48925 ATMs with a cash-withdrawal function
+        provided by resident payment service providers at the end of the later half-year shown, a machine
+        count dominated by banks and savings banks, with white-label/independent deployers such as Euronet
+        and Cardtronics/Cardpoint a small named minority.'
+      source_url: https://www.bundesbank.de/resource/blob/935260/9074631b288e1d47cc30c9318f4c71bd/472B63F073F071307366337C94F8C870/bf2e0102-data.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: No German operator complaint specific to ATM operators was found in free public search; other
+        regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Operating ATMs (Geldautomaten) that enable cash withdrawals is a payment service under the ZAG
+        requiring BaFin authorisation as a payment institution unless done under a credit-institution licence
+        under the KWG, plus anti-money-laundering, security and cash-handling rules.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of independent ATM operators was found, and the independent-deployer form
+        is largely absent in Japan because ATMs (現金自動預払機) are operated by banks, Japan Post Bank and convenience-store
+        banks such as Seven Bank and Lawson Bank. Proxy only, not this niche''s count: deposit-taking institutions
+        reported 163,447 ATMs installed at the end of March 2025 in an FSA survey of 1,141 institutions.'
+      source_url: https://www.fsa.go.jp/news/r7/ginkou/20250905/01.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Traditional financial institutions' ATM numbers and transactions per machine have fallen with
+        cashless payments, raising the per-machine maintenance burden even as convenience-store ATMs grow.
+      urls:
+      - https://www.smtb.jp/-/media/tb/personal/useful/report-economy/pdf/166_1.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Operating ATMs that take deposits or enable withdrawals is banking business under the Banking
+        Act (銀行法) or requires arrangements through licensed financial institutions, with FSA supervision,
+        AML and security requirements.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

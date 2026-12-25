@@ -325,3 +325,287 @@ regions:
         text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of parking-lot/garage operators (playas de estacionamiento,
+        garajes comerciales, cocheras) was found. Proxy only, not this niche''s count: an undated CAEFYM
+        republication of CABA planning figures put theoretical parking capacity in the City of Buenos Aires
+        at 1,158,128 places, of which 527,172 were in garajes comerciales, and quoted AGES, the garage owners''
+        chamber, saying 1,100 garages had closed in prime locations (about 320,000 places); places are not
+        operators, the geography is CABA only, and informal street/valet parking and unhabilitated cocheras
+        are excluded.'
+      source_url: https://www.caefym.org.ar/acciones.php?action=detalle&id=63
+      label: unknown
+    incumbent_software: 'SIRIA Parking (Argentine, verified on its opened site: plate entry, barcode ticket,
+      time-based charging, monthly abonados, shift cash-up and optional ARCA electronic invoicing for playas/cocheras)
+      https://siriaos.app/sistemas/parking'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CABA garage owners quoted by AGES said commercial garages were closing and being redeveloped
+        while remaining sites ran with 10-20% idle places, as wages, non-deductible IVA/Ingresos Brutos
+        and insurance costs rose against largely immobile capital (paraphrased).
+      urls:
+      - https://www.caefym.org.ar/acciones.php?action=detalle&id=63
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación as garaje comercial/playa de estacionamiento with building, fire-safety
+        and capacity rules (CABA has specific technical rules, e.g. for EV chargers in authorised garages),
+        labour rules for playeros/encargados including ARCA minimum-worker indicators for garages, consumer
+        price-display rules and ARCA tax registration/invoicing.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no total count of parking operators (Parkhausbetreiber/Parkraumbewirtschafter) in
+        Germany was found, including small private lots. Proxy only, not this niche''s count: Bundesverband
+        Parken reported in its 2025 lobby-register entry 204 member companies operating about 5800 parking
+        facilities (Parkobjekte) with about 1.41 million car spaces, membership split roughly equally between
+        public-sector and private operators; non-members are excluded.'
+      source_url: https://www.lobbyregister.bundestag.de/suche/R004083/67041?backUrl=%2Fsuche%3Fpage%3D14%26pageSize%3D25%26filter%255Bactivelobbyist%255D%255Btrue%255D%3Dtrue%26filter%255Bfieldsofinterest%255D%255BFOI_TRANSPORTATION%257CFOI_TRANSPORTATION_INDRASTRUCTURE%255D%3Dtrue%26filter%255Bfieldsofinterest%255D%255BFOI_TRANSPORTATION%257CFOI_TRANSPORTATION_RAIL%255D%3Dtrue%26sort%3DREGISTRATION_DESC
+      label: unknown
+    incumbent_software: German parking systems (Parkraumbewirtschaftung) from DESIGNA (ELEMENTS/PARKETPLACE)
+      and Scheidt & Bachmann Parking (entervo), plus SKIDATA and barrier-free providers such as Peter Park;
+      payment apps such as EasyPark are platforms, not operator software.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Bundesverband Parken warned in 2026 that applying planned EV-charging requirements (GEIG) to
+        larger car parks would impose disproportionate, billion-euro-scale investment on Parkhausbetriebe
+        for charging infrastructure with low utilisation and long payback, and in many cases objectively
+        impossible obligations.
+      urls:
+      - https://www.lobbyregister.bundestag.de/media/44/a0/784126/Stellungnahme-Gutachten-SG2606260035.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Building law (Bauordnung, Stellplatzsatzungen, fire protection for Tiefgaragen), municipal parking-fee
+        and traffic rules, EV-charging infrastructure law (GEIG), and GDPR (DSGVO) limits on licence-plate
+        recognition and keeper-data queries for private enforcement.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: hourly coin parking (コイン式駐車場) is not a notification/registration business in Japan,
+        so no official operator count exists. Proxy only, not this niche''s count: a Japan Parking Business
+        Association survey reported via MLIT put coin-parking operating companies at 150-360 in 2020 based
+        on equipment makers'' customer lists, excluding sole proprietors and excluding monthly (月極) parking
+        operators and garage owners.'
+      source_url: https://www.mlit.go.jp/toshi/content/001494238.pdf
+      label: unknown
+    incumbent_software: CarParking One (monthly-parking contracts/billing); ielove Parking (いえらぶParking,
+      monthly-parking leasing and management); Amano parking management systems (アマノ, hourly parking entry/exit
+      and payment equipment/systems)
+    pain_signals:
+    - text: The industry association notes coin-parking supply churns heavily and, without a notification
+        system, even the industry struggles to grasp the actual number of sites and operators.
+      urls:
+      - https://www.mlit.go.jp/toshi/content/001494238.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Off-street parking above size thresholds must be notified to the municipality under the Parking
+        Lot Act (駐車場法), and buildings may have attached-parking obligations under local ordinances; small
+        coin lots and monthly lots are largely unlicensed, with consumer, signage, tax and land-use rules
+        applying.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

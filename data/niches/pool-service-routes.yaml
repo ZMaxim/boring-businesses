@@ -320,3 +320,287 @@ regions:
         text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de pileteros ni de empresas de mantenimiento
+        de piscinas con rutas. Proxy más cercano, no es el conteo del nicho: Dir.ar, base 2026 (v96) de
+        fuentes públicas (Maps, Páginas Amarillas, cámaras, OpenStreetMap, relevamiento propio), lista 347
+        empresas B2B de limpieza cuyos servicios incluyen piscinas junto a oficinas, consorcios, limpieza
+        industrial y tanques; no separa pileteros, excluye al piletero informal/estacional típico que trabaja
+        por abono mensual sin empresa visible y puede contener datos antiguos (unknown: no Argentine count
+        of pool-service route operators was found; closest proxy is 347 B2B cleaning firms whose services
+        include pools, excluding informal seasonal pileteros).'
+      source_url: https://dir.ar/producto/base-limpieza-y-ambiental-argentina/
+      label: unknown
+    incumbent_software: Sin software argentino específico de rutas de pileteros verificado en página abierta;
+      Rio es un sistema en español específico para empresas de mantenimiento de piscinas (contratos, programación/rutas,
+      lecturas de agua, portal del cliente) sin evidencia argentina en su página abierta (Spanish-language
+      pool-specific system, no Argentine evidence on opened page, labelled generic/non-AR) https://riocare.app/es
+      ; PoolXpert de Piscina Natural (Quilmes) automatiza dosificación/monitoreo de la pileta, no gestiona
+      rutas de servicio.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: La AFIP detectó en el Operativo Verano 2023 un 45 % de empleo informal en parques acuáticos
+        y piletas de la Costa Atlántica bonaerense (27 de 62 empleados relevados con irregularidades) y
+        más informalidad en piletas del oeste bonaerense, señal de la precariedad estacional del trabajo
+        en piletas (paraphrased; pool-sector labour informality, related to piletero routes).
+      urls:
+      - https://grupolaprovincia.com/amp/51850/la-afip-detecto-informalidad-laboral-en-parques-acuaticos-y-piletas-de-la-costa-
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Principalmente inscripción fiscal ARCA/monotributo y habilitación municipal si hay local; piletas
+        públicas/comerciales y de consorcios suman normas provinciales/municipales de sanidad, seguridad
+        y guardavidas para el establecimiento, y el manejo de cloro/químicos exige recaudos de higiene y
+        seguridad laboral (mainly tax registration and municipal licensing; public/commercial pools add
+        provincial/municipal health and safety rules for the facility).
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: Germany has no established pool-service-route model (Schwimmbadtechnik/Wartung is
+        done by pool builders, specialist dealers and landscapers alongside construction); no count of route
+        operators was found. Proxy only, not this niche''s count: the Bundesverband Schwimmbad & Wellness
+        (bsw) put around 800 craft businesses active in the private-pool segment in its June 2023 position
+        paper, excluding landscaping firms and specialist dealers.'
+      source_url: https://media.koelnmesse.io/aquanale/redaktionell/aquanale/downloads/pdf/magazin/bsw_positionspapier_umwelteinfluss_priv_schwimmbecken_2023.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to pool service routes was found in free public search;
+        other regions' pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No dedicated Meisterpflicht for pool servicing; work touches SHK/electrical trades (Anlage A
+        where those trades are exercised), DIN EN norms for private pools and water treatment, and chemical-handling
+        rules.
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of pool-service route operators was found, and the US-style residential route
+        form is largely absent in Japan because private home pools are uncommon; the closest local form
+        is institutional pool operation and maintenance (プール維持管理) for schools, public facilities and fitness
+        clubs, often inside facility-management firms. Proxy only, not this niche''s count: about 22,036
+        pools were installed at elementary and junior-high schools in the FY2021 interim Sports Agency survey
+        reported by the Sasakawa Sports Foundation.'
+      source_url: https://www.ssf.or.jp/knowledge/sport_topics/20221012.html
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: School and public pools are shrinking as facilities age and maintenance and renovation costs
+        rise, with teacher burden for instruction and upkeep pushing municipalities toward shared, public
+        or private pools.
+      urls:
+      - https://www.ssf.or.jp/knowledge/sport_topics/20221012.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Public and commercial pools follow prefectural ordinances and hygiene guidance on water quality,
+        disinfection and lifeguarding (遊泳用プールの衛生基準); there is no single national pool-service licence.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -327,3 +327,287 @@ regions:
         text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional oficial (INDEC/OEDE/ARCA/CAME/ADEL) de empresas
+        argentinas de limpieza residencial y comercial. Proxy más cercano, no es el conteo del nicho: el
+        Directorio de empresas por rubro (datos de diciembre de 2026, 298.424 empresas) lista 1.110 empresas
+        de servicios de limpieza general de edificios y 605 de servicios de limpieza n.c.p.; es un directorio
+        comercial, no un registro oficial, su definición es por actividad declarada y excluye limpieza residencial
+        informal y personal de casas particulares, que es gran parte del segmento hogareño (unknown: no
+        official Argentine count was found; closest proxy is a December 2026 commercial directory listing
+        1,110 general building-cleaning and 605 other cleaning firms, excluding informal residential cleaning
+        and domestic employees).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: VeoTime, plataforma argentina de control horario y gestión operativa para empresas
+      de limpieza verificada en su página abierta (fichaje geolocalizado/offline, turnos y coberturas, horas
+      por cliente, preliquidación; declara +500 empresas implementadas y clientes de limpieza) https://www.veotime.com.ar/rubros/limpieza
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Trabajadores de limpieza nucleados en SOMRA protestaron en el shopping Alto Palermo y otros
+        lugares del país exigiendo recomposición salarial urgente frente a la pérdida de poder adquisitivo
+        y la falta de avances en la negociación con la cámara empresaria ADEL, con salarios que según el
+        gremio no cubren la canasta básica (paraphrased).
+      urls:
+      - https://monitorgremial.com.ar/empleados-de-limpieza-del-shopping-alto-palermo-nucleados-en-el-somra-realizaron-protestas-por-salarios-de-pobreza/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Habilitación comercial municipal e inscripción fiscal ARCA; personal bajo convenio de maestranza
+        (CCT 281/96 en CABA/Provincia de Buenos Aires, negociado con ADEL, con escalas homologadas) u otros
+        convenios regionales, ART, y responsabilidad solidaria potencial del cliente que contrata si no
+        controla la documentación laboral de la empresa de limpieza (municipal licensing, tax registration,
+        maestranza collective agreement, ART, potential joint liability for clients).
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 34289
+      text: 'Destatis Handwerkszählung 2024: 34,289 Gebäudereiniger (building cleaning) enterprises in Germany,
+        Anlage B1 zulassungsfrei; only enterprises with VAT returns and/or socially insured or marginal
+        (Minijob) employees in the reporting year, of whom 469,883 marginal employees were recorded in the
+        trade, so solo operators without such filings and undeclared work (Schwarzarbeit) are excluded.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: verified
+    incumbent_software: PlanD, Mendato, fortytools and CleanManager are German building-cleaning (Gebäudereinigung)
+      software for scheduling, time recording, payroll preparation and invoicing; generic Handwerkersoftware
+      such as HERO also targets cleaning firms.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'The BIV employers'' side justified its restrained wage offer by strained company finances:
+        declining orders, customers cutting services and rising social-security contributions, with most
+        surveyed firms reporting order declines in autumn 2026.'
+      urls:
+      - https://en.handwerksblatt.de/operational-management/gebaeudereiniger-tarifstreit-spitzt-sich-zu
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Gebäudereiniger is Anlage B1 (zulassungsfrei, Meister voluntary) under the Handwerksordnung
+        with HWK registration, but a generally binding Branchenmindestlohn above the statutory minimum and
+        extensive Minijob/social-insurance compliance apply.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single count covering both house cleaning (ハウスクリーニング) and commercial building cleaning
+        was found; the two are counted separately, if at all. Proxy only, not this niche''s count: 3,904
+        offices were registered for building cleaning (建築物清掃業) at the end of FY2024, a voluntary registration
+        for specified buildings that excludes most residential cleaners and unregistered commercial firms.'
+      source_url: https://www.mhlw.go.jp/content/11130500/001749631.pdf
+      label: unknown
+    incumbent_software: Japanese building-maintenance systems such as Billy, GLOVIA smart ビルメンテナンス, ビルメンDX
+      and GrowOne メンテナンス handle contracts, work orders, inspection records and invoicing for commercial
+      cleaning and maintenance firms.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: In the national building-maintenance association's survey, difficulty recruiting site employees
+        was the top management concern for the thirteenth consecutive year, ahead of rejuvenating the workforce
+        and securing specialist technicians.
+      urls:
+      - https://careergarden.jp/building-maintenance/saiyou-jyoukyou/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Commercial cleaning of specified buildings can be registered by prefectural governors under
+        the Building Sanitation Act (建築物衛生法); residential house cleaning has no sector licence, though worker-dispatch
+        and employment rules apply to housekeeping models.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

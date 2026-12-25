@@ -314,3 +314,280 @@ regions:
         text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional de empresas de sellado de asfalto y demarcación;
+        la forma local más cercana son contratistas viales que combinan señalización horizontal, sellado
+        de fisuras, bacheo y pavimentación para rutas, municipios y estacionamientos, como Grupo Vial Del
+        Plata, sin conteo forzado (unknown: no national count of asphalt-sealing and line-striping firms
+        was found; the closest local form is road contractors combining horizontal marking, crack sealing,
+        patching and paving for roads, municipalities and car parks, such as Grupo Vial Del Plata, with
+        no forced count).'
+      source_url: https://www.grupovialdelplata.com/
+      label: unknown
+    incumbent_software: 'APONNT Construcción — software genérico argentino para constructoras/contratistas:
+      obras, certificaciones, HSE y licitaciones, no específico vial (generic Argentine construction/contractor
+      software: jobs, certificates, HSE and tenders, not road-specific) https://www.aponnt.com/construccion'
+    pain_signals:
+    - text: Empresas constructoras advirtieron que la mora del Estado nacional en certificados y redeterminaciones
+        de obra pública golpea especialmente a firmas del interior y multiplica el costo de las obras (construction
+        firms warned that national-government arrears on public-works certificates and price adjustments
+        hit interior firms especially and multiply job costs).
+      urls:
+      - https://www.identidadcorrentina.com.ar/noticia/47678_caputo-extiende-el-plazo-para-acordar-deuda-con-constructoras.htm
+      flags: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Contratación pública y pliegos de Vialidad/municipios, especificaciones técnicas y normas IRAM
+        de materiales/señalización, seguridad en obra y ART; no se evidenció una matrícula nacional específica
+        del rubro (public procurement and road-authority/municipal specifications, technical and IRAM material/marking
+        standards, site safety and workers' insurance; no specific national trade licence was evidenced).
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: there is no standalone German trade form or register for asphalt sealcoating and line
+        striping; the work sits inside road construction (Straßenbau), civil engineering and marking firms
+        (Markierungsbetriebe). Proxy only, not this niche''s count: Destatis Handwerkszählung 2024 counted
+        6,097 road-builder firms (Straßenbauer, HwO Anlage A).'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: 'Generic German trades/construction software (generic, not asphalt-specific): HERO,
+      ToolTime and Craftnote are marketed to trades generally; no evidenced German sealcoating/line-striping
+      niche software was found.'
+    pain_signals:
+    - text: No German operator complaint specific to asphalt sealcoating and line striping was found in
+        free public search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No standalone licence for sealcoating/marking on private lots; the closest formal trade, road
+        builder (Straßenbauer), is a licensed master-craftsman trade (Handwerksordnung Anlage A), and public-road
+        marking follows technical rules and prequalification (e.g. ZTV M, BASt-approved materials).
+    recurring_revenue: 'no'
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: asphalt sealcoating as a standalone US-style service does not exist in Japan in that
+        form; parking-lot work is repaving, patching and line marking (ライン引き・区画線工事) by paving and road-marking
+        contractors. Proxy only, not this niche''s count: 98,894 firms held a paving works licence (舗装工事業)
+        at 31 March 2025 in the Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) construction
+        licence survey, covering all paving, with firms counted once per licence type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: unknown
+    incumbent_software: Generic Japanese construction management software (施工管理アプリ) such as ANDPAD and KANNA
+      used by paving contractors; no sealcoating-specific product evidenced.
+    pain_signals:
+    - text: No operator complaint found; a Japanese line-marking contractor notes faded parking lines encourage
+        nuisance parking and reduce lot safety and efficiency, i.e. demand is triggered by visible deterioration.
+      urls:
+      - https://nikkenliner.com/example2/
+      flags:
+      - no-operator-complaint
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) licence (舗装工事業) required above the small-works threshold, plus
+        road-traffic and occupational safety rules for work on roads.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

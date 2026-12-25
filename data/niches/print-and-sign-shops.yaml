@@ -313,3 +313,283 @@ regions:
         text: Lower where a deposit is taken on order and balance is due on delivery, per the terms cited
         source_url: https://sites.google.com/view/grafiart/p%C3%A1gina-inicial
         label: unlabeled
+  AR:
+    operators:
+      count: 8000
+      text: 'About 8,000 empresas gráficas in Argentina, per the Centro de Estudios para la Producción (CEP,
+        Secretaría de Industria) report on the industria gráfica using INDEC/FAIGA sources around 2006-2007
+        (market sized for 2006, firm survey May-June 2007): 6,500 registered as industria and the rest as
+        comercio despite printing being their main activity, including gigantografía/cartelería among its
+        segments. This is a two-decade-old estimate, not a current count: it predates the digital-print/sign-shop
+        expansion and home/informal printing, so today''s print & sign operator total is not established
+        by it.'
+      source_url: https://aprenderly.com/doc/3231515/cep-nro-55?page=25
+      label: estimate
+    incumbent_software: 'MiTintero (Argentina, opened page) is a packaged system for gráficas, imprentas
+      and cartelería: presupuestos by unit/m² with price scales, órdenes de trabajo, producción por sectores,
+      stock, caja and ARCA invoicing modules. Search also surfaced other Argentine print-shop systems (e.g.
+      Commercy para imprentas), so several niche options exist.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine print-shop software vendor pitches against presupuestos kept on paper or WhatsApp,
+        outdated price lists, uncontrolled purchasing and everything depending on the owner remembering
+        — vendor-described operator pain (2026, vendor page).
+      urls:
+      - https://tinterogestion.com/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación comercial/industrial, provincial environmental handling of inks, solvents
+        and print waste, and municipal cartelería/signage permits (plus installation safety) for sign work;
+        ARCA registration and the gráficos collective agreement for employees. No national print-shop licence.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 6900
+      text: About 6900 mostly small and medium print and media companies (Druck- und Medienunternehmen)
+        in Germany, stated by bvdm in December 2025; this covers printing firms (Druckereien) broadly and
+        does not separately count sign shops (Werbetechnik/Schilder), some of which sit in the sign-making
+        craft.
+      source_url: https://www.medienverbaende.de/fileadmin/user_upload/01_Global/Downloads_PDF_DOC/Downloads_Stellungnahmen_bvdm/2025-12-04_Stellungnahme_PPWR-Umsetzungsgesetz.pdf
+      label: verified
+    incumbent_software: Print management information systems (MIS) for estimating and order management are
+      used by German print shops (Druckereien), including cloud MIS products covered by FESPA for sign and
+      large-format firms; these are generic print-industry systems rather than small-shop-only tools.
+    pain_signals:
+    - text: A press manufacturer argues rising energy costs make energy management a decisive competitive
+        factor for print and packaging producers because production is energy-intensive.
+      urls:
+      - https://www.koenig-bauer.com/de/newsroom/pressemitteilungen/artikel/koenig-bauer-ermoeglicht-mehr-nachhaltigkeit-in-der-metallverpackungsindustrie
+      flags:
+      - paraphrase
+      - old
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Printing (Print- und Medientechnologen) is licence-free under Anlage B1, while sign and illuminated-advertising
+        makers (Schilder- und Lichtreklamehersteller) are in Anlage A; installing signs (Werbeanlagen) often
+        needs building-code (Bauordnung) permission under state rules.
+    recurring_revenue: unknown
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no combined count of print and sign shops (印刷業・看板業) was found; printing is counted
+        in manufacturing statistics while sign making sits in outdoor-advertising trades registered by prefecture.
+        Proxy only, not this niche''s count: 13,335 establishments were in printing and related industries
+        (印刷・同関連業) in the 2021 Economic Census as reported by the Japan Federation of Printing Industries,
+        excluding sign-only shops.'
+      source_url: https://www.jfpi.or.jp/files/user/pdf/Annually_Report_Vol2.pdf
+      label: unknown
+    incumbent_software: Japanese print MIS products such as PrintSapiens, BRAIN, PrinTact and 印刷HUB manage
+      estimating, job tickets, production progress, reprint data and invoicing for print shops.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Printing establishments have fallen to about a third of their 2000 level as paperless and digital
+        media erode demand, leaving mostly small firms fighting for shrinking work.
+      urls:
+      - https://www.jil.go.jp/kokunai/blt/backnumber/2023/11/shuzai_03.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Printing needs no sector licence, but sign installation is regulated by prefectural outdoor-advertising
+        ordinances (屋外広告物条例) with business registration and permit requirements for signs.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

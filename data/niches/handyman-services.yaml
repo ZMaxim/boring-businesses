@@ -320,3 +320,288 @@ regions:
         text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of handyman/arreglos generales (general-repairs) operators was
+        found; the trade is labelled mantenimiento del hogar (home maintenance), arreglos generales (general
+        repairs) or pequeños arreglos (small repairs) and overlaps plomeros, electricistas, pintores y carpinteros
+        (plumbers, electricians, painters and carpenters). Proxy only, not this niche''s count: a December
+        2026 Argentine business directory lists 1,390 firms under servicios relacionados con la construcción
+        (construction-related services) out of 298,424 firms in 300 rubros (categories); it is broader than
+        handyman work and excludes informal cuenta propia (self-employed) operators, who dominate small
+        home repairs.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Muovi's opened 2026 Argentine comparison lists Muovi, HomeSolution, Clickie and
+      MercadoLibre Servicios as channels for mantenimiento del hogar (home maintenance), with photo-based
+      requests, quotes, reviews and, on Muovi, identity/background/matrícula (licence) badges and PDF quotes/invoices.
+      Staberman and Emplag (opened pages) sell generic home/technical-services management software; no handyman-only
+      Argentine back-office standard was verified.
+    pain_signals:
+    - text: Muovi's Argentine guide for mantenimiento del hogar (home maintenance) says a twenty-minute
+        arreglo (repair) does not justify a long trip, so the day only pays if several small jobs are bundled
+        into one visit, and operators must choose hourly-with-minimum versus fixed-per-repair pricing to
+        cover travel, tools and dead time.
+      urls:
+      - https://www.muovi.com.ar/blog-pro/apps-para-conseguir-clientes-mantenimiento-del-hogar/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'No general handyman licence was found. Tax registration and consumer-protection rules apply,
+        but regulated sub-trades keep their own rules inside a handyman visit: gas only by gasista matriculado
+        (licensed gas installer), electrical sign-off/habilitation where the jurisdiction requires it, and
+        municipal habilitación (permit) for premises. Platforms may verify identity, antecedentes (background)
+        and matrícula (licence) where applicable.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no official count for handyman services was found; the closest German form is caretaker/property
+        services (Hausmeisterservice/Objektbetreuung) plus all-round handymen (Allround-Handwerker), much
+        of it solo or side-business (Nebengewerbe) and outside Anlage A registers. Proxy only, not this
+        niche''s count: the commercial Capaneo B2B database listed 15,848 caretaker-service (Hausmeisterservice)
+        companies/addresses in Germany as of 17 December 2026, including branches and property-maintenance/winter-service
+        firms, and excluding informal handymen.'
+      source_url: https://capaneo.de/en/b2b-addresses/caretaker-services/
+      label: unknown
+    incumbent_software: 'Hausmeister-specific German software: Hausmeisterapp.com, EP-Hausmeister and similar
+      object/round-based tools (Objektbetreuung, winter service, defect tickets); generic HERO/ToolTime
+      for mixed trades firms. MyHammer/CHECK24 are lead platforms, not back-office software.'
+    pain_signals:
+    - text: No German operator complaint specific to handyman services was found in free public search;
+        other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Hausmeisterservice/Allround work has no general Meisterpflicht, but firms must not perform essential
+        Anlage A trade work (e.g. electrical, SHK) without the required registration/qualification; winter-service,
+        traffic-safety (Verkehrssicherungspflicht) and employment/minimum-wage documentation duties add
+        liability for object contracts.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts handyman services (便利屋・何でも屋) as such; they range from
+        sole traders to franchises and overlap housekeeping, cleaning and light renovation. Proxy only,
+        not this niche''s count: 22,405 private establishments in JSIC 799 other life-related services (他に分類されない生活関連サービス業)
+        at 1 June 2021 in the Economic Census, a residual category including many unrelated services.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: unknown
+    incumbent_software: Demand platforms くらしのマーケット and ユアマイスター for booking, payment and reviews; franchise
+      head-office systems for chains.
+    pain_signals:
+    - text: 'Paraphrase: Japan''s housekeeping-service industry association reports demand exceeding supply
+        and a shortage of workers (担い手不足) in adjacent home-services, the labour pool handyman firms also
+        draw on.'
+      urls:
+      - https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaji/dai2/shiryou1.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No handyman licence; regulated tasks inside the job still need their own qualifications (electrical,
+        gas, water), waste removal needs a waste licence (廃棄物処理法), and consumer-contract law polices pricing.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

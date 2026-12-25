@@ -315,3 +315,279 @@ regions:
         text: 'unknown: no sourced Brazilian restaurant collection-loss rate found'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count separating independent restaurants (restaurantes independientes)
+        from chains, bars, cafés and hotels was found. Proxy only, not this niche''s count: FEHGRA (Federación
+        Empresaria Hotelera Gastronómica de la República Argentina) states on its site that it represents
+        more than 84,000 hotel and gastronomic establishments (establecimientos hoteleros y gastronómicos)
+        nationwide, in material whose sector data are from 2019-2021; that includes hotels and all gastronomic
+        formats, not independent restaurants only, and informal venues (locales informales) would understate
+        the wider total.'
+      source_url: https://fehgra.org.ar/archivos/10240
+      label: unknown
+    incumbent_software: Fudo, Maxirest, Bistrosoft and Toteat (sistemas de gestión gastronómica), evidenced
+      in Argentine comparisons of restaurant point-of-sale, table, delivery and ARCA invoicing systems
+    pain_signals:
+    - text: Argentine restaurant and bar leaders (Cámara de Restaurantes and FEHGRA) said in 2026 that venues
+        had lost up to 40% of customers in two years, average tickets (ticket promedio) had fallen, and
+        rent, utilities, wages and food costs kept rising while tax-payment plans could trigger embargoes
+        (embargos) within days, draining working capital (capital de trabajo).
+      urls:
+      - https://www.ambito.com/negocios/bares-y-restaurantes-pierden-40-clientes-dos-anos-no-vemos-una-luz-al-final-del-tunel-advierten-el-sector-n6300343
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal commercial and food licensing (habilitación comercial y bromatológica), food-handler
+        certificates (manipulación de alimentos), fire and occupancy rules, provincial/municipal inspections
+        and ARCA tax invoicing; alcohol service and outdoor seating (mesas en la vereda) need additional
+        local permits.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 67946
+      text: 67946 VAT-liable restaurant companies (Restaurants) in Germany in 2024 per Destatis Umsatzsteuerstatistik
+        via DEHOGA; category excludes snack bars (Imbissstuben), cafés and pubs counted separately, includes
+        chains/system gastronomy, so it is not an independent-only count.
+      source_url: https://www.dehoga.de/zahlen-fakten/anzahl-der-unternehmen
+      label: unlabeled
+    incumbent_software: gastronovi and orderbird PRO are established German restaurant POS/platforms (Kasse,
+      kitchen display, reservations); Lightspeed and ready2order also compete.
+    pain_signals:
+    - text: German hospitality operators in DEHOGA surveys rank rising personnel costs, food and drink costs,
+        energy costs and growing bureaucracy among their biggest challenges, with many reporting sales and
+        profit declines after the VAT rise on dine-in food.
+      urls:
+      - https://www.dehoga.de/fileadmin/user_upload/Pressemeldungen/PM_24_06_Aktuelle_DEHOGA-Umfrage_-_Gastgewerbe_kaempft_mit_steigenden_Kosten_und_den_Folgen_der_Mehrwertsteuererhoehung.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Gaststättengesetz/Landesgaststättengesetze permission where alcohol is served, Lebensmittelhygiene/HACCP,
+        allergen and price labelling, KassenSichV/TSE till rules, and working-time/minimum-wage rules.
+    recurring_revenue: unknown
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 496064
+      text: Tabulation of the 2021 Economic Census of eating/drinking establishments (飲食店) in Japan summing
+        municipalities to 496064 establishments; all restaurants including chains, bars and cafes, not independent
+        restaurants only, and establishments rather than companies. Food licences are far more numerous
+        because hotels, hospitals and shops also hold them.
+      source_url: https://statja.com/city/category/H6131
+      label: unlabeled
+    incumbent_software: スマレジ (SMAREGI), ユビレジ (Ubiregi), Airレジ (AirREGI) and other Japanese tablet POS, plus
+      reservation systems such as 食べログノート and レストランボード
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese restaurant-sector writing describes chronic staff shortages and rising ingredient costs
+        squeezing independent restaurants, with part-time wage rises erasing profit even when customers
+        come.
+      urls:
+      - https://atsoho.com/blog/restaurant-dx-saas-2026
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: food-business licence and hygiene duties under the Food Sanitation Act (食品衛生法), fire/building
+        rules, alcohol and late-night entertainment rules where applicable, labour and consumer law.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

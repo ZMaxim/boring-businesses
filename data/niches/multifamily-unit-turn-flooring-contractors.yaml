@@ -321,3 +321,296 @@ regions:
         text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of multifamily unit-turn flooring contractors was found and the
+        US-style unit-turn niche appears largely absent as a standalone category: rental stock is mostly
+        individual departamentos (apartments) in consorcios (condominium buildings) owned by separate propietarios
+        (owners), so between-tenant flooring is bought as remodelación/refacción de departamentos (apartment
+        remodel/refurbishment) from general remodelers, parquetistas (parquet specialists) and colocadores
+        de pisos (floor layers). Proxy only, not this niche''s count: a December 2026 Argentine business
+        directory lists 13,084 firms under construcción, reforma y reparación de edificios residenciales
+        (residential building construction, reform and repair) out of 298,424 firms in 300 rubros (categories);
+        it includes all residential builders/remodelers and excludes informal cuadrillas (crews) and cuenta
+        propia (self-employed) floor layers.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'No Argentine unit-turn or flooring-contractor system was verified on an opened
+      page; opened Argentine remodeler pages coordinate by WhatsApp/email and written presupuesto (quote)
+      separating honorarios, mano de obra y materiales (fees, labour and materials). Generic (labelled generic):
+      Emplag technical-services software was verified on its opened page but is not turn/flooring-specific.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to multifamily unit-turn flooring was found in the
+        sources opened; the closest local evidence is a Córdoba remodeler noting that departamento (apartment)
+        work cost and scheduling are driven by consorcio (building association) rules on horarios de obra,
+        ascensor y retiro de escombros (work hours, lift use and rubble removal) and by old cañerías y tablero
+        (pipes and electrical board) needing replacement.
+      urls:
+      - https://alco-arq.com/inicio/remodelacion-de-departamentos-en-cordoba/
+      flags:
+      - no-operator-complaint
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No unit-turn flooring licence was found. Work in edificios (buildings) is governed by consorcio
+        (condominium) reglamento (bylaws) and administración (building management) permission on hours,
+        lift/common-area use and escombros (rubble), plus municipal obra (building-work) permits where the
+        refacción (refurbishment) exceeds minor repair, tax registration, ART (workers' compensation) for
+        crews and matriculated professionals for structural, gas or electrical sign-off. Rental turnover
+        itself is contractual between propietario e inquilino (owner and tenant), not a licensed turn process.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no count for multifamily unit-turn flooring contractors was found; in Germany this
+        work sits with floor layers (Bodenleger, Anlage B craft-like), interior decorators/fitters (Raumausstatter)
+        and parquet layers (Parkettleger) serving landlords/property managers (Hausverwaltung) job by job,
+        with no unit-turn segment register. Proxy only, not this niche''s count: Destatis Handwerkszählung
+        2024 counted 13,106 Raumausstatter (Anlage A) craft enterprises in Germany, excluding Bodenleger
+        firms and covering far more than apartment-turn flooring.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: 'Flooring/interior-specific German software: Sander & Doll Caro Boden (Parkett-/Bodenleger)
+      and Caro Raum (Raumausstatter), Kaiser EDV raum level for Raumausstatter/Bodenleger; plus generic
+      HERO/ToolTime.'
+    pain_signals:
+    - text: German flooring-trade (Bodenhandwerk) organisations complain of a persistent skilled-worker
+        and trainee shortage (Fachkräftemangel/Nachwuchsmangel), with passed journeyman exams for parquet
+        and floor layers falling to record lows and firms urgently needing qualified staff.
+      urls:
+      - https://www.objekt-online.de/artikel/das-ist-bodenhandwerk-ausbildungsinitiative-zieht-positive-bilanz-fuer-2026
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Bodenleger is Anlage B craft-like (handwerksähnlich, no Meisterpflicht), while Raumausstatter
+        and Parkettleger returned to Anlage A Meisterpflicht in the 2020 Handwerksordnung reform (with Bestandsschutz
+        for existing firms); DIN/VOB flooring standards and landlord/tenant rules govern apartment work.
+    recurring_revenue: unknown
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts unit-turn flooring contractors; rental turnover work
+        is restoration to original condition (原状回復工事) by interior-finishing and renovation firms for landlords
+        and management companies, bundling flooring with wallpaper and cleaning. Proxy only, not this niche''s
+        count: 90,545 firms held an interior finishing works licence (内装仕上工事業) at 31 March 2025 in the MLIT
+        construction licence survey, covering all interior finishing, with firms counted once per licence
+        type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: unknown
+    incumbent_software: Generic Japanese construction and renovation management software such as ANDPAD
+      and ダンドリワーク; property-management systems on the landlord side.
+    pain_signals:
+    - text: No operator complaint found; Japanese restoration-work listings show firms marketing bundled
+        wallpaper, cushion-floor (クッションフロア), fittings and vacant-unit cleaning to tenants, landlords and
+        management companies, indicating the work is sold as a bundle rather than flooring alone.
+      urls:
+      - https://repair.pc-k.co.jp/kabegami-kurosu-osaka/
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) interior finishing licence (内装仕上工事業) above the small-works
+        threshold; MLIT restoration guidelines (原状回復をめぐるトラブルとガイドライン) and the Civil Code govern who pays
+        for wear versus damage.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

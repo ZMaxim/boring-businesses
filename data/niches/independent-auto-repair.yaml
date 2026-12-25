@@ -316,3 +316,278 @@ regions:
         text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 45000
+      text: 'Salvador Lupo, president of FAATRA, quoted in July 2025: 45,000 independent workshops (talleres
+        independientes) in Argentina, compared with 1,100 or 1,200 official workshops; the figure excludes
+        the official network and no methodology was published, so informal workshops without municipal licensing
+        may not be captured.'
+      source_url: https://fmimpacto107.com.ar/adios-al-taller-mecanico-la-tecnologia-de-los-autos-modernos-pone-en-riesgo-a-unos-200-000-empleos-en-argentina/
+      label: unlabeled
+    incumbent_software: OneCar, an Argentine CRM/ERP system for auto workshops (talleres mecánicos) and
+      lube shops (lubricentros) with WhatsApp appointments, work orders, estimates, parts stock, service
+      reminders and ARCA electronic invoicing https://onecar.com.ar/
+    pain_signals:
+    - text: FAATRA, AFAC and FACCERA complained in 2025 that independent workshops do not have access to
+        the technical information, downloads and programming needed to put parts into operation in modern
+        cars, which leaves them in unequal competition with official workshops.
+      urls:
+      - https://fmimpacto107.com.ar/adios-al-taller-mecanico-la-tecnologia-de-los-autos-modernos-pone-en-riesgo-a-unos-200-000-empleos-en-argentina/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal commercial licensing of the workshop, ARCA/monotributo registration according to scale,
+        health and safety and provincial/municipal management of hazardous waste such as used oils and filters;
+        there is no mandatory national mechanic licence (matrícula nacional obligatoria de mecánico) nor
+        legislated right to repair guaranteeing access to manufacturers' technical information.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 21980
+      text: 'ZDK (Zentralverband Deutsches Kraftfahrzeuggewerbe), 2024 annual figures published 2025: 21,980
+        non-franchise-bound firms (nicht fabrikatsgebundene Betriebe) out of 36,030 motor-trade firms (Kfz-Betriebe);
+        ZDK counts organisation-capable firms with annual turnover from 100,000 euros, and the category
+        covers independent workshops and dealers (freie Werkstätten und Händler), so it is broader than
+        repair-only independents and excludes very small/solo and informal operators below the threshold'
+      source_url: https://www.kfzgewerbe.de/kfz-gewerbe-individuelle-mobilitaet-darf-nicht-zum-luxus-werden
+      label: verified
+    incumbent_software: 'German Werkstattsoftware evidenced for independent workshops (freie Werkstätten):
+      WERBAS//KSR, easyWerkstatt, CATAMA, KfzPilot, Loco-Soft and repdoc parts/workshop systems, with DAT/Audatex
+      estimating and DATEV/E-Rechnung interfaces'
+    pain_signals:
+    - text: ZDK member firms surveyed in early 2025 put over-regulation and bureaucracy at the top of their
+        concerns, ahead of taxes/charges and skilled-worker shortages, with most rating their business situation
+        worse than the year before
+      urls:
+      - https://www.autoservicepraxis.de/nachrichten/autobranche/zdk-zieht-gemischte-jahresbilanz-werkstaetten-brummen-haendler-kaempfen-3621610
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Germany: Kfz-Techniker is a Meisterpflicht trade (Handwerksordnung Anlage A) requiring a master
+        craftsman or equivalent and Handwerkskammer (HWK) registration for core repair work, plus AU/emissions
+        and safety-inspection authorisations where offered, Berufsgenossenschaft, waste-oil/environmental
+        duties and GoBD/E-Rechnung'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: independent repair shops are not separated from dealer and chain workshops in the
+        national registry. Proxy only, not this niche''s count: MLIT counted 92,412 certified specified-maintenance
+        factories (認証工場) at end-FY2024, including dealers and chains as well as independents.'
+      source_url: https://www.mlit.go.jp/jidosha/content/001898909.pdf
+      label: unknown
+    incumbent_software: symphony整備請求 (estimating, billing, customer/vehicle and in-out management)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: In a Hokkaido repair-shop survey, more than half of responding firms said they had not secured
+        enough mechanics, and most saw business-continuity problems.
+      urls:
+      - https://www.hkd.mlit.go.jp/ky/jg/gijyutu/dcmh0u0000001hvo-att/k5m5qg00000009e5.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: specified-maintenance certification (認証) and optional designated-factory status for
+        inspections under the Road Transport Vehicle Act (道路運送車両法); waste-oil/parts disposal under industrial-waste
+        rules.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

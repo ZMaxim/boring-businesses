@@ -314,3 +314,291 @@ regions:
         text: 'unknown: no sourced collection-risk evidence found'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: FACPCE, the federation of the 24 provincial Consejos
+        Profesionales de Ciencias Económicas, was reported in December 2026 as representing more than 170,000
+        matriculated professionals nationally — contadores públicos plus licenciados en Economía, licenciados
+        en Administración and actuarios combined. That is a floor for licensed individuals across all economic-sciences
+        professions, not a count of small estudios contables/bookkeeping firms; it includes salaried and
+        public-sector professionals, excludes unmatriculated bookkeepers/gestores and informal operators,
+        and does not separate contadores from the other titles.'
+      source_url: https://ahoracalafate.com.ar/amp/68302/el-calafate-reunira-a-los-consejos-profesionales-de-ciencias-economicas-de-todo-
+      label: unknown
+    incumbent_software: 'Crowded Argentine accounting stack verified on an opened page: Tango Gestión (Axoft,
+      Argentine ERP for contabilidad/impuestos/sueldos), Bejerman ERP (Thomson Reuters, aimed at pymes and
+      estudios contables), Xubio and Colppy (cloud accounting/facturación for pymes and estudios), plus
+      SAP Business One at the larger end. ARCA e-invoicing/tax integration is a core feature across them.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'An Argentine online estudio contable describes the monthly grind it sells against: calculating
+        what each client owes, warning before every vencimiento, answering ARCA/provincial notifications
+        clients do not understand, and covering cases when a solo contador is on holiday or sick during
+        deadline week (2026, vendor page).'
+      urls:
+      - https://calim.com.ar/que-hace-estudio-contable/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Contador público is a matriculated profession: university degree plus registration in the provincial
+        Consejo Profesional de Ciencias Económicas (24 consejos federated in FACPCE); balances and certificaciones
+        must be signed by a matriculated contador, while tax filings go through ARCA and provincial rentas.
+        Unmatriculated bookkeeping help exists but cannot sign reserved acts.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 10680
+      text: 10,680 individual members of b.b.h. (Bundesverband selbständiger Buchhalter und Bilanzbuchhalter)
+        on 10 June 2025, per its Bundestag lobby-register entry; this counts members of the self-employed
+        bookkeepers' association (Buchhaltungsbüros/Buchhalter), not all bookkeeping firms, and excludes
+        Steuerberater practices and non-members.
+      source_url: https://www.lobbyregister.bundestag.de/suche/R000504/57632?backUrl=%2Fsuche%3Fpage%3D56%26pageSize%3D25%26filter%255Bactivelobbyist%255D%255Btrue%255D%3Dtrue%26filter%255Bfieldsofinterest%255D%255BFOI_MEDIA%255D%3Dtrue%26sort%3DREGISTRATION_DESC
+      label: verified
+    incumbent_software: DATEV is the incumbent professional platform for Steuerberater-linked accounting
+      in Germany; Lexware Office (formerly lexoffice) and sevDesk are the leading SME/cloud bookkeeping
+      tools, with DATEV export/ELSTER and GoBD workflows.
+    pain_signals:
+    - text: German tax/accounting offices report severe skilled-staff shortages, with many vacancies for
+        Steuerfachangestellte unfilled, while unsorted receipts and missing client documents pile work onto
+        scarce staff.
+      urls:
+      - https://www.back-officer.de/post/warum-steuerkanzleien-in-deutschland-am-limit-sind---und-wie-saubere-prozesse-jetzt-entlasten
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Bookkeeping is split: self-employed Buchhalter may only do limited preparatory work; reserved
+        tasks (Vorbehaltsaufgaben) such as tax returns, VAT advance returns in many cases, annual accounts
+        and tax advice are reserved under the Steuerberatungsgesetz (StBerG) to Steuerberater and other
+        authorised persons, plus GoBD/E-Rechnung record rules.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: Japan does not count small accounting and bookkeeping firms separately from tax firms;
+        the core regulated form is the tax accountant office (税理士事務所) or tax accountant corporation (税理士法人),
+        overlapping with certified public accountant offices (公認会計士事務所), while unlicensed bookkeeping support
+        cannot perform reserved tax services. Proxy only, not this niche''s count: a secondary summary of
+        the 2021 Economic Census (経済センサス) put tax accountant offices at 28,244 establishments in 2021, most
+        of them small; this overlaps the small-tax-preparation niche and excludes unlicensed bookkeepers.'
+      source_url: https://zeirishi-navi.jp/2616/
+      label: unknown
+    incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS accounting/tax
+      systems, with adviser client-management consoles such as TKC OMS and freee顧問先管理
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Small firms face staff shortages, client document chasing, deadline/progress visibility across
+        many clients, and compliance work for the invoice system (インボイス制度) and electronic bookkeeping preservation
+        rules (電子帳簿保存法).
+      urls:
+      - https://www.issoh.co.jp/column/details/17057/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: tax agency and representation are reserved to tax accountants under the Tax Accountant
+        Act (税理士法) and audit work to CPAs under the Certified Public Accountants Act (公認会計士法), with confidentiality,
+        electronic-filing, invoice-system and electronic-records requirements; pure bookkeeping is lighter
+        but must not cross into reserved services.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

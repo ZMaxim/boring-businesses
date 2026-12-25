@@ -321,3 +321,276 @@ regions:
         text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of caterers was found. Closest labelled proxy only, not
+        this niche''s count: TecSoluciones'' December 2026 commercial directory (298,424 companies in 300
+        categories) lists 705 companies under ''Servicios de preparación de comidas para empresas y eventos''.
+        That directory category excludes caterers classified as restaurants, hotels, venues or bakeries,
+        informal/home caterers, monotributistas not in the directory, and firms whose main activity code
+        differs. FEHGRA''s far broader hotel/gastronomy establishment figures were not used as a caterer
+        count.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'Brinden catering module (verified on its opened catering page: per-person/menu
+      quotes, event agenda with venue address, deposits/installments, waiters/extras by quantity, supplier
+      costs and per-event profitability, guest-list kitchen summary). Few other clearly Argentine catering-specific
+      systems were evidenced; generic event/gastronomy systems also serve this niche.'
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to Caterers was found in free public search; US/Canada
+        pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: municipal commercial/food habilitation and bromatological inspection, food-handler
+        training/certification, Código Alimentario Argentino compliance, and transport/storage temperature
+        controls; RNE/RNPA registration applies to packaged/manufactured foods and establishments in scope,
+        not automatically to every on-site caterer.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: 12402
+      text: 'Destatis Umsatzsteuerstatistik 2024 via DEHOGA: 12402 VAT-liable firms in Germany classified
+        as caterers and other food-service providers (Caterer und Erbringer von sonstigen Verpflegungsdienstleistungen,
+        WZ 56.2 Catering); includes institutional/contract catering and excludes firms below the VAT threshold
+        and restaurants doing catering as a sideline.'
+      source_url: https://www.dehoga.de/zahlen-fakten/anzahl-der-unternehmen
+      label: unlabeled
+    incumbent_software: Bp Event (Bankettprofi), Univents, CaterSmart, MouseClick and Ktering (German Catering/banqueting
+      software for offers, kitchen and invoicing)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to caterers was found in free public search; other regions'
+        pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Germany: Gewerbeanmeldung plus food-hygiene registration and HACCP-based controls under Lebensmittelhygiene
+        rules with local Lebensmittelüberwachung inspections, staff hygiene instruction (Gesundheitsamt/IfSG),
+        allergen labelling, and Gaststättenerlaubnis where serving alcohol at own premises/events.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 7016
+      text: 'Secondary summary of the 2021 Economic Census activity survey: 7016 enterprises in delivery
+        food service (配達飲食サービス業) in Japan; broader than event caterers, including bento delivery, institutional
+        meal centres and elderly meal delivery, and excludes restaurants catering as a secondary line.'
+      source_url: https://agrijob.jp/campus/guide/shoryu-map/shidashi/
+      label: unlabeled
+    incumbent_software: デリカート (Deli-Cart order system for bento/catering), Formia 仕出し・ケータリング台帳 (order, dispatch
+      and hygiene-record app)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: A Japanese catering-system vendor describes shidashi/catering shops running orders by phone,
+        fax and memos with invoicing in separate software or by hand.
+      urls:
+      - https://kobesoft.co.jp/products/formia/catalog/catering/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: food-business licence and hygiene management under the Food Sanitation Act (食品衛生法),
+        HACCP-based records, food labelling/allergen rules, and vehicle/transport rules for delivery.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

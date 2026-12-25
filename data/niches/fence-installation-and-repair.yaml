@@ -340,3 +340,282 @@ regions:
         text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of instaladores de cercos y alambrados (fence and wire-fencing
+        installers) was found; work is split among herreros (metalworkers), rural alambradores (wire-fence
+        crews), carpintería metálica (metal joinery) firms and general builders. Proxy only, not this niche''s
+        count: a December 2026 Argentine business directory lists 913 firms under fabricación de carpintería
+        metálica (metal joinery manufacture) out of 298,424 firms in 300 rubros (categories); it is a manufacturing
+        category, includes gates/windows/structures, and excludes informal herreros and rural crews.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'No Argentine fence-specific system was verified on an opened page. Generic (labelled
+      generic): Emplag technical-services software (clients, visits, inventory, AFIP invoicing) was verified
+      on its opened page; quoting in the sources seen is by WhatsApp/photos and metres, not a fence CRM.'
+    pain_signals:
+    - text: Herpaco's president, quoted in Argentine industry press in 2025, said the wire/fencing chain
+        faces unfair competition and import pressure, especially Chinese products, alongside high local
+        tax costs, even as rural alambrado (wire fencing) demand recovered.
+      urls:
+      - https://www.serindustria.com.ar/el-mercado-del-alambre-en-argentina-se-reactiva-con-fuerza-desde-el-campo/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No national fence-installer licence was found. Municipal habilitación (business permit) for
+        a taller (workshop), tax registration and construction-safety rules apply; electric fences, work
+        in consorcios (condominium buildings), barrios cerrados (gated communities) and public-space/tree
+        rules can add local or client requirements, and rural work follows agricultural labour rules where
+        crews are employed.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no fence-only (Zaunbau) operator count was found; German fence work is split among
+        landscaping firms (Garten- und Landschaftsbau/GaLaBau), metal builders (Metallbauer) and specialist
+        fence/gate firms (Zaun- und Torbau) with no single register. Proxy only, not this niche''s count:
+        Destatis Handwerkszählung 2024 counted 19,242 metal-builder (Metallbauer, Anlage A) craft enterprises
+        in Germany, most of which do far more than fences and which exclude GaLaBau fence work.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: Generic German trades software (Handwerkersoftware) such as HERO or ToolTime (generic);
+      GaLaBau firms may use DATAflor BUSINESS (GaLaBau-specific). MyHammer/CHECK24 are lead platforms, not
+      back-office software.
+    pain_signals:
+    - text: No German operator complaint specific to fence installation & repair was found in free public
+        search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Metal building (Metallbauer) is an Anlage A Meisterpflicht trade, while garden/landscaping fence
+        work sits largely outside that Meisterpflicht; state building codes (Landesbauordnungen), neighbour/boundary
+        law and local enclosure rules govern fence height and permits, varying by Land and municipality.
+    recurring_revenue: 'no'
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts fence installers; fences (フェンス) are installed by exterior-works
+        (外構・エクステリア), landscaping and block-work firms, often on block bases. Proxy only, not this niche''s
+        count: 54,511 firms held a tile, brick and block works licence (タイル・れんが・ブロック工事業) at 31 March 2025
+        in the MLIT construction licence survey, covering all such work, with firms counted once per licence
+        type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: unknown
+    incumbent_software: Japanese exterior design and estimating software such as O7CAD (エクステリア造園CAD), plus
+      generic construction tools such as ANDPAD.
+    pain_signals:
+    - text: No operator complaint found; Japanese exterior-work listings show customers comparing per-metre
+        fence prices and bundled block-plus-fence quotes, indicating quote-driven, price-compared demand.
+      urls:
+      - https://www.zehitomo.com/home/reform/exterior/home-exterior-construction?page=14&caseStudyPage=2
+      flags:
+      - no-operator-complaint
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) licences above the small-works threshold; block walls and fences
+        are also subject to Building Standards Act (建築基準法) structural rules, tightened for block walls after
+        earthquake collapses.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

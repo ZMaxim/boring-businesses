@@ -329,3 +329,278 @@ regions:
         text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of talleres de cristales/parabrisas (auto-glass workshops) was found.
+        Proxy only, not this niche''s count: Pilkington Automotive Argentina says its Red de Servicios Pilkington
+        (RSP) supplies more than 400 talleres de colocación (fitting workshops) nationwide working with
+        insurers; workshops outside that network, general talleres and informal fitters are excluded, so
+        the true total is higher.'
+      source_url: https://www.pilkington.com/es-ar/argentina/acerca-de-nosotros/nsg-group-en-argentina/pilkington-automotive-en-argentina
+      label: unknown
+    incumbent_software: 'Pilkington''s Sistema de Administración de Siniestros (SAS) is the evidenced incumbent
+      for insurer-referred glass work in Argentina: talleres in the RSP receive and manage work orders/siniestros
+      (claims) in it, verified on an opened 2026 trade page. No independent Argentine auto-glass shop-management
+      system was verified.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to auto glass repair & replacement was found in free
+        public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Mainly municipal habilitación as a taller/comercio, plus insurer-network requirements (the SSN
+        regulates insurers, not glass workshops). Safety-glass standards and vehicle roadworthiness checks
+        (VTV/RTO) apply to the work product; ADAS recalibration is a growing technical requirement but not
+        a separate licence.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no credible total count of auto-glass businesses (Autoglasbetriebe/Fachbetriebe Fahrzeugverglasung)
+        in Germany was found, because glass work is also done inside general Kfz workshops and dealer service
+        departments. Proxy only, not this niche''s count: the Bundesverband Autoglaser (BVA) stated in 2025
+        that its member and supporter network covered about 1,800 vehicle-glazing specialist businesses,
+        which excludes non-network specialists and general workshops.'
+      source_url: https://www.bundesverband-autoglaser.de/fileadmin/documents/090166e525d32563.pdf
+      label: unknown
+    incumbent_software: Würth Glasauskunft (glass selection, damage calculation, insurer billing and Pilkington
+      ordering for Kfz businesses); LIQUI MOLY Autoglasinfo (planning, calculation and insurer billing for
+      windscreen repair/replacement partners)
+    pain_signals:
+    - text: German auto-glass operators and concept providers complain that insurers increasingly steer
+        glass claims to partner networks and cut workshop invoices, while camera/sensor calibration after
+        windscreen replacement raises job cost and technical requirements.
+      urls:
+      - https://www.autoservicepraxis.de/downloadfile/3598699/90007_2024_28_12_I_032-035_n30_Glassysteme_75409_print.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Vehicle glazing in Germany is formalised Handwerk: Glaser and Kraftfahrzeugtechniker are zulassungspflichtige
+        Handwerke (Anlage A Handwerksordnung, Meisterpflicht or equivalent/Sachkunde routes such as §8 HwO),
+        with Handwerkskammer registration, Berufsgenossenschaft cover and insurer/manufacturer calibration
+        requirements for driver-assistance systems.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no credible count of all auto-glass specialists in Japan was found. Proxy only, not
+        this niche''s count: the Japan Auto Glass Union (日本自動車ガラス販売施工事業協同組合, JAGU) lists 196 member companies
+        at 405 sites, excluding non-member glass shops, dealers and general repairers.'
+      source_url: https://www.jagu.jp/union/
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: JAGU describes camera-equipped windscreens making post-replacement aiming work and recognised
+        mechanic qualifications necessary, raising the compliance burden for glass shops.
+      urls:
+      - https://www.jagu.jp/union/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: aiming/electronic-control work falls under specified maintenance (特定整備) certification
+        under the Road Transport Vehicle Act (道路運送車両法) when it affects safety devices; ordinary glass fitting
+        alone is lighter.'
+    recurring_revenue: 'no'
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
