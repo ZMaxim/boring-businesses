@@ -502,3 +502,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no official count of bottled-water delivery/water-server (宅配水) operators was found.
+        Proxy only, not this niche''s count: the Japan Delivery Water and Server Association (日本宅配水＆サーバー協会,
+        JDSA) reported 71 member companies in its 2025 industry-statistics release, excluding non-member
+        delivery firms and including purification-type server firms that do not deliver bottles.'
+      source_url: https://www.mapion.co.jp/news/release/ap578432-all/
+      label: unknown
+    incumbent_software: Water Service System (ウォーターサービスシステム, Veritas customer, order, route-delivery, billing,
+      server-maintenance and bottle-stock management for water-delivery firms)
+    pain_signals:
+    - text: Yano Research reports delivered-water customer numbers and bottle volumes are stagnating as
+        purification-type servers compete for the same households, forcing price rises and customer-acquisition
+        spending.
+      urls:
+      - https://japan.zdnet.com/release/31228911/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Bottled drinking water is regulated under the Food Sanitation Act (食品衛生法) manufacturing/labelling
+        standards and mineral-water quality criteria, server hygiene follows industry guidelines, and door-to-door/continuing
+        sales engage consumer-protection and specified-commercial-transactions rules (特定商取引法) on contracts
+        and cancellation.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

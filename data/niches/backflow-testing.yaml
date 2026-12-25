@@ -502,3 +502,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US form of certified annual backflow-preventer testing as a standalone trade does
+        not exist nationally in Japan; the closest local form is periodic inspection of reduced-pressure
+        backflow preventers (減圧式逆流防止器) on direct booster-pump water supply systems (直結増圧給水), required by
+        individual water utilities rather than a national tester register, and done by plumbing and pump-maintenance
+        firms. No national operator count was found.'
+      source_url: https://www.city.niigata.lg.jp/kurashi/jyogesuido/suido/jigyousha/kakusyuyoshiki/k-sekoshishin2024091.files/011_2026.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: No operator complaint found; a municipal water-supply guideline requires inspection of booster
+        pumps and reduced-pressure backflow preventers at least once a year with a report to the utility,
+        showing the compliance-driven, utility-by-utility nature of the work.
+      urls:
+      - https://www.city.niigata.lg.jp/kurashi/jyogesuido/suido/jigyousha/kakusyuyoshiki/k-sekoshishin2024091.files/011_2026.pdf
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Waterworks Act (水道法) and local utility ordinances govern water-supply equipment (給水装置); designated
+        water-supply contractors (指定給水装置工事事業者) and chief engineers (給水装置工事主任技術者) are required for installation
+        work, with inspection duties set locally.
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

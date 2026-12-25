@@ -512,3 +512,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count of grease-trap pumping (グリストラップ清掃) and kitchen-hood/duct cleaning
+        operators was found; work is done by cleaning firms, plumbing/drain firms and waste collectors.
+        Proxy only, not this niche''s count: registered building-cleaning offices (建築物清掃業) numbered 4,002
+        at end-FY2025 in a compilation of MHLW hygiene-administration statistics, a voluntary registration
+        for building cleaning generally, not grease-trap or hood specialists.'
+      source_url: https://serenolink.jp/building-cleaning-insight-whitepaper-2026/
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: Restaurant customers struggle to compare grease-trap cleaners because prices, sludge-disposal
+        conditions, work scope and service areas differ by operator and are often quote-only.
+      urls:
+      - https://greasetrap-guide.com/grease-trap-cleaning-comparison/
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Grease-trap sludge from businesses is generally industrial waste, so collection/transport and
+        disposal need permits under the Waste Management Act (廃棄物処理法); sewerage ordinances (下水道条例) set discharge
+        and trap-maintenance duties, food-hygiene rules apply in kitchens, and building-hygiene registration
+        (建築物衛生法) is voluntary for cleaning firms.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

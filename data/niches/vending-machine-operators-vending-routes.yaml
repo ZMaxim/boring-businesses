@@ -503,3 +503,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of vending-machine operators/routes in Japan was found; the industry counts
+        machines, and routes are largely run by beverage makers'' subsidiaries and large operators. Proxy
+        only, not this niche''s count: 3910300 vending and automatic service machines were installed in
+        Japan at end-2024 per the Japan Vending System Manufacturers Association as reported by Asahi.'
+      source_url: https://www.asahi.com/articles/ASV2F0FS7V2FOXIE00SM.html?iref=pc_rellink_03
+      label: unknown
+    incumbent_software: Vendy (SoftBank AI route/planogram optimisation for beverage makers and vending
+      operators)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: SoftBank's vending DX release describes operators relying on individual experience for planograms,
+        refill quantities and route plans, with labour shortage, staff load, waste loss and stock-outs as
+        industry issues; Asahi likewise reports restocking labour shortage driving removal of unprofitable
+        machines.
+      urls:
+      - https://www.softbank.jp/corp/news/press/sbkk/2024/20240312_01/?sbpr=info
+      - https://www.asahi.com/articles/ASV2F0FS7V2FOXIE00SM.html?iref=pc_rellink_03
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: food hygiene and labelling for food/drink machines, tobacco/alcohol age-verification
+        and licensing where sold, electrical/product safety, placement and road-occupancy rules.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

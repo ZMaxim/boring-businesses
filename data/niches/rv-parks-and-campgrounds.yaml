@@ -506,3 +506,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 769
+      text: Japan RV Association (日本RV協会, JRVA) certified car-camping sites (RVパーク) nationwide at end-November
+        2026, including convenience-store RV Parks; this counts certified overnight-parking sites, not operators,
+        and excludes non-certified campgrounds (キャンプ場), roadside stations (道の駅) and other car-camping spots.
+        The US-style full-hookup RV park is rare; Japanese RV Parks are mainly overnight parking with toilets
+        and sometimes power.
+      source_url: https://www.sankei.com/pressrelease/prtimes/RTI6J7XB5NKOVKTHBHJCYOQKQY/
+      label: unlabeled
+    incumbent_software: nap (なっぷ, campground search/booking platform with reservation management for campgrounds);
+      RV-Park.jp (JRVA certified-site listing/booking)
+    pain_signals:
+    - text: Campground operators still juggle phone and online reservations, creating double-booking risk
+        that booking-platform vendors pitch unified inventory management against.
+      urls:
+      - https://mr59fqlw.user.webaccel.jp/static/pages/nap_plan/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Campgrounds and paid overnight stays can fall under the Inns and Hotels Act (旅館業法) depending
+        on facilities/services, plus local ordinances, fire, food-hygiene and land-use rules; JRVA RV Park
+        certification is voluntary industry certification, not a licence, and sleeping in vehicles at roadside
+        stations is generally treated as rest, not lodging.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

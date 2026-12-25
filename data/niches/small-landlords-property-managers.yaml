@@ -509,3 +509,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 9987
+      text: Registered rental-housing management businesses (賃貸住宅管理業) as of 31 July 2025, counted by MLIT;
+        registration is mandatory for managers of 200 or more units and voluntary below that (voluntary
+        registrants are included), so this excludes unregistered small managers and landlords managing their
+        own properties.
+      source_url: https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001908585.pdf
+      label: verified
+    incumbent_software: ielove CLOUD (いえらぶCLOUD, rental management from leasing to rent collection and owner
+      reporting); Chintai Kakumei (賃貸革命, rental management system); E-Seikatsu rental-management cloud (いい生活
+      賃貸管理クラウド)
+    pain_signals:
+    - text: MLIT's implementation review shows a large share of registrants are small managers below the
+        mandatory threshold, now carrying formal duties such as qualified managers per office, pre-contract
+        explanations, segregated rent money and periodic owner reporting.
+      urls:
+      - https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001908585.pdf
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Rental-housing management (賃貸住宅管理業) at or above the unit threshold requires MLIT registration
+        under the Act on Proper Management of Rental Housing (賃貸住宅の管理業務等の適正化に関する法律), with a qualified operations
+        manager (業務管理者) per office, segregated client money and reporting duties; brokerage needs a real-estate
+        licence under the Real Estate Brokerage Act (宅地建物取引業法), and subleasing is separately regulated.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

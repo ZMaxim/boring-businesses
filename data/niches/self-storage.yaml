@@ -501,3 +501,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no official registry of self-storage (トランクルーム) operators exists in Japan. Proxy only,
+        not this niche''s count: operator AreaLink''s market survey put rental storage properties at 17,100
+        in 2025 (indoor and outdoor/container types, based on hearings with major operators), excluding
+        delivery-type storage, matching services and corporate document/goods storage; properties are not
+        operators and the figure is a modelled survey result.'
+      source_url: https://prtimes.jp/main/html/rd/p/000000189.000034173.html
+      label: unknown
+    incumbent_software: ielove trunk-room management (いえらぶトランクルーム管理, online applications, contracts and
+      management); 123Storage.JP (billing, contracts and access control for Japanese trunk-room operators)
+    pain_signals:
+    - text: Major operators report continued market growth and many new entrants, with competition centred
+        on site acquisition and customer acquisition rather than operator complaints.
+      urls:
+      - https://prtimes.jp/main/html/rd/p/000000189.000034173.html
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - mostly-positive
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Self-storage (トランクルーム) as rental of space is generally not a licensed warehouse business under
+        the Warehouse Business Act (倉庫業法) when customers store goods themselves; building, fire, zoning
+        and consumer-contract rules apply, and container yards face land-use and building-confirmation questions
+        by installation form.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

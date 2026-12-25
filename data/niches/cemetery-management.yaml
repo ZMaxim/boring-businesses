@@ -514,3 +514,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of cemetery-management operators in Japan was found, because official statistics
+        count cemetery areas, the overwhelming majority of which are tiny personal or pre-law deemed cemeteries
+        (みなし墓地), not management businesses. Proxy only, not this niche''s count: MHLW''s FY2024 hygiene
+        administration report (衛生行政報告例), as summarised in a secondary source, counted 876,042 cemetery areas
+        (墓地区域) at FY2024 year-end, including 721,647 personal cemeteries; areas are not operators and most
+        have no commercial manager.'
+      source_url: https://wameguri.com/60916/
+      label: unknown
+    incumbent_software: hakamory, りんどう, ぼさん, すみれ and ソフテル霊園管理システム (plot, contract-holder, interred-person,
+      management-fee billing/arrears and map management for cemeteries)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Cemetery offices still track plots, contract holders and succession in paper or spreadsheets,
+        making management-fee billing, arrears follow-up and grave-closure/relocation (墓じまい・改葬) administration
+        error-prone as contract holders age and contact is lost.
+      urls:
+      - https://mitsu-moru.com/cemetery-management-system/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: cemetery operation requires prefectural/municipal permission under the Act on Graveyards,
+        Burial, etc. (墓地、埋葬等に関する法律, 墓埋法), with manager duties, burial/cremation/relocation permits and local
+        ordinances; operators are in practice mainly local governments, religious corporations and public-interest
+        bodies.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

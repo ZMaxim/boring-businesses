@@ -511,3 +511,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese register counts private counselling practices (私設心理相談機関) as businesses;
+        most certified public psychologists (公認心理師) are employed in health, education, welfare, justice
+        or industry rather than in private practice. Proxy only, not this niche''s count: 73,743 registered
+        certified public psychologists (公認心理師) at 31 March 2025, a headcount of licensees including employees
+        and inactive registrants, excluding clinical psychologists (臨床心理士) and unlicensed counsellors.'
+      source_url: https://psych.or.jp/wp-content/uploads/2025/10/111_4-7.pdf
+      label: unknown
+    incumbent_software: Japanese online counselling platforms such as マイシェルパ, plus generic web booking;
+      no dominant dedicated practice-management system for private counselling rooms was evidenced.
+    pain_signals:
+    - text: 'Paraphrase: a Ministry of Health, Labour and Welfare-commissioned survey of certified public
+        psychologists found many working part-time across multiple settings, with time constraints limiting
+        how fully support could be delivered.'
+      urls:
+      - https://www.mhlw.go.jp/content/12200000/000798636.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Certified Public Psychologists Act (公認心理師法) protects the title and defines the work; counselling
+        itself is not a licensed monopoly, but medical acts (diagnosis, treatment, prescribing) are reserved
+        to physicians under the Medical Practitioners' Act (医師法), and insurance reimbursement is narrow.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

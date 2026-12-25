@@ -525,3 +525,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts fence installers; fences (フェンス) are installed by exterior-works
+        (外構・エクステリア), landscaping and block-work firms, often on block bases. Proxy only, not this niche''s
+        count: 54,511 firms held a tile, brick and block works licence (タイル・れんが・ブロック工事業) at 31 March 2025
+        in the MLIT construction licence survey, covering all such work, with firms counted once per licence
+        type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: unknown
+    incumbent_software: Japanese exterior design and estimating software such as O7CAD (エクステリア造園CAD), plus
+      generic construction tools such as ANDPAD.
+    pain_signals:
+    - text: No operator complaint found; Japanese exterior-work listings show customers comparing per-metre
+        fence prices and bundled block-plus-fence quotes, indicating quote-driven, price-compared demand.
+      urls:
+      - https://www.zehitomo.com/home/reform/exterior/home-exterior-construction?page=14&caseStudyPage=2
+      flags:
+      - no-operator-complaint
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) licences above the small-works threshold; block walls and fences
+        are also subject to Building Standards Act (建築基準法) structural rules, tightened for block walls after
+        earthquake collapses.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

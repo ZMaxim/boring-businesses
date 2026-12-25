@@ -518,3 +518,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US-style HOA is not the standard Japanese form and no national count of the closest
+        local form was found; that form is the condominium management association (管理組合) of unit owners,
+        usually supported by a condominium management company (マンション管理会社), while detached-home neighbourhood
+        associations (自治会・町内会) are a different institution. Proxy only, not this niche''s count: MLIT estimated
+        7.131 million condominium units (分譲マンション戸数) at end-2024, as reported in a secondary source; units
+        are not associations, and one association may cover one building or several blocks.'
+      source_url: https://www.nomu.com/news/20250806_2.html
+      label: unknown
+    incumbent_software: Management-company core systems such as 日本ハウズイング Hou-NeT for condominium management
+      operations; associations themselves often rely on their manager's systems, paper and general tools,
+      and no evidenced association-facing Japanese incumbent was found
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Management associations face ageing residents and buildings, repair-reserve (修繕積立金) shortfalls
+        against long-term repair plans, member apathy and arrears, and dependence on their management company
+        for accounts and meeting administration.
+      urls:
+      - https://liv-plus.jp/column/after_buying_condo3/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: condominium associations operate under the Act on Building Unit Ownership (区分所有法) and
+        standard management bylaws (管理規約), with the Act on Proper Management of Condominiums (マンション管理適正化法)
+        registering management companies and licensing condominium managers (マンション管理士・管理業務主任者) where applicable.'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -520,3 +520,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: the US-style med spa is not a standard Japanese form; the closest local form is the
+        physician-led aesthetic-medicine clinic (美容医療クリニック, cosmetic surgery 美容外科 and cosmetic dermatology
+        美容皮膚科), while non-physician aesthetic salons (エステサロン) cannot perform medical procedures. Proxy only,
+        not this niche''s count: MHLW''s 2023 Medical Facility Survey (医療施設調査), as cited in a secondary
+        industry summary, counted 2,016 general clinics advertising cosmetic surgery (美容外科) at 1 October
+        2023, excluding clinics offering aesthetic medicine only under dermatology or other department labels
+        and excluding non-medical salons.'
+      source_url: https://asset.funaisoken.ne.jp/official/cw/jiryuyosoku-2026/byoin-clinic-keiei/jy-dermatology_S033.pdf
+      label: unknown
+    incumbent_software: medicalforce (メディカルフォース, reservations, electronic medical records, questionnaires,
+      billing and LINE messaging for aesthetic and other self-pay clinics)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Aesthetic clinics must coordinate bookings across treatments, practitioners, rooms and devices
+        and then transcribe them into medical records, a workflow vendors target with integrated reservation
+        and chart systems.
+      urls:
+      - https://service.medical-force.com/service/medical-record/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: aesthetic medicine is medical practice under the Medical Care Act (医療法) and must be
+        performed under a physician''s responsibility; clinic opening notification/permission, medical advertising
+        rules, and drug/device controls under the Pharmaceuticals and Medical Devices Act (薬機法) apply, alongside
+        consumer-contract scrutiny of high-priced courses.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

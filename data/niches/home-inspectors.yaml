@@ -512,3 +512,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: Japan has no standalone licensed home-inspector trade in the US form; the closest
+        local form is the existing-home condition survey (既存住宅状況調査・建物状況調査) by architects who completed MLIT-registered
+        training (既存住宅状況調査技術者), often employed by builders, brokers or inspection firms, so firms are not
+        counted. Proxy only, not this niche''s count: about 25,000 such technicians at 1 April 2021, a headcount
+        of qualified individuals, not practices.'
+      source_url: https://www.mlit.go.jp/common/001430432.pdf
+      label: unknown
+    incumbent_software: 'Japanese home-inspection report apps: インスペ (HOUSE REVO), インスペクションマネージャー, Pinspect
+      and Smart Home Inspection, built around the existing-home survey method standard (既存住宅状況調査方法基準).'
+    pain_signals:
+    - text: 'Paraphrase: a Japanese inspection-app vendor frames report-writing after returning to the office
+        as the main time sink, pitching on-site photo, voice and checklist capture with automatic report
+        generation.'
+      urls:
+      - https://onetech.jp/blog/home-inspection-app-tools
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Real Estate Transaction Business Act (宅地建物取引業法) requires brokers to explain whether a building
+        condition survey was done; surveys for transactions must follow the MLIT method standard by a trained
+        architect (既存住宅状況調査技術者), and paid surveying can require a registered architect office (建築士事務所) under
+        the Architects Act (建築士法).
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

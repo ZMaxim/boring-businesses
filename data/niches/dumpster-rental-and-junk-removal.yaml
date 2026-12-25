@@ -512,3 +512,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count of dumpster-rental (脱着式コンテナ) or household junk-removal (不用品回収) operators
+        was found; household collection permits are municipal and construction dumpster work sits inside
+        industrial-waste firms. Proxy only, not this niche''s count: unique industrial-waste operators (産業廃棄物処理業者,
+        collection/transport and disposal) numbered 120,836 as of 31 August 2026 in the permit-information
+        system statistics, a far broader population than dumpster/junk operators and excluding municipal
+        general-waste permit holders.'
+      source_url: https://alb.www2.sanpainet.or.jp/sanpai/statistics.pdf
+      label: unknown
+    incumbent_software: Mr.Dust (waste collection/route and reporting system for general and industrial
+      waste operators); DXE Station (industrial-waste order, manifest and invoicing system)
+    pain_signals:
+    - text: Consumer consultations over junk-removal services show unlicensed operators advertising cheap
+        flat packs then charging large extra fees, undercutting licensed general-waste collectors.
+      urls:
+      - https://www.kokusen.go.jp/pdf/n-20221102_1.pdf
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Household junk collection requires a municipal general-waste collection permit or municipal
+        delegation under the Waste Management Act (廃棄物処理法); construction/commercial dumpster work requires
+        industrial-waste collection/transport permits from each prefecture/designated city involved, manifests
+        (マニフェスト), and vehicle/placement rules for containers on roads.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

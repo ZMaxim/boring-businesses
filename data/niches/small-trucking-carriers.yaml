@@ -515,3 +515,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 62383
+      text: MLIT count of truck transport operators (貨物自動車運送事業者) in Japan, 62383 at end-FY2024 (31 March
+        2025) as reported in a secondary summary citing MLIT; this is all licensed truck operators, not
+        small carriers only, though the same summary says most run small fleets. Excludes light-freight
+        (貨物軽自動車) sole operators counted separately.
+      source_url: https://www.fnn.jp/articles/-/1177002
+      label: unlabeled
+    incumbent_software: ロジポケ (Logipoke), ロジックス (Logix), Good Truck, トラックマネージャー (Truck Manager), コムトラックシステム
+      (Comtruck System) and other Japanese dispatch/operations systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese small-carrier guidance describes driver shortages making paper dispatch boards and
+        whiteboards untenable, with binding-time calculation errors, empty running and fuel/labour cost
+        pressure.
+      urls:
+      - https://kaidou.jp/management/fleet-management-system-20260609/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: licence under the Motor Truck Transportation Business Act (貨物自動車運送事業法), safety manager
+        and roll-call duties, driver working-time caps and the improvement-standard notice (改善基準告示), plus
+        recent logistics-efficiency law duties on waiting time and subcontracting.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
