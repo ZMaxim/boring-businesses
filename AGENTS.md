@@ -55,3 +55,7 @@ Follow `skills/add-business/SKILL.md`. In short: dedupe against names and aliase
 - Do not copy a figure from one region into another.
 - Do not edit `data/index.csv` or `data/index.json` by hand.
 - Use free public sources only, read by hand. No scraping, sign-ups or contacting people.
+
+## Adding a region
+
+**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency) and `customer_acquisition` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics and customer-acquisition blocks are all `unknown`; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.
