@@ -319,3 +319,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of small landlords or of property-management firms (administradores
+        de alquileres/inmobiliarias) was found. Proxy only, not this niche''s count: LA NACION reported
+        in 2025 that CABA''s CUCICBA had 10,000 corredores inmobiliarios matriculados of whom 7,700 were
+        active, with 21 colegios de martilleros/corredores in Buenos Aires province and 17-18 more across
+        the other provinces; matriculated individuals are not firms or landlords, and the proxy excludes
+        self-managing landlords, unmatriculated/informal administrators and consorcio administrators.'
+      source_url: https://www.lanacion.com.ar/propiedades/casas-y-departamentos/confirman-a-la-nacion-que-el-gobierno-analiza-desregular-el-mercado-inmobiliario-nid06022025/
+      label: unknown
+    incumbent_software: 'NextGestion (Argentine, verified on its opened site: alquileres contracts, index
+      adjustments, cobranza and liquidación/rendición al propietario, plus consorcios/countries/inmobiliarias
+      modules) https://nextgestion.ar/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Market sources quoted in 2025 said colegios impose restrictions unusual internationally, including
+        a university degree, matrícula in each jurisdiction where the corredor operates, disciplinary fines
+        and controlled minimum/maximum honorarios, while a colegio defender said colegios end up being mainly
+        a contribution obligation for many martilleros (paraphrased).
+      urls:
+      - https://www.lanacion.com.ar/propiedades/casas-y-departamentos/confirman-a-la-nacion-que-el-gobierno-analiza-desregular-el-mercado-inmobiliario-nid06022025/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Corretaje/administración de alquileres for third parties is a matriculated profession: Ley
+        25.028 (national martilleros/corredores regime) requires a university-level title, and provincial/CABA
+        colegios (e.g. CUCICBA under Ley 2340 in CABA, Ley 10.973 in Buenos Aires province) grant matrícula,
+        control and sanction; honorarios scales and who pays administration are set or capped in several
+        provinces, on top of ARCA tax and rental-contract law.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -323,3 +323,109 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of multifamily unit-turn flooring contractors was found and the
+        US-style unit-turn niche appears largely absent as a standalone category: rental stock is mostly
+        individual departamentos (apartments) in consorcios (condominium buildings) owned by separate propietarios
+        (owners), so between-tenant flooring is bought as remodelación/refacción de departamentos (apartment
+        remodel/refurbishment) from general remodelers, parquetistas (parquet specialists) and colocadores
+        de pisos (floor layers). Proxy only, not this niche''s count: a December 2026 Argentine business
+        directory lists 13,084 firms under construcción, reforma y reparación de edificios residenciales
+        (residential building construction, reform and repair) out of 298,424 firms in 300 rubros (categories);
+        it includes all residential builders/remodelers and excludes informal cuadrillas (crews) and cuenta
+        propia (self-employed) floor layers.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'No Argentine unit-turn or flooring-contractor system was verified on an opened
+      page; opened Argentine remodeler pages coordinate by WhatsApp/email and written presupuesto (quote)
+      separating honorarios, mano de obra y materiales (fees, labour and materials). Generic (labelled generic):
+      Emplag technical-services software was verified on its opened page but is not turn/flooring-specific.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to multifamily unit-turn flooring was found in the
+        sources opened; the closest local evidence is a Córdoba remodeler noting that departamento (apartment)
+        work cost and scheduling are driven by consorcio (building association) rules on horarios de obra,
+        ascensor y retiro de escombros (work hours, lift use and rubble removal) and by old cañerías y tablero
+        (pipes and electrical board) needing replacement.
+      urls:
+      - https://alco-arq.com/inicio/remodelacion-de-departamentos-en-cordoba/
+      flags:
+      - no-operator-complaint
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No unit-turn flooring licence was found. Work in edificios (buildings) is governed by consorcio
+        (condominium) reglamento (bylaws) and administración (building management) permission on hours,
+        lift/common-area use and escombros (rubble), plus municipal obra (building-work) permits where the
+        refacción (refurbishment) exceeds minor repair, tax registration, ART (workers' compensation) for
+        crews and matriculated professionals for structural, gas or electrical sign-off. Rental turnover
+        itself is contractual between propietario e inquilino (owner and tenant), not a licensed turn process.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -314,3 +314,107 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of inspectores de viviendas (home inspectors) was found and no
+        distinct national inspector licence/registry was found; inspección precompra / house checking (pre-purchase
+        inspection) is a small service offered by arquitectos, ingenieros y maestros mayores de obra (architects,
+        engineers and master builders) and a few specialist firms. Proxy only, not this niche''s count:
+        a December 2026 Argentine business directory lists 2,695 firms under servicios de arquitectura e
+        ingeniería y servicios conexos de asesoramiento técnico n.c.p. (architecture, engineering and related
+        technical advice n.e.c.); it includes all design/engineering firms, excludes informal individual
+        professionals, and does not identify inspectors. Closest local form: Arquitecto x Hora''s house
+        checking and firms such as CheckHome/Base Cero, per opened Argentine sources.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'No Argentine home-inspection report software was verified on an opened page; opened
+      Argentine inspector pages offer informe técnico (technical report) delivery and WhatsApp contact,
+      not a named inspection platform. Generic (labelled generic): Emplag technical-services software was
+      verified on its opened page but is not inspection-specific.'
+    pain_signals:
+    - text: Infobae (2024) reported Argentine pre-purchase inspectors warning that buyers who skip a technical
+        check miss non-visible problems in electrical, plumbing, gas and HVAC installations and humidity/structure,
+        and that accepting a property without reservations can mean resigning rights to claim for hidden
+        defects (vicios ocultos).
+      urls:
+      - https://www.infobae.com/economia/2024/05/26/antes-de-comprar-una-casa-esta-es-la-lista-de-instalaciones-criticas-que-si-o-si-hay-que-chequear/
+      flags:
+      - paraphrase
+      - customer-side
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No mandatory pre-purchase home inspection or inspector licence was found in Argentina. Inspectors
+        typically practise through regulated professions (arquitecto/ingeniero/maestro mayor de obra) with
+        matrícula (professional registration) in the relevant colegio/consejo profesional (professional
+        college/council) of the jurisdiction; corretaje inmobiliario (real-estate brokerage) and tasación
+        (valuation) are separately matriculated, and gas/electrical certifications remain with matriculated
+        specialists. Reports are contractual evidence, not a state habitability certificate.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

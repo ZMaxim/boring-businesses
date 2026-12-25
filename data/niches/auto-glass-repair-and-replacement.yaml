@@ -328,3 +328,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of talleres de cristales/parabrisas (auto-glass workshops) was found.
+        Proxy only, not this niche''s count: Pilkington Automotive Argentina says its Red de Servicios Pilkington
+        (RSP) supplies more than 400 talleres de colocación (fitting workshops) nationwide working with
+        insurers; workshops outside that network, general talleres and informal fitters are excluded, so
+        the true total is higher.'
+      source_url: https://www.pilkington.com/es-ar/argentina/acerca-de-nosotros/nsg-group-en-argentina/pilkington-automotive-en-argentina
+      label: unknown
+    incumbent_software: 'Pilkington''s Sistema de Administración de Siniestros (SAS) is the evidenced incumbent
+      for insurer-referred glass work in Argentina: talleres in the RSP receive and manage work orders/siniestros
+      (claims) in it, verified on an opened 2026 trade page. No independent Argentine auto-glass shop-management
+      system was verified.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to auto glass repair & replacement was found in free
+        public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Mainly municipal habilitación as a taller/comercio, plus insurer-network requirements (the SSN
+        regulates insurers, not glass workshops). Safety-glass standards and vehicle roadworthiness checks
+        (VTV/RTO) apply to the work product; ADAS recalibration is a growing technical requirement but not
+        a separate licence.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -329,3 +329,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 815
+      text: 815 empresas (companies) with concesionarias (dealerships) registered with ACARA (Asociación
+        de Concesionarios de Automotores), reported in December 2026 from ACARA's president, across 1,028
+        puntos de venta (sales points, up from 922 the prior year). The count is dealership companies, not
+        service departments counted separately; most official dealerships run a posventa/taller (after-sales
+        workshop), but the source does not state how many of the 1,028 points have one, and independent
+        talleres are excluded.
+      source_url: https://www.infobae.com/economia/2026/12/23/el-negocio-de-vender-autos-en-jaque-aluvion-de-marcas-precios-de-remate-y-empresarios-que-dan-un-paso-al-costado/?outputType=amp-type
+      label: unlabeled
+    incumbent_software: 'Crowded Argentine dealership stack verified on an opened December 2026 comparison:
+      DMS Autologica Sky (Rosario), AutoSite and Octosis cover taller/posventa (workshop/after-sales), repuestos
+      and invoicing, while Tecnom (La Plata), deConcesionarias and AuraCRM cover CRM/WhatsApp/postventa
+      follow-up; the comparison is vendor-authored by Tecnom.'
+    pain_signals:
+    - text: Argentine dealership operators told Infobae in December 2026 that margins now depend on hitting
+        terminal (manufacturer) targets rather than selling cars, with forced repuestos (parts) purchases
+        and a posventa section reduced largely to official services and breakage repairs.
+      urls:
+      - https://www.infobae.com/economia/2026/12/23/el-negocio-de-vender-autos-en-jaque-aluvion-de-marcas-precios-de-remate-y-empresarios-que-dan-un-paso-al-costado/?outputType=amp-type
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación for salón/taller, manufacturer (terminal) franchise standards for posventa,
+        consumer-protection and warranty obligations, and ARCA tax invoicing; planes de ahorro (savings-plan)
+        sales are separately supervised. No single national dealership licence, but franchise and premises
+        requirements are material.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

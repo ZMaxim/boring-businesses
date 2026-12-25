@@ -317,3 +317,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of towing and recovery operators was found. Closest labelled
+        proxy only, not this niche''s count: El Economista reported in May 2024 that Iké Asistencia, after
+        17 years in Argentina, provided more than 3,000 tow services per month to more than 500,000 associates
+        through a nationwide network of contracted providers, without disclosing the provider count. That
+        excludes independent tow firms outside assistance networks, municipal impound/recovery, heavy recovery
+        and informal operators.'
+      source_url: https://eleconomista.com.ar/autos/como-preparan-auxilios-mecanicos-remolque-abastecer-una-nueva-demanda-n73873
+      label: unknown
+    incumbent_software: 'Generic/LATAM (not Argentine-evidenced): WIP field-service software for tow and
+      roadside-assistance fleets, verified on its opened page (nearest-unit dispatch, map tracking, SLA,
+      distance/time tariffs, photos/signatures, insurer/assistance portals; operates in 10 LATAM countries,
+      Argentine use not established). No clearly Argentine vertical towing incumbent was verified on an
+      opened page.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: In June 2024 the insurance producers' association president said Argentine tow service was loss-making,
+        investment in tow trucks was low, putting a tow truck on the street cost about US$80,000 that March,
+        and drivers could earn more hauling pools or construction materials than vehicles, in the dispute
+        over SSN Resolution 217/2024 removing insurer towing obligations (later reversed by Resolution 269/2024)
+        (paraphrased; insurance-sector representative, not a tow operator directly).
+      urls:
+      - https://www.cadena3.com/noticia/informados-al-regreso/el-gobierno-dio-marcha-atras-con-las-gruas-aseguradoras-brindaran-el-servicio_389598
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: SSN insurance-policy clauses govern insurer-provided towing/mechanical assistance
+        (Resolution 217/2024 would have removed the obligation; Resolution 269/2024 reversed it and restored
+        prior terms), plus municipal/provincial commercial and vehicle rules, driver licensing, insurance,
+        road-safety/vehicle inspection and impound rules where applicable.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

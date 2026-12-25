@@ -330,3 +330,103 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of aplicadores de pisos epoxi (epoxy-floor applicators), let alone
+        garage-only contractors, was found; in Argentina the work sits inside pintura y obra (painting and
+        building works), pisos industriales (industrial floors) and general remodelers. Proxy only, not
+        this niche''s count: a December 2026 Argentine business directory lists 1,243 firms under actividades
+        especializadas de construcción n.c.p. (specialised construction activities n.e.c.) out of 298,424
+        firms in 300 rubros (categories); that broader formal-firm category includes many other trades and
+        excludes informal painters and cuenta propia (self-employed) applicators, who are material in construction.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'No Argentine epoxy-floor-specific system was verified on an opened page. Generic
+      (labelled generic): Emplag, Argentine technical-services software for clients, visits, inventory and
+      AFIP/MercadoPago invoicing, and Staberman''s home-services system (agenda, quotes, work orders) were
+      verified on opened pages; neither is epoxy-specific.'
+    pain_signals:
+    - text: An Argentine epoxy applicator warns that rising damp in the contrapiso (subfloor) must be fixed
+        or matched to a tolerant system before coating, otherwise the epoxy blisters, and that old oil in
+        workshop/garage concrete is the main enemy of adhesion, so diagnosis and mechanical preparation
+        decide whether the floor lasts.
+      urls:
+      - https://www.wepaint.com.ar/pisos-epoxi
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'No national licence for epoxy applicators was found. Ordinary Argentine requirements apply:
+        tax registration (monotributo/responsable inscripto), municipal habilitación (business permit) for
+        a premises/workshop where applicable, insured personnel and workplace-safety rules for resins/solvents
+        and dust; industrial clients may require ART (workers'' compensation) cover and safety documentation.'
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

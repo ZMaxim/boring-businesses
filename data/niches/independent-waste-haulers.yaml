@@ -323,3 +323,104 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of independent Argentine waste haulers was found; Argentina has
+        no consolidated official statistics on industrial-waste generation/treatment, and hauling is split
+        between municipal/concessioned urban collection, volquete firms, and habilitated hazardous/industrial
+        transportistas registered province by province, with informal haulers outside registers. Proxy only,
+        not this niche''s count: the Observatorio de Residuos Peligrosos UBA-UNR first 2026 report (Jan-Feb
+        2026, reported Aug 2026) surveys 37 firms associated with CATRIES and CAITPA operating 47 plants,
+        and estimates 393,130 active industrial-waste-generating firms of which 33,183 contract specialised
+        services; the 37 are members-only treatment/transport firms, not all independent haulers.'
+      source_url: https://economiasustentable.com/noticias/mas-del-90-por-ciento-residuos-industriales-no-se-trata-como-deberia-en-argentina/
+      label: unknown
+    incumbent_software: SIMEL (national Dirección de Residuos electronic manifiesto system for hazardous
+      waste, verified on its opened official page) is the mandatory incumbent for regulated streams; miResiduo
+      and similar waste-traceability platforms were found in search for generators/transportistas, plus
+      generic fleet/route and ARCA invoicing tools (labelled generic).
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CATRIES' president, also a Grupo Pelco director, said in 2026 that over 90% of industrial waste
+        that should be treated stays outside the formal circuit, that weak control/fiscalisation removes
+        the incentive to contract habilitated firms, and that without a consolidated national/provincial
+        database the sector invests effectively blind (paraphrased from interview).
+      urls:
+      - https://n23.online/2026/09/15/claudia-kalinec-la-gestion-de-residuos-tiene-que-ocupar-un-lugar-central-en-la-agenda-ambiental-ys2l8cknbsfu2drg2r1rr8rk
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'For hazardous/industrial streams: Ley 24.051 requires registration in the Registro de Generadores
+        y Operadores, annual Certificado Ambiental as a precondition for habilitación of transport, manifiesto
+        documenting generator-transportista-destination, vehicle/container lists, emergency-response proof,
+        insurance, driver special licence for dangerous substances and spill procedures; provinces run parallel
+        registers/certificates and municipalities habilitate volquete/urban collection and disposal sites.
+        Ley 25.916 covers household-waste management; informal dumping carries sanctions and generator liability.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -320,3 +320,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 2000
+      text: LA NACION (2014) reported no official figures and quoted SoloCampings, a camping guide site,
+        saying its guide listed cerca de 2,000 campings across Argentina; definition is guide-listed campings
+        of all types (organizados, agrestes and others), not a registry of RV parks, and it excludes informal/free
+        camping spots and unlisted municipal or club sites while possibly retaining closed listings, so
+        it is an old directory-based estimate rather than a verified operator census.
+      source_url: https://www.lanacion.com.ar/otros/libertad-buena-vista-y-el-mejor-cielo-nid02032014/
+      label: estimate
+    incumbent_software: 'CampingPro by Kaelco (Rosario, Argentina, verified on its opened site: reservas,
+      cabañas/parcelas availability, huéspedes, estadías, cobros and turnos) https://kaelco.com.ar/campingpro/campingpro.html'
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to RV parks and campgrounds was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Provincial tourism habilitación/categorisation and municipal habilitación for campings, with
+        sanitation, water, fire and safety requirements varying by province; sites in or near national parks
+        face Administración de Parques Nacionales rules, and casas rodantes/motorhomes remain subject to
+        transit and municipal permanence rules.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

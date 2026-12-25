@@ -341,3 +341,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de empresas de limpieza final/post-obra,
+        que en Argentina suele ser una línea de servicio de empresas de limpieza integral y no un rubro
+        separado. Proxy más cercano, no es el conteo del nicho: Dir.ar, base 2026 (v96) de fuentes públicas,
+        lista 347 empresas B2B de servicios de limpieza (oficinas, consorcios, industrial, tanques, piscinas)
+        sin separar finales de obra; excluye cuadrillas informales contratadas por obra y puede contener
+        datos antiguos (unknown: no Argentine count of post-construction cleanup firms was found; closest
+        proxy is 347 B2B cleaning-service firms, with no post-construction split, excluding informal per-job
+        crews).'
+      source_url: https://dir.ar/producto/base-limpieza-y-ambiental-argentina/
+      label: unknown
+    incumbent_software: Sin software argentino específico de limpieza post-obra verificado en página abierta;
+      VeoTime, plataforma argentina genérica de control horario/gestión de personal de limpieza (fichaje
+      geolocalizado, turnos, horas por cliente), verificada en su página abierta (generic Argentine cleaning-workforce
+      platform, labelled as such) https://www.veotime.com.ar/rubros/limpieza
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to Post-construction cleanup was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Habilitación comercial municipal e inscripción fiscal ARCA/monotributo; personal en obra bajo
+        normas de higiene y seguridad (Ley 19.587, Decreto 911/96 para construcción), ART para empleados,
+        EPP y, según municipio/obra, gestión de residuos/escombros y trabajos en altura con protecciones
+        (municipal licensing, tax registration, construction safety rules and ART cover for staff on site).
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -330,3 +330,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de contratistas/pintores residenciales,
+        oficio mayormente informal o monotributista sin registro sectorial. Proxy más cercano, no es el
+        conteo del nicho: el Directorio de empresas por rubro (diciembre de 2026) lista 13.084 empresas
+        de construcción, reforma y reparación de edificios residenciales y 1.243 de actividades especializadas
+        de construcción n.c.p., sin separar pintura; excluye pintores informales y cuentapropistas sin empresa
+        registrada en el directorio (unknown: no Argentine count of residential painting contractors was
+        found; closest proxies are 13,084 residential building construction/repair firms and 1,243 specialised
+        construction firms, with no painting split, excluding informal painters).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Sin software argentino específico para pintores residenciales verificado en página
+      abierta; Emplag, plataforma genérica de servicios técnicos que lista pintura y construcción entre
+      sus rubros (visitas, rutas, inventario, facturación AFIP), verificada en su página abierta (generic
+      technical-services platform listing painting, labelled as such) https://emplag.com/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Dos contratistas de pintura y mantenimiento demandaron a la Municipalidad de Viedma por trabajos
+        de 2020/2021 ejecutados con cotizaciones y facturación parcial de los que una parte sustancial quedó
+        impaga pese a reclamos administrativos, reclamando más de $11,5 millones (paraphrased; painting
+        contractors' non-payment claim).
+      urls:
+      - https://fallos.jusrionegro.gov.ar/protocoloweb/protocolo/protocolo?id_protocolo=df61e46b-0919-44e1-9ab4-23d82482b181&usarSearch=1&option_text=0
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Inscripción fiscal ARCA/monotributo y habilitación municipal si hay local; trabajo en altura/fachadas
+        bajo higiene y seguridad (Decreto 911/96, arnés desde 2,50 m, andamios), ART para empleados o seguro
+        de accidentes personales para independientes que muchos consorcios exigen (tax registration, municipal
+        licensing, height-work safety, ART/personal-accident insurance).
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -311,3 +311,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine medical/pathogenic-waste (residuos patogénicos/patológicos)
+        haulers was found; they are habilitated provincially/municipally, often as part of broader hazardous-waste
+        transport/treatment firms, with small generators outside the formal circuit. Proxy only, not this
+        niche''s count: Salta''s provincial government reported (2023, covering 2020-2023) three treatment
+        operators and ten firms transporting hazardous waste in that province, with autoclaving for patogénicos
+        among the treatments; that is one province and all hazardous streams, not national medical-waste
+        haulers.'
+      source_url: https://www.salta.gob.ar/prensa/noticias/el-registro-de-operadores-y-transportistas-de-residuos-peligrosos-crecio-un-36-93036
+      label: unknown
+    incumbent_software: SIMEL electronic manifiestos (verified on opened official page) for Ley 24.051 streams
+      including patológicos, plus provincial/municipal generator-transportista registers; no Argentine medical-waste-hauler-specific
+      commercial software was verified on an opened page, so other tools are generic route/invoicing (labelled
+      generic).
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: A CATRIES/Grupo Pelco operator said in 2026 that in Rosario roughly 3,000 registered dentists
+        generate small amounts of patogénicos but only about 150 formally contract treatment, illustrating
+        small-generator non-contracting driven by cost and weak control (paraphrased from interview).
+      urls:
+      - https://n23.online/2026/09/15/claudia-kalinec-la-gestion-de-residuos-tiene-que-ocupar-un-lugar-central-en-la-agenda-ambiental-ys2l8cknbsfu2drg2r1rr8rk
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Ley 24.051 arts. 19-20 define residuos patológicos and require health-establishment habilitación
+        to condition on compliance, with registration, annual Certificado Ambiental, manifiesto, authorised
+        transportistas and treatment/disposal; Buenos Aires province has its own exclusive patogénicos regime
+        (Ley 11.347/Decreto 403/97, types A/B/C) and other provinces/municipalities run annual generator/transportista
+        certification, bag/container, storage, collection-frequency and treatment-certificate rules. Health
+        and environment authorities both control parts of the circuit.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

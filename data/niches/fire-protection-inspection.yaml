@@ -332,3 +332,107 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of empresas de inspección y mantenimiento contra incendios (fire
+        inspection/maintenance firms) or matafuegos (fire-extinguisher) service firms was found; Decreto
+        351/79 requires third-party controllers to be inscriptos en el registro correspondiente (entered
+        in the corresponding registry), but no opened national registry total was found. Proxy only, not
+        this niche''s count: a December 2026 Argentine business directory lists 351 firms under servicios
+        de sistemas de seguridad (security-systems services) and 1,803 under servicios de seguridad e investigación
+        n.c.p. (security and investigation services n.e.c.); both are broader, formal-firm categories and
+        exclude informal recargadores (extinguisher refillers) and in-house hygiene-and-safety services.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: SifAgent's opened Argentine guide markets field-service software for matafuegos
+      (extinguishers) with a digital tarjeta (card) per unit, checklists/photos, recurring contracts and
+      PDF reports; Emplag's opened page also lists mantenimiento de extintores (extinguisher maintenance)
+      among technical services. No NFPA-style Argentine inspection platform was verified.
+    pain_signals:
+    - text: An Argentine vendor guide on Decreto 351/79 says frequent failures are paper tarjetas (per-extinguisher
+        cards) that get lost, one-off extinguisher calculations never revisited after a warehouse grows,
+        no proof the third-party refiller is registered, and findings recorded without a work order to fix
+        them.
+      urls:
+      - https://www.sifagent.co/blog/matafuegos-argentina-decreto-351-79-registro
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Workplace fire protection is governed nationally by Ley 19.587 de Higiene y Seguridad en el
+        Trabajo (occupational hygiene and safety law) and Decreto 351/79 ch. 18 (arts. 160-187, Anexo VII):
+        minimum one matafuego (extinguisher) per 200 m2, travel distances, certified extinguishing potential,
+        registro de inspecciones (inspection register) and tarjetas individuales (individual cards), and
+        third-party controllers must be registered. Municipal/CABA habilitación (permits), Bomberos (fire
+        brigade) intervention for some uses/sizes, autoprotección (self-protection) plans and professional
+        hygiene-and-safety sign-off add local layers; NFPA is a reference standard, not the Argentine licensing
+        regime.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

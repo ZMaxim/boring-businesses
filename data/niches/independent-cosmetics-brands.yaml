@@ -329,3 +329,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: CAPA (Cámara Argentina de la Industria de Productos
+        de Higiene Personal, Cosmética y Perfumería), quoted by LA NACION in December 2025, said there are
+        about 300 elaboradores habilitados (licensed local manufacturers) in the sector, plus importers/exporters,
+        and ANMAT''s public database then listed 533 habilitated establishments. This excludes brands that
+        only own a label and manufacture through a third-party licensed lab, import-only brands, and unregistered/informal
+        sellers, so the independent-brand total is not directly counted.'
+      source_url: https://www.lanacion.com.ar/sociedad/advierten-que-aumenta-la-oferta-de-cosmeticos-y-productos-de-perfumeria-sin-requisitos-de-seguridad-nid14122025/
+      label: unknown
+    incumbent_software: 'Tezzi (Argentine SME producer ERP verified on its opened page: formulas/BOM, batch
+      and expiry control, raw-material traceability, ARCA e-invoicing, Mercado Libre/Tienda Nube sync, aimed
+      at cosmética natural producers) https://tezzi-comercial.com.ar/para/productores-artesanales-cosmetica-alimentos
+      ; larger pharma/cosmetics plants use generic ERPs such as Sage X3 via Adonix for ANMAT batch traceability
+      (generic, labelled as such).'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Formal Argentine cosmetics makers face fast-growing irregular competition: CAPA reported over
+        40,000 non-compliant products seized in two months in late 2025, sold online and in unrelated shops
+        without valid sanitary registration, maker identity or traceability, undercutting firms that pay
+        for testing and ANMAT compliance (paraphrased).'
+      urls:
+      - https://www.lanacion.com.ar/sociedad/advierten-que-aumenta-la-oferta-de-cosmeticos-y-productos-de-perfumeria-sin-requisitos-de-seguridad-nid14122025/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Argentina (not US MoCRA): ANMAT regime under Resolución 155/98 — cosmetics may only be made,
+        imported, packed and stored if registered with ANMAT and produced/imported by an ANMAT-habilitated
+        establishment under a matriculated technical director, with good-manufacturing-practice documentation,
+        permitted-ingredient lists, labelling with legajo number, and cosmetovigilance; ANMAT prohibits
+        and seizes unregistered products.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

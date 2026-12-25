@@ -324,3 +324,103 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of armadores de muebles (furniture assemblers) was found; assembly
+        is done by independent armadores on platforms, carpinteros (carpenters), mudanzas (movers) and retailers''
+        delivery crews. Proxy only, not this niche''s count: a December 2026 Argentine business directory
+        lists 1,171 firms under fabricación de muebles y partes de muebles, principalmente de madera (wood
+        furniture manufacture) and 898 under venta al por menor de muebles para el hogar (home-furniture
+        retail); neither counts assemblers and both exclude informal/platform cuenta propia (self-employed)
+        armadores.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'Armado FAST''s opened Argentine FAQ describes a platform connecting customers with
+      independent armadores (assemblers): online quoting by province/photo, quotes in minutes, tracking,
+      30-day garantía (warranty) and reclamos (claims), cash payment on completion in Argentina. That is
+      a marketplace, not assembler back-office software; no Argentine assembly-firm management system was
+      verified.'
+    pain_signals:
+    - text: Armado FAST's Argentine FAQ structures reclamos (claims) around defective/incomplete assembly,
+        damage during assembly, armador (assembler) no-shows and unauthorised extra charges, with a 30-day
+        claim window, showing trust and no-show handling are built into the local offer.
+      urls:
+      - https://armadofast.com/ar/faq
+      flags:
+      - paraphrase
+      - customer-side
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No assembler licence or colegio (professional college) requirement was found. Tax registration,
+        consumer-protection rules (Ley 24.240 de Defensa del Consumidor), written quotes/receipts and municipal
+        habilitación (permit) for any premises apply; platform assemblers are typically independent cuenta
+        propia (self-employed) workers.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

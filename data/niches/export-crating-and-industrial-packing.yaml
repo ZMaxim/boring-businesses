@@ -313,3 +313,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no published count of Argentine export-crating/industrial-packing firms (embalajes
+        de exportación) was found. SENASA maintains registries of habilitated CATEM (treatment centres),
+        FEM (fábricas de embalajes de madera) and HOSETRAM (traditional wood-drying kilns) for wood packaging,
+        but the opened SENASA page gives no total, and non-wood industrial packers sit outside that registry.
+        No proxy is given because no opened source counted a close-enough population.'
+      source_url: null
+      label: unknown
+    incumbent_software: SENASA's SIG-TEM (Sistema Integral de Gestión de Tratamientos para Embalajes de
+      Madera), approved by Resolución 757/2024, is the evidenced incumbent for CATEM treatment certificates
+      and traceability, verified on an opened Argentina.gob.ar page; no commercial Argentine crating-shop
+      management system was verified.
+    pain_signals:
+    - text: No Argentine operator complaint specific to export crating & industrial packing was found in
+        free public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Federal phytosanitary control: wood export packaging must meet NIMF 15, treatment/marking only
+        by SENASA-habilitated and inspected CATEM/FEM/HOSETRAM establishments with a capacitated Responsable
+        Técnico, SIG-TEM certification and SENASA fiscalización; municipal habilitación and customs/export
+        documentation apply on top.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

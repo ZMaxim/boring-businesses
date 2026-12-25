@@ -322,3 +322,103 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: CABA consorcios only: an August 2026 survey of
+        Buenos Aires City''s Registro Público de Administradores consulted 8,505 matrículas, obtained 7,823
+        fichas (5,379 with at least one consorcio declared, 2,444 with zero, 682 without a returned ficha)
+        and found 52,174 consorcios de propietarios declared in those fichas. That counts declared propiedad-horizontal
+        consorcios in CABA only — the HOA analogue — excluding the rest of Argentina, countries/barrios
+        cerrados under other regimes, undeclared consorcios and self-administered buildings not in administrator
+        fichas; informal administration is not captured.'
+      source_url: https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
+      label: unknown
+    incumbent_software: Crowded Argentine consorcio-administration software verified on an opened December
+      2026 comparison of 13 active systems (PropietarIA, CONSO, Adminia Manager, ConsorcioAbierto, Octopus,
+      AdminProp, KM44, Consorcix, ExpensasFlow, Redconar, Consorcios en Red, e-Consorcio, Urbian) covering
+      liquidación de expensas, cobranza online, conciliación, encargado sueldos (SUTERyH/F.931), WhatsApp/AI
+      resident attention and votaciones, mostly priced per unidad funcional per month.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'CABA coverage in 2026 highlighted expensas transparency conflict: 796 administrators concentrated
+        52.1% of surveyed consorcios, 385 sanctioning dispositions against administrators were published
+        in 2025, and owners often skip asambleas then question spending when expensas jump — trust, documentation
+        and control pain in consorcios (2026, registry survey via press).'
+      urls:
+      - https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Consorcios de propietarios are propiedad-horizontal entities under the Código Civil y Comercial
+        (asambleas, reglamento, expensas ordinarias/extraordinarias); administrators are regulated provincially
+        — CABA Ley 941 created the Registro Público de Administradores with matrícula, annual filings, liquidación
+        format and sanctions, and Buenos Aires province has its own registry under Ley 14.701. Encargado
+        employment follows CCT 589/10 (SUTERyH).
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
