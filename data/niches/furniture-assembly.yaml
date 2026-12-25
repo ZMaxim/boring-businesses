@@ -173,61 +173,60 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About C$142 average IKEA assembly job in Canada, C$45 booking minimum (Taskrabbit Canada, 2026);
+          platform jobs, mainly IKEA items
+        source_url: https://www.taskrabbit.ca/blog/ikea-furniture-assembly-cost/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting repeat purchase frequency'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting gross margin separately from net or operating profit'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source quantifying startup capital for a typical operator'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source quantifying working capital need'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: IKEA checkout integration through Taskrabbit, its official assembly partner in Canada (Taskrabbit
+          Canada, 2026); platform-led discovery
+        source_url: https://www.taskrabbit.ca/blog/ikea-furniture-assembly-cost/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Flat-rate per-item booking with total shown before confirming (Taskrabbit Canada, 2026); per-job,
+          no contract
+        source_url: https://www.taskrabbit.ca/blog/ikea-furniture-assembly-cost/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Flat per-item price known before appointment (Taskrabbit Canada, 2026); platform payment timing
+          not stated
+        source_url: https://www.taskrabbit.ca/blog/ikea-furniture-assembly-cost/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   BR:

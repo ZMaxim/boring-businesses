@@ -173,61 +173,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 120-425 for a standard residential service call, commonly CAD 225-325 for a one-off treatment
+          (HeyJodie Canada guide, 2026); varies by pest
+        source_url: https://heyjodie.com/en-ca/guides/pest-control-pricing-what-to-charge/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Recurring monthly or quarterly visits under contract, alongside one-off treatments (HeyJodie
+          Canada guide, 2026); commercial contracts often recurring
+        source_url: https://heyjodie.com/en-ca/guides/pest-control-pricing-what-to-charge/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 90,000-150,000 total initial investment for a Canadian pest-control franchise territory
+          (FranchiseVoice, 2026); franchise basis
+        source_url: https://franchisevoice.com/pest-authority-opportunity
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 15,000-30,000 working capital for three to six months in the franchise budget (FranchiseVoice,
+          2026); franchise basis
+        source_url: https://franchisevoice.com/pest-authority-opportunity
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Recurring mosquito and tick barrier treatments run through the warm-weather season (BeTheBoss
+          BuzzGuard, 2026); outdoor subsegment
+        source_url: https://www.betheboss.ca/franchises/buzzguard
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Residential, commercial, restaurant, healthcare and property-management clients targeted in
+          Canadian franchise territories (FranchiseVoice, 2026); channel mix not quantified
+        source_url: https://franchisevoice.com/pest-authority-opportunity
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Recurring service plans and long-term prevention programs instead of one-time treatments (FranchiseVoice,
+          2026); exact term not stated
+        source_url: https://franchisevoice.com/pest-authority-opportunity
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Commercial contracts around CAD 50-90 per visit, monthly or quarterly and billed annually (HeyJodie
+          Canada guide, 2026); guide benchmark
+        source_url: https://heyjodie.com/en-ca/guides/pest-control-pricing-what-to-charge/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
   BR:

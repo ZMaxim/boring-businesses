@@ -165,63 +165,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$80-CA$150 per hour for standard residential electrical work in Canada, first service-call
+          hour CA$100-CA$200 (HomeStars cost guide)
+        source_url: https://www.homestars.com/electricity/price-guides/electricians-cost
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase interval was published for customers in this region'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Roughly CA$23,000-CA$50,000 to start as a residential electrician including a truck purchase,
+          or CA$8,000-CA$16,000 without one (SiteKiln Canadian trades startup guide)
+        source_url: https://sitekiln.ca/guide/startup-costs-by-trade
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings figure was found for a typical operator in this region'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonal pattern was established from the sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Homeowners post a project on HomeStars and available electricians reach out with quotes and
+          reviews (HomeStars Canada)
+        source_url: https://www.homestars.com/electricity/electrician-pros?internalNavigation=true&page=60
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-job service call or project, billed hourly or at a flat rate by scope (HomeStars cost guide)
+        source_url: https://www.homestars.com/electricity/price-guides/electricians-cost
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: In Ontario construction, the owner must pay a proper invoice within twenty-eight days under
+          prompt-payment rules (ContractIt guide to the Construction Act)
+        source_url: https://www.contractit.ca/resources/prompt-payment/prompt-payment-ontario
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Ontario construction payments remain subject to a ten percent holdback (NEO Legal prompt-payment
+          guide); contractual retention, not a bad-debt rate
+        source_url: https://neolegalservices.com/knowledge-base/prompt-payment-ontario-construction
+        label: unlabeled
   BR:
     operators:
       count: 334141

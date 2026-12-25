@@ -162,63 +162,67 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 300-1,500 typical order for a party rental business (ShareMarketplace Canada, 2026); North
+          American typical figures
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per-event rental window, usually delivered before the weekend and collected after (ShareMarketplace
+          Canada, 2026); episodic demand
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 10,000-30,000 starter inventory of tables, chairs, linens and two frame tents before a vehicle
+          (ShareMarketplace Canada, 2026); small-start basis
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 30,000-100,000 working capital for six to twelve months in a larger Canadian template budget
+          (CanadaStartups, 2026); larger-scale template
+        source_url: https://www.canadastartups.org/template/business-plan-for-party-equipment-rental-service/
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Busy season May to September and December for party and event rentals (ShareMarketplace Canada,
+          2026); Canadian and northern rental pattern
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Visiting event planners, venues and caterers to find supply gaps (MyNextBusiness Canada, 2026);
+          referral-led for larger tent hire
+        source_url: https://mynextbusiness.app/ca/ideas/event-tent-and-furniture-hire/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-event rental agreement with delivery and collection window (ShareMarketplace Canada, 2026);
+          no ongoing contract
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Bookings taken with a deposit under a signed agreement (ShareMarketplace Canada, 2026); deposit
+          share not stated
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Deposit or card hold for damage is part of the standard rental setup (ShareMarketplace Canada,
+          2026); damage and missing items remain a risk
+        source_url: https://sharemarketplace.ca/guides/how-to-start-a-party-rental-business
+        label: unlabeled
   BR:
     operators:
       count: null

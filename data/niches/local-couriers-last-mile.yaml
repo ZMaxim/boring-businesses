@@ -166,61 +166,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 22-55 per parcel for same-day local courier and CAD 6-15 per stop for dedicated routes (BYExpress
+          Canada guide, 2026); indicative planning ranges
+        source_url: https://byexpress.com/blog/last-mile-delivery-cost-canada/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: regular contract runs for repeat clients alongside on-demand deliveries (MyNextBusiness Canada,
+          2025); frequency not quantified
+        source_url: https://mynextbusiness.app/ca/ideas/courier-local-van-same-day/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian local-courier gross-margin figure found'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 8,000-35,000 for a same-day van courier assuming a used cargo van purchase (MyNextBusiness
+          Canada, 2025); estimate, lower if vehicle already owned
+        source_url: https://mynextbusiness.app/ca/ideas/courier-local-van-same-day/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced Canadian courier working-capital amount found'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: monthly revenue ranges are not owner earnings; no sourced figure found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian local-courier sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no Canadian local-courier seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: visit or call ten local businesses with a one-page rate sheet and offer a trial delivery (MyNextBusiness
+          Canada, 2025); start-up tactic, not measured channel mix
+        source_url: https://mynextbusiness.app/ca/ideas/courier-local-van-same-day/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: per-delivery or per-kilometre rates plus regular contract runs for repeat clients (MyNextBusiness
+          Canada, 2025); contract term not stated
+        source_url: https://mynextbusiness.app/ca/ideas/courier-local-van-same-day/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Canadian courier client churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: monthly contracts with regular business clients alongside per-delivery pricing (MyNextBusiness
+          Canada, 2025); settlement timing not stated
+        source_url: https://mynextbusiness.app/ca/ideas/local-courier-own-vehicle/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Canadian courier bad-debt rate found'
         source_url: null
         label: unknown
   BR:

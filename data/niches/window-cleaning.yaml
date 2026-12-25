@@ -160,63 +160,60 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Canadian window cleaners charge CAD 3 to CAD 8 per pane exterior-only, putting a typical home
+          at CAD 150 to CAD 500
+        source_url: https://biller.ca/pricing-guides/how-much-to-charge-window-cleaning-canada
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Most homes want window cleaning once or twice a year and storefronts every week or two in Canada
+        source_url: https://www.moreknocks.com/guides/how-to-start-a-window-cleaning-business
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Squeegee-and-ladder kit is a few hundred dollars and a water-fed pole system CAD 1,500 to CAD
+          3,000 or more in Canada
+        source_url: https://biller.ca/pricing-guides/how-much-to-charge-window-cleaning-canada
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Exterior window work slows sharply in winter in most of Canada, roughly December to March
+        source_url: https://www.moreknocks.com/guides/how-to-start-a-window-cleaning-business
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Customers request an estimate online, by phone or by text from an Ottawa window cleaning firm
+        source_url: https://clearottawa.com/terms-of-services/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment due in full upon completion, by card, e-transfer or cheque, at that Ottawa firm
+        source_url: https://clearottawa.com/terms-of-services/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Late balances accrue interest after the invoice date under that firm's terms
+        source_url: https://clearottawa.com/terms-of-services/
+        label: unlabeled
   BR:
     operators:
       count: null

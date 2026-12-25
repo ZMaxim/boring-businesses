@@ -165,63 +165,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Ontario full-service management typically 8-12% of monthly rent collected; on CAD 2,200 rent
+          that is CAD 176-264 per month, plus tenant placement of 50-100% of one month rent
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Management fee charged monthly as a percentage of monthly rent collected in Ontario
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Rental management for small landlords startup estimated at CAD 2,000-10,000 depending on insurance,
+          software and home office setup
+        source_url: https://mynextbusiness.app/ca/ideas/letting-agency-property-management/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Property management company template lists working capital of CAD 50,000-200,000 for a larger
+          office-based operation
+        source_url: https://www.canadastartups.org/template/business-plan-for-property-management-company/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: none
+        note: Monthly management fees on collected rent create recurring monthly revenue rather than seasonal
+          sales
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Canadian source found on how small managers acquire landlord clients'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Ongoing monthly management agreement, with leasing fees charged per new tenancy in Ontario
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Fee is a percentage of rent actually collected, so no rent collected generally means no management
+          fee under that model in Ontario
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Percentage-of-collected-rent pricing aligns manager pay with collection; vacancy and arrears
+          reduce fee income in Ontario
+        source_url: https://ddpropertymanagement.ca/blog/property-management-fees-ontario
+        label: estimate
   BR:
     operators:
       count: null

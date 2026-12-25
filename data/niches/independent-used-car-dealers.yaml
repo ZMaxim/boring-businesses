@@ -168,61 +168,59 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian independent used-car average sale price found in sources reviewed'
         source_url: null
         label: unknown
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian used-car buyer repeat-purchase frequency found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: sources describe vehicle sale margins without a gross-margin percentage'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 60,000-200,000 for a small used-car dealership start (MyNextBusiness Canada, 2025); estimate
+          depending on lot, stock and licensing
+        source_url: https://mynextbusiness.app/ca/ideas/used-car-dealer-small-lot-2/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 35,000-100,000+ initial inventory of about 3-5 vehicles and repairs in a small-dealership
+          budget (Friendship Immigration Toronto guide, 2026); planning estimate, inventory portion only
+        source_url: https://friendship-immigration.com/used-car-business-toronto
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: monthly revenue ranges are not owner earnings; no sourced figure found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian independent used-car dealer sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no Canadian used-car dealer seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced channel mix for Canadian independent used-car dealers found'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: per-vehicle sale, with finance and warranty commissions where permitted (MyNextBusiness Canada,
+          2025); no recurring customer contract
+        source_url: https://mynextbusiness.app/ca/ideas/used-car-dealer-small-lot-2/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Canadian used-car dealer customer churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced buyer payment or lender settlement terms found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Canadian dealer collection-loss rate found'
         source_url: null
         label: unknown
   BR:

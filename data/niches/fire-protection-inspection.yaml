@@ -173,61 +173,63 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$200-C$500 basic commercial inspection in Ontario, C$500-C$1,500 industrial (Alpha Team Fire,
+          2026); private inspection pricing, varies by building size
+        source_url: https://www.alphateamfire.ca/post/understanding-fire-inspection-costs-what-you-need-to-know
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Annual professional extinguisher inspection, with monthly owner visual checks (CrowdControl
+          Canada, 2026); alarm and sprinkler cycles differ by system
+        source_url: https://www.crowdcontrol.ca/fire-extinguisher-inspection
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting gross margin separately from net or operating profit'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$135,000 total investment for a Fire-Alert mobile fire-protection franchise (Canadian Franchise
+          Association, 2026); franchise route, not independent startup
+        source_url: https://cfa.ca/lookforafranchise/listing/fire-alert-franchising-ltd/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: C$10,000-C$20,000 working capital in Fire-Alert franchise estimate (FranchiseVoice, 2026); franchise
+          estimate, not disclosure-verified
+        source_url: https://franchisevoice.com/franchise-fire-alert
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting owner earnings for a typical operator'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Quote requests for scheduled annual inspection programs for property portfolios (CrowdControl
+          Canada, 2026); channel described by a lead platform
+        source_url: https://www.crowdcontrol.ca/fire-extinguisher-inspection
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Annual inspection programs and portfolio contracts for larger extinguisher counts (CrowdControl
+          Canada, 2026); term length not stated
+        source_url: https://www.crowdcontrol.ca/fire-extinguisher-inspection
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-unit inspection pricing plus travel or site-visit minimum (CrowdControl Canada, 2026); invoice
+          timing not stated
+        source_url: https://www.crowdcontrol.ca/fire-extinguisher-inspection
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source quantifying collection or bad-debt risk'
         source_url: null
         label: unknown
   BR:

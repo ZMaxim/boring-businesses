@@ -176,61 +176,58 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Residential pressure washing CAD 150 to CAD 600 or more per job; driveway cleaning CAD 100 to
+          CAD 260
+        source_url: https://www.homestars.com/gardening-outdoors/price-guides/pressure-washing-cost
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per job for a surface such as driveway, deck or house exterior
+        source_url: https://www.homestars.com/gardening-outdoors/price-guides/pressure-washing-cost
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Lean startup total CAD 3,000 to CAD 8,000 in British Columbia including commercial washer, surface
+          cleaner, insurance and licence
+        source_url: https://prontco.ca/start-a-pressure-washing-business/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: In most of Canada pressure washing is seasonal from April to November
+        source_url: https://www.workzen.io/en/blog/how-to-start-a-pressure-washing-business/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: HomeStars price guide and local operator quote pages
+        source_url: https://www.homestars.com/gardening-outdoors/price-guides/pressure-washing-cost
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per job, flat price per surface
+        source_url: https://www.homestars.com/gardening-outdoors/price-guides/pressure-washing-cost
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found for per-job work'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no payment-terms source found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown
   BR:

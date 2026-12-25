@@ -164,63 +164,68 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 140 per month for monthly permits and CAD 12 per day for public parking in a sixty-space
+          example (LendCity, 2026); illustrative small-downtown lot
+        source_url: https://LendCity.ca/blog/parking-lot-investment-guide/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly permits alongside daily transient parking in the worked example (LendCity, 2026); mix
+          is location-specific
+        source_url: https://LendCity.ca/blog/parking-lot-investment-guide/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 150,000-1,000,000 or more depending on property, paving, location and technology (CanadaStartups,
+          2026); template range
+        source_url: https://www.canadastartups.org/template/business-plan-for-parking-lot/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 25,000-150,000 working capital for twelve months in the startup budget (CanadaStartups,
+          2026); template range
+        source_url: https://www.canadastartups.org/template/business-plan-for-parking-lot/
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 46,384 annual net operating income in a sixty-space example before mortgage (LendCity, 2026);
+          example figures, not surveyed owner earnings
+        source_url: https://LendCity.ca/blog/parking-lot-investment-guide/
+        label: unlabeled
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Snow and ice costs and paid-day occupancy affect Canadian lot income in the example (LendCity,
+          2026); winter cost seasonality
+        source_url: https://LendCity.ca/blog/parking-lot-investment-guide/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Location demand, monthly permits and posted transient rates, priced from counting cars on the
+          block (HowToStart Canada, 2026); site-specific
+        source_url: https://howtostart.ca/guides/how-to-start-a-parking-lot-business-in-canada/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly permit arrangements alongside daily parking (LendCity, 2026); permit term beyond monthly
+          billing not stated
+        source_url: https://LendCity.ca/blog/parking-lot-investment-guide/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Pay-and-display machines, gates with plate recognition, or monthly permits (HowToStart Canada,
+          2026); transient payment at time of parking
+        source_url: https://howtostart.ca/guides/how-to-start-a-parking-lot-business-in-canada/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Transient parking paid through machines or plate-recognition gates, with monthly permits billed
+          separately (HowToStart Canada, 2026); permit arrears not quantified
+        source_url: https://howtostart.ca/guides/how-to-start-a-parking-lot-business-in-canada/
+        label: unlabeled
   BR:
     operators:
       count: null

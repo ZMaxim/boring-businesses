@@ -154,61 +154,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$135-CA$300 for most repairs, average about CA$220 including parts and labour (HomeStars via
+          ProFix Appliance Repair, 2026); diagnostic fee may be separate
+        source_url: https://profixappliance.ca/guides/appliance-repair-cost-factors
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase interval was published for customers in this region'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were net or otherwise not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: published Canadian figures found were franchise fees or foreign-currency investment
+          ranges, not a Canadian total startup cost'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings figure was found for a typical operator in this region'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonal pattern was established from the sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Homeowner review platforms listing appliance-repair pros, such as HomeStars in Canada (HomeStars
+          app listing); local reputation and reviews drive matching
+        source_url: https://apps.apple.com/ca/app/homestars-for-homeowners/id1370687620
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-job repair visit, priced after diagnosis (RepairPrice Canada guide, 2026); no ongoing service
+          contract in the published pricing model
+        source_url: https://repairprice.ca/guide.php?slug=appliance-repair-visit-cost-canada
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Diagnostic fee is often credited toward the repair when the customer proceeds (RepairPrice Canada
+          guide, 2026); balance terms vary by operator
+        source_url: https://repairprice.ca/guide.php?slug=appliance-repair-visit-cost-canada
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
   BR:

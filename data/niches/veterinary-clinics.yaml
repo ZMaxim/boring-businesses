@@ -157,63 +157,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Routine vet visit in Canada costs CAD 55 to CAD 150 for the exam alone and about CAD 200 with
+          vaccines
+        source_url: https://rpvc.ca/2023/04/how-much-does-it-cost-for-a-vet-visit-near-me/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Annual exam with vaccines is the routine yearly visit pattern priced in Canadian guidance
+        source_url: https://rpvc.ca/2023/04/how-much-does-it-cost-for-a-vet-visit-near-me/
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: New small animal clinic in Calgary or Edmonton typically requires CAD 500,000 to CAD 1.5 million
+          in capital before opening
+        source_url: https://www.vitalisstrategies.com/solutions/veterinary
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Working capital for twelve months listed at CAD 105,000 to CAD 500,000 in a Canadian veterinarian
+          startup cost breakdown
+        source_url: https://www.canadastartups.org/template/business-plan-for-veterinarian/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Urban companion animal practices commonly sell for five to seven times EBITDA in Canada, rural
+          or mixed practices three to five times
+        source_url: https://sgwealth.ca/industries/veterinarians/clinic-ownership/buying-first-clinic
+        label: estimate
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Wellness plan enrolment is sold in hospital at the first visit by VCA Canada
+        source_url: https://vcacanada.com/careclub?utm_source=Facebook&utm_medium=Paid&utm_campaign=CareClub&utm_content=CareClubUpperFunnel
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: CareClub wellness plan requires a twelve-month commitment and renews automatically
+        source_url: https://vcacanada.com/careclub?utm_source=Facebook&utm_medium=Paid&utm_campaign=CareClub&utm_content=CareClubUpperFunnel
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment is due at the time services are provided at a Toronto animal hospital, by cash or card
+        source_url: https://yorkvilleanimalhospital.ca/payment-options/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: No in-house payment plans at that Toronto hospital, limiting receivables exposure
+        source_url: https://yorkvilleanimalhospital.ca/payment-options/
+        label: unlabeled
   BR:
     operators:
       count: 39150

@@ -178,61 +178,60 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: $15 to $46 per pallet per month cold storage, refrigerated lower and frozen higher (Warehouse
+          Bridge, 2026); handling charged separately
+        source_url: https://warehousebridge.ca/blog/cold-storage-cost-canada/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly pallet storage billing plus per-move handling (Warehouse Bridge, 2026); occupancy duration
+          not stated
+        source_url: https://warehousebridge.ca/blog/cold-storage-cost-canada/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canadian cold-store build or acquisition capex figure sourced'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Warehouse Bridge platform sends requirement to pre-vetted operators for quotes (Warehouse Bridge,
+          2026); direct sales share not stated
+        source_url: https://warehousebridge.ca/blog/cold-storage-cost-canada/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced minimum term or contract length found'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly storage fee per pallet plus handling per move (Warehouse Bridge, 2026); invoice timing
+          not stated
+        source_url: https://warehousebridge.ca/blog/cold-storage-cost-canada/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
   BR:

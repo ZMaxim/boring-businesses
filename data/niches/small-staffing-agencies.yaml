@@ -171,63 +171,66 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Permanent placement fee generally 15-25% of first-year salary in Canada; temporary work billed
+          as wage plus markup, illustrated as CAD 20 wage at 40% markup equals CAD 28 bill rate
+        source_url: https://nextemployment.ca/blog/staffing-agency-fees-canada
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Temporary staffing billed per hour worked; permanent placement billed once per hire in Canada
+        source_url: https://nextemployment.ca/blog/staffing-agency-fees-canada
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Gross margins on temporary staffing average roughly 20% of the bill rate across the staffing
+          industry as described for Canada
+        source_url: https://nextemployment.ca/blog/staffing-agency-fees-canada
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Home-based temp staffing startup estimated at CAD 3,000-15,000 depending on licensing, insurance
+          and recruiting setup
+        source_url: https://mynextbusiness.app/ca/ideas/niche-temp-staffing-home-based/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Working capital usually CAD 20,000-60,000 to bridge paying workers weekly or biweekly while
+          clients pay net-30 or net-60 in Canada
+        source_url: https://getzelos.com/ca/how-to-start-a-staffing-agency-from-home
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Client base must be built before carrying payroll, with signed client demand emphasised for
+          Canadian staffing agencies
+        source_url: https://howtostart.ca/guides/how-to-start-a-staffing-agency-business-in-canada/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Temporary assignments run while workers are placed; conversion fees in Ontario commonly apply
+          if hired within six months of first day
+        source_url: https://nextemployment.ca/blog/staffing-agency-fees-canada
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Agency pays workers weekly while clients may pay in 30 days or more, creating payroll float
+          in Canada
+        source_url: https://mynextbusiness.app/ca/ideas/niche-temp-staffing-home-based/
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Cash-flow risk is central because payroll is due weekly before client invoices on net-30 to
+          net-60 terms are collected in Canada
+        source_url: https://getzelos.com/ca/how-to-start-a-staffing-agency-from-home
+        label: estimate
   BR:
     operators:
       count: 4736

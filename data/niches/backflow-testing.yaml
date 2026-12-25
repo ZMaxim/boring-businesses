@@ -168,61 +168,62 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$180-CA$320 for a single-device backflow test in Toronto (Tornado Plumbing, 2026); planning
+          range, final price depends on access and urgency
+        source_url: https://www.tornado-plumbing.com/Backflow-Prevention-Testing
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Annual testing required for covered devices, tested by an accredited contractor every year (Halton
+          Region cross-connection program); municipal rules drive the repeat cycle
+        source_url: https://www.halton.ca/for-business/water-and-wastewater-for-business/find-or-become-an-authorized-tester
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were net or otherwise not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CA$2,585 plus GST for a backflow preventer test gauge (Cross Connection Control Training Inc.,
+          Canada); equipment component only, excluding certification, vehicle and insurance
+        source_url: https://www.crossconnectiontraining.ca/our-programs
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings figure was found for a typical operator in this region'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonal pattern was established from the sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Municipal authorized-tester lists that property owners use to find registered contractors (Halton
+          Region); compliance deadlines prompt the search
+        source_url: https://www.halton.ca/for-business/water-and-wastewater-for-business/find-or-become-an-authorized-tester
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Annual maintenance contracts offered with guaranteed annual testing and reminder service (Proven
+          Plumbing, Ontario); single tests are also sold per visit
+        source_url: https://backflow.provenplumbing.ca/services/annual-testing.html
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no standard payment timing was published in the operator pricing reviewed'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown
   BR:

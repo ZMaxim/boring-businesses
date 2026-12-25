@@ -163,63 +163,64 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Typical local tow in Toronto about CAD 100-250; hook-up fee typically CAD 75-150 including first
+          kilometres, plus CAD 3-6 per extra kilometre
+        source_url: https://sleekzauto.ca/towing-cost-toronto/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Charged per tow call, with flatbed, after-hours and winch-out work adding to the bill in Toronto
+        source_url: https://sleekzauto.ca/towing-cost-toronto/
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Owner-operator tow truck startup estimated at CAD 40,000-120,000 in Canada depending on truck
+          and equipment
+        source_url: https://mynextbusiness.app/ca/ideas/vehicle-recovery-owner-operator/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Towing service template lists working capital of CAD 75,000-250,000 for a larger fleet operation
+          in Canada
+        source_url: https://www.canadastartups.org/template/business-plan-for-towing-service/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Introducing the business to local garages, body shops and property managers is a first step
+          for Canadian owner-operator towing
+        source_url: https://mynextbusiness.app/ca/ideas/vehicle-recovery-owner-operator/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Single tow engagement per call, unless work comes through garages or dispatch partners in Canada
+        source_url: https://mynextbusiness.app/ca/ideas/vehicle-recovery-subcontract/
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Ontario drivers must receive an itemized invoice before paying and may choose payment method
+          including credit, debit and contactless
+        source_url: https://experts.ca/resources/auto-services/towing-cost-canada
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Regulated maximum rate schedules and consent forms in Ontario govern what can be charged and
+          documented before towing
+        source_url: https://experts.ca/resources/auto-services/towing-cost-canada
+        label: unlabeled
   BR:
     operators:
       count: 27407

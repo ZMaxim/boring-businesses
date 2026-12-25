@@ -159,61 +159,59 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: National average published rate about C$220 per month for a ten-by-ten unit, with typical low-to-high
+          range C$115-C$360
+        source_url: https://wantstorage.ca/blog/canadian-storage-pricing-index
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly unit rental
+        source_url: https://www.coastguardstorage.ca/blog/storage-near-glace-bay-new-waterford
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin source found; net or profit figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Finished self-storage building in Canada typically C$70-C$120 per sq ft before land; a five-thousand
+          to ten-thousand sq ft first phase is roughly C$350,000-C$1,200,000 for buildings
+        source_url: https://yourbuildingteam.ca/blog/real-project-cost/self-storage-facility-cost-canada/
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'Canadian guide example: a stabilized facility earning C$600,000 NOI would cost about C$9 million-C$12
+          million at cited cap rates; illustrative example, not owner earnings average'
+        source_url: https://canadianstorageinfo.ca/2026/09/02/development-vs-conversion-vs-acquisition/
+        label: unlabeled
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no sourced sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Online reservations and published operator pricing; cited index tracks operator-published rates
+        source_url: https://wantstorage.ca/blog/canadian-storage-pricing-index
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Month-to-month rentals at the cited Nova Scotia operator
+        source_url: https://www.coastguardstorage.ca/blog/storage-near-glace-bay-new-waterford
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Rent billed by calendar month plus HST and due on the first at the cited operator
+        source_url: https://www.coastguardstorage.ca/blog/storage-near-glace-bay-new-waterford
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced collection-risk evidence found'
         source_url: null
         label: unknown
   BR:

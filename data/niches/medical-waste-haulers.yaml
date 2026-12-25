@@ -160,61 +160,61 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: CAD 165 per pickup base rate for biomedical waste collection for small generators, overage billed
+          per kilogram (Bioshield Solutions, accessed 2026); single Canadian operator rate
+        source_url: https://www.bioshieldsolutions.ca/service-biomedical.html
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Pickup contract arranged monthly, twice monthly or on call (CliniEco Canada guide, 2026); frequency
+          set by waste volume and provincial rules
+        source_url: https://clinieco.ca/blogs/medical-supply-guide/medical-waste-disposal-canada-provincial-rules-pickup-cost
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Direct quote request by phone or form with location, waste type, container count and pickup
+          frequency (EcoSweep Toronto, accessed 2026); single-operator example
+        source_url: https://ecosweep.com/biomedical-waste-disposal/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: No minimum frequency and no annual contract, cancel any time with one business day notice at
+          the cited operator (Bioshield Solutions, accessed 2026); other carriers use contracts
+        source_url: https://www.bioshieldsolutions.ca/service-biomedical.html
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Prepaid disposal packages bundled with supply purchase, valid for twelve months from purchase
+          (ECS Cares, accessed 2026); one Canadian operator model
+        source_url: https://www.ecs-cares.com/toronto
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced evidence found for this metric'
         source_url: null
         label: unknown
   BR:

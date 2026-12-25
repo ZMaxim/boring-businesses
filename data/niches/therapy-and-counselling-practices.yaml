@@ -168,61 +168,59 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Private therapy in Canada commonly CAD 120-250 or more per hour; registered psychotherapist
+          CAD 120-250 per session and psychologist CAD 200-400 per session
+        source_url: https://www.greenshield.ca/en-ca/blog/therapy-cost-canada
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Therapy is bought per session, commonly a standard session of about fifty minutes in Canada
+        source_url: https://www.greenshield.ca/en-ca/blog/therapy-cost-canada
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Lean telehealth or part-time room private practice can open for roughly CAD 2,000-5,500 in Canada
+        source_url: https://heyjodie.com/en-ca/guides/cost-to-start-a-private-therapy-practice/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Cash runway while caseload builds is the larger cost, with most Canadian practices taking months
+          to fill to a viable caseload
+        source_url: https://wellovis.com/blogs/cost-of-starting-private-practice-canada/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Website and directory listing are part of lean startup costs for Canadian private therapy practices
+        source_url: https://heyjodie.com/en-ca/guides/cost-to-start-a-private-therapy-practice/
+        label: estimate
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Ongoing per-session relationship rather than a fixed term, billed by session in Canada
+        source_url: https://www.greenshield.ca/en-ca/blog/therapy-cost-canada
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Private-pay fees per session, with benefits or insurance sometimes reimbursing part of the cost
+          in Canada
+        source_url: https://www.greenshield.ca/en-ca/blog/therapy-cost-canada
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Canadian source found on collection risk for therapy practices'
         source_url: null
         label: unknown
   BR:

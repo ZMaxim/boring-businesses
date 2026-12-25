@@ -167,61 +167,58 @@ regions:
     economics:
       currency: CAD
       typical_ticket:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per-plant prices from about CAD 2.50 for a starter plant to about CAD 35 for a fruit bush; a
+          one-year bareroot tree costs CAD 19 to CAD 21
+        source_url: https://blablaprice.com/ca/seedlings-garden-plants
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase frequency source found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Plant nursery startups typically require CAD 200,000 to CAD 1,000,000 or more depending on land,
+          greenhouse size, equipment and inventory
+        source_url: https://www.canadastartups.org/template/business-plan-for-plant-nursery/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Working capital for twelve months CAD 50,000 to CAD 200,000 in the same startup guide
+        source_url: https://www.canadastartups.org/template/business-plan-for-plant-nursery/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Garden centres run seasonal specials and frequent promotions in spring and summer
+        source_url: https://cedarreport.com/guides/canada-garden-centres-near-me-2026-best-chains-and-independent-compared
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Retail garden-centre locations and plant price listings
+        source_url: https://blablaprice.com/ca/seedlings-garden-plants
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per purchase at retail; no contract term stated in source
+        source_url: https://blablaprice.com/ca/seedlings-garden-plants
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found for retail nursery sales'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no payment-terms source found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown
   BR:
