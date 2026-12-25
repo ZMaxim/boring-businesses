@@ -546,60 +546,62 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥3,000-¥49,000 statutory notary fee for a notarised deed by document value up to ¥100,000,000,
+          plus a ¥13,000 will addition where applicable; private-document certification is ¥11,000 (J-Compass
+          notary guide citing the Cabinet Order on Notary Fees as revised in 2025, 2026). Japan has no US-style
+          mobile loan-signing agent market; notarisation is by appointed notaries at notary offices
+        source_url: https://j-compass.com/docs/living-in-japan/legal-bureaucracy/notary-public-kosho-nin
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Episodic per-document purchase, such as a will, loan agreement or certification, rather than
+          recurring billing (Souzoku Connect notarised-deed guide, 2026)
+        source_url: https://souzoku-connect.jp/column/kouseishousho-toha/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Clients attend a notary office (kosho yakuba) directly; consultation on notarial work is free
+          (J-Compass notary guide, 2026)
+        source_url: https://j-compass.com/docs/living-in-japan/legal-bureaucracy/notary-public-kosho-nin
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Single-document engagement completed at the notary office (J-Compass notary guide, 2026)
+        source_url: https://j-compass.com/docs/living-in-japan/legal-bureaucracy/notary-public-kosho-nin
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Fees exclude consumption tax and are paid in cash or by single-charge credit card when the original
+          is delivered (J-Compass notary guide, 2026)
+        source_url: https://j-compass.com/docs/living-in-japan/legal-bureaucracy/notary-public-kosho-nin
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Low collection exposure in structure because payment is taken on delivery of the original document
+          (J-Compass notary guide, 2026)
+        source_url: https://j-compass.com/docs/living-in-japan/legal-bureaucracy/notary-public-kosho-nin
+        label: unlabeled

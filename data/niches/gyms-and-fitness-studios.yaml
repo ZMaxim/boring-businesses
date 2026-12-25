@@ -538,62 +538,64 @@ regions:
     recurring_revenue: 'yes'
     software_saturation: some
     economics:
-      currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥6,380-¥11,000 per month membership across Anytime Fitness stores in Japan, median ¥7,700 (Gym
+          Monosashi Anytime fee census, 2026)
+        source_url: https://gym-monosashi.jp/anytime-ryokin/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly membership billing, with the joining month pro-rated and the following month charged
+          at joining (Gym Monosashi Anytime fee census, 2026)
+        source_url: https://gym-monosashi.jp/anytime-ryokin/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥5,000,000-¥30,000,000 total initial cost as the central range for unmanned gyms, franchise
+          or independent depending on format (Gyms.jp unmanned-gym cost guide, 2026)
+        source_url: https://gyms.jp/lp/articles/gym24h-mujin-gym-hiyou
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥1,000,000-¥3,000,000 opening working capital in the unmanned-gym cost breakdown (Gyms.jp unmanned-gym
+          cost guide, 2026)
+        source_url: https://gyms.jp/lp/articles/gym24h-mujin-gym-hiyou
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale multiple source was found for this niche'
         source_url: null
         label: unknown
+      currency: JPY
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Pre-opening member acquisition and referrals are documented channels, with one operator reporting
+          most members from referrals in its own stores (FITNEXUS24 opening guide, 2026)
+        source_url: https://fitnexus-lp-v5.vercel.app/fitnexus-opening-guide.pdf
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly membership with no binding contract period at Anytime Fitness as reported from its official
+          FAQ (ARISANFIT Anytime price guide, 2026)
+        source_url: https://arisanfit.com/anytime-fitness-price/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly fee by credit card or bank debit from the third month, with bank debit generally on
+          the twenty-seventh for that month (Training Media Anytime guide, 2026)
+        source_url: https://training-media.jp/anytime-fitness-kuchikomi/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific collection risk source was found for this niche'
         source_url: null
         label: unknown

@@ -551,60 +551,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible agency ticket found, as household premiums are not agency revenue and
+          commission varies by product'
         source_url: null
         label: unknown
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible agency purchase-frequency benchmark found separate from policy premium
+          schedules'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: commission rates are not a gross margin and no defensible agency gross-margin benchmark
+          was found'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Home-based individual agency ¥1-3 million; insurance-shop franchise ¥10-30 million excluding
+          working capital (Business Model Navi, 2026)
+        source_url: https://biz-mp.jp/industry/hoken/kaigyo-shikin/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Home-based agency working capital ¥600,000-3.6 million; insurance-shop franchise ¥9.6-18 million
+          for twelve months (Business Model Navi, 2026)
+        source_url: https://biz-mp.jp/industry/hoken/kaigyo-shikin/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan independent insurance agency owner-earnings benchmark found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan insurance agency sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan seasonality source found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Walk-in insurance shops offering comparison across many insurers are a main retail format (Business
+          Model Navi, 2026)
+        source_url: https://biz-mp.jp/industry/hoken/kaigyo-shikin/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no single contract length found, as policy terms vary by product in Japan'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan agency-level churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Commissions are paid by insurers with a lag of several months after a contract, with renewal
+          commissions building over years (Business Model Navi, 2026)
+        source_url: https://biz-mp.jp/industry/hoken/kaigyo-shikin/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Income depends on insurer commission-rate revisions and product discontinuation, not direct
+          customer collection (Business Model Navi, 2026)
+        source_url: https://biz-mp.jp/industry/hoken/kaigyo-shikin/
+        label: unlabeled

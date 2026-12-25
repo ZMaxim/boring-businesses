@@ -556,60 +556,61 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Annual management fee ¥5,000-15,000 for a private cemetery plot, excluding perpetual-use and
+          gravestone costs (Ii Ohaka guide, 2026)
+        source_url: https://guide.e-ohaka.com/cost/manegement_fee/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Management fee charged annually in most cemeteries (Ii Ohaka guide, 2026)
+        source_url: https://guide.e-ohaka.com/cost/manegement_fee/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: cemetery operation in Japan is restricted to public, religious or public-interest
+          bodies on a non-profit basis, so no commercial gross-margin benchmark was found'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no commercial startup-cost benchmark found, as cemetery operators are in principle
+          local governments, religious corporations or public-interest corporations'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no commercial working-capital benchmark found for Japan cemetery management'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings benchmark found, as cemetery operation is non-profit in principle
+          in Japan'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no commercial sale multiple found for Japan cemetery management'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan seasonality source found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced discovery-channel mix found for Japan cemetery management'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Perpetual plot use with annual management fees, rather than a fixed-term service contract (Ii
+          Ohaka guide, 2026)
+        source_url: https://guide.e-ohaka.com/cost/manegement_fee/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan cemetery customer churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Annual management fee, commonly collected in yearly units (Ii Ohaka guide, 2026)
+        source_url: https://guide.e-ohaka.com/cost/manegement_fee/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Long-term arrears of management fees can lead to cancellation of the plot-use right after notice
+          (Ii Ohaka guide, 2026)
+        source_url: https://guide.e-ohaka.com/cost/manegement_fee/
+        label: unlabeled

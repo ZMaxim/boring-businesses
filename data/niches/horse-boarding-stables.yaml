@@ -530,61 +530,59 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        text: 'unknown: previous source was an unverifiable doorway page on an unrelated domain; no defensible Japanese source found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        text: 'unknown: previous source was an unverifiable doorway page on an unrelated domain; no defensible Japanese source found'
+        source_url: null
+        label: unknown
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://elcaballo.jp/pdf/PriceList-202312.pdf
+        text: Monthly own-horse boarding at ¥198,000 with a ¥330,000 stable-entry fee at El Caballo, training
+          included and farrier and treatment extra (El Caballo price list, 2023)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://elcaballo.jp/pdf/PriceList-202312.pdf
+        text: Riding-club membership is the route to own-horse boarding at El Caballo, where boarding is for
+          regular members only (El Caballo price list, 2023)
+      payment_terms:
+        label: unlabeled
+        source_url: https://minima.pet/articles/riding-club-cost
+        text: Monthly club fees and boarding fees are charged by the month, with riding charged per ride (Minima
+          riding-club cost guide, 2026)

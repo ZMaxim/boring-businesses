@@ -554,61 +554,63 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://kurabekotoba.com/3763.html
+        text: Per container move between port and factory or warehouse, priced by port, destination, container
+          type and waiting conditions (Kurabekotoba drayage guide, 2026)
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: estimate
+        source_url: https://human-trust.co.jp/ht-finance/column/tips/b-transportation-startup/
+        text: ¥7,000,000-¥18,000,000 guide range to start a general trucking business, with at least five
+          vehicles required for the operating permit (HT Finance trucking startup guide, accessed 2026)
+      typical_ticket:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific drayage ticket source was found for this niche'
+      working_capital:
+        label: unlabeled
+        source_url: https://samurai-times.jp/unsogyo-shikin-keikaku-ippan-kamotsu-kei-kamotsu/
+        text: Permit funding plans count six months of personnel, fuel and similar operating costs as working
+          capital (Samurai Times trucking funding guide, 2026)
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        source_url: https://www.logi-today.com/wp-content/plugins/post2pdf-converter/post2pdf-converter-pdf-maker.php?id=531604&file=title&font=ume-pgs4&monospaced=&fontsize=10&subsetting=0&ratio=1.25&header=1&title=1&wrap_title=1&logo=1&logo_file=pdf_logo.gif&logo_width=30&footer=1&filters=1&shortcode=parse&ffamily=1
+        text: Consolidated platform billing is presented as reducing uncollected-freight risk for trucking
+          companies (Logistics Today MeeTruck report, 2023)
+      contract_length:
+        label: unlabeled
+        source_url: https://kurabekotoba.com/3763.html
+        text: Per-move drayage arrangement covering pickup, delivery and empty-container return conditions
+          in the quote (Kurabekotoba drayage guide, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.logi-today.com/wp-content/plugins/post2pdf-converter/post2pdf-converter-pdf-maker.php?id=531604&file=title&font=ume-pgs4&monospaced=&fontsize=10&subsetting=0&ratio=1.25&header=1&title=1&wrap_title=1&logo=1&logo_file=pdf_logo.gif&logo_width=30&footer=1&filters=1&shortcode=parse&ffamily=1
+        text: Load and truck matching platforms such as MeeTruck connect shippers with trucking companies
+          (Logistics Today MeeTruck report, 2023)
+      payment_terms:
+        label: unlabeled
+        source_url: https://big-factoring.com/downloads/big-guide-transport.pdf
+        text: For covered subcontract transport transactions, the payment date must be set within sixty days
+          of transport and as short as practicable (BIG factoring transport payment guide, 2026)

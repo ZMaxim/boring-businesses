@@ -552,60 +552,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About ¥30,000 per space per month for monthly parking in Tokyo and about ¥20,000 in Kanagawa
+          and Osaka, with coin parking about ¥700 per hour in Tokyo (INA Real Estate Intelligence parking
+          simulation, 2026)
+        source_url: https://media.ina-gr.com/en/archives/ina-network/parking-lot-investment-income-expense-simulation
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly contracts for monthly parking and per-use hourly payment for coin parking (INA Real
+          Estate Intelligence parking simulation, 2026)
+        source_url: https://media.ina-gr.com/en/archives/ina-network/parking-lot-investment-income-expense-simulation
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About ¥3,000,000 typical initial investment for a coin-parking lot, mainly land preparation
+          and equipment (INA Real Estate Intelligence coin-parking guide, 2026)
+        source_url: https://media.ina-gr.com/en/archives/column/coin-parking-management
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: none
+        note: Coin-parking income varies more by weekday, weekend, weather and nearby events than by a single
+          annual season, while monthly parking is comparatively stable (DIYtosan parking comparison, 2026)
+        source_url: https://diytosan.com/ooya-tsukigime-vs-coin-parking-hikaku/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Landowners lease idle land to coin-parking operators on a lump-sum sublease, and operators install
+          equipment and keep parking revenue (Yoho coin-parking land-lease analysis, 2026)
+        source_url: https://yoho.sg/en/opportunities/japan-coin-parking-land-lease/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Land sublease to a coin-parking operator typically starts at two years with auto-renewal (Yoho
+          coin-parking land-lease analysis, 2026)
+        source_url: https://yoho.sg/en/opportunities/japan-coin-parking-land-lease/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Coin-parking users pay per use at the payment machine, while a subleased landowner receives
+          fixed monthly rent regardless of occupancy (INA Real Estate Intelligence parking simulation, 2026)
+        source_url: https://media.ina-gr.com/en/archives/ina-network/parking-lot-investment-income-expense-simulation
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
         source_url: null
         label: unknown

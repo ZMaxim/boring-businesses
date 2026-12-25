@@ -552,60 +552,64 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥4,500-¥7,000 per tsubo for storage, plus system and administration base fees of up to ¥30,000
+          each (OpenLogi logistics-outsourcing fee guide, 2026)
+        source_url: https://service.openlogi.com/openlogi_mag/shipping-agency_fee/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Recurring storage and handling billing as inventory is stored and orders ship, split into fixed
+          and variable fees (OpenLogi logistics-outsourcing fee guide, 2026)
+        source_url: https://service.openlogi.com/openlogi_mag/shipping-agency_fee/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: E-commerce logistics volume stays high from late November through year-end sales, creating a
+          prolonged peak for fulfilment warehouses (Scroll Three Sixty press release via Kyodo, 2026)
+        source_url: https://www.kyodo.co.jp/pr/2026-11-27_4052600/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: E-commerce and mail-order sellers outsource storage, picking, packing and shipping to logistics
+          providers found through provider comparison and enquiry (OpenLogi logistics-outsourcing fee guide,
+          2026)
+        source_url: https://service.openlogi.com/openlogi_mag/shipping-agency_fee/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Standard warehouse bailment terms set a three-month storage period, renewable with the warehouse
+          operator's approval unless a special agreement sets another period (Faith warehouse bailment terms,
+          2021)
+        source_url: https://faith-net.jp/wp-content/uploads/2021/06/warehouse-agreement.pdf
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Storage is billed by tsubo, pallet, item or period, with handling and shipping charged per item
+          or order (OpenLogi logistics-outsourcing fee guide, 2026)
+        source_url: https://service.openlogi.com/openlogi_mag/shipping-agency_fee/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Warehouse terms allow the operator to refuse release of goods until storage, handling and other
+          charges are paid (Faith warehouse bailment terms, 2021)
+        source_url: https://faith-net.jp/wp-content/uploads/2021/06/warehouse-agreement.pdf
+        label: unlabeled
