@@ -28,7 +28,7 @@ Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (
 - Use free public sources, read by hand. No bulk scraping, sign-ups, paid sources or contacting people.
 
 ## Neutral entries
-Entries describe the niche, not whether it suits anyone in particular. Do not add suitability scores, rankings or personal judgments. Fill `skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation`, `economics` and `customer_acquisition`, only from evidence.
+Entries describe the niche, not whether it suits anyone in particular. Do not add suitability scores, rankings or personal judgments. Fill `skills`, and each region's `buyer`, `regulation`, `recurring_revenue`, `software_saturation`, `economics` and `customer_acquisition`, only from evidence. `buyer` is who decides on and pays for software used by the operator (role, text, source link, label); a non-unknown buyer needs a source link in the same file, and an unknown buyer carries no figures or unnamed-source claims.
 
 ## Boring or not
 Record all five boring checks. Borderline and Not boring niches may be listed too, with the checks they fail, so readers can judge for themselves. Leave a check `unrecorded` rather than inventing a reason.

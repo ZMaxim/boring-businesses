@@ -41,12 +41,22 @@ Facts that vary by country go under `regions`, keyed by ISO 3166-1 alpha-2 count
 | operators.label | `verified` only when the count was checked on the cited source and is not a modeled or secondary figure; a source page using the word "verified" is not enough. `estimate` only when the source text itself says estimate. `unlabeled` when there is a sourced figure but certainty was not established. `unknown` when there is no credible figure |
 | incumbent_software | software products operators actually use in that region, as written, with prices where known |
 | pain_signals | list of `{text, urls, flags}`: a real owner complaint, forum thread, manual workaround, or 1–3 star software review. `urls` is a list of the pages cited; use more than one link when the text cites several threads |
-| buyer | who pays for software in this niche in that region, e.g. "owner-operators". Empty if not known. |
+| buyer | who decides on and pays for software used by the operator in this region: `role` (owner-operator, business-owner, manager, franchise-hq, institution, association-board, unknown), `text`, `source_url`, `label`. Unknown shape below if not researched. |
 | regulation | `{level: light \| moderate \| heavy \| unknown, note}` |
 | recurring_revenue | `yes`, `partly`, `no` or `unknown`: whether operators earn recurring revenue |
 | software_saturation | `few`, `some`, `crowded` or `unknown`: how many established products serve the niche |
 | customer_acquisition | `{discovery_channels, contract_length, churn, payment_terms, collection_risk}`, each `{text, source_url, label}` with the economics label rules. Discovery names primary channels and paid-lead dependence where sourced; contract length may be a sourced "no contract / per-job"; churn needs period and basis (proxies keep their basis, never converted); payment terms state when operators actually get paid; collection risk describes late payment/bad debt/chargebacks and remedies in text. |
 | economics | `{currency, typical_ticket, purchase_frequency, gross_margin, startup_capex, working_capital, owner_earnings, sale_multiple, seasonality}`. Each metric is `{text, source_url, label}`: text states range, unit, year, definition/basis and source name; label is `estimate` (guide/range/planning figure), `unlabeled` (sourced, certainty unestablished) or `unknown` (text starts with "unknown", `source_url: null`). `seasonality` is `{level: none\|moderate\|strong\|unknown, note, source_url}`. Say in the text when a figure is franchise-based, vendor-published, public-company or broader-category. Never average sources into a synthetic figure, and never copy economics from another region. |
+
+Unknown buyer shape (use the region key in the text):
+
+```yaml
+buyer:
+  role: unknown
+  text: 'unknown: software buyer not yet researched for US'
+  source_url: null
+  label: unknown
+```
 
 Pain flags: `paraphrase`, `old`, `vendor-seeded`, `customer-side`, `no-operator-complaint`, `mostly-positive`.
 
@@ -92,7 +102,7 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 6. **Subreddits.** Find the subreddit(s) where operators of this business actually talk, verifying each exists; label `audience` honestly (operators, mixed, customers, unknown) and note caveats. No subscriber counts. Leave empty if none exists rather than inventing one.
 7. **Economics.** For the region you researched, look for typical ticket (with unit), purchase frequency, gross margin (with definition), startup capex (franchise vs independent, real estate in or out), working capital, owner earnings/SDE, sale multiple (basis stated) and seasonality. Business-sale benchmarks, cost guides, franchise disclosure summaries, trade associations and public filings are typical sources. Record each figure's text with range, unit, year, basis and source name, labelled `estimate` or `unlabeled`; leave it `unknown` when no defensible figure exists. Do not combine sources into an average.
 8. **Customer acquisition.** For the region you researched, look for how customers find operators (search, recommendations, tenders, contracts, marketplaces/paid leads, walk-in, referral networks), typical contract length and cancellation, churn/retention with period and basis, payment terms, and collection risk/remedies. Industry reports, trade associations, franchise summaries and operator forums are typical sources; name vendor/franchise material as such. Leave a field `unknown` rather than converting a proxy into a rate.
-9. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` or empty.
+9. **Neutral fields.** Fill `skills` and the region's `buyer`, `regulation`, `recurring_revenue` and `software_saturation` only where the evidence you gathered supports them. Otherwise leave `unknown` (for `buyer`: role unknown, text starting 'unknown', source_url null, label unknown).
 10. **Write one file** `data/niches/<slug>.yaml` using the format above. Do not change existing files unless the requester asks, or you are adding a region to an existing niche.
 11. **Regenerate and check.** Run `python3 scripts/build_index.py`, then `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`. Fix any error.
 12. **Report** the new entry, whether it was added or already present, which region was recorded, and anything left unknown. If you are contributing from outside, open a pull request; do not push to the main branch.
