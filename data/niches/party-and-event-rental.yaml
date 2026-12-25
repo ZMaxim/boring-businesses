@@ -268,60 +268,62 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 2.00 per plastic chair per day and R$ 11.00 per plastic table per day in a public event-rental
+          order (SEI Roraima, 2026); public-contract unit prices
+        source_url: https://sei.rr.gov.br/sei/documento_consulta_externa.php?id_acesso_externo=443343&id_documento=23927132&infra_hash=11c485003c9d6d8320102164aef79c27
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per-event daily rental of tables, chairs and structures including delivery and setup (PNCP Uruacu
+          term, 2026); episodic
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/01219807000182/compras/2026/173/arquivos/4
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 25,000-60,000 estimated initial investment for a small party-rental shop, R$ 80,000-150,000
+          medium (Senae, 2026); guide estimate
+        source_url: https://senae.org/ideias_de_negocios/loja-de-aluguel-para-festas
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 10,000-11,000 working capital within a party-object rental opening model (Ideia de Negocio,
+          2026); simulation basis
+        source_url: https://ideiadenegocio.com.br/como-montar-um-aluguel-de-objetos-para-festas/
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Public procurement for event infrastructure rental including transport, setup and teardown (PNCP
+          Uruacu term, 2026); public-sector channel example
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/01219807000182/compras/2026/173/arquivos/4
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: 12 months price-registration validity for event infrastructure rental in the cited term (PNCP
+          Uruacu term, 2026); public framework, rentals per event
+        source_url: https://pncp.gov.br/pncp-api/v1/orgaos/01219807000182/compras/2026/173/arquivos/4
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Daily unit rental prices per item in the public order (SEI Roraima, 2026); payment timing not
+          stated
+        source_url: https://sei.rr.gov.br/sei/documento_consulta_externa.php?id_acesso_externo=443343&id_documento=23927132&infra_hash=11c485003c9d6d8320102164aef79c27
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown

@@ -271,60 +271,61 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$2.60-R$3.90 withdrawal fee charged by major banks at Banco24Horas terminals beyond free allowances
+          (iDinheiro, 2026); the fee is set by the cardholder bank, not the host site
+        source_url: https://www.idinheiro.com.br/bancos/taxas-saque-transferencias-banco-24-horas/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Four free withdrawals per month under the essential services package before bank fees apply
+          (iDinheiro, 2026); allowance basis, not measured withdrawal frequency
+        source_url: https://www.idinheiro.com.br/bancos/taxas-saque-transferencias-banco-24-horas/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin figure was found for this niche in this region; available profitability
+          figures were net or otherwise not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no host-site installation cost was published; the shared-network operator assesses
+          viability and installs terminals in host establishments'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no working-capital requirement was published in the sources reviewed for this region'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no owner-earnings figure was found for a typical operator in this region'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sale-multiple evidence was found for businesses of this type in this region'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonal pattern was established from the sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Host establishments with high foot traffic request a Banco24Horas terminal and the network studies
+          installation viability (Poupar Dinheiro); placement is network-led, not sold to independent operators
+        source_url: https://www.poupardinheiro.com.br/colocar-um-banco24horas-no-seu-estabelecimento-confira
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no standard host-contract term was published in the Brazilian sources reviewed'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn or retention rate was published for this niche in this region'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: The Banco24Horas network itself charges the customer no withdrawal fee and the cardholder bank
+          defines any fee (iDinheiro, 2026); host economics are not the cardholder fee
+        source_url: https://www.idinheiro.com.br/bancos/bancos-conveniados-ao-banco24horas/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk or bad-debt evidence was published for this niche in this region'
         source_url: null
         label: unknown

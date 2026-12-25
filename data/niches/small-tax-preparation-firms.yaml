@@ -265,60 +265,58 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Market reference published in Sao Paulo in 2026 put individual income tax preparation fees at
+          R$100-2,500 depending on difficulty in Brazil
+        source_url: https://magnovazcontabil.com.br/blog/quanto-um-contador-cobra-para-fazer-imposto-de-renda/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Individual income tax declaration is an annual filing service in Brazil
+        source_url: https://magnovazcontabil.com.br/blog/quanto-um-contador-cobra-para-fazer-imposto-de-renda/
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Demand concentrates in the annual individual income tax declaration season in Brazil
+        source_url: https://magnovazcontabil.com.br/blog/quanto-um-contador-cobra-para-fazer-imposto-de-renda/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Brazilian source found on client discovery channels for small tax firms'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Engagement per annual declaration, with scope and price set in proposal and written contract
+          in Brazil
+        source_url: https://magnovazcontabil.com.br/blog/quanto-um-contador-cobra-para-fazer-imposto-de-renda/
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: One Brazilian firm requires payment before delivery up to R$1,500, and above that a 50% deposit
+          with balance on delivery
+        source_url: https://mistrelloassessoria.com.br/servicos/pessoa-fisica/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Advance payment or deposit before delivery reduces collection exposure at a Brazilian tax firm
+        source_url: https://mistrelloassessoria.com.br/servicos/pessoa-fisica/
+        label: unlabeled

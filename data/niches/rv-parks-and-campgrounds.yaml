@@ -263,60 +263,56 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Municipal campground in Avaré charges R$150 per day for motorhome, trailer or bus for up to
+          two people and R$50 per day for a tent
+        source_url: https://avare.sp.gov.br/camping-municipal-confira-os-valores-e-regras-de-utilizacao-do-cartao-postal-de-avare/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Daily-rate stays, with a maximum stay of ten daily rates at the cited municipal campground
+        source_url: https://avare.sp.gov.br/camping-municipal-confira-os-valores-e-regras-de-utilizacao-do-cartao-postal-de-avare/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no gross-margin source found; net or profit figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sourced startup-capex figure found'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sourced sale multiple found'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: A cited municipal campground opens for the summer season from mid-December to mid-March
+        source_url: https://macamp.com.br/camping-municipal-de-sao-lourenco-do-sul-reabre-para-a-temporada-2026-2027/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Campground listings and municipal tourism pages publish daily rates and rules
+        source_url: https://macamp.com.br/camping-municipal-de-sao-lourenco-do-sul-reabre-para-a-temporada-2026-2027/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-day stay up to the cited maximum-stay limit
+        source_url: https://avare.sp.gov.br/camping-municipal-confira-os-valores-e-regras-de-utilizacao-do-cartao-postal-de-avare/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced payment-terms evidence found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced collection-risk evidence found'
         source_url: null
         label: unknown

@@ -262,60 +262,58 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Rental administration fee reference tables suggest 8-10% per month in Sao Paulo and 10% in several
+          other Brazilian states, without rent guarantee
+        source_url: https://www.usemix.app/blog/taxa-de-administracao-de-aluguel
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Administration fee charged monthly on rent and charges received in Brazil
+        source_url: https://www.usemix.app/blog/taxa-de-administracao-de-aluguel
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
+        level: none
+        note: Monthly administration fee on received rent creates recurring monthly revenue in Brazil
+        source_url: https://www.usemix.app/blog/taxa-de-administracao-de-aluguel
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable Brazilian source found on how small managers acquire landlord clients'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Administration reference in Alagoas is framed in a twelve-month contract in Brazil
+        source_url: https://www.usemix.app/blog/taxa-de-administracao-de-aluguel
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Fee calculated as percentage of rent received, illustrated as R$2,500 rent at 10% equals R$250
+          per month in Brazil
+        source_url: https://www.usemix.app/blog/taxa-de-administracao-de-aluguel
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Fee base is rent received, so tenant non-payment reduces manager fee unless a rent guarantee
+          product is contracted in Brazil
+        source_url: https://mr3x.com.br/blog/taxa-de-administracao-inadimplencia-despejo-e-encargos-do-aluguel
+        label: estimate

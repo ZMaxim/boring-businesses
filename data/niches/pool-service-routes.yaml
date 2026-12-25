@@ -267,60 +267,56 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'São Paulo pool cleaning estimates: one-off clean R$ 150 to R$ 450, basic monthly maintenance
+          R$ 250 to R$ 550, frequent-visit maintenance R$ 400 to R$ 1,000'
+        source_url: https://www.limpapiscinas.com.br/qual-o-valor-da-limpeza-de-piscina-sp/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly maintenance plans, with more frequent visits priced higher
+        source_url: https://www.limpapiscinas.com.br/qual-o-valor-da-limpeza-de-piscina-sp/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian startup-cost source found for a pool route'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Summer is described as more contested for pool cleaning demand, with prices varying by season
+        source_url: https://businessideas.com.br/limpeza-de-piscina-tabela-de-precos-atualizada-para-voce-cobrar-certo/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Local operator price pages and quote requests in São Paulo
+        source_url: https://www.limpapiscinas.com.br/qual-o-valor-da-limpeza-de-piscina-sp/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly maintenance contract or one-off clean
+        source_url: https://www.limpapiscinas.com.br/qual-o-valor-da-limpeza-de-piscina-sp/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no payment-terms source found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown

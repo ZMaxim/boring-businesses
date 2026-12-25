@@ -262,60 +262,56 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Original screen replacement in Brazil ranges from R$ 400 to more than R$ 2,800 depending on
+          brand and panel; mid-range Motorola repairs R$ 300 to R$ 600
+        source_url: https://blog.portoseguro.com.br/precisa-trocar-tela-de-celular-quebrada-saiba-quanto-custa-e-o-que-fazer
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Per repair job when a screen or other part fails
+        source_url: https://blog.portoseguro.com.br/precisa-trocar-tela-de-celular-quebrada-saiba-quanto-custa-e-o-que-fazer
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: sources found report net margin, not gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Initial investment R$ 15,000 to R$ 60,000 to open a phone and electronics repair shop in Brazil
+        source_url: https://ondeabrir.com/blog/como-abrir/assistencia-tecnica
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Working capital R$ 2,000 to R$ 10,000 in a repair-shop startup breakdown
+        source_url: https://senae.org/ideias_de_negocios/assistncia-tcnica-para-celulares
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no reliable local seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Walk-in repair shop and online price guidance by brand and model
+        source_url: https://blog.portoseguro.com.br/precisa-trocar-tela-de-celular-quebrada-saiba-quanto-custa-e-o-que-fazer
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per repair job, with authorised repair turnaround stated in days when a part must be ordered
+        source_url: https://blog.portoseguro.com.br/precisa-trocar-tela-de-celular-quebrada-saiba-quanto-custa-e-o-que-fazer
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found for walk-in repair'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no payment-terms source found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown

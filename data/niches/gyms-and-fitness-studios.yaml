@@ -265,60 +265,62 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$80-R$180 monthly ticket for a small or mid-size Brazilian gym, studios R$150-R$400 (OctaGym,
+          2026); guide ranges by format
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly membership ticket by format (OctaGym, 2026); recurring monthly billing
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting gross margin separately from net or operating profit'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$150,000-R$300,000 for a small or mid-size gym, studios R$25,000-R$50,000 (OctaGym, 2026);
+          guide ranges citing Sebrae surveys
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$20,000-R$30,000 working capital in a R$200,000 investment example, 10%-15% of investment (OctaGym,
+          2026); example allocation
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$15,000-R$20,000 monthly profit in a full neighbourhood gym example with membership near R$100
+          (Fisiculturismo, 2026); single operator example, not typical owner earnings
+        source_url: https://fisiculturismo.com.br/mat%C3%A9rias/diversos/quanto-custa-montar-uma-academia-de-bairro-e-quanto-ela-lucra-r860/
+        label: estimate
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no local source reporting sale multiples for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no local source found for seasonal pattern'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Local catchment and format positioning, from boutique studio to volume gym (OctaGym, 2026);
+          neighbourhood discovery
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly membership model (OctaGym, 2026); minimum term not stated
+        source_url: https://octagym.ai/blog/como-montar-academia-do-zero
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no local source reporting customer churn'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly fee with card cost and tax deducted in Sebrae-based example (Caju no Ar, 2026); card
+          and recurring payment
+        source_url: https://cajunoar.com.br/blog/quanto-custa-abrir-uma-academia
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Late payment risk modelled as members not paying in the month in break-even example (Caju no
+          Ar, 2026); default rate not measured
+        source_url: https://cajunoar.com.br/blog/quanto-custa-abrir-uma-academia
+        label: unlabeled

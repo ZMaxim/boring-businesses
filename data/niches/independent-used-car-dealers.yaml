@@ -257,60 +257,60 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 40,000 average ticket per vehicle in a small-store stock example (Autoconf guide, 2026);
+          example assumption for a small lot
+        source_url: https://autoconf.com.br/blog/como-abrir-loja-de-carros-usados/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian used-car buyer repeat-purchase frequency found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: profit margin per vehicle in sources reviewed is not stated as gross margin'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 200,000-400,000 initial stock for a small store with five to ten cars, plus R$ 20,000-60,000
+          infrastructure (Autoconf guide, 2026); stock is the main capital item
+        source_url: https://autoconf.com.br/blog/como-abrir-loja-de-carros-usados/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: reserve three to six months of fixed expenses as working capital while initial stock turns (Autoconf
+          guide, 2026); duration guidance, no dollar amount
+        source_url: https://autoconf.com.br/blog/como-abrir-loja-de-carros-usados/
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: per-vehicle profit margin is not owner earnings; no sourced owner figure found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian independent used-car dealer sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no Brazilian used-car dealer seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: digital marketing listed among fixed costs a used-car store must budget (Sebrae PR, 2026); channel
+          mix not quantified
+        source_url: https://sebraepr.com.br/comunidade/artigo/abrir-loja-de-carros-usados-ainda-vale-a-pena
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: per-vehicle sale with legal warranty and vehicle-history disclosure duties (Sebrae PR, 2026);
+          no recurring customer contract
+        source_url: https://sebraepr.com.br/comunidade/artigo/abrir-loja-de-carros-usados-ainda-vale-a-pena
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Brazilian used-car dealer customer churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian buyer or lender settlement terms found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian dealer collection-loss rate found'
         source_url: null
         label: unknown

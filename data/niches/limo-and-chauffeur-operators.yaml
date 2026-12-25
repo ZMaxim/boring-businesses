@@ -255,60 +255,58 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 1,200-2,500 per event for a limousine with driver and basic decoration, and R$ 50-120 an
+          hour for a driver (Loqal price guide, 2026); estimates, vehicle and city dependent
+        source_url: https://loqal.com.br/precos/motorista
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian chauffeur client booking-frequency benchmark found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian limo or chauffeur gross-margin figure found'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sourced Brazilian limo-operator start-up cost found'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sourced Brazilian chauffeur working-capital amount found'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: driver salary figures are not owner earnings; no sourced owner figure found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian limo-operator sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no Brazilian chauffeur seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: price-guide and professional-listing discovery for drivers (Loqal price guide, 2026); channel
+          mix not quantified
+        source_url: https://loqal.com.br/precos/motorista
+        label: estimate
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: per-hour, per-day and per-event hire priced separately (Loqal price guide, 2026); monthly contracts
+          not described in this source
+        source_url: https://loqal.com.br/precos/motorista
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Brazilian chauffeur client churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian chauffeur payment timing found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian chauffeur collection-loss rate found'
         source_url: null
         label: unknown

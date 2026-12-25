@@ -266,60 +266,62 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 420 per month for full-period monthly parking and R$ 20 for the first hour at a Sao Paulo
+          underground concession (Prefeitura de Sao Paulo decree, 2023); regulated maximum for one site
+        source_url: https://legislacao.prefeitura.sp.gov.br/decreto-62142-de-2-de-janeiro-de-2023
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly subscribers alongside hourly rotating parking (Prefeitura de Sao Paulo decree, 2023);
+          site-specific mix
+        source_url: https://legislacao.prefeitura.sp.gov.br/decreto-62142-de-2-de-janeiro-de-2023
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 80,000-150,000 estimated initial investment for a small parking lot, R$ 200,000-400,000 for
+          a medium lot (Senae, 2026); guide estimate by capacity
+        source_url: https://senae.org/ideias_de_negocios/estacionamento
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 28,000 working capital in a parking franchise model with R$ 105,000 initial investment (Franquia
+          Plenty Park, 2026); franchise basis
+        source_url: https://www.franquia.com.br/franquia/p-plenty-park-estacionamentos
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no region-specific source found for seasonality'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Location-based rotating demand plus a separate monthly-customer channel at Guarulhos airport
+          parking (Movepark, 2026); airport example
+        source_url: https://movepark.co/en/blog/monthly-parking-at-guarulhos-airport
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Monthly contract with automatic renewal for airport monthly parking (Movepark, 2026); one airport
+          operator model
+        source_url: https://movepark.co/en/blog/monthly-parking-at-guarulhos-airport
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Hourly rotating tariff capped per day, or a monthly subscriber fee (Prefeitura de Sao Paulo
+          decree, 2023); regulated concession tariff
+        source_url: https://legislacao.prefeitura.sp.gov.br/decreto-62142-de-2-de-janeiro-de-2023
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific source found for this metric'
         source_url: null
         label: unknown
