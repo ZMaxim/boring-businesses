@@ -44,7 +44,7 @@ regions:
         national count; many testers are plumbers or fire contractors doing testing as a side service'
       source_url: https://backflownear.com/
       label: estimate
-    incumbent_software: Syncta, BSI Online (utility filing portal), Inspect Point, Clevra
+    incumbent_software: "Syncta, BSI Online (utility filing portal), Inspect Point, Clevra"
     pain_signals:
     - text: 'Owner/tester on Syncta, Capterra (Jan 2023, old, 1 star): "Syncta has lost data, botched
         1000''s of test dates, has crashed for days at a time, is clumsy and at times very slow." Owner
@@ -63,7 +63,7 @@ regions:
       level: unknown
       note: annual compliance testing required by utilities
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -237,7 +237,7 @@ regions:
         no Brazilian annual-testing operator population was evidenced.'
       source_url: null
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic Brazilian field-service software marketed to encanadores/hidráulica (generic, not backflow-specific): Serviços em Ordem and Aplik Técnico (ordem de serviço, preventive-maintenance reminders, Pix/boleto billing)"
     pain_signals:
     - text: No Brazilian operator complaint specific to backflow testing was found in free public search;
         US/Canada pain was not reused
@@ -256,7 +256,7 @@ regions:
         installations, with CREA responsibility for engineered hydraulic projects and water-utility (concessionária)
         connection rules varying by municipality.
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -330,7 +330,7 @@ regions:
         referring to ET-MAT-015, and sanitary installers'' work, with no forced count).'
       source_url: https://aysa.com.ar/media-library/proveedores/homologacion_medidores/Medidores_de_Agua_Potable_ET_MAT_075_CC_77950.pdf
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic Argentine technical-service/plumbing software (generic, not backflow-specific): Emplag (AFIP/MercadoPago integration, marketed to plomería) and Vertio (ARCA invoicing, plomería module)"
     pain_signals:
     - text: No Argentine operator complaint specific to Backflow testing (annual certified testing) was
         found in free public search; US/Canada pain was not reused
@@ -350,7 +350,7 @@ regions:
         rules such as AySA's, check-valve specifications and local sanitary-installation/installer rules
         apply).
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: ARS
       typical_ticket:
@@ -420,9 +420,7 @@ regions:
         firms (Installateur und Heizungsbauer, HwO Anlage A).'
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
-    incumbent_software: 'Generic SHK/trades software (generic for this niche): Labelwin and MOSER for plumbing/heating
-      firms with customer-service and maintenance modules, plus generic trades tools such as HERO and ToolTime;
-      no evidenced German backflow-testing niche software was found.'
+    incumbent_software: "Generic SHK/trades software (generic for this niche): Labelwin and MOSER for plumbing/heating firms with customer-service and maintenance modules, plus generic trades tools such as HERO and ToolTime; no evidenced German backflow-testing niche software was found."
     pain_signals:
     - text: 'Paraphrase: the SHK trade association (ZVSHK) said firms face falling orders, high bureaucracy
         and policy uncertainty while about half still report unfilled vacancies, with the skilled-worker
@@ -443,7 +441,7 @@ regions:
         DVGW rules and DIN EN 1717 / DIN EN 806-5, which in practice require annual functional checks of
         backflow preventers and system separators.
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:

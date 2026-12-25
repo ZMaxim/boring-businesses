@@ -41,10 +41,7 @@ regions:
         no companies holding a market share greater than 5%'
       source_url: https://www.ibisworld.com/united-states/industry/pet-waste-management-services/6583/
       label: unlabeled
-    incumbent_software: Sweep&Go ($29–$69 per active staff/month on Scoop&Go, $15–$29 on EntreMANURE),
-      Pooper Scoop HQ ($0 free plan, $9.99/month Growth), Scoopilot (from $10/month), Jobber (from $29/month
-      billed annually), Housecall Pro (from $59/month billed annually); also GorillaDesk, Map The Day,
-      Lupa
+    incumbent_software: "Sweep&Go ($29–$69 per active staff/month on Scoop&Go, $15–$29 on EntreMANURE), Pooper Scoop HQ ($0 free plan, $9.99/month Growth), Scoopilot (from $10/month), Jobber (from $29/month billed annually), Housecall Pro (from $59/month billed annually); also GorillaDesk, Map The Day, Lupa"
     pain_signals:
     - text: 'Operator on the Scoop Poo Community forum (Apr 2025) lists Sweep & Go cons: "Subscription
         is more expensive compared to similar options on Jobber." "No Two-Way texting." "UI is clunky.
@@ -68,7 +65,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: USD
       typical_ticket:
@@ -155,7 +152,7 @@ regions:
         independents and franchises (e.g. The Poop Valet in Cambridge/Kitchener-Waterloo/Guelph, Poop
         Patrol in Central Ontario, Poo Crew in Western Canada, Turd Wranglers in BC), with no census or
         association count located.'
-    incumbent_software: ''
+    incumbent_software: "Jobber, CrewWizards, Housecall Pro"
     pain_signals:
     - flags:
       - no-operator-complaint
@@ -174,7 +171,7 @@ regions:
         directs bagged dog waste to garbage, Vaughan to green bin), plus municipal business licensing
         where applicable and provincial workers'' compensation (e.g. WSIB in Ontario) for employees.'
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: CAD
       typical_ticket:
@@ -245,9 +242,7 @@ regions:
         operators.'
       source_url: https://participemais.prefeitura.sp.gov.br/legislation/processes/203/proposals/3486
       label: unknown
-    incumbent_software: No Brazil pet-waste-removal-specific software incumbent was evidenced in free public
-      search; US pet-waste software is not a Brazilian incumbent and no generic route/scheduling tool is
-      claimed here without Brazil niche evidence.
+    incumbent_software: "No Brazil pet-waste-removal-specific software incumbent was evidenced in free public search; US pet-waste software is not a Brazilian incumbent and no generic route/scheduling tool is claimed here without Brazil niche evidence."
     pain_signals:
     - text: No Brazilian operator complaint specific to pet waste removal was found in free public search;
         US/Canada pain was not reused
@@ -335,7 +330,7 @@ regions:
         work are uncounted.'
       source_url: https://serviceorca.com/es/category/pet-waste-removal-services
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic pet-care scheduling software serving Argentina (generic, not pet-waste-specific): TailTime (es-ar, dog walkers/pet sitters, ARS) and Booksolut (paseadores de perros, MercadoPago)"
     pain_signals:
     - flags:
       - no-operator-complaint
@@ -423,7 +418,7 @@ regions:
         than a distinct registered trade, so dedicated solo operators cannot be counted from public registers.'
       source_url: null
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Magpie (German-language Hundekot-Entsorgung tour/invoicing software) and OptimoRoute (pet-waste route planning with German contact/sales presence) serve pet-waste removal operators in Germany."
     pain_signals:
     - text: No German operator complaint specific to pet waste removal was found in free public search;
         other regions' pain was not reused
@@ -441,7 +436,7 @@ regions:
         and local public-order rules that primarily oblige dog owners to remove Hundekot immediately; commercial
         work on others'' land is contract and liability driven.'
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: EUR
       typical_ticket:
@@ -534,7 +529,7 @@ regions:
         local ordinances apply, and transporting or disposing of waste for others can trigger waste-business
         rules depending on the model.'
     recurring_revenue: partly
-    software_saturation: few
+    software_saturation: unknown
     economics:
       currency: JPY
       typical_ticket:

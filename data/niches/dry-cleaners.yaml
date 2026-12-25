@@ -35,7 +35,7 @@ regions:
       text: DLI says it represents 10,000+ retail dry cleaners; ~25,000 establishments in a newer statement
       source_url: https://ncalc.org/join-us
       label: unlabeled
-    incumbent_software: CleanCloud, SPOT, CompassMax
+    incumbent_software: "CleanCloud, SPOT, CompassMax"
     pain_signals:
     - text: Owners cite SPOT's touch-heavy workflow and barcode errors (older thread)
       urls:
@@ -52,7 +52,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -413,7 +413,7 @@ regions:
         laundry/textile leasing firms, mostly SMEs.
       source_url: https://www.lobbyregister.bundestag.de/media/ca/f5/359580/Stellungnahme-Gutachten-SG2409300003.pdf
       label: verified
-    incumbent_software: ''
+    incumbent_software: "TEKAS and TIKOS (socom), Caesar3 (Düchting, used in 600+ textile-care businesses incl. Germany) and Lagutta (KassenSichV-compliant POS for textile care in Germany) serve German dry cleaners/Textilreinigungen."
     pain_signals:
     - text: German laundry and textile-cleaning (Textilreinigung) operators say energy is a large share
         of costs, electricity and total energy costs have risen sharply since the start of the decade, and
@@ -432,7 +432,7 @@ regions:
       note: Chemical cleaning (Textilreinigung) faces solvent, emissions, waste-water and workplace-safety
         rules plus trade registration; no single professional licensing regime like health care.
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -502,7 +502,7 @@ regions:
         form.'
       source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei03/07.html
       label: verified
-    incumbent_software: ''
+    incumbent_software: "あずかりくん, DUKE advance, Cスター, Cleeean, 受付POSシステム"
     pain_signals:
     - flags:
       - paraphrase
@@ -522,7 +522,7 @@ regions:
         Act (クリーニング業法), solvent and wastewater environmental rules, and consumer compensation standards
         for damaged garments.'
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: JPY
       typical_ticket:

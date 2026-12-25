@@ -38,7 +38,7 @@ regions:
       text: 37,453 businesses (IBISWorld 2026)
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/appliance-repair/1710/
       label: unlabeled
-    incumbent_software: Workiz, ServiceWorks, Rossware
+    incumbent_software: "Workiz, ServiceWorks, Rossware"
     pain_signals:
     - text: Owners call ServiceWorks expensive and hard to onboard; Rossware costly and hard to learn
       urls:
@@ -54,7 +54,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -132,7 +132,7 @@ regions:
       text: Opened page reports 980 Canadian establishments with employees in NAICS 811412 appliance repair
         and maintenance, year not stated on page; excludes sole operators with no payroll, so true business
         count is higher
-    incumbent_software: ''
+    incumbent_software: "Jobber, Housecall Pro, ServiceTitan, Workiz, FieldEdge, Tradify (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
       - no-operator-complaint
@@ -150,7 +150,7 @@ regions:
         gas and fixed-wiring work (e.g. Ontario TSSA/ESA, BC Technical Safety BC), municipal business
         licensing, and federal refrigerant-handling rules
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: CAD
       typical_ticket:
@@ -416,9 +416,7 @@ regions:
         under manufacturing or trade are excluded, and the figure is dated.'
       source_url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Dienstleistungen/Publikationen/Downloads-Dienstleistungen-Struktur/reparatur-gueter-2090460197004.pdf?__blob=publicationFile&v=3
       label: verified
-    incumbent_software: 'Generic field-service and repair-workshop software marketed in Germany (generic,
-      not appliance-specific incumbents): RepairCMS and similar service-management tools; manufacturer and
-      retailer customer-service networks (Kundendienst) run their own systems.'
+    incumbent_software: "Generic field-service and repair-workshop software marketed in Germany (generic, not appliance-specific incumbents): RepairCMS and similar service-management tools; manufacturer and retailer customer-service networks (Kundendienst) run their own systems."
     pain_signals:
     - text: 'Paraphrase: a representative of independent repair businesses told a Bundestag hearing that
         repairs often fail on spare-part cost and availability, and that many repair firms already face
@@ -438,7 +436,7 @@ regions:
         rules for work on appliances, warranty and consumer law, and new right-to-repair duties on manufacturers
         for spare parts and repair information.
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: EUR
       typical_ticket:
