@@ -39,7 +39,10 @@
     background:var(--card);color:var(--text);font-size:14px;max-width:100%}
   .count{color:var(--muted);font-size:14px;margin:16px 0 12px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(315px,1fr));gap:14px}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+  .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;cursor:pointer}
+  .card:hover{border-color:var(--accent)}
+  .card h2 a::after{content:"";position:absolute;inset:0}
+  .links a{position:relative;z-index:1}
   .card h2{font-size:18px;margin:0 0 4px;line-height:1.25}
   .card h2 a{color:var(--text);text-decoration:none}
   .card h2 a:hover{color:var(--accent)}
@@ -221,7 +224,7 @@ function card(r){
       ${extra}
     </dl>
     <div class="checks">${checks}</div>
-    <div class="links"><a href="${entry}">Full entry &amp; sources →</a>${subs}</div>
+    ${subs ? `<div class="links">Subreddits: ${subs}</div>` : ""}
   </article>`;
 }
 
