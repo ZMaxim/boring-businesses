@@ -15,6 +15,8 @@ To add a niche, follow `skills/add-business/SKILL.md`. Agents can use it directl
 ## Regions
 Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `CA`, `BR`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list, pain signal, economics figure or customer-acquisition evidence from one region into another.
 
+**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency) and `customer_acquisition` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics and customer-acquisition blocks are all `unknown`; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.
+
 ## Evidence rules
 - Every number needs a source link in the same file.
 - Quotes are verbatim and linked. If the text is not a verbatim quote, add the `paraphrase` flag. Also mark threads older than about two years, vendor-seeded or vendor-authored threads, and customer-side complaints in `flags`.
