@@ -508,3 +508,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 17531
+      text: 17,531 clinics providing anma, massage and shiatsu only (あん摩、マッサージ及び指圧を行う施術所) at the end of
+        2024, per the MHLW Hygiene Administration Report; this licensed segment excludes clinics combining
+        massage with acupuncture and moxibustion and excludes unlicensed relaxation and seitai (整体) salons,
+        which are not officially counted.
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei/24/dl/kekka3.pdf
+      label: verified
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Licensed massage clinics compete with unlicensed relaxation salons that may not call their work
+        massage, creating a legally unstable boundary and advertising risk for both sides.
+      urls:
+      - https://katakory.net/2026/09/27/seitai-kaigyo-shikaku/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Anma, massage and shiatsu as a business require the national licence (あん摩マッサージ指圧師) under the
+        Ahaki Act (あはき法) and clinic opening notification to the health centre; unlicensed bodywork must
+        stay within non-therapeutic relaxation.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

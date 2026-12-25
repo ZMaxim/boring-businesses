@@ -510,3 +510,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single sourced count of distinct hair-salon and barbershop operators in Japan was
+        found, because official statistics count licensed facilities by licence type rather than businesses.
+        Proxy only, not this niche''s count: the Ministry of Health, Labour and Welfare (厚生労働省) FY2024 hygiene
+        administration report (衛生行政報告例), at end-March 2025, counted 107,995 barber shops (理容所) and 277,752
+        beauty salons (美容所), with 381 facilities registered as both; facilities are not necessarily distinct
+        operators and one operator may run several.'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/24/dl/kekka3.pdf
+      label: unknown
+    incumbent_software: SALON BOARD (サロンボード, Recruit's reservation, customer, shift and register system
+      tied to Hot Pepper Beauty), Reservia (リザービア, multi-channel booking aggregation across Hot Pepper Beauty,
+      minimo, Google, LINE and phone)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Salons taking bookings through portals, LINE and phone risk double-booking and manual reconciliation,
+        which is why multi-channel reservation aggregation is marketed to them; small shops also depend
+        heavily on portal traffic for new customers.
+      urls:
+      - https://salon.jitty.jp/articles/salonboard-what-is/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: barbering and cosmetology are licensed trades under the Barbers Act (理容師法) and Cosmetologists
+        Act (美容師法); practitioners must be licensed, facilities must be notified to and inspected by the
+        local health centre (保健所), and hygiene and manager requirements apply.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

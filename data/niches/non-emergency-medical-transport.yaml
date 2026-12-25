@@ -518,3 +518,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 11021
+      text: Japan has no US-style NEMT category; closest form is welfare-limited taxi (福祉輸送限定) plus care
+        taxis (介護タクシー). MLIT figures compiled by the Japan Federation of Hire-Taxi Associations count 11021
+        welfare-limited taxi operators at end-FY2020, the last year MLIT compiled this series; passengers
+        are limited to people with disabilities, care/support needs or difficulty using public transport
+        alone. Excludes general taxis doing care work and municipal paid welfare transport (福祉有償運送).
+      source_url: https://taxi-japan.or.jp/zius/wp-content/uploads/2026/06/%E5%85%A8%E5%9B%BD%E3%81%AE%E4%BA%8B%E6%A5%AD%E8%80%85%E6%95%B0%E5%8F%8A%E3%81%B3%E8%BB%8A%E4%B8%A1%E6%95%B0%E3%81%AE%E6%8E%A8%E7%A7%BB.pdf
+      label: verified
+    incumbent_software: よぶぞー (Yobuzo care-taxi booking/matching app), カイタク (Kaitaku care/welfare-taxi booking,
+      sales and records app)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: A Japanese care-taxi platform vendor frames operator pain as complex dispatch arrangements and
+        driver shortages, with phone booking causing trouble and missed reservations.
+      urls:
+      - https://prtimes.jp/main/html/rd/p/000000033.000086945.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: passenger transport licence under the Road Transport Act (道路運送法) for taxi/welfare-limited
+        operation, vehicle and driver requirements, fare approval; care-insurance transport-linked home
+        care additionally under the Long-Term Care Insurance Act (介護保険法). No medical-transport licence category
+        as in the US.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

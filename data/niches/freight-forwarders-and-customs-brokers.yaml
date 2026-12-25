@@ -520,3 +520,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 988
+      text: Japan Customs counted 988 licensed customs-broker companies (通関業者) operating 2,042 customs offices
+        at 1 April 2025; this covers licensed customs brokers only and excludes freight forwarders that
+        do not hold a customs-broker licence, and most brokers also run port, trucking, shipping or warehouse
+        businesses.
+      source_url: https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX9104.pdf
+      label: verified
+    incumbent_software: NACCS (Nippon Automated Cargo and Port Consolidated System, the national customs/port
+      filing system)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No operator complaint specific to Japanese freight forwarders/customs brokers was found in the
+        sources searched.
+      urls:
+      - https://www.mlit.go.jp/seisakutokatsu/freight/content/001911628.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: customs-broker permit from the Minister of Finance under the Customs Brokerage Act (通関業法)
+        with licensed customs specialists (通関士); forwarding itself sits under the Freight Forwarding Business
+        Act (貨物利用運送事業法).'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

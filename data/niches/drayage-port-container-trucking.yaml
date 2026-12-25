@@ -522,3 +522,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: Japan has no distinct drayage licence category; port container haulage is done by
+        general freight truck operators (一般貨物自動車運送事業) and port transport operators (港湾運送事業). Proxy only,
+        not this niche''s count: MLIT counted 846 port transport operators at end-March 2024, covering stevedoring
+        and related port work, not only container trucking.'
+      source_url: https://www.mlit.go.jp/kowan/content/001979500.pdf
+      label: unknown
+    incumbent_software: Loogia (route/dispatch optimisation); コムトラックシステム (transport management including
+      sea-container work)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: MLIT's port-operator survey found chronic port-labour shortages and many operators saying freight
+        rates do not sufficiently cover labour-cost increases.
+      urls:
+      - https://www.mlit.go.jp/kowan/content/001979500.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: Port Transport Business Act (港湾運送事業法) permits at designated ports and Motor Truck Transportation
+        Business Act (貨物自動車運送事業法) permits for trucking, plus driver-hours rules.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

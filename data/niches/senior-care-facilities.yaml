@@ -525,3 +525,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 8548
+      text: 'Ministry of Health, Labour and Welfare (厚生労働省) Survey of Long-term Care Service Facilities
+        and Establishments (介護サービス施設・事業所調査), 1 October 2023: 8,548 long-term care welfare facilities (介護老人福祉施設,
+        i.e. special nursing homes 特別養護老人ホーム designated under long-term care insurance); this core residential
+        count excludes geriatric health services facilities (介護老人保健施設), long-term care medical facilities
+        (介護医療院), fee-based homes for the elderly (有料老人ホーム), dementia group homes (認知症対応型共同生活介護) and small
+        community-based special nursing homes counted separately.'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service23/dl/gaikyo.pdf
+      label: verified
+    incumbent_software: 'Japanese long-term care software (介護ソフト): ほのぼのNEXT (NDソフトウェア), ワイズマンシステムSP, カイポケ
+      (エス・エム・エス) and カナミッククラウドサービス, covering care records, care plans and long-term care insurance billing
+      (介護報酬請求).'
+    pain_signals:
+    - text: 'Paraphrase: a Welfare and Medical Service Agency (福祉医療機構) survey of special nursing homes found
+        69.0% of responding facilities reporting staff shortages, with lower wages than other industries
+        the most cited cause.'
+      urls:
+      - https://www.wam.go.jp/content/files/pcpub/top/scr/250307_No012.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Long-term Care Insurance Act (介護保険法) designation, staffing and facility standards, care-fee
+        (介護報酬) rules and prefectural supervision; social welfare corporations (社会福祉法人) dominate special
+        nursing homes.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -501,3 +501,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: septic (浄化槽) maintenance and cleaning are separately registered/permitted and firms
+        overlap, so no single de-duplicated operator count was found. Proxy only, not this niche''s count:
+        MOE survey results for FY2019 listed 12,345 registered maintenance/inspection firms (保守点検業者) and
+        5,412 permitted cleaning firms (清掃業者), with overlap between the two not stated.'
+      source_url: https://www.env.go.jp/recycle/jokaso/publicity/event/pdf/20201109_koen_kochi.pdf
+      label: unknown
+    incumbent_software: Mr. Aqua (ミスターアクア, septic maintenance scheduling, field work, billing and government
+      reports); EP3/EcoMaster (浄化槽維持管理システム, office and field system for inspection/cleaning records)
+    pain_signals:
+    - text: MOE noted the annual statutory inspection uptake rate was 43.1% at end-FY2018, with many owners
+        not arranging inspections or maintenance, undermining treatment performance and operator route density.
+      urls:
+      - http://www.env.go.jp/content/000160054.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Septic tanks (浄化槽) are governed by the Septic Tank Act (浄化槽法): maintenance firms register with
+        prefectures and must employ certified septic-tank managers (浄化槽管理士), cleaning firms need municipal
+        permits, owners must arrange periodic maintenance, annual cleaning and statutory inspections by
+        designated bodies, and sludge disposal follows the Waste Management Act (廃棄物処理法).'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

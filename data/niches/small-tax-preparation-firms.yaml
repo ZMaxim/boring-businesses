@@ -513,3 +513,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: Japan has no separate mass-market seasonal tax-preparer category; paid tax preparation
+        is mainly by tax accountants (税理士) and tax accountant corporations (税理士法人), and no count of small
+        tax-preparation firms distinct from accounting/bookkeeping offices was found. Proxy only, not this
+        niche''s count: the National Tax Agency (国税庁) reported 82,513 registered tax accountants and 5,287
+        tax accountant corporations at March 2026; registered individuals and corporations are not firms,
+        and their offices overlap the accounting/bookkeeping niche.'
+      source_url: https://www.nta.go.jp/about/introduction/torikumi/report/report2026/pdf/07.pdf
+      label: unknown
+    incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS tax-filing
+      systems with e-Tax electronic filing workflows
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Tax offices face seasonal filing peaks, client document chasing, staff shortages and ageing/succession
+        of principals, plus invoice-system and electronic-records compliance for clients.
+      urls:
+      - https://www.issoh.co.jp/column/details/16699/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: tax agency, tax document preparation and tax consultation for others are reserved services
+        under the Tax Accountant Act (税理士法), with registration, confidentiality, discipline and electronic-filing
+        identity/security requirements.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -518,3 +518,91 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: dealer service departments are not counted separately from dealerships in Japan. Proxy
+        only, not this niche''s count: the 2021 Economic Census counted 21,621 new-car retail establishments,
+        which include sales sites and do not isolate service departments.'
+      source_url: https://www.hirogin-hd.co.jp/research/__icsFiles/afieldfile/2025/04/24/industrial_research_202505_01.pdf
+      label: unknown
+    incumbent_software: symphony整備請求 (evidenced for maintenance estimating/billing in Japan; dealer-manufacturer
+      DMS not verified)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese repair-sector surveys report mechanic shortages and ageing staff making it hard to
+        secure enough technicians.
+      urls:
+      - https://www.hkd.mlit.go.jp/ky/jg/gijyutu/dcmh0u0000001hvo-att/k5m5qg00000009e5.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: specified-maintenance certification and, for in-house inspections, designated-factory
+        status under the Road Transport Vehicle Act (道路運送車両法); secondhand-dealer licence (古物商許可) for trade-ins.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -507,3 +507,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 26000
+      text: 'Ministry of Economy, Trade and Industry (経済産業省) coin-laundry industry report, May 2026, citing
+        the Japan Coin Laundry Association (日本コインランドリー協会): an estimated (推計) about 26,000 coin-laundry stores
+        nationwide; this counts stores, not operators or companies, so multi-store and franchise operators
+        are counted once per store.'
+      source_url: https://www.meti.go.jp/policy/servicepolicy/coinlaundry.pdf
+      label: estimate
+    incumbent_software: WASHハウス remote-management system (camera monitoring, remote machine control, call
+      centre, cashless app, maintenance/cleaning/collection workflows) and similar unmanned-store monitoring,
+      cashless-payment and availability-notification systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: METI reports store growth intensifying competition while electricity, gas and labour costs rise
+        and are hard to pass into prices, with ageing facilities raising safety/hygiene anxiety and local
+        friction over new-store openings.
+      urls:
+      - https://www.meti.go.jp/policy/servicepolicy/coinlaundry.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Japan: self-service coin laundries generally fall outside the laundry-business licence/notification
+        under the Cleaning Business Act (クリーニング業法), but MHLW hygiene guidance, local ordinances/notifications,
+        and fire, building and wastewater rules apply; staffed wash-and-fold can become a regulated cleaning
+        business.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

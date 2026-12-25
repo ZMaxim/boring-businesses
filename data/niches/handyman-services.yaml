@@ -523,3 +523,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts handyman services (便利屋・何でも屋) as such; they range from
+        sole traders to franchises and overlap housekeeping, cleaning and light renovation. Proxy only,
+        not this niche''s count: 22,405 private establishments in JSIC 799 other life-related services (他に分類されない生活関連サービス業)
+        at 1 June 2021 in the Economic Census, a residual category including many unrelated services.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: unknown
+    incumbent_software: Demand platforms くらしのマーケット and ユアマイスター for booking, payment and reviews; franchise
+      head-office systems for chains.
+    pain_signals:
+    - text: 'Paraphrase: Japan''s housekeeping-service industry association reports demand exceeding supply
+        and a shortage of workers (担い手不足) in adjacent home-services, the labour pool handyman firms also
+        draw on.'
+      urls:
+      - https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaji/dai2/shiryou1.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No handyman licence; regulated tasks inside the job still need their own qualifications (electrical,
+        gas, water), waste removal needs a waste licence (廃棄物処理法), and consumer-contract law polices pricing.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -518,3 +518,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count or general business registration for pest-control operators (ペストコントロール業)
+        was found; the Japan Pest Control Association told the Consumer Commission on 28 February 2025 that
+        membership is voluntary. Proxy only, not this niche''s count: the association had 967 member companies
+        belonging to prefectural associations, excluding non-member and micro operators.'
+      source_url: https://www.cao.go.jp/consumer/iinkai/2025/454/doc/20250228_shiryou2-1.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: The industry association says Japan has no public qualification or general business-registration
+        system for pest control, so municipalities cannot identify who is operating and rogue internet-advertised
+        operators undercut legitimate firms that carry higher labour costs.
+      urls:
+      - https://www.cao.go.jp/consumer/iinkai/2025/454/doc/20250228_shiryou2-1.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No general pest-control licence; voluntary prefectural registration exists for rodent/insect
+        control (建築物ねずみ・昆虫等防除業) in specified buildings under the Building Sanitation Act (建築物衛生法), while
+        pesticide, wildlife-capture and consumer-contract rules apply by job type.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -518,3 +518,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of small 3PL/public-warehousing operators alone was found; warehousing statistics
+        cover all sizes and much 3PL is done by transport firms. Proxy only, not this niche''s count: ordinary-warehouse
+        (普通倉庫) operators totalled 5,888 companies at end-FY2023 in a ports handbook table sourced to MLIT,
+        including large operators and excluding refrigerated-only and non-registered storage/3PL activity.'
+      source_url: https://www.phaj.or.jp/book/seigo/suji2025_seigo.pdf
+      label: unknown
+    incumbent_software: LOGILESS (order and warehouse management for EC fulfilment); COOOLa (WMS including
+      3PL multi-client operations); CLOUD SLIMS (Seino group's WMS for 3PL/logistics centres); Cloud Thomas
+      (クラウドトーマス, WMS for small-to-large warehouses)
+    pain_signals:
+    - text: WMS vendors pitch against picking/inspection errors, stocktaking burden and multi-client inventory
+        complexity in small and mid-size 3PL warehouses.
+      urls:
+      - https://www.aspicjapan.org/asu/article/8572
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Operating a warehouse for others' goods requires registration under the Warehouse Business Act
+        (倉庫業法) with facility standards by warehouse class; freight forwarding/transport elements need licences
+        under the Freight Forwarding Business Act (貨物利用運送事業法) and Motor Truck Transportation Business Act
+        (貨物自動車運送事業法), plus fire, building and labour rules.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

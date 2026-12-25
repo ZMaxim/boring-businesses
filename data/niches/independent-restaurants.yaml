@@ -502,3 +502,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 496064
+      text: Tabulation of the 2021 Economic Census of eating/drinking establishments (飲食店) in Japan summing
+        municipalities to 496064 establishments; all restaurants including chains, bars and cafes, not independent
+        restaurants only, and establishments rather than companies. Food licences are far more numerous
+        because hotels, hospitals and shops also hold them.
+      source_url: https://statja.com/city/category/H6131
+      label: unlabeled
+    incumbent_software: スマレジ (SMAREGI), ユビレジ (Ubiregi), Airレジ (AirREGI) and other Japanese tablet POS, plus
+      reservation systems such as 食べログノート and レストランボード
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese restaurant-sector writing describes chronic staff shortages and rising ingredient costs
+        squeezing independent restaurants, with part-time wage rises erasing profit even when customers
+        come.
+      urls:
+      - https://atsoho.com/blog/restaurant-dx-saas-2026
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: food-business licence and hygiene duties under the Food Sanitation Act (食品衛生法), fire/building
+        rules, alcohol and late-night entertainment rules where applicable, labour and consumer law.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

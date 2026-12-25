@@ -510,3 +510,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single registry count covering all scrap yards and recyclers (鉄スクラップ, non-ferrous,
+        paper, plastics) was found. Proxy only, not this niche''s count: the Japan Iron and Steel Recycling
+        Institute (日本鉄リサイクル工業会) put small/mid-size iron-recycling firms at 1,500-2,000 nationwide in September
+        2026 hearing material, with 775 association member companies as of 31 August 2026, excluding non-ferrous
+        and other-material recyclers.'
+      source_url: https://www.env.go.jp/content/000432981.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: The iron-recycling association says most firms are small, margins are thin because valuable
+        scrap must be bought rather than charged for, and succession, sorting investment and fair competition
+        with improper yards are pressing issues.
+      urls:
+      - https://www.env.go.jp/content/000432981.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Scrap dealing engages the Secondhand Articles Dealer Act (古物営業法) permit for buying used goods,
+        waste permits under the Waste Management Act (廃棄物処理法) when material is waste, vehicle-recycling
+        and home-appliance recycling laws for those streams, plus local ordinances on outdoor scrap yards
+        (ヤード条例), noise, fire and export controls.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

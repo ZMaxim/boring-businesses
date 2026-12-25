@@ -520,3 +520,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count of confidential-document shredding (機密文書裁断) operators was found;
+        services are also offered by carriers, paper recyclers and waste firms. Proxy only, not this niche''s
+        count: the All Japan Confidential Document Shredding Association (全日本機密文書裁断協会) had 66 member companies
+        in April 2024 (59 regular and 7 supporting members) in its annual report, excluding non-member shredding
+        and dissolution services.'
+      source_url: https://papyrusnet.jp/wp-sys/wp-content/themes/papyrus/pdf/project/2023_jigyouhoukoku.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: The industry association promotes certified destruction specialists and quality standards because
+        customers fear information leaks from paper disposal and need proof of secure handling.
+      urls:
+      - https://straightpress.jp/company_news/detail?pr=000000001.000112507
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No shredding-specific licence; handling personal/confidential documents engages the Personal
+        Information Protection Act (個人情報保護法), and collecting/transporting discarded paper as waste can require
+        industrial-waste collection permits under the Waste Management Act (廃棄物処理法) depending on whether
+        it is treated as waste or a recyclable resource, plus transport and security standards by contract.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

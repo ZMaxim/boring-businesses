@@ -501,3 +501,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 7016
+      text: 'Secondary summary of the 2021 Economic Census activity survey: 7016 enterprises in delivery
+        food service (配達飲食サービス業) in Japan; broader than event caterers, including bento delivery, institutional
+        meal centres and elderly meal delivery, and excludes restaurants catering as a secondary line.'
+      source_url: https://agrijob.jp/campus/guide/shoryu-map/shidashi/
+      label: unlabeled
+    incumbent_software: デリカート (Deli-Cart order system for bento/catering), Formia 仕出し・ケータリング台帳 (order, dispatch
+      and hygiene-record app)
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: A Japanese catering-system vendor describes shidashi/catering shops running orders by phone,
+        fax and memos with invoicing in separate software or by hand.
+      urls:
+      - https://kobesoft.co.jp/products/formia/catalog/catering/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: food-business licence and hygiene management under the Food Sanitation Act (食品衛生法),
+        HACCP-based records, food labelling/allergen rules, and vehicle/transport rules for delivery.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

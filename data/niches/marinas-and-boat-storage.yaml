@@ -500,3 +500,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japan-wide count of marina and boat-storage operators was found; public and private
+        facilities across port, river and fishing-port waters are not in one operator registry. Proxy only,
+        not this niche''s count: MLIT and the Fisheries Agency counted 503 mooring/storage facilities (係留・保管施設,
+        public marinas, boat parks, pleasure-boat spots, river marina-type facilities including private
+        ones, and fisherinas) in FY2022 in their national pleasure-boat survey, excluding many private marinas
+        in port and fishing-port areas.'
+      source_url: https://www.mlit.go.jp/kowan/content/001733433.pdf
+      label: unknown
+    incumbent_software: Marine Compass shared-master system (マリンコンパス, moored-boat departure/arrival and
+      position management for marinas and mooring facilities)
+    pain_signals:
+    - text: MLIT reports marina-type facility capacity shrinking as facilities close while abandoned/unpermitted
+        boats remain, with a mismatch between where boat owners live and where spare mooring capacity exists.
+      urls:
+      - https://www.mlit.go.jp/kowan/content/001733433.pdf
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Use of port, river and fishing-port water areas needs permission from the relevant administrator
+        under the Port and Harbour Act (港湾法), River Act (河川法) or Fishing Port and Grounds Improvement Act
+        (漁港漁場整備法); local ordinances designate no-mooring zones, and fuel, waste and small-vessel safety
+        rules also apply. No single national marina-operator licence.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

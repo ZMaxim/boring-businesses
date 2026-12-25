@@ -505,3 +505,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of party/event rental operators in Japan was found; the niche sits inside
+        general goods rental (物品賃貸業) alongside construction, office and media rental. Proxy only, not this
+        niche''s count: all goods-rental establishments were 25003 at 1 June 2021 in the Economic Census
+        activity survey.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: unknown
+    incumbent_software: ふくろう販売管理システム イベントレンタル版 (Fukuro sales-management system, event-rental edition for
+      availability, returns and set items)
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Japanese operator complaint specific to party/event rental firms was found in the sources
+        checked; census material gives sector size only.
+      urls:
+      - https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Japan: generally light sector regulation; business, consumer-contract, product-safety, fire/venue
+        and transport rules apply, with food, alcohol or amusement elements triggering their own permits.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

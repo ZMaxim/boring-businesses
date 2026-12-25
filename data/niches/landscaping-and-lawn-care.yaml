@@ -515,3 +515,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 24396
+      text: 'Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) construction licence survey
+        (建設業許可業者数調査), 31 March 2025: 24,396 firms held a landscaping works licence (造園工事業); this covers
+        licensed landscaping construction and maintenance, excludes unlicensed gardeners (植木屋) doing only
+        small works below the licence threshold, and firms are counted once per licence type held.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: verified
+    incumbent_software: 'Japanese landscaping tools: 植木ナビ.com for customer and job management, Formia landscaping
+      app (造園・植木屋向け) for maintenance contracts and tree ledgers, and O7CAD for exterior and garden design.'
+    pain_signals:
+    - text: 'Paraphrase: the Japan Landscape Contractors Association (日本造園建設業協会) newsletter calls securing
+        and training workers the industry''s key issue and links falling numbers of licensed landscaping
+        firms, especially sole traders, to lack of successors.'
+      urls:
+      - http://www.jalc.or.jp/monthly/pdf/597.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Construction Business Act (建設業法) landscaping licence (造園工事業, a designated trade) above the small-works
+        threshold; pesticide application, tree work at height and waste disposal (剪定枝) have their own rules.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

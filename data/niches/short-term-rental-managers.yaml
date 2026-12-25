@@ -519,3 +519,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 4922
+      text: Registered housing-accommodation management businesses (住宅宿泊管理業) under the Housing Accommodation
+        Business Act (住宅宿泊事業法, minpaku law) as of 16 November 2026, counted by MLIT/Japan Tourism Agency;
+        excludes managers operating only under Inns and Hotels Act (旅館業法) licences, self-managing hosts,
+        and unregistered informal managers.
+      source_url: https://www.mlit.go.jp/kankocho/minpaku/business/host/construction_situation.html
+      label: verified
+    incumbent_software: AirHost ONE (channel manager/PMS for minpaku and small lodging); Temairazu (手間いらず,
+      site controller/channel manager); Neppan (ねっぱん！, site controller for small facilities)
+    pain_signals:
+    - text: Operators manually reconciling reservations across booking sites, copy-pasting key instructions
+        to guests, and losing cleaning coordination in chat threads are the recurring complaints system
+        vendors cite.
+      urls:
+      - https://www.ryokan-news.com/articles/minpaku-management-system-comparison-8-cost-ota-automation
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Managing minpaku (民泊) for others requires registration under the Housing Accommodation Business
+        Act (住宅宿泊事業法) with MLIT, with duties on guest ledgers, hygiene, neighbour complaints and periodic
+        reporting; hosts file notifications with local government and many municipalities restrict operating
+        days/areas by ordinance, and hotel-type operation needs an Inns and Hotels Act (旅館業法) licence instead.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

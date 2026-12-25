@@ -526,3 +526,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese register counts locksmiths (鍵屋) or key-cutting shops; the trade ranges
+        from street key shops to 24-hour call-out chains. Proxy only, not this niche''s count: about 740
+        member firms of the Japan Lock Security Cooperative (日本ロックセキュリティ協同組合), the national trade body for
+        lock dealers, excluding non-member locksmiths and key cutters.'
+      source_url: https://www.lock.co.jp/pickup/20210402/index.html
+      label: unknown
+    incumbent_software: Demand platforms and chain call-centre dispatch systems; no dominant dedicated locksmith
+      software evidenced.
+    pain_signals:
+    - text: No operator complaint found; a Japanese call-out locksmith's guide says customers face so many
+        locksmiths they cannot choose, and warns about overcharging and unnecessary work by rogue operators,
+        indicating trust and price-transparency problems in the market.
+      urls:
+      - https://kagi-lt.jp/recommend/detail/10088/
+      flags:
+      - no-operator-complaint
+      - customer-side
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No locksmith licence in Japan; the trade cooperative runs voluntary certification and ethics
+        training under police oversight, and general consumer-protection law applies to call-out pricing.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

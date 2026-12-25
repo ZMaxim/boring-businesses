@@ -525,3 +525,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no register counts fire-protection inspection firms (消防設備点検業者) as businesses; inspections
+        are done by fire-equipment contractors and building-maintenance firms using licensed inspectors.
+        Proxy only, not this niche''s count: 15,996 firms held a fire-protection facilities works licence
+        (消防施設工事業) at 31 March 2025 in the MLIT construction licence survey, which covers installation works
+        and neither includes inspection-only firms nor guarantees licence holders inspect.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: unknown
+    incumbent_software: Japanese fire-equipment inspection report software 消防くんV4 (ビジネス・ワン) and the Fire
+      and Disaster Management Agency (消防庁) inspection app for building owners.
+    pain_signals:
+    - text: 'Paraphrase: the Fire and Disaster Management Agency states that periodic inspection and reporting
+        of fire equipment is mandatory and, for specified buildings, must be done by licensed fire equipment
+        engineers (消防設備士) or qualified inspectors (消防設備点検資格者), who must take refresher training.'
+      urls:
+      - https://www.fdma.go.jp/publication/hakusho/r7/chapter1/section1/para2/69250.html
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Fire Service Act (消防法) mandates installation, periodic inspection (消防用設備等点検) and reporting,
+        with work reserved to licensed fire equipment engineers (消防設備士) and qualified inspectors; installation
+        also needs a Construction Business Act (建設業法) fire-facilities licence (消防施設工事業).
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

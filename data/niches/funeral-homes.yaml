@@ -502,3 +502,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: 8070
+      text: 'Statistics Bureau/METI 2021 Economic Census (令和3年経済センサス‐活動調査), service-industry tabulation:
+        8,070 private establishments in the funeral business (葬儀業) at 1 June 2021, counting establishments
+        rather than companies, excluding sole proprietors (個人経営) and establishments without the necessary
+        reported data, and excluding ceremonial mutual-aid associations (冠婚葬祭互助会), which are classified
+        separately.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: verified
+    incumbent_software: ブリッジ葬儀, FN Cloud, CEREX, MUSUBYS, 葬儀支援システムCOMP, よりそうクラウド and similar funeral-home
+      case, estimate, inventory and follow-up systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Funeral firms face labour shortages and round-the-clock urgent intake while handling estimates,
+        orders, inventory and memorial-date follow-up, alongside pressure for price transparency as smaller
+        family funerals grow.
+      urls:
+      - https://www.funeral-system.com/list/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: there is no general funeral-home licence, but burial/cremation procedures under the
+        Act on Graveyards, Burial, etc. (墓埋法), crematorium and cemetery rules, consumer-contract law, instalment/mutual-aid
+        regulation where applicable, and hygiene/transport rules apply.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

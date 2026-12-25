@@ -511,3 +511,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count of small staffing agencies in Japan was found, because headline statistics
+        cover all worker-dispatch establishments and do not separate the small-firm subset or placement-only
+        firms. Proxy only, not this niche''s count: MHLW''s FY2024 worker-dispatch business report summary
+        (労働者派遣事業報告) counted 33,207 dispatch establishments (労働者派遣事業所) with actual dispatch activity in FY2024,
+        out of 43,812 that submitted reports; fee-charging employment placement agencies (有料職業紹介事業) are
+        licensed separately and not included.'
+      source_url: https://www.mhlw.go.jp/content/001684019.pdf
+      label: unknown
+    incumbent_software: スタッフナビゲーター, キャスティングナビ, Gスタッフ, CROSS STAFF, e-staffing, PORTERS, CastingONE and similar
+      dispatch/placement management systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Dispatch agencies must reconcile matching, attendance approval among agency, client and worker,
+        payroll and invoicing, and statutory documents including margin-rate disclosure, which dispatch-system
+        vendors cite as the core administrative burden.
+      urls:
+      - https://boxil.jp/mag/a2544/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: worker dispatch is licensed under the Worker Dispatching Act (労働者派遣法) with asset, office
+        and responsible-person requirements, reporting, margin disclosure, prohibited categories, equal-treatment
+        and dispatch-period/conversion rules; fee-charging placement requires permission under the Employment
+        Security Act (職業安定法).'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

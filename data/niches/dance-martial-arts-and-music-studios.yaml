@@ -515,3 +515,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single count for dance, martial-arts and music studios combined in Japan was found;
+        statistics split music instruction, sports/health instruction (including martial-arts dojo) and
+        other culture/skills instruction (including dance). Proxy only, not this niche''s count: music-instruction
+        establishments alone were 19811 in 2018 in the table compiled from Economic Census and Specified
+        Service Industry surveys.'
+      source_url: https://www.soumu.go.jp/main_content/000823472.pdf
+      label: unknown
+    incumbent_software: 'コエテコマネージャー byGMO (Coeteco Manager, school management for music, dance/ballet and
+      other lessons: bookings, make-up lessons, parent contact, monthly-fee payment)'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: A Japanese lesson-school system vendor frames operator pain as absence/make-up-lesson handling,
+        student and attendance records and monthly-fee collection being scattered across tools.
+      urls:
+      - https://reserve.coeteco.jp/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Japan: generally no sector licence for private dance/martial-arts/music lessons; consumer-contract,
+        advertising, child-safety, premises/fire and, where applicable, specified commercial transaction
+        rules apply. Schools accredited as miscellaneous schools (各種学校) face prefectural rules.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

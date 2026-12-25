@@ -507,3 +507,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no national count of portable-restroom (仮設トイレ) rental/service operators was found;
+        units are mainly supplied by construction-equipment rental firms and a small number of manufacturers.
+        Proxy only, not this niche''s count: the Japan Toilet Association''s disaster/portable-toilet research
+        group (災害・仮設トイレ研究会) had 17 member companies as of January 2023, excluding the wider rental firms
+        that stock units for construction sites and events.'
+      source_url: https://www.kensetsu-plaza.com/kiji/post/45299
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: Disaster planning research finds portable-toilet rental stock is concentrated in construction
+        use and limited firms/areas, so securing enough units quickly after a major earthquake is a recognised
+        problem.
+      urls:
+      - https://www.kensetsu-plaza.com/kiji/post/45299
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No portable-toilet-specific operator licence; emptying and transporting sewage/sludge engages
+        municipal general-waste/night-soil collection permits under the Waste Management Act (廃棄物処理法), construction-site
+        welfare rules require toilets on sites, and event/road placement, hygiene and local ordinances apply.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
