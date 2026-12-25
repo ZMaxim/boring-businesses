@@ -46,7 +46,11 @@ regions:
       - https://www.reddit.com/r/NEMToperators/comments/1vih479/which_of_bambi_duet_and_routegenie_is_the_best/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: medical need, recurring, payer compliance
@@ -149,7 +153,11 @@ regions:
         distinguish quality, per Bambi citing 2011 Ontario Ombudsman findings'
       urls:
       - https://www.hibambi.com/blog/ontario-patient-transfer-regulatory-gap
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Provincial patchwork, no federal NEMT licence: Ontario non-ambulance transfer is largely
@@ -244,7 +252,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Health-sector licensing on top of municipal business licence (alvará de funcionamento): sanitary

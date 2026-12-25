@@ -49,7 +49,11 @@ regions:
       flags:
       - paraphrase
       - mostly-positive
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: safety regulation, annual compliance
@@ -153,7 +157,11 @@ regions:
         search; evidence found was code/credential guidance only.
       urls:
       - https://firealarmacademy.ca/guides/who-can-work-on-fire-alarms-ontario
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: No national licence; provincial fire/building codes govern. Ontario Fire Code requires annual
@@ -249,7 +257,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: State Corpo de Bombeiros rules and AVCB/CLCB approval, ABNT NBR 12962/12693 and Inmetro Portaria

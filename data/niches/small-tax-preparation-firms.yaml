@@ -45,7 +45,11 @@ regions:
       - https://www.reddit.com/r/taxpros/comments/1qjdrjv/proscons_tax_dome_vs_canopy/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: tax filing compliance, annual
@@ -149,7 +153,11 @@ regions:
         record keeping adding administrative load; no direct Canadian operator complaint was found.'
       urls:
       - https://howtostart.ca/guides/how-to-start-a-tax-preparation-business-in-canada/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: No national tax-preparer licence or designation is required in Canada; federal CRA EFILE registration
@@ -240,7 +248,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Moderate: no separate preparer licence, but marketing as contador/escritório requires CRC registration;

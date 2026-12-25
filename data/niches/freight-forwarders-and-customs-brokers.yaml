@@ -58,7 +58,11 @@ regions:
       - https://www.reddit.com/r/CustomsBroker/comments/1t4o8rb/abi_software_vendors/
       flags:
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: trade paperwork and customs compliance, operator-run
@@ -159,7 +163,11 @@ regions:
         not independent operator complaint
       urls:
       - https://www.descartes.com/resources/knowledge-center/descartes-canadian-customs-brokerage
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: Federal CBSA licensing for customs brokers, Customs Act/CARM accounting, ACI/e-manifest, release/accounting
@@ -247,7 +255,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Customs broker (despachante aduaneiro) is a federally regulated individual profession: Receita

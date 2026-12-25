@@ -58,7 +58,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: No state credential written for chimney sweeping in 50 of 51 jurisdictions in a 2026 50-state
@@ -149,7 +153,11 @@ regions:
       - no-operator-complaint
       text: No Canadian chimney-sweep operator complaint was found in free public search
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: WETT Inc. certifies individuals (Chimney Sweep, Technician, SITE inspectors) for wood-burning
@@ -236,7 +244,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: No chimney-sweep certification regime was evidenced; adjacent work sits under municipal alvará,

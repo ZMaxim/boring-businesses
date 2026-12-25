@@ -48,7 +48,11 @@ regions:
       flags:
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -146,7 +150,11 @@ regions:
       - no-operator-complaint
       text: No Canadian multifamily-turn flooring operator complaint found in free public search.
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Quebec: RBQ contractor licence required for construction/renovation work, subclass 9 finishing
@@ -243,7 +251,11 @@ regions:
       - paraphrase
       - customer-side
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: Municipal alvará; condominium rules and ABNT NBR 16280 reform-notification/ART-RRT requirements

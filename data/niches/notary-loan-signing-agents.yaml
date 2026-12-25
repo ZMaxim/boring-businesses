@@ -45,7 +45,11 @@ regions:
       urls:
       - https://www.notarycoalition.org/news/industry-watch-q2
       flags: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: loan closings require a notary, compliance
@@ -150,7 +154,11 @@ regions:
         and certified ID copies per lender instructions.
       urls:
       - https://enotarypublic.ca/resources/mortgage-documents-signing
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Provincial appointment/regulation: e.g. Ontario Notaries Act and Commissioners for Taking
@@ -241,7 +249,11 @@ regions:
       - https://www.cnj.jus.br/cartorios-de-notas-de-todo-o-brasil-terao-que-emitir-documentos-digitais/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Heavy: tabeliães/notários are law professionals approved by concurso público and exercise a

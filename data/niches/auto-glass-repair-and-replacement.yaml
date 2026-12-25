@@ -56,7 +56,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: State licensing is a patchwork; nine states can hold a glass shop to an ADAS calibration disclosure
@@ -158,7 +162,11 @@ regions:
         documentation/reimbursement friction for shops.'
       urls:
       - https://ridez.ca/adas-calibration-canada-windshield-replacement/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Provincial repair/consumer rules and insurer accreditation dominate; BC/Saskatchewan/Manitoba
@@ -247,7 +255,11 @@ regions:
         windshield unable to circulate.
       urls:
       - https://www.reclameaqui.com.br/autoglass/meu-caminhao-esta-parado-com-o-vidro-quebrado-e-a-autoglass-nao-resolve_e7ejAQInWNwgYyJ_/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: Mainly municipal alvará, Bombeiros AVCB where applicable and waste-glass disposal; safety glazing

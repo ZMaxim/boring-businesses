@@ -46,7 +46,11 @@ regions:
       - https://www.reddit.com/r/booqable/comments/1bcrqm1/most_annoying_booqable_bugfeature/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -143,7 +147,11 @@ regions:
       - no-operator-complaint
       text: No Canadian party/event rental operator complaint found in public search.
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal business licensing/zoning; provincial building/fire codes for tents and temporary
@@ -239,7 +247,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: Mainly municipal business licence (alvará) for the depot/showroom, with fire-department approval

@@ -50,7 +50,11 @@ regions:
       - paraphrase
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -147,7 +151,11 @@ regions:
         free public pages searched; evidence found was mainly operator marketing around ISPM-15 compliance
       urls:
       - https://www.canadianpallets.com/list-of-certified-facilities/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Federal CFIA HT Program/ISPM-15 certification for export wood packaging via authorized auditors
@@ -234,7 +242,11 @@ regions:
         explicit operating rules, and that creating a national standard is the committee's big challenge.
       urls:
       - https://www.yumpu.com/pt/document/view/68679363/biomais-62web/27
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará and Bombeiros AVCB for timber storage, IBAMA/CTF and wood-origin documentation

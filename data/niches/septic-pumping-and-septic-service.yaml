@@ -49,7 +49,11 @@ regions:
       urls:
       - https://www.reddit.com/r/septictanks/comments/1o0bwm4/septic_service_business_looking_for_a/
       flags: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: sanitation, regulation, recurring
@@ -144,7 +148,11 @@ regions:
       text: No Canadian septic operator complaint/forum signal found on free public pages searched; customer-side
         and vendor pages only
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Provincial, e.g. Ontario: approved septage disposal site or municipal plant approval, DZ/AZ
@@ -237,7 +245,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará plus licenciamento ambiental for limpa-fossa collection/transport and discharge

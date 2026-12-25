@@ -63,7 +63,11 @@ regions:
       flags:
       - paraphrase
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Destruction duties sit mainly on customers (HIPAA, FACTA Disposal Rule, GLBA Safeguards) and
@@ -162,7 +166,11 @@ regions:
       text: No Canadian operator complaint/forum signal found in free public search; evidence located
         was vendor/customer compliance material only
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Federal PIPEDA secure-disposal expectations plus provincial privacy/health-record laws (e.g.
@@ -251,7 +259,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Brazil: LGPD (Lei Geral de Proteção de Dados, Lei 13.709/2018) requires elimination of personal

@@ -23,7 +23,7 @@ ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup
 ACQ_FIELDS = ["discovery_channels", "contract_length", "churn", "payment_terms",
               "collection_risk"]
 COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
-           "operator_label", "skills", "buyer", "regulation", "recurring_revenue",
+           "operator_label", "skills", "buyer", "buyer_label", "regulation", "recurring_revenue",
            "software_saturation", "economics_filled", "seasonality",
            "customer_acquisition_filled",
            "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
@@ -47,7 +47,8 @@ def flatten(d, region, block):
         "operator_count": "" if ops["count"] is None else ops["count"],
         "operator_label": ops["label"],
         "skills": "; ".join(d["skills"]),
-        "buyer": block["buyer"],
+        "buyer": block["buyer"]["role"],
+        "buyer_label": block["buyer"]["label"],
         "regulation": block["regulation"]["level"],
         "recurring_revenue": block["recurring_revenue"],
         "software_saturation": block["software_saturation"],

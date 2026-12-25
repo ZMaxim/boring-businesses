@@ -54,7 +54,11 @@ regions:
       - https://www.capterra.com/p/208106/Syncta/reviews/
       flags:
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: annual compliance testing required by utilities
@@ -148,7 +152,11 @@ regions:
         burden for testers'
       urls:
       - https://getprobatus.com/backflow-purveyors/ontario
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'No federal tester licence; province/municipality/water utility sets credential, schedule
@@ -235,7 +243,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: No Brazilian annual certified backflow-tester licensing regime was evidenced in search; adjacent

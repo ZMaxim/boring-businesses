@@ -54,7 +54,11 @@ regions:
       flags:
       - paraphrase
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: food storage and cold-chain compliance
@@ -158,7 +162,11 @@ regions:
       text: No Canadian cold-storage operator complaint/forum/review found in free public search; generic
         vendor WMS claims were not used as Canada pain evidence
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Federal Safe Food for Canadians Regulations/CFIA licensing depends on activity (storage alone
@@ -250,7 +258,11 @@ regions:
       - paraphrase
       - vendor-seeded
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Heavy: food cold storage typically needs vigilância sanitária licensing and, for animal products,
