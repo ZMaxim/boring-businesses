@@ -225,3 +225,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of pressure-washing/exterior-cleaning businesses was found; façade/roof
+        jet-washing sits inside broad CNAE 4399-1/99 (other specialised construction) and the work is commonly
+        a service line of painting, façade-maintenance or cleaning firms rather than a standalone US-style
+        pressure-washing company. Proxy only, not this niche''s count: Econodata''s dataset updated 2026-12-01
+        records 35,228 companies in CNAE 4399-1/99, which also includes roof construction, gutters, fences,
+        concrete pumping and high-rise work, and excludes general building contracting and waterproofing
+        (4330-4/01).'
+      source_url: https://www.econodata.com.br/consulta-cnae/f4399199-servicos-especializados-para-construcao-nao-especificados-anteriormente
+      label: unknown
+    incumbent_software: 'No Brazil niche-specific pressure-washing system found in Portuguese searches (results
+      were foreign tools with Portuguese pages). Generic (labelled generic): Produttivo (facilities/building
+      maintenance segments) and Auvo (Brazilian field-service: scheduling, routes, service orders, contracts)
+      could run crews but have no evidenced exterior-cleaning vertical. Sources: https://www.produttivo.com.br/quem-somos/
+      ; https://www.editions-dp.com/pt/ranking-software-para-assistencia-tecnica'
+    pain_signals:
+    - text: Finding a façade-washing crew fast via WhatsApp usually means informal providers without height-work
+        training, equipment or documentation, leaving the contracting company exposed if someone is hurt.
+      urls:
+      - https://www.renoveja.com.br/blog/manutencao-de-fachadas-para-lojas
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Work above 2m triggers NR-35 (training, medical fitness, risk analysis, fall protection, rescue
+        plan); scaffolds/rope access add NR-18 and certification duties. Municipal alvará, condominium authorisation
+        and local rules on water use, chemical runoff and façade conservation apply; CNAE 4399-1/99 can
+        be MEI for small operators.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

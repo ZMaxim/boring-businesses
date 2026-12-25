@@ -210,3 +210,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of home inspectors was found; the US licensed home-inspector
+        form does not exist in Brazil — the closest local forms are engenheiros/arquitetos doing vistoria
+        de imóvel and inspeção predial, bank-credentialed valuation inspectors, and imobiliária vistoriadores
+        for rental entry/exit. Proxy only, not this niche''s count: the opened December 2026 guide, citing
+        Lei 5.194/1966 and IBAPE material based on ABNT NBR 16747:2020, states a laudo de inspeção predial
+        must be signed by a CREA- or CAU-registered engineer/architect with ART/RRT, but gives no inspector
+        population and excludes rental vistoriadores who need no council registration.'
+      source_url: https://www.mundocondominios.com.br/artigo/quem-pode-assinar-o-laudo-de-inspecao-predial-do-condominio
+      label: unknown
+    incumbent_software: 'Pleno Vistorias (Sistemas Pleno, Brazilian vistoria de imóveis app for imobiliárias,
+      autonomous vistoriadores and inspection firms: offline checklists, photo/video laudos, entry/exit
+      comparison, web panel; vendor claims more than 1,200 active clients), evidenced in Portuguese for
+      this niche.'
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Pleno Vistorias marketing pitches Brazilian imobiliárias and vistoriadores
+        who need standardised, fast digital laudos with photos and entry/exit (entrada e saída) comparison
+        instead of manual reports.'
+      urls:
+      - https://play.google.com/store/apps/details?id=br.com.plenosoftware.vistoria&hl=pt_PT
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Technical laudos/inspeção predial require CREA (engineer, ART) or CAU (architect, RRT) registration
+        under Lei 5.194/1966 and ABNT NBR 16747/13752; rental entry/exit vistoria under the Lei do Inquilinato
+        has no council requirement and is often done by imobiliária-credentialed vistoriadores. Municipal
+        alvará for firms; engineering/architecture firms are not MEI.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

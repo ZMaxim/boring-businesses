@@ -213,3 +213,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no checked Brazilian national count of parking-lot/garage operators (operadores de
+        estacionamentos) was found in free public search; CNAE 5223-1/00 (estacionamento de veículos) exists
+        but no IBGE CEMPRE/Receita total for it was opened. Proxy only, not this niche''s count: Estapar
+        alone was reported operating about 731 parking locations (operações de estacionamento) in 96 Brazilian
+        cities, and large chains such as Indigo Brasil, MultiPark and PareBem run hundreds of managed sites,
+        while independent lots and MEI owner-operators (proprietário de estacionamento de veículos) are
+        outside those chain figures.'
+      source_url: https://www.databricks.com/br/customers/estapar
+      label: unknown
+    incumbent_software: CloudPark (Brazilian parking automation/dashboard, sistema para estacionamentos)
+      for barriers/LPR (cancelas e leitura de placas), monthly parkers (mensalistas), contracts, Pix payment
+      and multi-site reporting; smaller Brazilian parking apps such as ParkCloud cover entry/exit, hourly/daily
+      charging and monthly parkers (mensalistas). Generic payment/accounting tools are labelled generic.
+    pain_signals:
+    - text: No Brazilian operator complaint specific to Parking lots & garages was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Brazil: CNPJ under CNAE 5223-1/00 (estacionamento de veículos), municipal operating permit/zoning
+        and ISS on vehicle custody (alvará municipal, zoneamento e ISS), fire approval where the building
+        requires it (AVCB/CLCB), and civil liability for theft/damage to parked vehicles (Súmula 130 do
+        STJ); on-street rotational parking (zona azul) is a municipal concession, not a private lot. A small
+        owner-operator can be MEI (proprietário de estacionamento de veículos) within the MEI revenue/employee
+        limits.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

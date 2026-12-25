@@ -211,3 +211,91 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of small freight brokers (agenciadores de carga) was found; the US-style
+        standalone broker is not a distinct licensed form, closest local forms are cargo agents (agenciamento
+        de cargas) and road carriers (transportadoras, ETC) that subcontract autonomous drivers (TAC), so
+        carrier registrations are not this niche''s count and MEI/informal intermediaries are uncounted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Fretebras TMS (sistema de gestão de transporte) for Brazilian carriers/agents:
+      driver/vehicle records, CT-e/MDF-e issuance, insurance endorsement and driver payment'
+    pain_signals:
+    - text: Brazilian freight-platform guidance describes fake cargo agents (falso agenciador) charging
+        upfront 'release' fees and triangulated intermediaries who pose as an honest driver to the carrier
+        and as the carrier to a real driver to divert loads, forcing legitimate intermediaries and carriers
+        to validate identities, RNTRC registration and vehicles before loading
+      urls:
+      - https://blog.fretebras.com.br/golpes-no-frete-checklist-para-validar-carga-e-motorista/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and tax registration; if operating as a carrier, ANTT RNTRC registration, CIOT
+        and the federal minimum freight floor (piso mínimo de frete) apply, plus cargo insurance rules
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

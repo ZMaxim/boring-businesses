@@ -211,3 +211,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 1500
+      text: More than 1,500 marinas (marinas) in Brazil, described only as recent data in a Visite o Brasil
+        piece on a Ministry of Tourism (Ministério do Turismo) nautical-tourism guide; no reference year,
+        counting method or definition is given, and dry-stack boat garages (garagens náuticas), yacht clubs
+        (iates clubes) and informal moorings are not separated or explicitly excluded.
+      source_url: https://www.visiteobrasil.com.br/news/turismo-nautico-boat-show/
+      label: unlabeled
+    incumbent_software: EasyMarine, a Brazilian marina system (sistema de gestão de marinas) claiming use
+      by more than 150 marinas, for monthly berth billing (mensalidades), wet/dry slips (vagas molhadas
+      e secas), launch/haul-out queues and bank reconciliation; smaller Brazilian niche systems such as
+      Fragasoft MARINAS also target marinas and dry-stack storage (garagens náuticas). Generic accounting/ERP
+      is labelled generic and is not counted as niche software.
+    pain_signals:
+    - text: No Brazilian operator complaint specific to Marinas & boat storage was found in free public
+        search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Brazil: municipal operating permit and zoning (alvará e zoneamento), fire approval (AVCB/CLCB
+        do Corpo de Bombeiros), environmental licensing for waterfront works and oil/waste control (licenciamento
+        ambiental), federal Union waterfront/water-surface tenure where applicable (terreno de marinha/espelho
+        d''água da União), and Navy/Capitania dos Portos consultation for works affecting navigation (Marinha/Capitania
+        dos Portos); fuel sales add ANP authorisation. CNAE 9329-8/99 covers marinas/boat storage and is
+        not MEI-eligible, so a micro/small company (ME/EPP) is the usual form.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

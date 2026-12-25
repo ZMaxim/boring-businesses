@@ -224,3 +224,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of residential-only painting contractors was found; CNAE 4330-4/04
+        covers painting of any building type plus civil-engineering works, and most residential work is
+        done by MEI pintores and small crews inside that code. Proxy only, not this niche''s count: Grafo.sh
+        listed 204,550 active companies in CNAE 4330-4/04 (serviços de pintura de edifícios em geral), updated
+        16/11/2026, including commercial/condominium façade painters and civil-works painting, not just
+        residential contractors.'
+      source_url: https://grafo.sh/categoria/4330404
+      label: unknown
+    incumbent_software: 'Brazil painter-evidenced: PintorIA (residential/commercial painting quotes, material
+      calculation, contracts, job tracking) and Projflow''s painter workflow (quotes, instalments, client
+      history); several generic Brazilian quote apps (Orçamento Perfeito, Fazer Orçamento) target pintores
+      among other trades. Generic (labelled generic): Produttivo/Auvo field-service tools have no evidenced
+      painting vertical. Sources: https://play.google.com/store/apps/details?id=br.xyz.sindico.pintoria&hl=en&gl=US
+      ; https://projflow.com.br/artigos/app-para-pintor-como-fazer-orcamento-organizar-obras-e-receber-em-dia-pelo-celular/'
+    pain_signals:
+    - text: Painters and other autonomous trades finish the job and then chase late or missing payment,
+        which is why written quotes, deposits covering materials and staged payments are pushed as basic
+        protection.
+      urls:
+      - https://www.mercadoprofissional.com.br/blog/como-receber-pagamento-do-cliente-sendo-autonomo
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: A solo pintor can be MEI under CNAE 4330-4/04; larger crews become ME in Simples (generally
+        Anexo IV). Municipal alvará/inscrição for office/deposit, NR-35/NR-18 for façade and scaffold work
+        above 2m, condominium reform rules (NBR 16280) when painting is part of a renovation, and paint
+        storage/fire rules for deposits.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

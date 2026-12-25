@@ -229,3 +229,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of tree-service/arborist businesses was found; urban tree pruning/planting
+        sits inside broad CNAE 8130-3/00 (atividades paisagísticas) alongside gardening and lawn care, and
+        removal work also appears under forestry-support codes. Proxy only, not this niche''s count: Econodata''s
+        dataset updated 2026-12-01 records 88,895 companies in CNAE 8130-3/00, covering garden/lawn planting
+        and maintenance, roadside vegetation and power-line pruning, and excluding ornamental plant production,
+        crop tree pruning (0161-0/02) and landscape construction/architecture.'
+      source_url: https://www.econodata.com.br/consulta-cnae/n8130300-atividades-paisagisticas
+      label: unknown
+    incumbent_software: 'No Brazil private tree-service-specific system found; Exati Arborização serves
+      municipalities (tree inventory, risk assessment, work orders), and Fragasoft Jardinagem covers B2B
+      landscaping/grounds contracts including pruning. Generic (labelled generic): Produttivo facilities/building-maintenance
+      field teams could dispatch crews but have no evidenced arborist workflow. Sources: https://exati.com/en/urban-forestry
+      ; https://www.fragasoft.com.br/en/fabrica-40/jardinagem ; https://www.produttivo.com.br/quem-somos/'
+    pain_signals:
+    - text: Pruning or removing the wrong tree, or without city authorisation, risks fines for the property
+        owner as well as the crew, and work near power lines must go through the electricity distributor.
+      urls:
+      - https://bralist.com.br/guia/poda-arvores/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal environmental authorisation is commonly required to prune/remove sidewalk and large/native
+        trees, sometimes with compensatory planting and a technical report (laudo) by a CREA-registered
+        agronomist/forest engineer; APP (permanent preservation area) and licensing rules can make removal
+        heavy. NR-35 for height work, distributor-only pruning near energised lines, and Ibama chainsaw
+        registration/operator PPE apply; gardeners can be MEI under 8130-3/00.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

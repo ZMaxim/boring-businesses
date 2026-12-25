@@ -214,3 +214,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of multifamily unit-turn flooring contractors was found;
+        the US apartment-turn form is not a distinct Brazilian category — the closest local form is flooring
+        retailers/installers (lojas e instaladores de pisos vinílicos, laminados e carpetes) and general
+        finishers serving condomínios, imobiliárias and landlords between tenancies. Proxy only, not this
+        niche''s count: IBGE/CONCLA CNAE 4330-4/05 (aplicação de revestimentos e de resinas), opened 2026-12-24,
+        includes laying carpet and plastic/rubber floor coverings among tile, stone and resin work, so any
+        CNPJ total would include many non-flooring finishers and exclude informal instaladores and retailer
+        crews registered under retail codes.'
+      source_url: https://concla.ibge.gov.br/busca-online-cnae.html?subclasse=4330405&view=subclasse
+      label: unknown
+    incumbent_software: No Brazil niche-specific unit-turn flooring software evidenced; generic Brazilian
+      field-service tools Field Control and Auvo (agenda, ordens de serviço, fotos) and construction/finishing
+      management tools such as Sienge for larger contractors are the evidenced incumbents, labelled generic
+      here.
+    pain_signals:
+    - text: 'Customer-side paraphrase: a 2022 Paraná court case over vinyl flooring installed in a home
+        shows the recurring dispute for Brazilian flooring installers — planks debonded and lifted within
+        days, the installer blamed rising subfloor moisture and redid the job after waterproofing, it failed
+        again, and the manufacturer attributed debonding to subfloor moisture above the 2.5% ABNT NBR 14917
+        limit, leaving the installer liable for full refund.'
+      urls:
+      - https://www.jusbrasil.com.br/jurisprudencia/tj-pr/1535741735
+      flags:
+      - paraphrase
+      - customer-side
+      - old
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará; condominium rules and ABNT NBR 16280 reform-notification/ART-RRT requirements
+        can apply to unit reforms affecting systems or structure, with CREA/CAU technical responsibility
+        where required. Instalador de pisos occupations may fit MEI for small installers; retailer/installer
+        firms operate as ME/EPP.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -211,3 +211,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 82191
+      text: Grafo.sh listed 82,191 active Brazilian companies in CNAE 2539-0/01 (serviços de usinagem, tornearia
+        e solda — machining, turning and welding services), updated 16 Nov 2026. This is a commercial CNPJ-derived
+        dataset, not an official IBGE/Receita publication; it includes welding/turning shops that may not
+        be job shops (usinagens/ferramentarias) and excludes tool-and-die or machining firms registered
+        under other main CNAEs, secondary-CNAE-only and informal shops.
+      source_url: https://grafo.sh/categoria/2539001
+      label: unlabeled
+    incumbent_software: 'Brazil industrial ERP with machining (usinagem) evidence: Fabricante Pro and ProduçãoPro
+      offer PCP (production planning/control), routings, shop-floor reporting, stock and fiscal modules,
+      with Fabricante Pro naming metalworking/machining (metalúrgica e usinagem); Enter ERP describes machining
+      operation times, setups and tooling/mould projects. Generic ERP (labelled generic): broader industrial
+      ERPs are the incumbent pattern rather than a single job-shop vertical. Sources: https://www.fabricantepro.com.br/sistema-erp-industria
+      ; https://www.producaopro.com.br/ ; https://www.entererp.com/pt-br/industries/machinery-metal/'
+    pain_signals:
+    - text: Quotes live in a spreadsheet only the estimator (orçamentista) understands while sales promises
+        deadlines without seeing machine load, so slow quoting, wrong drawing revisions and unknown real
+        machine time surface as late orders and vanished margin.
+      urls:
+      - https://www.albanirneves.com.br/blog/sistema-para-metalurgica
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará, fire-department (Corpo de Bombeiros) approval and state environmental licensing
+        (licenciamento ambiental) depending on processes/effluents; NR-12 machine-safety duties for lathes/CNC
+        and presses, NR-10/NR-35 where applicable, and customer quality requirements (e.g. ISO 9001/IATF
+        16949 in automotive supply chains) add sector burden beyond a simple trade licence.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

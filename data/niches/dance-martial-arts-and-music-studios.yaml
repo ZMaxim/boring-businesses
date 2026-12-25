@@ -219,3 +219,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no single Brazilian count covers dance, martial-arts and music studios (escolas de
+        dança, artes marciais e música) together — dance teaching (CNAE 8592-9/01), music teaching (8592-9/03)
+        and martial arts inside the broader sports-teaching CNAE (8591-1/00, which also covers football,
+        swimming and other sports) are registered separately, with overlapping secondary activities, so
+        the parts cannot be cleanly added. Proxy only, not this niche''s count: 2,764 active dance-teaching
+        companies (ensino de dança, CNAE 8592-9/01, excluding MEI) in Receita Federal data to October 2026,
+        per Portal Salário.'
+      source_url: https://www.salario.com.br/empresas/ensino-de-danca/
+      label: unknown
+    incumbent_software: Tecnofit — Brazilian fitness/studio management system serving dance and martial-arts
+      studios (class scheduling, student check-in app, recurring billing, belt/cord graduation tracking);
+      Next Fit — Brazilian management system for martial-arts academies (jiu-jitsu, muay thai, judô, capoeira
+      and others; gradings and automatic Pix/boleto/card charging). No music-school-specific system was
+      evidenced in this pass.
+    pain_signals:
+    - text: 'Paraphrase (vendor guide for martial-arts academies): late payments, declined cards and awkward
+        collection conversations drain the energy owners should spend teaching and growing the academy,
+        and unmanaged arrears quietly cost students as well as cash.'
+      urls:
+      - https://matgoat.com/pt/guias/pagamentos-faturamento-bjj-mma/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal business licence (alvará) and fire-department approval for the premises (AVCB/CLCB);
+        no education-ministry authorisation for free courses (cursos livres). MEI availability varies by
+        activity — music teaching has MEI occupations, dance and sports teaching generally do not — and
+        whether martial-arts instructors need CREF registration is disputed, with federation affiliation
+        common.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

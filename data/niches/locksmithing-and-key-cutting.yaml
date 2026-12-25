@@ -226,3 +226,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 21203
+      text: 'Grafo.sh compilation of the CNPJ registry, updated 2026-11-16, lists 21,203 active companies
+        with primary CNAE 9529-1/02 (chaveiros: cópia de chaves e conserto de fechaduras e cadeados), consistent
+        with Contmatic citing Receita Federal/Base Empresarial at about 20,800 active primary-activity companies
+        in July 2026. MEI chaveiros are included in the registry count; employees, informal autônomos and
+        lock/key retail registered under commerce codes are excluded, so this counts firms, not individual
+        locksmiths.'
+      source_url: https://grafo.sh/categoria/s?pagina=2
+      label: unlabeled
+    incumbent_software: No Brazil niche-specific locksmith software evidenced; generic Brazilian service-order/field
+      tools Field Control and Auvo fit mobile chaveiro crews, labelled generic here, with most small shops
+      on generic retail/ERP and WhatsApp.
+    pain_signals:
+    - text: 'Paraphrase: the opened December 2026 Brazilian CNAE guide lists chaveiro difficulties as competition
+        from established professionals, investment in machines and tools, keeping up technically, demand
+        variation through the month, and the trust burden of holding access to homes and vehicles.'
+      urls:
+      - https://nocatecontabilidadedigital.com.br/arquivo/cnae-9529-1-02-pode-ser-mei-veja-salario-atividades-impostos-vantagens-e-desvantagens/67100
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará and zoning for the shop/kiosk; chaveiro(a) independente (CNAE 9529-1/02) is
+        MEI-permitted. Safe/lock installation is a separate CNAE (8020-0/02) and electronic security/alarm
+        work has its own classifications; no national locksmith licence, but identity/authorisation checks
+        matter for opening services.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

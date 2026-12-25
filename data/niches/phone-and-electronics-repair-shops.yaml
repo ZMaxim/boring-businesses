@@ -216,3 +216,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 230501
+      text: 'Mirante do Negócio count from Receita Federal open CNPJ data, December 2026 base: active registrations
+        (MEI and companies; public bodies and associations excluded) whose main activity is CNAE 9511-8/00
+        computer repair or 9512-6/00 communications-equipment repair, together described as phone and computer
+        repair shops (conserto de celular e computador / assistência técnica). Includes computer-only repairers;
+        excludes TV and domestic-electronics repair (CNAE 9521-5/00), parts/accessory retail as main activity,
+        manufacturer service networks registered under other CNAEs, and informal repairers without CNPJ.
+        Active registration does not prove the shop is trading.'
+      source_url: https://mirantedonegocio.com.br/atividades/conserto-de-celular/
+      label: unlabeled
+    incumbent_software: Fragasoft Assistência Técnica (sistema para assistência técnica) — Brazilian service-order/management
+      system marketed to phone repair shops, evidenced in its own CNAE guide for repair shops.
+    pain_signals:
+    - text: 'Paraphrase (vendor blog for repair-shop software): phone repair is a durable service under
+        Brazil''s Consumer Defence Code, so customers have 90 days to complain about defects even without
+        a written warranty term; shops face counter disputes and returned devices (retornos) over screen/battery
+        failures and whether damage was pre-existing, needing service-order records to resolve them.'
+      urls:
+      - https://tecnoprosistema.com.br/blog/garantia-conserto-celular-cdc
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: 'Mainly municipal: business licence (alvará) via Redesim viability check and consumer-protection
+        rules (Código de Defesa do Consumidor) on quotes, warranties and parts; no professional council
+        licence. MEI is allowed for independent phone-maintenance and computer-maintenance technicians (técnico
+        de manutenção de telefonia / de computador independente).'
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

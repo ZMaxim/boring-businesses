@@ -219,3 +219,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no BR count for this niche as defined (count is private cemeteries, not management
+        firms, and from 2009). Proxy only, not this niche''s count: SINCEP (Sindicato dos Cemitérios e Crematórios
+        Particulares do Brasil), in the 2009 ACEMBRA/SINCEP yearbook, estimated about 600 private cemeteries
+        (cemitérios particulares) in Brazil employing approximately 50,000 people; the source itself calls
+        this an estimate ("segundo estimativa do SINCEP") and it is from 2009, so it is old. It counts private
+        cemeteries, not distinct management companies (one group may manage several), and excludes municipal/public,
+        church/religious and other non-private cemeteries, crematoria-only and funeral-home-only businesses.'
+      source_url: http://pubhtml5.com/pbxw/vdep/basic/
+      label: unknown
+    incumbent_software: 'Brazil niche-specific: Heternum, a specialised cemetery/funeral-home/crematory/funeral-plan
+      platform (jazigo management, exhumations, multi-unit cemetery/funeral/crematory management, contracts,
+      billing, inadimplência controls, family portal); it was the strongly evidenced incumbent in this research
+      while many public cemeteries still run on paper/spreadsheets. Sources: https://www.heternum.com.br/blog/cemiterios-publicos-x-privados-no-brasil
+      ; https://www.heternum.com.br/blog/importancia-da-gestao-eficiente-de-funerarias-e-cemiterios ; https://www.heternum.com.br/blog/como-digitalizar-cemiterio-funeraria-passo-a-passo'
+    pain_signals:
+    - text: Many municipal cemeteries still rely on paper records, manual spreadsheets and fragmented registers,
+        so managers struggle with manual financial control, locating graves/jazigos, maintenance-fee delinquency
+        and fees that do not cover salaries and maintenance.
+      urls:
+      - https://www.heternum.com.br/blog/cemiterios-publicos-x-privados-no-brasil
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: CNAE 9603-3/01 (gestão e manutenção de cemitérios) is not MEI-eligible; cemeteries may be private,
+        municipal, religious or run under municipal concession/PPP, and even private cemeteries need municipal
+        alvará/zoning plus sanitary and environmental licensing (including drainage/groundwater and waste
+        controls). Burial, exhumation, jazigo sale/cession, maintenance fees, perpetual records and consumer
+        protection are governed by local cemetery law and civil/consumer law, varying by municipality/state.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

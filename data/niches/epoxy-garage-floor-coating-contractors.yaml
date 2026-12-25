@@ -222,3 +222,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of epoxy garage-floor coating contractors (aplicadores de
+        piso epóxi / revestimento epóxi para garagem) was found; the US garage-focused form is not a distinct
+        Brazilian category and work sits inside general floor-coating/finishing firms, often for industrial,
+        commercial and condominium garages rather than single-family garages. Proxy only, not this niche''s
+        count: IBGE/CONCLA CNAE 4330-4/05 (aplicação de revestimentos e de resinas em interiores e exteriores),
+        opened 2026-12-24, covers ceramic/tile/stone, carpet and other floor coverings plus caulking, scraping,
+        polishing and resin application on floors, so any CNPJ total for it would include many non-epoxy
+        finishers and exclude informal applicators.'
+      source_url: https://concla.ibge.gov.br/busca-online-cnae.html?subclasse=4330405&view=subclasse
+      label: unknown
+    incumbent_software: No Brazil niche-specific epoxy-coating software evidenced; generic Brazilian field-service
+      tools Field Control and Auvo (ordens de serviço, agenda, fotos, assinatura) are the evidenced incumbents
+      for installation/maintenance crews, labelled generic here.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: a São Paulo epoxy-flooring applicator (Reflex Pisos) says almost
+        every peeling epoxy floor failed at the base, not the resin — substrate diagnosis, mechanical preparation
+        and measuring concrete moisture before application decide whether it delaminates, with moisture
+        above the technical-sheet limit forcing extra scope before work starts.'
+      urls:
+      - https://www.reflexpisos.com.br/piso-epoxi-industrial-sao-paulo/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará de funcionamento and workplace-safety/chemical rules (NRs, FISPQ for resins/solvents,
+        PPE and waste disposal); condominium/commercial work may require ART/CREA or CAU technical responsibility
+        depending on scope, but there is no epoxy-applicator licence. MEI occupations for painters/finishers
+        (pintor) may fit small applicators, larger firms use ME/EPP.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -218,3 +218,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 600
+      text: More than 600 self-service machine operators (operadores de máquinas de autosserviço) in Brazil,
+        estimated (estimativa) by ABVA and reported by the parties in a CADE opinion in 2016, using a 2015
+        market estimate of about 70000 machines; it covers vending/office-coffee operators generally and
+        the wider machine base included tiny non-food segments such as flowers and books, and the figure
+        is old.
+      source_url: https://sei.cade.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?mYbVb954ULaAV-MRKzMwwbd5g_PuAKStTlNgP-jtcH5MdmPeznqYAOxKmGO9r4mCfJlTXxQMN01pTgFwPLudA0vQI7z2gmWxtfwr8BmiEAWcXxek8-jGmLy40uU3looV&id_orgao_acesso_externo=0
+      label: estimate
+    incumbent_software: Brazil-evidenced vending tools include Nayax telemetry/payment for vending and coffee
+      machines (telemetria para vending machines) and VendMaster route/collection software for machine operators
+      (rotas, sangrias e comissões).
+    pain_signals:
+    - text: A Brazilian vending-telemetry vendor says operators lack real-time visibility of stock and machine
+        status, causing lost sales, waste and unplanned restocking/maintenance visits.
+      urls:
+      - https://www.nayax.com.br/vending-machine-e-diversao-eletronica/como-a-telemetria-otimiza-o-estoque-de-graos-e-insumos-nas-maquinas-de-cafe/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Company registration, municipal licence (alvará) for the operator/base, sanitary/food-hygiene
+        rules for food and drink machines (vigilância sanitária), fiscal invoicing and site-placement contracts;
+        no dedicated federal vending-operator licence was evidenced.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

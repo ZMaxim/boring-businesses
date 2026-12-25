@@ -203,3 +203,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no defensible count of appliance-repair operators (assistência técnica de eletrodomésticos)
+        was established from an opened source. Proxy only, not this niche''s count: CNAE 9521-5/00 (reparação
+        e manutenção de equipamentos eletroeletrônicos de uso pessoal e doméstico) is the registration class
+        for this work, but it also covers TVs, audio, cameras, garden equipment and domestic air-conditioning,
+        and MEI técnico de manutenção de eletrodomésticos is a permitted occupation, so informal technicians
+        would be excluded from any CNPJ count.'
+      source_url: https://concla.ibge.gov.br/busca-online-cnae.html?subclasse=9521500&tipo=cnae&view=subclasse
+      label: unknown
+    incumbent_software: Gestbox, a Brazilian technical-assistance management system explicitly offered for
+      assistência de eletrodomésticos (ordens de serviço, peças/estoque, histórico por equipamento, financeiro).
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Brazilian technical-assistance software marketing pitches appliance-repair
+        firms still running work orders on paper or spreadsheets (ordens de serviço em papel ou planilhas),
+        with parts lacking traceability and no customer/equipment history.'
+      urls:
+      - https://gestbox.com.br/segmentos/assistencia-tecnica
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal alvará/inscrição municipal and zoning for a workshop (oficina), consumer-protection
+        and warranty rules, and MEI/ME/EPP registration under CNAE 9521-5/00; manufacturer authorised-service
+        networks (assistência técnica autorizada) add brand contracts and parts rules, and refrigerant work
+        can trigger environmental handling requirements.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

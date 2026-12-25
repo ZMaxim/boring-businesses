@@ -230,3 +230,91 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of moving companies (empresas de mudanças, road moving transport)
+        was found in free public sources; the activity class also covers MEI moving carriers (transportador
+        de mudanças independente) and informal carreto operators are uncounted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Fragasoft MUDANÇAS system for Brazilian moving and freight companies (empresas
+      de mudanças): volume-calculator quoting by items, distance and floor, PDF proposals, inventory and
+      pre-existing-damage checklist for client signature, and crew/vehicle management'
+    pain_signals:
+    - text: Brazilian moving-company guidance describes jobs going wrong from WhatsApp quotes without an
+        end date and furniture lists made from memory, leaving damage disputes (such as a dented fridge
+        found a week later) with each side's word and no proof, while condominium elevator windows further
+        squeeze promised completion dates
+      urls:
+      - https://grprastreamento.com.br/blog/frota-de-empresa-de-mudancas
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: ANTT RNTRC registration for road moving transport, municipal alvará, cargo insurance and tax
+        documents (CT-e/MDF-e where applicable); MEI moving-carrier category exists for small operators
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

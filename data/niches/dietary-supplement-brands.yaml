@@ -217,3 +217,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of dietary-supplement brands (marcas de suplementos alimentares) was
+        found; brands, contract manufacturers (terceiristas), importers and pharma/food groups overlap and
+        ANVISA notifications are per product, not a brand registry. Proxy only, not this niche''s count:
+        ABIAD reported in Mar 2024 that the broader special-purpose foods industry (alimentos para fins
+        especiais, including infant/enteral nutrition, diet/light and supplements) employed over 170,000
+        people from manufacturing to commerce in 2023, which is employment across many categories, not supplement
+        brands.'
+      source_url: https://abiad.org.br/2021/wp-content/uploads/2024/03/Setor-de-alifins_crescimento_13_seis-anos_V3.pdf
+      label: unknown
+    incumbent_software: 'Brazil segment-evidenced: Teknisa markets nutraceutical manufacturing software
+      with lot traceability, quarantine/release, certificates of analysis and ANVISA-validatable production/quality
+      modules; Sensio ERP targets food industry lot/expiry and ANVISA/MAPA compliance. Generic ERP/e-commerce
+      (labelled generic): supplement brands also run generic ERP, marketplace and DTC stacks, evidenced
+      by WM10''s supplement-retail ERP, but that is retail rather than brand manufacturing. Sources: https://teknisa.com/en/food-manufacturing-erp/nutraceutical-manufacturing
+      ; https://sensio.com.br/blog/erp-para-industria-de-alimentos/ ; https://wm10.com.br/erp-para-suplementos'
+    pain_signals:
+    - text: ANVISA notification (notificação) is not prior approval, so the brand owner remains liable for
+        composition and labelling errors even when a contract manufacturer makes the product, and sale must
+        wait until notification is complete.
+      urls:
+      - https://gecaps.com.br/marca-de-suplementos-o-que-a-anvisa-exige/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Federal ANVISA regime: supplements (suplementos alimentares) are foods under RDC 243/2018 and
+        IN 28/2018 (authorised constituents, limits and claims only, no disease claims), and since Sep 2024
+        every supplement needs ANVISA notification before sale under RDC 843/2024 with the label declaration
+        ''Alimento notificado na Anvisa:''; manufacturing requires sanitary licence (licença sanitária)
+        and a qualified technical manager (responsável técnico), with post-market seizure/suspension for
+        irregular products.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -220,3 +220,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: the US-style independent ATM deployer (operador independente de caixas eletrônicos)
+        barely exists in Brazil; cash access is dominated by banks'' own ATMs and a few shared networks,
+        principally Tecban''s Banco24Horas and Saque e Pague, hosted in retail premises, so there is no
+        deployer count to report. Proxy only, not this niche''s count: Banco Central figures reported in
+        Nov 2026 put Brazil at about 153,000 ATMs in 2024, down from about 168,000 at end-2023, counting
+        terminals of financial institutions, not independent operators.'
+      source_url: https://www.mobiletime.com.br/noticias/24/11/2026/caixa-eletronico-super/
+      label: unknown
+    incumbent_software: 'No Brazil software market for independent ATM deployers was evidenced; the closest
+      operators run proprietary network platforms — Tecban/Banco24Horas shared-ATM infrastructure for 150+
+      institutions and Saque e Pague''s ATM/Pix Saque network with retail cash-management tools. Generic
+      banking/payment platforms (labelled generic) belong to banks and payment institutions, not small deployers.
+      Sources: https://akta.pro/company-profiles/02mbnhg/banco24horas ; https://akta.pro/company-profiles/0023vte/saque-e-pague'
+    pain_signals:
+    - text: A retail host of a mini Banco24Horas terminal complained that withdrawal settlement credits
+        (repasses de saques) were reversed/held, squeezing the store's cash commitments until Tecban regularised
+        the processing flow days later.
+      urls:
+      - https://www.reclameaqui.com.br/banco24horas-tecban/banco-24h-estornou-meu-deposito-e-reteve-meu-dinheiro_1iOI24g5CQqsyNO3/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Federal Banco Central (BCB) oversight of payment arrangements, financial institutions and banking
+        correspondents (correspondentes bancários); operating cash terminals for third-party accounts requires
+        authorised institution/network partnerships, Pix Saque rules, cash-in-transit security, anti-money-laundering
+        and consumer-protection duties — not a light municipal trade licence.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -209,3 +209,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of standalone window-cleaning (limpeza de vidros) businesses was found;
+        window cleaning sits inside general building/home cleaning and facade work is often a service line
+        of cleaning or facade-maintenance firms. Proxy only, not this niche''s count: Marktech counted 16,046
+        active establishments with main CNAE 8121-4/00 (limpeza em prédios e em domicílios) in Receita Federal
+        open CNPJ data for Oct 2026, covering general cleaning of homes, offices, factories and hospitals,
+        including window/external-corridor cleaning, and excluding facade blasting (4399-1/99), pest control,
+        pools, domestic service and secondary-CNAE-only firms.'
+      source_url: https://www.marktech.tech/franquias/mercados/empresas-de-limpeza/
+      label: unknown
+    incumbent_software: 'Brazil segment-evidenced: Controle de Serviços explicitly targets limpadores de
+      vidros (window cleaners) with routes, check-in/out, quotes and finance. Generic field-service (labelled
+      generic): Field Control has a professional-cleaning (limpeza geral) segment page with service orders,
+      checklists, photos and geolocation, but no window-cleaning vertical was evidenced. Sources: https://controledeservicos.com/sample-page/
+      ; https://fieldcontrol.com.br/segmentos/limpeza-geral.html'
+    pain_signals:
+    - text: Access details that live only in crew leaders' heads — ladder versus platform or rope access
+        (balancim/cadeirinha), gate codes, permitted hours and rain rules — make routes send the wrong crew
+        size or bill visits that never happened.
+      urls:
+      - https://be-human.ai/pt/blog/ia-para-limpeza-de-vidros-rotas-faturas
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará (operating licence) and ISS; work above 2m triggers NR-35 height-work duties
+        (training, medical fitness, risk analysis, fall protection, rescue plan), with NR-18 duties for
+        suspended scaffolds/rope access, plus condominium authorisation and local rules on water/chemical
+        runoff. Ground-level residential work is lighter and may fit MEI occupations depending on CNAE.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

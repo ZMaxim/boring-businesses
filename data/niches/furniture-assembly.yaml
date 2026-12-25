@@ -222,3 +222,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 54166
+      text: Grafo.sh compilation of the CNPJ registry, updated 2026-11-16, lists 54,166 active companies
+        (empresas ativas) with primary CNAE 3329-5/01 (serviços de montagem de móveis de qualquer material
+        — furniture assembly for the final consumer by a specialised unit, per IBGE/CONCLA). MEI montadores
+        are included in the registry count; informal assemblers, retailer crews registered under retail
+        codes and marcenarias under furniture-manufacturing codes are excluded, and firms doing assembly
+        only as a secondary activity are not counted.
+      source_url: https://grafo.sh/categoria/3329501
+      label: unlabeled
+    incumbent_software: No Brazil niche-specific furniture-assembly software evidenced; demand runs through
+      marketplaces such as GetNinjas and retailer service networks, with generic Brazilian field-service
+      tools Field Control and Auvo for crew scheduling, labelled generic here.
+    pain_signals:
+    - text: 'Paraphrase: a November 2026 Reclame AQUI complaint from Brasília says a furniture assembler
+        (montador de móveis) subcontracted through retailer service networks (Zero Onze Montadora / MMS)
+        completed home assemblies at his own travel cost without a formal contract and was not paid, with
+        similar reports from other local assemblers.'
+      urls:
+      - https://www.reclameaqui.com.br/mms_1075688/nao-recebi-pagamento-pelos-servicos-de-montagem-de-moveis-prestados_1Xvy27FcVksbU-sa
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: light
+      note: Municipal alvará/inscrição municipal for service invoicing; montador(a) de móveis independente
+        (CNAE 3329-5/01) is MEI-permitted, while shops with teams operate as ME/EPP. Consumer-protection
+        rules (Código de Defesa do Consumidor) on quotes and warranty; no professional-council licence.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

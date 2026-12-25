@@ -215,3 +215,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 320845
+      text: 320,845 active CNPJ registrations for express delivery (serviços de entrega rápida / motoboy,
+        CNAE 5320-2/02) in Brazil in the Receita Federal November 2026 base, as analysed by Mirante do Negócio;
+        the registration count includes MEI individual couriers (motoboy independente is an MEI occupation
+        under this CNAE) as well as courier firms, counts registrations active at the base date, and excludes
+        informal couriers without a CNPJ
+      source_url: https://mirantedonegocio.com.br/analises/o-que-mais-fechou-12-meses/
+      label: unlabeled
+    incumbent_software: 'Mapp Sistemas platform for motoboy delivery firms (empresas de motoboy): order
+      dispatch, routing, proof of delivery and per-run courier payment; other Brazilian last-mile systems
+      were also found in search'
+    pain_signals:
+    - text: Brazilian app couriers (entregadores de aplicativo) staged a 2025 national stoppage (breque)
+        demanding the minimum per-delivery fee rise from R$6.50 to R$10; iFood raised it only to R$7.00
+        for bicycle and R$7.50 for motorcycle/car deliveries, and platform-work regulation remained pending
+        in Dec 2026 reporting
+      urls:
+      - https://abet-trabalho.org.br/fim-da-escala-6x1-nao-chega-a-entregadores-mas-pode-impulsionar-regulamentacao/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Municipal alvará and motofrete rules: professional motorcycle couriers (motofretistas) need
+        CNH category A, specialised course, registered vehicle/plate and safety equipment under federal
+        law; platform-work regulation is under national debate'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

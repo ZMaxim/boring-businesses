@@ -206,3 +206,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 39150
+      text: Instituto Pet Brasil counted 39,150 veterinary clinics (clínicas veterinárias) in Brazil in
+        2023, with 1,370 veterinary hospitals counted separately, in its pet-sector points-of-sale table
+        (2024 study, as compiled in a December 2026 comparison of open sources). Clinic-as-pet-sector-outlet
+        definition; it excludes consultórios/ambulatórios and pet shops, and differs from CFMV registered-establishment
+        and Receita Federal CNAE 7500-1/00 CNPJ counts, which are broader.
+      source_url: https://d-kamersmkt.com.br/blog/quantas-clinicas-veterinarias-existem-no-brasil
+      label: unlabeled
+    incumbent_software: SimplesVet and Vetus, Brazilian veterinary clinic/hospital management systems (agenda,
+      prontuário, vacinas, estoque, financeiro, fiscal modules), with Loopvet, SuriVet, Prontuário Vetsmart
+      and Nuvem Vet also evidenced in a December 2026 comparison of seven Brazilian veterinary systems.
+    pain_signals:
+    - text: 'Paraphrase: a June 2026 CFMV/CRMVs national inspection of 1,127 Brazilian clinics and hospitals
+        offering on-duty/emergency care (plantão) found irregularities in 21.9% of establishments and 82
+        cases with no veterinarian present during urgency/emergency service, 75 of them in clinics, pointing
+        to difficulty staffing on-duty rotas.'
+      urls:
+      - https://caesegatos.com.br/plantao-sem-medico/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Establishment registration and a responsible veterinarian (responsável técnico) with the regional
+        CRMV under CFMV rules, municipal alvará and vigilância sanitária licensing, controlled-medicine
+        and waste rules, and Bombeiros AVCB where applicable; pet-shop-only retail is regulated differently
+        from clinical care.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

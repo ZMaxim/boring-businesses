@@ -209,3 +209,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count isolating coleta de resíduos de serviços de saúde (RSS) haulers was
+        found; in large cities such as São Paulo collection is by municipal concessionaires (Loga and
+        Ecourbis) and elsewhere by integrated hazardous-waste treatment firms.
+        Proxy only, not this niche''s count: CEBRASSE, from Receita Federal data for active CNPJs in 2022
+        excluding MEI, counted 601 firms in coleta de resíduos perigosos (CNAE 3812-2/00), which also covers
+        industrial/chemical hazardous waste and excludes MEI, treatment-only firms and secondary-CNAE operators.'
+      source_url: https://cebrasse.org.br/wp-content/uploads/2025/03/Representatividade-Cebrasse-Dec-24.pdf
+      label: unknown
+    incumbent_software: 'Brazil waste-niche systems evidenced for hazardous/RSS chains: SISGR, Lottus and
+      meuResíduo (MTR/CDF via SINIR/state systems, route/field app, licence and document control); no RSS-only
+      Brazilian hauler system was evidenced, and generic Field Control/Auvo are labelled generic.'
+    pain_signals:
+    - text: No Brazilian operator complaint specific to medical waste haulers was found in free public search;
+        US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: heavy
+      note: 'Heavy: ANVISA RDC 222/2018 good practices for RSS management and CONAMA 358/2005 treatment/final
+        disposal, generator PGRSS, vigilância sanitária and licenciamento ambiental for collection/transport/treatment
+        (autoclave/incineration), MTR/CDF traceability, Cadastro Nacional de Operadores de Resíduos Perigosos/CTF-IBAMA
+        linkage under Lei 12.305/2010, specialised vehicles/crews, and municipal concession or generator-registration
+        rules; not an MEI activity in practice.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

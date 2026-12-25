@@ -219,3 +219,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of pool-service route businesses was found; pool cleaning/treatment
+        sits inside broad CNAE 8129-0/00 (other cleaning, also chimneys, tanks and similar), and many tratadores
+        are informal or MEI. Proxy only, not this niche''s count: ANAPP''s president said in Aug 2026 there
+        are about 55,000 tratadores de piscinas, over 3,000 pool points of sale and about 3.5 million installed
+        pools in Brazil; tratadores are individual professionals, not route businesses, and the figure''s
+        method was not stated.'
+      source_url: https://anapp.org.br/noticias/expolazer-2026-na-bandnews-joao-marcelo-caetano-destaca-forca-tecnologia-e-profissionalizacao-do-mercado-de-piscinas
+      label: unknown
+    incumbent_software: 'Brazil niche-specific: Piscina Pro and Piscimax apps for piscineiros (clients,
+      visits/routes, pH/chlorine, dosage, PDF/WhatsApp reports, monthly billing), plus AquaTech and Fragasoft
+      Piscinas. Generic (labelled generic): Produttivo serves facilities/building maintenance field teams,
+      not pool routes specifically. Sources: https://play.google.com/store/apps/details?id=com.piscinapro.app
+      ; https://play.google.com/store/apps/details?id=com.piscimax.app ; https://www.produttivo.com.br/quem-somos/'
+    pain_signals:
+    - text: Pricing a monthly pool plan only on time at the house loses money once round-trip travel, kilometres
+        and chemicals are counted, and one-off visits break the route without guaranteeing next month's
+        client.
+      urls:
+      - https://piscina.omniacenter.com.br/calculadora/quanto-cobrar-manutencao-de-piscina/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Private-home routes are lightly licensed (municipal alvará/MEI routes vary), but CFQ Resolution
+        332/2025 requires chemical treatment and water-quality control of public/collective pools under
+        a CRQ-registered chemistry professional with an annual ART, and third-party chemistry service firms
+        to register with the CRQ; local vigilância sanitária rules and chemical-handling/PPE duties also
+        apply. Application to residential condominiums is legally contested.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

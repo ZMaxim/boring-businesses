@@ -216,3 +216,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: Brazil has no registry category for independent (non-concession) waste haulers separate
+        from municipal concessionaires, caçamba/entulho firms and recyclables collectors. Proxy only, not
+        this niche''s count: CEBRASSE, from Receita Federal data for active CNPJs in 2022 excluding MEI,
+        counted 6,220 firms in coleta de resíduos não perigosos (CNAE 3811-4/00: domestic/urban/industrial
+        non-hazardous collection, recoverables, construction debris and transfer stations, excluding hazardous
+        collection and landfills); it includes large concession groups and excludes MEI collectors (coletor
+        de resíduos não perigosos / carroceiro occupations exist) and secondary-CNAE haulers.'
+      source_url: https://cebrasse.org.br/wp-content/uploads/2025/03/Representatividade-Cebrasse-Dec-24.pdf
+      label: unknown
+    incumbent_software: 'Brazil waste-niche systems evidenced: SISGR and Lottus Sistemas ERP (collection
+      orders/routes, MTR/CDF integrated to SINIR and state systems such as SIGOR-SP, invoicing) and meuResíduo
+      (generator-to-destination traceability, MTR/CDF, field app); generic Field Control/Auvo field-team
+      tools also apply and are labelled generic.'
+    pain_signals:
+    - text: A Brazilian sector-intelligence vendor paraphrased operator pain as operating licences expiring
+        without warning and stopping activity, MTR manifests issued and reconciled by hand with error/autuação
+        risk, and periodic environmental reports assembled in a rush.
+      urls:
+      - https://www.archelab.com.br/site/labs/setores/saneamento-e-meio-ambiente
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Licenciamento ambiental (state/municipal, IBAMA/CTF where applicable), municipal alvará and
+        transporter registration, Política Nacional de Resíduos Sólidos (Lei 12.305/2010) duties, MTR via
+        SINIR/state systems (e.g. SIGOR in SP) and CDF for each movement, PGRS-linked generator contracts,
+        and municipal concession/franchise rules that reserve household collection in many cities; MEI exists
+        only for small independent non-hazardous collection occupations.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -215,3 +215,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 5500
+      text: 'INESFA (Instituto Nacional das Empresas de Preparação de Sucata Não Ferrosa e de Ferro e Aço),
+        reported 2 July 2020: the Brazilian scrap sector has more than 5,500 companies, mostly small and
+        medium-sized (count recorded as 5,500 floor); this is the metal-scrap preparation/trade sector represented
+        by the association and excludes paper/plastic/glass-only recyclers, catadores/cooperatives without
+        companies, and informal yards, while including larger processors beyond neighbourhood ferro-velho/depósito
+        de sucata yards.'
+      source_url: https://www.fastmarkets.com/insights/brazilian-monthly-scrap-consumption-down-50-in-h1-inesfa-says/
+      label: unlabeled
+    incumbent_software: 'Brazil recycling-niche systems evidenced: SyGeCom group (SAGI, SGR/SGR Plus and
+      Easy Plus for weighing, supplier registration/facial recognition, NF-e and MTR, aimed from small depósitos/galpões
+      to large recyclers; >2,500 clients reported in 2026) and waste systems SISGR/meuResíduo for MTR/CDF
+      traceability.'
+    pain_signals:
+    - text: 'Praia Grande (SP) municipality paraphrased in 2026: new rules for ferros-velhos and scrap deposits
+        require electronic recording of every material entry/exit, identification of sellers/suppliers/transporters/buyers,
+        origin/quantity/value/payment/destination records kept five years, cameras at receiving/weighing/payment
+        areas with 180-day image retention, and traceable electronic payment for controlled materials, to
+        curb receptação of stolen cable and public equipment.'
+      urls:
+      - https://www2.praiagrande.sp.gov.br/noticia/prefeitura-de-praia-grande-propoe-regras-mais-rigidas-para-ferrosvelhos-e-comercio-de-sucatas
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and zoning, licenciamento ambiental for storage/processing (state/municipal;
+        IBAMA/CTF where applicable), MTR/NF-e fiscal traceability and Lei 12.305/2010 reverse-logistics
+        duties, plus a growing layer of municipal ferro-velho laws requiring seller identification, origin
+        records (livro de registro de origem) and restrictions on copper/cable and public-utility material;
+        MEI/micro formalisation is common at depósito level but larger processors are companies.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -212,3 +212,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 27407
+      text: 'Contador One calculation from Receita Federal open CNPJ data, September 2026 position (updated
+        2026-11-04): active companies whose main activity is CNAE 5229-0/02 vehicle towing services (serviços
+        de reboque de veículos / guincho), including roadside assistance and vehicle removal. Excludes mechanical
+        repair (CNAE 4520-0/01), insurer and highway-concessionaire fleets registered under other main activities,
+        municipal impound operations, and firms listing towing only as a secondary activity.'
+      source_url: https://contador.one/cnae/5229002-servicos-de-reboque-de-veiculos
+      label: unlabeled
+    incumbent_software: controleAzul para Guincho — Brazilian towing-company system (dispatch/operations
+      board, driver app, exporter importing calls from insurer/assistance portals, CT-e/MDF-e invoicing);
+      Fragasoft GUINCHOS — call board, km price tables (tabela de KM), insurer-agreement (convênio) calls
+      grouped by protocol and driver commissions.
+    pain_signals:
+    - text: 'Paraphrase (vendor): towing firms working for insurers and assistance companies must pull each
+        call from insurer portals and retype it into their own control, while recording acceptance, arrival
+        and completion per protocol to get paid; manual re-entry across portals is the stated burden.'
+      urls:
+      - https://app.controleazul.com.br/guincho
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: Mainly municipal business licence (alvará) plus vehicle registration/licensing with DETRAN and
+        traffic rules for tow trucks; work for insurers, assistance clubs and highway concessionaires adds
+        contract and insurance requirements rather than a sector licence. CNAE 5229-0/02 is an MEI-permitted
+        occupation, and many operators are MEI.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

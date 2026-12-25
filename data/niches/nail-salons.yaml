@@ -205,3 +205,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count isolating nail salons/esmalterias was found, because manicure e pedicure
+        sits inside CNAE 9602-5/01 together with cabeleireiros and barbers, and nail-only businesses cannot
+        be separated from combined salons, chair renters and home-based manicures in that total. Proxy only,
+        not this niche''s count: Marktech/Franquias em Dados, from Receita Federal open CNPJ data, competence
+        October 2026, counted 942,603 active establishments declaring CNAE 9602-5/01 (cabeleireiros, manicure
+        e pedicure) as main activity, of which 818,722 were current MEI and 1,562 branches; it excludes
+        secondary-activity and informal operators, and an active CNPJ does not prove trading.'
+      source_url: https://www.marktech.tech/franquias/mercados/saloes-de-beleza/
+      label: unknown
+    incumbent_software: 'Brazil niche-specific: Trinks explicitly serves esmalterias as well as salons/barbershops,
+      and Avec/Trinks salon systems cover agenda, commissions, checkout and stock; manicure/esmalteria agenda
+      tools include Gendo, Reservehora and Le Agenda. Sources: https://negocios.trinks.com/solucoes/o-essencial-para-o-seu-sucesso/
+      ; https://www.gendo.app/br/blog/gestao-para-esmalteria-o-que-muda-quando-a-agenda-cresce ; https://reservehora.com.br/blog/agenda-para-manicure/'
+    pain_signals:
+    - text: A manicure's agenda mixes 30-minute services with gel extensions lasting over two hours while
+        loyal clients return every one to three weeks and maintenance must happen on schedule, so WhatsApp
+        booking between clients causes double-booking, unusable gaps, forgotten maintenance and cascading
+        delays.
+      urls:
+      - https://reservehora.com.br/blog/agenda-para-manicure/
+      - https://www.gendo.app/br/blog/gestao-para-esmalteria-o-que-muda-quando-a-agenda-cresce
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and vigilância sanitária licence/inspection, instrument sterilisation, single-use
+        items, chemical/product safety and waste disposal; MEI is available for manicure/pedicure under
+        CNAE 9602-5/01, and Salão Parceiro arrangements (Lei 13.352/2016) may apply where professionals
+        work as partners.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -217,3 +217,94 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no count of therapy practices (consultórios de psicologia) was established; therapy
+        in Brazil is mainly psychology practices plus other regulated therapies, often solo/autonomous rather
+        than a counted practice population. Proxy only, not this niche''s count: the Conselho Federal de
+        Psicologia (CFP) reported 604,892 registered psychologists (psicólogas e psicólogos inscritos) as
+        of October 2026, which counts individual registrations, not practices, and excludes counsellors
+        outside psychology and informal providers.'
+      source_url: https://site.cfp.org.br/apaf-aprova-especialidade-em-cuidados-paliativos-encerra-dez-gts-e-cria-comite-nacional-de-comunicacao/
+      label: unknown
+    incumbent_software: Brazilian psychology practice tools evidenced in search include PsicoVita, ZenLeve
+      and Space PsiVault (agenda, prontuário, financeiro, teleatendimento); Zenklub and Psicologia Viva
+      are therapy platforms/marketplaces rather than pure practice-management software.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Brazilian practice-software marketing describes psychologists running
+        scheduling on WhatsApp, records in a notebook (caderno) and payments from memory.'
+      urls:
+      - https://zenleve.com.br/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Psychologists must register with the regional CRP under the CFP system; municipal alvará and
+        vigilância sanitária rules for a consultório/clínica, LGPD for health records, and CFP rules for
+        online care (atendimento online) and psychological documents; other therapy professions have their
+        own councils where regulated, and unregulated counselling titles sit outside this.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

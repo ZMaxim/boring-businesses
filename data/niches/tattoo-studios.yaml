@@ -204,3 +204,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no current Brazil stock count of tattoo studios was found; CNAE 9609-2/06 combines
+        serviços de tatuagem e colocação de piercing, so tattoo-only studios cannot be separated from piercing.
+        Proxy only, not this niche''s count: Agência Sebrae de Notícias figures reported 6,763 small tattoo
+        and body-piercing businesses opened in 2022 (97% as MEI, with 35% growth from 2019 to 2022); that
+        is one year''s openings, not the current stock, and excludes informal/home operators, guest artists
+        and secondary-CNAE operators.'
+      source_url: https://tatuagem.fragasoft.com.br/blog/como-abrir-um-estudio-de-tatuagem/
+      label: unknown
+    incumbent_software: 'Brazil niche-specific: TattooControl (agenda, deposit/sinal, clients, finance,
+      stock, team), FADEO (agenda by artist, Pix deposit, commission/partnership/chair-rent calculation,
+      WhatsApp reminders, finance), Agende Sim (tattoo/piercing agenda, artist commissions, deposits, finance,
+      NFS-e) and Estalo Agenda; a 22/12/2026 Brazilian price survey read pages from 8 companies selling
+      tattoo-studio systems in Brazil, almost all tattoo-specific. Sources: https://ageart.com.br/tattoocontrol/pro.html
+      ; https://fadeo.com.br/sistema-para-estudio-de-tatuagem ; https://www.agendesim.com.br/sistema-para-estudio-de-tatuagem
+      ; https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-estudio-de-tatuagem'
+    pain_signals:
+    - text: Appointments arrive scattered across WhatsApp, Instagram direct messages and notebooks, making
+        deposits/sinal, artist splits, session history and reminders hard to track reliably.
+      urls:
+      - https://ageart.com.br/tattoocontrol/pro.html
+      - https://fadeo.com.br/sistema-para-estudio-de-tatuagem
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Municipal/state vigilância sanitária alvará with prior inspection: ANVISA classifies tattoo/piercing
+        as high risk (level III, Instrução Normativa ANVISA 66/2020, prior inspection under RDC 153/2017)
+        but there is no specific federal sanitary norm, so state/municipal rules vary. Sterilisation/autoclave,
+        single-use needles, ANVISA-regularised inks/materials, consent and client records, and health-waste
+        duties (PGRSS under RDC ANVISA 222/2018, licensed sharps/infectious-waste collection) apply; MEI
+        is available for an independent tattoo artist/piercer under CNAE 9609-2/06 but does not replace
+        the sanitary licence, and age/consent rules vary by state.'
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -215,3 +215,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 40100
+      text: 'Analoc figures obtained from Receita Federal and reported around the 2023 Analoc Rental Show:
+        approximately 40,100 locação companies (locadoras de máquinas, equipamentos e ferramentas) in Brazil,
+        more than 80% micro/small firms and MEI; definition is the broad rental sector in a construction-rental
+        context, so it includes some non-construction rental and excludes informal lenders without CNPJ.'
+      source_url: https://www.mtexpo.com.br/en/rental-companies-grow-in-participation-in-the-purchase-of-machines/
+      label: unlabeled
+    incumbent_software: Brazil rental-specific systems include Eloca ERP, EZLOC and Edomina for contratos
+      de locação, asset availability, entregas/recolhimentos, manutenção, faturamento recorrente and inadimplência;
+      generic ERP/planilhas remain common in small locadoras and are labelled generic.
+    pain_signals:
+    - text: 'Brazilian rental-ERP coverage paraphrased: disconnected contracts and spreadsheets lead to
+        lost contracts, uncontrolled inadimplência, difficulty locating equipment/status, manual cobrança/notas
+        and maintenance without per-asset history.'
+      urls:
+      - https://eloca.com.br/blog/qual-o-melhor-erp-para-empresas-de-locacao-de-equipamentos
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: light
+      note: 'Light to moderate: municipal alvará, tax treatment of locação de bens móveis (ISS generally
+        not on pure rental, with service components taxed separately), consumer/contract law, and safety
+        norms (NRs) plus operator habilitation for cranes, platforms, generators and other regulated equipment;
+        MEI is common for small locadoras.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

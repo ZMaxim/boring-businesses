@@ -218,3 +218,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 73530
+      text: Marktech/Franquias em Dados, from Receita Federal open CNPJ data, competence October 2026, counted
+        73,530 active establishments declaring CNAE 6622-3/00 (corretores e agentes de seguros, de planos
+        de previdência complementar e de saúde) as main activity, of which only 6 were current MEI and 2,403
+        were branches. It counts establishments/branches rather than distinct independent agency groups,
+        includes health- and pension-plan brokerage not only general insurance agencies, excludes secondary-activity
+        and informal operators, and an active CNPJ does not prove trading or active SUSEP registration;
+        SUSEP's Painel de Corretores separately registers natural-person and legal-person brokers by status,
+        line and geography.
+      source_url: https://www.marktech.tech/franquias/mercados/corretoras-de-seguros/
+      label: unlabeled
+    incumbent_software: 'Brazil niche-specific: Agger/Aggilizador multicálculo across 40+ insurers, Quiver
+      corretora management/quoting/online sales, their joint ONE Gestão + Multicálculo (clients, policies,
+      endorsements, claims, commissions, renewals, finance), plus Segfy Gestão/Multicálculo, SeguroLink,
+      SGCOR, CRMSeguros, MIX CRM and AltroCRM named in December 2026 Brazilian comparisons. Sources: https://solucoesparacorretoras.quiver.net.br/one-gestao-multicalculo-a-solucao-que-integra-gestao-e-cotacao-em-um-so-lugar/
+      ; https://agger.com.br/blog/plataformas-corretores-de-seguros/ ; https://www.altrocrm.com.br/sistema-para-corretora-de-seguros
+      ; https://www.usemix.app/melhores-crms/corretora-de-seguros'
+    pain_signals:
+    - text: Renewals often start only when the insurer warns the corretora or the client receives a competing
+        proposal; without one reliable expiry list policies lapse or are lost, and quoting every policy
+        with every insurer consumes time the corretora does not have.
+      urls:
+      - https://openethos.com.br/blog/como-organizar-a-renovacao-da-carteira-de-seguros
+      - https://deepcrm.app/crm-para-corretora-de-seguros/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: heavy
+      note: Active SUSEP registration is mandatory for corretores/corretoras and only active registrants
+        may operate; a legal-person corretora needs a technically responsible registered broker. CNSP/SUSEP
+        conduct, remote-sales, consumer, LGPD/data, recordkeeping and auditability rules apply, Lei 15.040/2024
+        governs insurance contracts and renewal mechanics, and MEI is effectively not the normal route for
+        a corretora (only 6 current MEI among the 73,530 CNAE establishments above).
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

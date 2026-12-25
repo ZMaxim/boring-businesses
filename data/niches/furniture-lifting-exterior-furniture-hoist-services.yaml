@@ -447,3 +447,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of standalone furniture-hoist firms (içamento de móveis) was found;
+        the service exists mainly as an add-on of moving companies (empresas de mudanças) and a few specialists,
+        with no separate CNAE or registry, and informal/MEI operators are uncounted'
+      source_url: null
+      label: unknown
+    incumbent_software: No standalone furniture-hoist (içamento de móveis) software was found in Brazil;
+      hoisting is handled inside moving-company operations, where moving quotes list hoisting ropes/external
+      lift as equipment and Brazilian moving systems such as Fragasoft MUDANÇAS manage the move's volume
+      quote, inventory and checklist
+    pain_signals:
+    - text: Brazilian moving-company guidance notes condominiums can legitimately require an insurance policy,
+        a liability term and sometimes a structural report before façade furniture hoisting (içamento de
+        móveis), and informal operators without policies can be blocked at the building, leaving the furniture
+        stuck on the sidewalk
+      urls:
+      - https://viaglobaltransportes.com.br/o-que-fazer-se-o-condominio-proibir-o-horario-da-sua-mudanca-direitos-e-regras-da-abnt/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará/MEI registration, condominium and street-use permissions for exterior hoisting,
+        and work-at-height safety rules (NR-35) for crews; no dedicated federal licence found
+    recurring_revenue: 'no'
+    software_saturation: unknown
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

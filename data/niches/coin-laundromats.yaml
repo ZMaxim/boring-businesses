@@ -217,3 +217,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 8000
+      text: 'Estimate: Associação Nacional das Empresas de Lavanderia (Anel), in a survey for g1 dated 15
+        Sep 2026 as reported in Brazil, estimated about 8,000 lavanderias de autosserviço (self-service
+        laundromats), up from about 1,500 in 2022; the 2026 figure includes units inside condomínios as
+        well as street stores and excludes traditional balcão laundries, and no public registry counts only
+        autosserviço.'
+      source_url: https://blog.canalelementar.com.br/por-que-tem-tanta-lavanderia-no-brasil/
+      label: estimate
+    incumbent_software: Brazil-specific autosserviço platforms include Linvo Lav (reported in about 2,400
+      units, roughly one in four autonomous laundries) and LavtecPro, plus franchise systems from Lavateria,
+      Lavanderia 60 Minutos, Lavô and OMO Lavanderia controlling machines, Pix/card payment and dosagem.
+    pain_signals:
+    - text: 'Brazilian operator coverage paraphrased: unattended stores still need cleaning, product replenishment,
+        preventive/corrective manutenção and customer support, while water/energy, rent, payment fees and
+        franchise royalties pressure the per-cycle margin.'
+      urls:
+      - https://maisquemercado.com.br/lavanderia-automatica-investimento-faturame/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Moderate and municipal: CNPJ CNAE 9601-7/01 (lavanderias), alvará de funcionamento, Corpo de
+        Bombeiros, possible vigilância sanitária licença and environmental/efluentes requirements for wash
+        water and chemicals; MEI only for very small lavadeiro operations, most stores are ME/Simples, and
+        franchises fall under Lei 13.966/2019.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

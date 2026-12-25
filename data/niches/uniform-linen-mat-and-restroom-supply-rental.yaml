@@ -213,3 +213,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 2148
+      text: 'Econodata dataset updated 1 Dec 2026 records 2,148 companies in CNAE 9601-7/03 toalheiros,
+        which IBGE defines as rental combined with washing of bed/table/bath linen and work uniforms, industrial/uniform
+        laundry and outsourced hospital laundry units; this is the Brazilian linen/uniform rental core of
+        the niche. The US bundle does not exist as one form in Brazil: mat (tapete) and restroom-supply
+        rental are generally separate facilities/cleaning-supply businesses and are not in this count, which
+        also excludes general lavanderias (CNAE 9601-7/01, mostly domestic) and secondary-CNAE
+        operators.'
+      source_url: https://www.econodata.com.br/consulta-cnae/s9601703-toalheiros
+      label: unlabeled
+    incumbent_software: 'Brazil industrial-laundry systems evidenced: Cleanifly (per-kilo/per-piece/rental
+      contracts for hotelaria, uniformes e locação de enxoval, driver app, client portal, NFS-e) and Fragasoft
+      LAVANDERIAS (enxoval inventory by client/lot, pickup-to-delivery board, contract minimums); HID InvoTech
+      RFID uniform/linen tracking is present in Portuguese but is a global vendor.'
+    pain_signals:
+    - text: 'Sindilav''s president, writing for Lavtech in 2026, paraphrased: laundries already struggle
+        to fill vacancies as pay fell from around three minimum wages to under one-and-a-half, while electricity,
+        water, chemicals, maintenance, transport and labour costs stay high and thin-margin industrial contracts
+        for hospitals/hotels require daily collection, processing and delivery.'
+      urls:
+      - https://lavtech.com.br/uma-jornada-menor-exige-dar-mais-valor-a-quem-trabalha/
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará, vigilância sanitária (especially lavanderia hospitalar processing and linen
+        hygiene), licenciamento ambiental for industrial laundry effluent/water use and boiler/chemical
+        storage, Bombeiros AVCB, and labour/convenção coletiva rules; CNAE 9601-7/03 toalheiros is MEI-eligible
+        and Simples Nacional is permitted, though contract-scale industrial laundries operate as companies.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

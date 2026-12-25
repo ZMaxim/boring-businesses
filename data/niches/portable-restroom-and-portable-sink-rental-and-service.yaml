@@ -219,3 +219,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil count of locação de banheiros/sanitários químicos firms was found;
+        IBGE splits rental of chemical toilets for events/construction into CNAE 7729-2/99 (other personal/household
+        goods rental) and cleaning of chemical toilets into CNAE 3702-9/00 sewage-related activities, so
+        neither register isolates rental-plus-service operators, and portable-sink rental is not a distinct
+        Brazilian category. Proxy only, not this niche''s count: Portal Salário/Receita Federal counted
+        2,908 active non-MEI firms plus 2,188 MEI with main CNAE 3702-9/00 to Oct 2026, mostly limpa-fossa/desentupidora
+        work.'
+      source_url: https://www.salario.com.br/empresas/atividades-relacionadas-a-esgoto/
+      label: unknown
+    incumbent_software: 'No Brazil portable-restroom-specific rental/service system was evidenced; generic
+      field-service/rental tools labelled generic here: Field Control and Auvo for external teams, routes
+      and service orders.'
+    pain_signals:
+    - text: A Brazilian chemical-toilet rental operator's licensing guide paraphrased the pain as complex
+        licensing procedures with requirements varying between jurisdictions, with improper effluent disposal
+        risking water contamination and Lei 9.605/1998 environmental-crime penalties.
+      urls:
+      - https://www.ativalocacao.com.br/dicas/licenca-ambiental-para-banheiro-quimico/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará plus licenciamento ambiental for collection/transport/disposal of effluent,
+        discharge only to licensed sewage treatment (ETE) with sanitation-company authorisation (e.g. SANEPAR
+        anuência in Curitiba, CETESB/CADRI in São Paulo), CONAMA 237/1997 SISNAMA oversight and Lei 9.605/1998
+        penalties for clandestine disposal; event/construction-site placement also faces municipal/event
+        permits and accessibility (PcD unit) requirements in public contracts.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

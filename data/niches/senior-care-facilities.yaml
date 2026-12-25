@@ -232,3 +232,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 11119
+      text: 'FedILPI (Federação de Instituições de Longa Permanência para Pessoa Idosa) survey reported
+        in Brazilian press in November 2026 counted 11,119 ILPIs (instituições de longa permanência para
+        idosos) with an active CNPJ in Brazil: 6,339 private, 4,721 philanthropic and 59 public. Active-CNPJ
+        definition excludes informal/unregistered homes (casas clandestinas), and there is no single unified
+        official ILPI register, so certainty is not established.'
+      source_url: https://viva.com.br/cidadania-e-direitos/envelhecimento-e-falta-de-vagas-em-ilpis-elevam-risco-de-abandono-de-idosos.html
+      label: unlabeled
+    incumbent_software: Amparo Sistemas and Doseo, Brazilian ILPI/casa de repouso management systems covering
+      resident records, medication schedules, caregiver rosters, family portal and monthly fees, positioned
+      around ANVISA RDC 502/2021 records.
+    pain_signals:
+    - text: 'Vendor-seeded paraphrase: Brazilian ILPI software marketing pitches homes that want to leave
+        notebooks and spreadsheets (caderno e planilha) for resident, medication and roster records.'
+      urls:
+      - https://amparosistemas.com.br/sistema-para-casa-de-repouso
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and vigilância sanitária licensing, ANVISA RDC 502/2021 for ILPIs, technical
+        responsible professional, Bombeiros AVCB/fire safety for the building, and professional councils
+        for health staff (e.g. COREN for nursing); MEI is generally not the vehicle for a residential care
+        facility, ME/EPP or non-profit forms are typical.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -216,3 +216,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 6000
+      text: Approximately 6,000 construction-waste transporters (transportadores de resíduos da construção
+        civil, popularly caçambeiros) in Brazil, about 30% in São Paulo state, per Abrecon (Associação Brasileira
+        para Reciclagem de Resíduos da Construção Civil e Demolição) 2026 data reported in December 2026;
+        this counts dumpster/skip haulers (locação de caçambas estacionárias e transporte de entulho), not
+        general junk-removal firms (remoção de móveis/entulho em geral), and informal/unregistered haulers
+        (transportadores irregulares) are not clearly included or excluded.
+      source_url: https://jornaldobras.com.br/noticia/153328/transporte-de-entulho-enfrenta-precos-abaixo-do-custo-e-risco-de-descarte-irregular-alerta-abrecon
+      label: unlabeled
+    incumbent_software: Brazilian niche systems evidenced include Kacamba (sistema para locadoras de caçambas)
+      for rentals, deliveries/pickups/swaps (entregas, retiradas e trocas), driver mobile workflow, disposal-site
+      environmental-licence tracking (licença ambiental do descarte) and receivables; EZLOC and controleAzul
+      target skip/equipment rental (locação de caçambas/tele entulho) with skip maps and Pix/boleto billing.
+      Generic fleet/accounting tools are labelled generic.
+    pain_signals:
+    - text: Abrecon's coordinator warned in 2026 that stationary-skip rental (locação de caçamba estacionária)
+        prices often do not cover fuel, truck maintenance, pickup and paid disposal at licensed sites (destinação
+        em unidades licenciadas), that skip prices had risen at less than a third of construction inflation,
+        and that irregular competitors who skip disposal costs pressure regularised firms.
+      urls:
+      - https://jornaldobras.com.br/noticia/153328/transporte-de-entulho-enfrenta-precos-abaixo-do-custo-e-risco-de-descarte-irregular-alerta-abrecon
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: 'Brazil: construction-waste generation/transport/disposal is governed by CONAMA Resolution 307/2002
+        (Resolução Conama 307/2002) making the generator responsible for destination, the National Solid
+        Waste Policy (Política Nacional de Resíduos Sólidos), municipal registration/permits for haulers
+        and skip placement on public roads (cadastro municipal de transportadores e autorização para caçamba
+        na via), waste transport manifests where required (MTR/SINIR or state systems), licensed disposal
+        sites (unidades licenciadas) and environmental licensing (licenciamento ambiental); rules and enforcement
+        vary strongly by municipality.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

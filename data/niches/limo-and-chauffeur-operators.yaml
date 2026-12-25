@@ -212,3 +212,90 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: the US-style limousine operator is not a distinct common form in Brazil; closest local
+        forms are executive transport (transporte executivo) and car rental with driver (locação de automóveis
+        com motorista, CNAE 4923-0/02), with no Brazil count found for that subset. Proxy only, not this
+        niche''s count: ABLA''s 2026 yearbook reported 37,047 vehicle-rental firms (empresas de locação)
+        in 2025, mostly without driver'
+      source_url: https://economiasp.com/2026/12/10/rede-de-locacao-de-veiculos-preve-crescimento-de-40-em-unidades-e-frota-em-2027/
+      label: unknown
+    incumbent_software: '+Mobi white-label platform for Brazilian executive-transport and car-with-driver
+      fleets (transporte executivo / locadora com motorista): branded booking app and WhatsApp orders, driver
+      dispatch rules, live operations panel and Pix/card payments'
+    pain_signals:
+    - text: No Brazilian operator complaint specific to limo and chauffeur operators (transporte executivo
+        / motorista particular) was found in free public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará and local passenger-transport/app rules vary by city; drivers need CNH with
+        paid-activity annotation (EAR), vehicle licensing/insurance, and corporate-contract requirements;
+        no national limo licence
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

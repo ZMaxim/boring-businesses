@@ -214,3 +214,93 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  BR:
+    operators:
+      count: 334141
+      text: Portal Salário compilation of Receita Federal CNPJ data (data to October 2026, updated 3 December
+        2026) counted 92,459 active non-MEI companies plus 241,682 active MEIs with primary CNAE 4321-5/00
+        (instalação e manutenção elétrica), 334,141 active CNPJs in total. The class also covers alarms,
+        antennas, intercoms, building automation and solar installation, and informal electricians are excluded.
+      source_url: https://www.salario.com.br/empresas/instalacao-e-manutencao-eletrica/
+      label: unlabeled
+    incumbent_software: Field Control, a Brazilian field-service management system with a dedicated electrical-installation
+      segment page (ordens de serviço digitais, orçamentos, geolocalização de equipes, relatórios) for empresas
+      de instalações elétricas.
+    pain_signals:
+    - text: 'Paraphrase: CBIC (Câmara Brasileira da Indústria da Construção) data reported in August 2026
+        say 94% of Brazilian construction firms face labour shortages and more than three in four have had
+        to revise project schedules for lack of staff, with electricians (eletricistas) named among the
+        scarce trades.'
+      urls:
+      - https://www.archdaily.com/pt/1183956/como-a-escassez-de-mao-de-obra-esta-remodelando-a-arquitetura
+      flags:
+      - paraphrase
+    buyer: ''
+    regulation:
+      level: moderate
+      note: Municipal alvará, NR-10 electrical-safety training/qualification for workers, ABNT NBR 5410
+        for low-voltage installations, CREA registration/ART for electrical engineers and CFT/CRT for eletrotécnicos
+        where they sign projects, utility (distribuidora) rules for service connections, and MEI/ME/EPP
+        forms for small firms.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
