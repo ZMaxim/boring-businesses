@@ -55,10 +55,10 @@ regions:
       - paraphrase
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Warehouse/operations management buys WMS software; Datex describes helping 3PLs and warehouse operators run their facilities, with no owner-buyer named, pointing to operations management as the deciding buyer."
+      source_url: https://datexcorp.com/about-datex/
+      label: estimate
     regulation:
       level: unknown
       note: food storage and cold-chain compliance
@@ -163,10 +163,10 @@ regions:
         vendor WMS claims were not used as Canada pain evidence
       urls: []
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Warehouse company owner/executive: Ramp Systems case study says Canadian food-grade/temperature-controlled warehouse provider Advantec Supply Chain's founders reviewed WMS vendors and selected Ramp Enterprise WMS."
+      source_url: https://www.rampsystems.com/news-and-events/advantec-supply-chain-makes-large-strides-with-ramp-enterprise-wms-and-ramp-edi/
+      label: verified
     regulation:
       level: moderate
       note: Federal Safe Food for Canadians Regulations/CFIA licensing depends on activity (storage alone
@@ -258,10 +258,10 @@ regions:
       - vendor-seeded
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Warehouse/logistics managers (gestores) decide; Delage says its WMS helps gestores overcome cold-chain challenges in temperature-controlled warehouses, integrating temperature monitoring and lot/expiry control."
+      source_url: https://delage.com.br/blog/cold-chain-o-papel-do-wms-em-armazens-com-temperatura-controlada/
+      label: estimate
     regulation:
       level: heavy
       note: 'Heavy: food cold storage typically needs vigilância sanitária licensing and, for animal products,
@@ -353,10 +353,10 @@ regions:
       urls:
       - https://www.dettron.com/wms-frigorificos-cadena-de-frio
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Logistics/general management: Dettron's Argentine frigorífico WMS page carries testimonials from a Gerente General (CIF S.A.) and a Gerente Logístico (Frío Polar S.A.), and describes implementation validated with warehouse managers (Dettron)."
+      source_url: https://www.dettron.com/
+      label: estimate
     regulation:
       level: heavy
       note: 'Food cold storage is sanitary-regulated: SENASA habilitation by ciclo (e.g. Ciclo III dador
@@ -446,10 +446,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The Geschäftsführer/Logistikleiter of the Kühlhaus operator: w3logistics references quote the Geschäftsführer der Thüringer Kühlhäuser on replacing their w3/max warehouse system and a Prokurist und Logistikleiter at Cuxhavener Kühlhaus on its w3/max rollout (w3logistics)."
+      source_url: https://www.deutscherpresseindex.de/?p=427073
+      label: estimate
     regulation:
       level: moderate
       note: No single cold-store licence, but food/feed hygiene (HACCP, EU food law), temperature-chain
@@ -540,10 +540,10 @@ regions:
       urls:
       - https://zukan365.com/cold-chain/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Company management decides and pays: a Japanese low-temperature logistics company adopted Hitachi Sherpa WMS, with a director/executive officer and head of sales explaining the choice for refrigerated-warehouse operations."
+      source_url: https://www.hitachi.co.jp/products/it/industry/case/1111_meiho-kohun/img/rupo201111.pdf
+      label: verified
     regulation:
       level: moderate
       note: 'Japan: commercial warehousing is registered under the Warehouse Business Act (倉庫業法) with facility

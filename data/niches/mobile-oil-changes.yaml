@@ -58,10 +58,10 @@ regions:
       - vendor-seeded
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The owner controls billing: Mobile Service Sync's role settings give the Owner full access including billing and settings, while Admin cannot change billing."
+      source_url: https://support.mobileservicesync.com/settings
+      label: estimate
     regulation:
       level: moderate
       note: Used-oil generator and transporter rules apply (federal 40 CFR Part 279 plus state rules);
@@ -157,7 +157,7 @@ regions:
       urls: []
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -251,10 +251,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The oil-change shop owner buys (fixed shops evidenced, not mobile-specific); Brazilian workshop systems target troca de óleo businesses from MEI to multi-unit networks with service orders and finance."
+      source_url: https://wustsoftware.com.br/software-gestao-oficina-mecanica
+      label: estimate
     regulation:
       level: moderate
       note: Municipal alvará/MEI, environmental licensing and mandatory reverse-logistics/disposal for used
@@ -336,10 +336,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The lubricentro owner-operator decides: LubriGestión's Argentine system has screens for mostrador, mecánico, 'el dueño' and clients, with the owner checking in from his phone (LubriGestión)."
+      source_url: https://lubrigestion.com.ar/
+      label: estimate
     regulation:
       level: moderate
       note: Monotributo/ARCA registration and municipal licensing if there is a base or depot; the central
@@ -425,7 +425,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -514,7 +514,7 @@ regions:
       - https://motorpress.jp/content/2316352
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
+      text: "unknown: no Japan source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:

@@ -49,10 +49,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The farm owner-operator pays: JCT says it is built for small farms and trusted by 1,200+ farm owners across the country, with CSA, farmers market, farm stand and direct-sales modules."
+      source_url: https://www.jct.farm/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -153,10 +153,10 @@ regions:
       urls:
       - https://www.country-guide.ca/guide-business/can-covid-19-save-community-supported-agriculture/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "Family farm owner-operators in Ontario: Local Line case study says Steve and Lisa Cooper of Coopers CSA Farm (Zephyr, Ontario) trialled several CSA systems before choosing Local Line for their 500-member CSA."
+      source_url: https://www.localline.co/blog/coopers-csa-farm
+      label: verified
     regulation:
       level: moderate
       note: Provincial food-premises, meat slaughter/inspection, egg/dairy/poultry marketing-board quota
@@ -250,10 +250,10 @@ regions:
       urls:
       - https://cadernos.aba-agroecologia.org.br/cadernos/article/download/8918/6581
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: association-board
+      text: "The CSA group/cooperative/association decides rather than a lone software buyer: Sebrae describes Brazilian CSAs as farmer-managed, subscriber-run, farmer-cooperative or cooperative farmer+subscriber models, and Sementes is free social technology for family-farm basket sales."
+      source_url: https://polosebraeagro.sebrae.com.br/wp-content/uploads/2023/05/3_20221003-SEBRAEGO-BT-CSA.pdf
+      label: unlabeled
     regulation:
       level: moderate
       note: Municipal alvará and vigilância sanitária rules for food handling/processing and markets (feiras),
@@ -343,10 +343,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: association-board
+      text: "The cooperative/social-enterprise organisation decides: Chasqui, the Universidad Nacional de Quilmes platform for agricultura familiar, has digital stores administered by each organisation, usually cooperatives/social enterprises, sustained by public financing and shared effort (Desde el Conocimiento)."
+      source_url: https://desdeelconocimiento.com.ar/comercio-electronico-y-solidario/
+      label: unlabeled
     regulation:
       level: moderate
       note: SENASA/RENSPA registration for production, provincial/municipal bromatología (food-safety) habilitación
@@ -439,10 +439,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: association-board
+      text: "The Solawi/CSA organisation itself pays for member administration software (CSA Admin is used by over 30 organisations including in Germany; hosted pricing is charged to the organisation)."
+      source_url: https://github.com/csa-admin-org/csa-admin
+      label: estimate
     regulation:
       level: moderate
       note: Direct sales (Direktvermarktung/Hofladen) trigger food-law registration and hygiene supervision,
@@ -530,10 +530,10 @@ regions:
       urls:
       - https://www.kouryu.or.jp/service/pdf/marketsurvey2018.pdf
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The producer-owner decides and pays commission: on Tabechoku, Japanese small/mid-size producers register, set their own prices and pay a 20% sales commission with no fixed fee, handling listing, orders and shipping themselves (Norinchukin Research Institute)."
+      source_url: https://www.nochuri.co.jp/report/pdf/nri2107re1.pdf
+      label: verified
     regulation:
       level: moderate
       note: 'Japan: Food Sanitation Act (食品衛生法) permits for processed foods, food-labelling rules, and local

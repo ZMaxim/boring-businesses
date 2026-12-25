@@ -53,10 +53,10 @@ regions:
       - no-operator-complaint
       - mostly-positive
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The oilfield service company owner decides: Serpastra's buyer table maps oilfield-only service companies to FieldCap and oilfield/hydrovac contractors to Spira; FieldCap serves oilfield service companies in Canada and the US."
+      source_url: https://serpastra.com/blog/best-oilfield-ticketing-software
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -158,10 +158,10 @@ regions:
       urls:
       - https://1stqualitysafety.ca/isnetworld-vs-avetta-vs-complyworks/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Oilfield contractor business pays, hiring energy client decides: Alberta guidance states the hiring client chooses ComplyWorks (not the contractor), registration/subscription is a condition of contract/site access in Alberta oil and gas, and contractors pay the subscription."
+      source_url: https://salientsafety.com/blog/what-is-complyworks-and-why-is-my-alberta-client-asking-me-to-register
+      label: unlabeled
     regulation:
       level: heavy
       note: Provincial energy regulators and OHS (e.g. Alberta), workers' compensation/WCB clearance,
@@ -258,7 +258,7 @@ regions:
       - paraphrase
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -354,10 +354,10 @@ regions:
       urls:
       - https://www.rionegro.com.ar/energia/reclamo-en-vaca-muerta-las-pymes-denuncian-demoras-en-pagos-y-le-retrucan-a-ypf-el-plan-de-financiamiento-4809306/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Company management (gerencia) decides: IT Patagon's Odoo systems for Argentine oilfield services in Vaca Muerta/Patagonia provide dashboards so 'la gerencia' has real cost-per-well visibility (IT Patagon)."
+      source_url: https://itpatagon.com/oil-gas.html
+      label: estimate
     regulation:
       level: heavy
       note: 'Argentina: heavy HSE and operator contractor prequalification, labour/social-security documentation,
@@ -444,7 +444,7 @@ regions:
       urls: []
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -534,7 +534,7 @@ regions:
       - https://www.japex.co.jp/en/company/organization/group/
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
+      text: "unknown: no Japan source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:

@@ -48,10 +48,10 @@ regions:
       - old
       - mostly-positive
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The owner-operator hauler buys route/billing software; Docket describes its trash hauling software as built for owner-operators with per-truck pricing tiers, covering independent residential and commercial haulers."
+      source_url: https://www.yourdocket.com/docket-vs-trash-flow-what-should-you-choose/
+      label: estimate
     regulation:
       level: unknown
       note: waste collection, recurring, compliance
@@ -153,10 +153,10 @@ regions:
       urls:
       - https://www.torontoenvironment.org/private_trash_haulers_were_supposed_to_save_toronto_taxpayers_millions_rubbish_suggests_a_new_report
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Waste hauler business owner in Canada: E-Trip (.ca) markets roll-off/waste dispatch with CAD pricing for small and medium waste management companies managing containers and routes."
+      source_url: https://www.e-trip.ca/industries/waste-management
+      label: estimate
     regulation:
       level: heavy
       note: Provincial environmental approvals/registrations for waste transportation and disposal, municipal
@@ -250,10 +250,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The waste-management company (gerenciadora) owner/management buys; SISGR serves gerenciadoras de coleta/transporte from few trucks to multi-unit groups, with routes, MTR/CDF via SINIR/state systems and invoicing."
+      source_url: https://sisgr.com/software-gestao-de-residuos/
+      label: estimate
     regulation:
       level: heavy
       note: Licenciamento ambiental (state/municipal, IBAMA/CTF where applicable), municipal alvará and
@@ -349,7 +349,7 @@ regions:
       - https://n23.online/2026/09/15/claudia-kalinec-la-gestion-de-residuos-tiene-que-ocupar-un-lugar-central-en-la-agenda-ambiental-ys2l8cknbsfu2drg2r1rr8rk
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -443,10 +443,10 @@ regions:
       - paraphrase
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Management/IT leadership of the Entsorgungsunternehmen: tegos enwis covers collection-to-recycling ERP processes, and the Brühne-Gruppe reference attributes the enwis purchase decision to its Leiter EDV/financial accounting head (tegos)."
+      source_url: https://itadynamics.com/media/Microsoft%20NAV%20-%20Enwis%20-%20Bruehne%20Group%20-%20waste%20disposal%20&%20supplier%20of%20building%20materials.pdf
+      label: estimate
     regulation:
       level: heavy
       note: Kreislaufwirtschaftsgesetz, Entsorgungsfachbetrieb certification under EfbV, Anzeige/Erlaubnis
@@ -537,10 +537,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The hauler company owner/management decides and pays: Japanese electronic-manifest use requires the waste generator, collection/transport operator and disposal operator each to join JWNET, so the hauling company itself contracts and pays for membership."
+      source_url: https://www.pref.hiroshima.lg.jp/site/eco/elemani.html
+      label: estimate
     regulation:
       level: heavy
       note: Industrial-waste collection/transport (産業廃棄物収集運搬業) requires permits from each prefecture/designated

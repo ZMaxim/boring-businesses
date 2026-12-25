@@ -53,10 +53,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The independent ATM deployer/owner-operator buys fleet and cash-management tools; PAI's market-partner solutions page targets independent ATM deployers running their own ATM business rather than bank or retail-chain buyers."
+      source_url: https://gopai.com/market-partners-solutions/
+      label: estimate
     regulation:
       level: unknown
       note: ''
@@ -156,10 +156,10 @@ regions:
       urls:
       - https://www.mnp.ca/en/insights/directory/what-you-know-about-aml-obligations-private-abm-acquirers
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Owner of a Canadian independent ATM operator/ISO: Cash Wave (MB ATM, Ontario) says its Canadian switch and platform aim to empower independent sales organizations and support ATM operators across Canada, implying the operator business, not the merchant location, buys/chooses the platform."
+      source_url: https://cashwave.live/about/
+      label: estimate
     regulation:
       level: heavy
       note: 'Federal: Interac network rules govern shared cash dispensing and on-screen convenience-fee
@@ -256,10 +256,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: institution
+      text: "Banks and payment institutions, not small independent deployers: TecBan/Banco24Horas is controlled by Brazil's largest banks and its shared ATM network serves 150+ partner financial institutions that pay per-transaction fees (Money Report; akta.pro profile)."
+      source_url: https://www.moneyreport.com.br/negocios/exame-banco24horas-ve-futuro-no-open-banking/
+      label: estimate
     regulation:
       level: heavy
       note: Federal Banco Central (BCB) oversight of payment arrangements, financial institutions and banking
@@ -355,7 +355,7 @@ regions:
       - https://www.iproup.com/finanzas/60929-cajeros-automaticos-no-bancarios-crecen-115-en-la-argentina-y-llegan-a-estos-negocios
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -447,7 +447,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
+      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -535,10 +535,10 @@ regions:
       urls:
       - https://www.smtb.jp/-/media/tb/personal/useful/report-economy/pdf/166_1.pdf
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: institution
+      text: "The bank/financial institution decides and pays: Japanese ATM deployment is by banks such as Seven Bank introducing ATMs into FamilyMart stores, with no independent-deployer buyer evidenced."
+      source_url: https://www.nikkei.com/article/DGXZQOUC262YI0W6A320C2000000/
+      label: estimate
     regulation:
       level: heavy
       note: Operating ATMs that take deposits or enable withdrawals is banking business under the Banking

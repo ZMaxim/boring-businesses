@@ -59,10 +59,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The handyman owner-operator buys field-service software; Jobber's handyman software page says it helps business owners whether they are a solo operator or managing a team."
+      source_url: https://www.getjobber.com/industries/handyman-business-software/
+      label: estimate
     regulation:
       level: moderate
       note: No national handyman license; requirements vary by state, job value and work type, and electrical/plumbing
@@ -162,10 +162,10 @@ regions:
       urls:
       - https://building.ca/construction-sector-ramping-up-tech-investments-to-address-labour-gap-kpmg-survey/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "Handyman/home-service owner-operator in Canada: LedgerLogic's Jobber Canada review describes Edmonton-built Jobber for Canadian home-service crews including handymen, with payments in Canada and solo-to-crew pricing."
+      source_url: https://www.ledgerlogic.ca/tools/jobber-canada-review
+      label: estimate
     regulation:
       level: moderate
       note: No general handyman licence found federally; scope is limited by provincial compulsory trades
@@ -254,7 +254,7 @@ regions:
       - paraphrase
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -350,7 +350,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -443,10 +443,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the Hausmeisterbetrieb: Hausmeisterapp.com lists Hausmeisterbetriebe among its customers for object-service planning/documentation, with team pricing, implying the small service firm's owner decides (Hausmeisterapp.com via Lexware)."
+      source_url: https://www.lexware.de/partner/hausmeisterapp/
+      label: estimate
     regulation:
       level: light
       note: Hausmeisterservice/Allround work has no general Meisterpflicht, but firms must not perform essential
@@ -535,10 +535,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: franchise-hq
+      text: "Franchise HQ decides the system: Japanese handyman franchises have HQ provide the brand, customer acquisition and order system, while the franchisee pays the joining fee and royalties and works within the HQ framework."
+      source_url: https://www.howpro.jp/businessblog/school/benriya-franchise-jittai-jitsudoku-hikaku.html
+      label: verified
     regulation:
       level: light
       note: No handyman licence; regulated tasks inside the job still need their own qualifications (electrical,

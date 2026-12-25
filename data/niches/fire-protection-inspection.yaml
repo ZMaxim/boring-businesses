@@ -50,10 +50,10 @@ regions:
       - paraphrase
       - mostly-positive
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "The owner-operator fire protection contractor buys inspection software; Inspect Point says its platform serves fire protection contractors from owner-operators to multi-branch firms."
+      source_url: https://www.inspectpoint.com/inspect-point-information
+      label: estimate
     regulation:
       level: unknown
       note: safety regulation, annual compliance
@@ -158,10 +158,10 @@ regions:
       urls:
       - https://firealarmacademy.ca/guides/who-can-work-on-fire-alarms-ontario
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: "Fire protection contractor owner-operator in Canada: Inspect Point says it serves fire/life-safety contractors in the US and Canada with ULC standards for Canadian fire alarm work, listing owner-operators among its customer types."
+      source_url: https://www.inspectpoint.com/inspect-point-information
+      label: estimate
     regulation:
       level: heavy
       note: No national licence; provincial fire/building codes govern. Ontario Fire Code requires annual
@@ -261,7 +261,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -364,7 +364,7 @@ regions:
       - vendor-seeded
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -458,10 +458,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "The Betreiber's technical management / Brandschutzbeauftragte: KEVOX targets Betreiber großer Liegenschaften and addresses its clinic whitepaper to technische Leitungen, Brandschutzbeauftragte und Fachkräfte für Arbeitssicherheit, i.e. facility/fire-safety management rather than an owner-operator (KEVOX)."
+      source_url: https://kevox.de/brandschutz-kliniken-whitepaper/
+      label: estimate
     regulation:
       level: heavy
       note: Governed by state building codes (Landesbauordnungen) and state recognition rules for Prüfsachverständige/Prüfingenieure
@@ -552,10 +552,10 @@ regions:
       - paraphrase
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The inspection company owner/management decides and pays: 消防くんV4 reports 900+ adopting Japanese companies with licence-based use across inspection departments."
+      source_url: http://www.businessone.co.jp/DL/SBWIN/shoboV4_siryo.pdf
+      label: estimate
     regulation:
       level: heavy
       note: Fire Service Act (消防法) mandates installation, periodic inspection (消防用設備等点検) and reporting,

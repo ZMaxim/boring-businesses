@@ -57,10 +57,10 @@ regions:
       - paraphrase
       - vendor-seeded
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The independent auto glass shop owner buys shop-management software; Nerdisa's GlassBiller profile describes it as perfect for independent auto glass shop owners and mobile technicians, pointing to the shop owner as buyer."
+      source_url: https://nerdisa.com/glassbiller
+      label: estimate
     regulation:
       level: moderate
       note: State licensing is a patchwork; nine states can hold a glass shop to an ADAS calibration disclosure
@@ -163,10 +163,10 @@ regions:
       urls:
       - https://ridez.ca/adas-calibration-canada-windshield-replacement/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "Auto glass shop owner/multi-shop operator in Canada: Auto Glass CRM markets multi-shop, US & Canada plans by shop and users with manager/dispatcher roles, so purchase is inferred at shop-business level rather than by technicians."
+      source_url: https://www.autoglass-crm.com/
+      label: estimate
     regulation:
       level: moderate
       note: Provincial repair/consumer rules and insurer accreditation dominate; BC/Saskatchewan/Manitoba
@@ -257,10 +257,10 @@ regions:
       urls:
       - https://www.reclameaqui.com.br/autoglass/meu-caminhao-esta-parado-com-o-vidro-quebrado-e-a-autoglass-nao-resolve_e7ejAQInWNwgYyJ_/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the auto-glass shop (loja de auto vidros/vidraçaria automotiva) buys; Apol Auto sells monthly plans per shop/company for glass ordering, service orders, cash and commissions."
+      source_url: https://auto.apoldesign.com.br/
+      label: estimate
     regulation:
       level: light
       note: Mainly municipal alvará, Bombeiros AVCB where applicable and waste-glass disposal; safety glazing
@@ -351,7 +351,7 @@ regions:
       - no-operator-complaint
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -444,10 +444,10 @@ regions:
       flags:
       - paraphrase
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the Kfz/autoglass business: Würth's Glasauskunft brochure addresses the system to the Kfz-Betrieb (motor-trade business) for glass-damage calculation and insurer billing, implying the business owner decides on adopting it (Würth Glasauskunft flyer, via Autoglas Forum)."
+      source_url: https://www.autoglas-forum.de/media/dateien/2019_03_06_Wuerth_Flyer%20Glasauskunft_neue_Features_autoglaser_de_smart-repair_de.pdf
+      label: estimate
     regulation:
       level: heavy
       note: 'Vehicle glazing in Germany is formalised Handwerk: Glaser and Kraftfahrzeugtechniker are zulassungspflichtige
@@ -533,10 +533,10 @@ regions:
       urls:
       - https://www.jagu.jp/union/
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The auto-glass company owner/management decides and pays: GLASSTAR, a Japanese auto-glass repair and replacement company, introduced cyzen for engineer and job management."
+      source_url: https://newscast.jp/attachments/nVgAXoCTTNqhI44EVWn1.pdf
+      label: estimate
     regulation:
       level: moderate
       note: 'Japan: aiming/electronic-control work falls under specified maintenance (特定整備) certification

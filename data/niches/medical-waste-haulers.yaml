@@ -46,10 +46,10 @@ regions:
       flags:
       - old
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for US'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The hauling business owner decides: Smart Service targets medical waste disposal businesses/haulers (not waste generators) with routes, manifests, chain of custody and QuickBooks billing."
+      source_url: https://www.smartservice.com/industry/medical-waste-disposal-software
+      label: estimate
     regulation:
       level: unknown
       note: regulated medical waste, recurring
@@ -146,7 +146,7 @@ regions:
       - https://app-canadianlawyermag-eastus.azurewebsites.net/cl-plus/cases/13157
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for CA'
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -238,10 +238,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for BR'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The owner of the waste-management/haulage firm (gerenciadora/transportadora de resíduos) buys; SISGR sells its ERP to Brazilian waste managers, transporters and recyclers of all sizes for MTR/CDF, routes and billing."
+      source_url: https://sisgr.com/software-gestao-de-residuos/
+      label: estimate
     regulation:
       level: heavy
       note: 'Heavy: ANVISA RDC 222/2018 good practices for RSS management and CONAMA 358/2005 treatment/final
@@ -337,7 +337,7 @@ regions:
       - https://n23.online/2026/09/15/claudia-kalinec-la-gestion-de-residuos-tiene-que-ocupar-un-lugar-central-en-la-agenda-ambiental-ys2l8cknbsfu2drg2r1rr8rk
     buyer:
       role: unknown
-      text: 'unknown: software buyer not yet researched for AR'
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
       source_url: null
       label: unknown
     regulation:
@@ -427,10 +427,10 @@ regions:
       flags:
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for DE'
-      source_url: null
-      label: unknown
+      role: manager
+      text: "Management of the Entsorgungsunternehmen (generic waste, no medical-waste-specific source): tegos enwis reference Bausch GmbH has Geschäftsführer Armin Bausch explaining the decision for the enwis branch solution and its Entsorgungsnachweise documentation (tegos)."
+      source_url: https://tegos-group.com/wp-content/uploads/2023/06/Bausch-Testimonial.pdf
+      label: estimate
     regulation:
       level: heavy
       note: Medical waste under AS 18 01 (including infectious 18 01 03*) is subject to Kreislaufwirtschaftsgesetz,
@@ -520,10 +520,10 @@ regions:
       - old
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: 'unknown: software buyer not yet researched for JP'
-      source_url: null
-      label: unknown
+      role: business-owner
+      text: "The hauling/disposal firm itself must join and pay for its side of JWNET: Japanese guidance states electronic manifests require all three parties - generator, collection/transport operator and disposal operator - to be JWNET members, so the medical-waste hauler's business, not only the clinic generator, is a software buyer (Sabato administrative-scrivener guide)."
+      source_url: https://sabato-gyosei.com/shorui/sanpai-haishutsu-jigyosha-manifest
+      label: estimate
     regulation:
       level: heavy
       note: 'Infectious waste (感染性廃棄物) is special-management waste under the Waste Management Act (廃棄物処理法):
