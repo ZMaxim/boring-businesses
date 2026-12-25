@@ -108,6 +108,41 @@ regions:
           January-February post-holiday/Chinese New Year trough (DwellZero seasonal demurrage analysis of
           US ports)
         source_url: https://dwellzero.com/blog/seasonal-demurrage-patterns-us-ports
+    customer_acquisition:
+      discovery_channels:
+        text: 'ContactYard lead-generation vendor guide: drayage buyers are importers booking their own freight,
+          freight forwarders/NVOCCs needing trucks for door moves, and 3PL warehouses that transload nearby,
+          reached by port-filtered prospect lists and direct outreach to import/logistics/drayage managers;
+          vendor marketing basis, no channel-share or paid-lead dependence figure.'
+        source_url: https://www.contactyard.com/resources/drayage-leads
+        label: estimate
+      contract_length:
+        text: 'Sunbelt Drayage terms example (Houston carrier): a quoted rate is an estimate, not a contract;
+          binding agreement exists only once a written rate confirmation is issued and accepted, quotes valid
+          7 days unless otherwise stated. Per-shipment basis in this example; volume/contract lane terms not
+          stated.'
+        source_url: https://sunbeltdrayage.com/terms
+        label: unlabeled
+      churn:
+        text: 'unknown: no US drayage customer churn/retention rate with period and logo/revenue basis was
+          found; repeat forwarder/importer relationships and per-shipment rate confirmations are nearest proxies
+          and are not promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Go Drayage carrier guide: three common arrangements are prepayment before pickup/release, credit
+          terms Net-15/Net-30 or occasionally longer after credit application/review, and hybrids where line-haul
+          is on credit but pass-through terminal/demurrage/per-diem/exam charges are prepaid or settled immediately;
+          Sunbelt example separately states invoices due Net 30. Carrier-guide basis, not a survey.'
+        source_url: https://godrayage.io/drayage-payment-terms-credit-application/
+        label: unlabeled
+      collection_risk:
+        text: 'Sunbelt Drayage terms example: amounts not paid when due accrue 1.5%/month interest and customer
+          pays reasonable collection costs including attorney fees; demurrage/detention/per-diem/storage billed
+          to customer regardless of delay cause unless solely carrier negligence. Contractual evidence, not
+          a late-payment rate.'
+        source_url: https://sunbeltdrayage.com/terms
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -171,3 +206,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

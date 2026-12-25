@@ -113,6 +113,39 @@ regions:
         note: 'unknown: recurring compliance service suggests low seasonality but no sourced seasonal level
           found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: RankLocalToday SEO planning guide (updated 2026) says customers find shredders via Google searches
+          split by job type ('shredding near me' for residential/drop-off, 'scheduled shredding'/'locked shred
+          bins' for recurring business, purge and media-destruction searches), reviews and certification proof,
+          community shred events, and referral partnerships with accountants, law firms, medical offices and
+          property managers.
+        source_url: https://ranklocaltoday.com/blog/document-shredding-seo
+        label: unlabeled
+      contract_length:
+        text: VitalShred (VRC) standard terms set a 12-month term from the statement-of-work effective date,
+          automatically extending for successive 12-month terms unless either party gives written notice at
+          least 60 days before expiration; basis is one operator's published terms.
+        source_url: https://vitalrecordscontrol.com/vitalshred-terms-and-conditions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened source gave a US shredding account churn/retention rate with period and
+          logo/revenue basis; recurring route contracts and auto-renewal terms are the nearest proxy and are
+          not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'VitalShred terms: recurring services are invoiced monthly, discrete projects may be invoiced
+          at completion, and payment for invoiced services is due within 30 days of receipt.'
+        source_url: https://vitalrecordscontrol.com/vitalshred-terms-and-conditions/
+        label: unlabeled
+      collection_risk:
+        text: VitalShred terms add a 1.5% per month finance charge on balances not paid within 30 days, allow
+          suspension of services until default is cured, make remaining term fees immediately due on uncured
+          default/early termination at VRC's option, and shift collection costs including court costs and
+          reasonable attorney's fees to the customer; no bad-debt rate is stated.
+        source_url: https://vitalrecordscontrol.com/vitalshred-terms-and-conditions/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -171,3 +204,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

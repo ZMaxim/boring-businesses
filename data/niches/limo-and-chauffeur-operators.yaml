@@ -95,6 +95,40 @@ regions:
         note: Prom demand Apr-Jun and wedding demand heaviest late spring-early fall compress revenue into
           peak weekends; corporate/airport work is year-round (Limozoft peak-season guide)
         source_url: https://www.limozoft.com/blog/handling-peak-season-dispatch-prom-and-wedding-rush
+    customer_acquisition:
+      discovery_channels:
+        text: 'LimoSphere (software-vendor guide) says corporate accounts rarely start with an ad: an executive
+          assistant/travel manager tries an operator and gradually moves bookings over, helped by niche referrals
+          (e.g. hotels/concierges, law firms), references and pitch kits; larger companies choose via formal
+          RFP and vendor setup that can take months.'
+        source_url: https://limosphere.com/blog/win-corporate-accounts-black-car-service
+        label: estimate
+      contract_length:
+        text: 'unknown: the opened vendor guide establishes written account pricing with an end/review date
+          and per-booking cancellation/no-show policies, but no typical corporate-account term length, auto-renewal
+          or termination notice for US operators was established.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no opened source gave a measured US limo/chauffeur account churn or retention rate
+          with period and logo/revenue basis; LimoSphere''s qualitative warning that accounts drift when bookers
+          change or rates are undercut is not a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'LimoSphere''s worked example: corporate clients want one consolidated invoice per billing period
+          on agreed terms instead of a card charge per ride, illustrated as month-end invoicing on 30-day
+          terms; retail/event work is outside this example and its deposit timing was not established in the
+          opened source.'
+        source_url: https://limosphere.com/blog/win-corporate-accounts-black-car-service
+        label: estimate
+      collection_risk:
+        text: 'On terms the operator pays chauffeurs and fuel weeks before the client pays: LimoSphere''s
+          example $10,000/month account on month-end + 30-day terms is owed $10,000-$20,000 at all times,
+          and more if the client pays late; invoice disputes/credits are a named friction, with no bad-debt
+          rate given.'
+        source_url: https://limosphere.com/blog/win-corporate-accounts-black-car-service
+        label: estimate
   CA:
     operators:
       count: null
@@ -152,3 +186,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

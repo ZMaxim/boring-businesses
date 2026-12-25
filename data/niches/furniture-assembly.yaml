@@ -106,6 +106,36 @@ regions:
           home-setup demand, weaker in winter (PreOwned Marketplace seasonal timing guide; proxy is furniture
           demand, not assembly bookings)'
         source_url: https://preownedmarketplace.com/when-to-buy-sell-pre-owned-seasonal-timing-guide
+    customer_acquisition:
+      discovery_channels:
+        text: Taskrabbit's platform how-it-works page says customers choose furniture assembly and location,
+          are shown nearby Taskers with upfront hourly rates, and compare Taskers by rate, skills and customer
+          reviews before booking (marketplace/platform basis).
+        source_url: https://www.taskrabbit.com/how-it-works
+        label: unlabeled
+      contract_length:
+        text: 'Per-task booking with no recurring term on Taskrabbit: cancel or reschedule free with at least
+          24 hours'' notice, with a possible fee inside that window (platform terms basis).'
+        source_url: https://www.taskrabbit.com/how-it-works
+        label: unlabeled
+      churn:
+        text: 'unknown: no US operator-level customer churn/retention rate was found; repeat marketplace use
+          would measure the platform, not an individual assembler''s customer churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: IKEA US assembly page says Taskrabbit assembly booked in store or online at checkout is prepaid,
+          while assembly booked directly through Taskrabbit after purchase is charged once the task is complete;
+          cancelling/rescheduling within 24 hours may incur the $52 minimum assembly fee (retailer/platform
+          terms basis).
+        source_url: https://www.ikea.com/us/en/customer-service/services/assembly/
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no US late-payment, chargeback or bad-debt evidence specific to furniture assembly
+          was found; prepaid/card-on-platform payment is a collection mitigant proxy, not a measured collection-risk
+          rate.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -166,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

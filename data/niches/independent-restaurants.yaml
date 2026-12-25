@@ -96,6 +96,38 @@ regions:
         note: National Census food services sales peak in May and trough in January/February; Jan per-day
           index 88.0 vs May 103.8, 2023-2025 average (Till Post analysis of Census/FRED series MRTSSM722USN)
         source_url: https://tillpost.com/restaurant-sales-by-month-census-seasonality/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Bizer vendor guide citing National Restaurant Association 2025 State of the Restaurant Industry
+          pocket guide: 76% of consumers in 2025 said social media is a good way to learn about restaurants
+          in their area; the guide says search results, map apps and review sites are where most people narrow
+          choices. No independent-only channel shares are given.'
+        source_url: https://bizer.app/insights/restaurant-get-found-keep-regulars
+        label: estimate
+      contract_length:
+        text: 'unknown: no public US source found stating a typical customer contract term; per-meal/reservation
+          terms and third-party delivery/reservation platform contract lengths were not established from opened
+          sources.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no guest churn/retention rate with period and logo/revenue basis found; nearest proxy
+          is vendor research on order-volume concentration among repeat guests, which measures concentration,
+          not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'PaymentUSA vendor guide (2026): card bills are authorized at payment and settled with tip when
+          the restaurant batches out, usually at end of day; third-party delivery platforms charge 15%-30%
+          commission per order and remit a net settlement, usually by direct deposit.'
+        source_url: https://paymentusa.com/blog/restaurant-payment-processing-guide
+        label: estimate
+      collection_risk:
+        text: 'PaymentUSA vendor guide (2026): restaurants face chargebacks from tip, quality and delivery
+          disputes, duplicate charges and authorization holds, with chargeback fees of $25-$100 each regardless
+          of whether the dispute is won.'
+        source_url: https://paymentusa.com/blog/restaurant-payment-processing-guide
+        label: estimate
   CA:
     operators:
       count: null
@@ -157,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

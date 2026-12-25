@@ -111,6 +111,37 @@ regions:
           in cold markets for one national operator; summer DIY dip (ScoopStart/Swoop Scoop winter operations
           guide)
         source_url: https://scoopstart.com/winter-operations/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Neighbourhood/local channels and referrals: ScoopPro (CRM vendor guide, 2026) lists door hangers
+          on streets with existing customers, town Facebook groups, Nextdoor, yard signs, customer referral
+          asks, and referral partners such as vets, groomers, dog walkers and pet sitters; no channel shares
+          given.'
+        source_url: https://www.scoopprocrm.com/start-a-pet-waste-removal-business
+        label: unlabeled
+      contract_length:
+        text: 'No-contract recurring service at the large franchise: DoodyCalls'' residential terms (franchise
+          system) say service continues indefinitely on a recurring basis until cancelled, and clients may
+          cancel at any time for any reason without penalty or cancellation fee.'
+        source_url: https://www.doodycalls.com/terms-of-service/
+        label: unlabeled
+      churn:
+        text: Marketing 180 (home-services marketing vendor) estimates healthy monthly logo churn of 2%-4%
+          for recurring home services including scoop routes (about 22%-39% annualised in its table), explicitly
+          noting there is no audited industry census for pooper-scooper churn.
+        source_url: https://marketing180.net/blog/pet-waste-subscription-churn
+        label: estimate
+      payment_terms:
+        text: 'Monthly subscription, card on file: ScoopPro''s 2026 vendor guide puts weekly one-dog service
+          commonly at $60-$100/month with monthly card-on-file billing and a separately quoted first cleanup.'
+        source_url: https://www.scoopprocrm.com/start-a-pet-waste-removal-business
+        label: estimate
+      collection_risk:
+        text: 'Failed card/ACH payments: DoodyCalls franchise terms allow added fees when payment method fails,
+          termination if not updated within 10 business days of notice, suspension until amounts due are paid,
+          and client liability for reasonable collection/attorney fees; no bad-debt rate given.'
+        source_url: https://www.doodycalls.com/terms-of-service/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -170,3 +201,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -98,6 +98,36 @@ regions:
         level: unknown
         note: No sourced seasonal pattern found; demand is damage-driven year-round but level not established
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Parts4Cells' vendor marketing playbook for US independent shops estimates Google Maps/'near
+          me' search at usually 45-65% of new customers, word of mouth/referrals 15-30%, drive-by/signage
+          5-15% and direct website/Facebook 5-15% combined; no paid-lead dependence is quantified.
+        source_url: https://parts4cells.com/blog/phone-repair-shop-marketing-a-local-customer-acquisition-playbook
+        label: estimate
+      contract_length:
+        text: 'Per-job/no term for retail customers in the chain example: uBreakiFix by Asurion says walk-ins
+          are welcome, appointments can be booked or cancelled by calling the store, and most repairs are
+          same-day with a 1-year limited warranty; protection-plan work instead starts with a claim.'
+        source_url: https://www.ubreakifix.com/faq
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US churn/retention rate was found; demand is episodic per breakage, and
+          repeat/referral behaviour described in vendor guides is not a measured logo or revenue churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Captivite's vendor guide describes payment at/before pickup (e.g. a text payment link so the
+          customer can pay before arriving), with business accounts billed as an account; uBreakiFix separately
+          requires a $30 non-refundable deposit for mobile repairs and a deductible on protection-plan claims.
+        source_url: https://captivite.com/blog/how-to-get-phone-repair-customers
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no public US data on chargebacks, unpaid repair bills or bad debt for phone/electronics
+          repair shops was found; payment-at-pickup practice is a proxy for low receivables exposure, not
+          collection evidence.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -160,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

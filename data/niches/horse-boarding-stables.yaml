@@ -93,6 +93,37 @@ regions:
         level: unknown
         note: 'unknown: monthly board is year-round, but no sourced national peak/trough pattern found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Honestly Profitable planning guide (not a survey) says word of mouth in the local equestrian
+          community is by far the strongest channel, plus referrals from farriers, equine vets and trainers,
+          regional Facebook horse groups/forums/barn-listing sites, Google Business Profile/website, and shows/clinics;
+          it calls broad paid advertising outside the equestrian world usually a waste.
+        source_url: http://honestlyprofitable.com/businesses/horse-boarding-business/
+        label: estimate
+      contract_length:
+        text: 'Meadowdale Farms LLC (Lancaster, SC) boarding agreement example: month-to-month, either party
+          may terminate with 30 days written notice, rate changes on 30 days notice; this is one operator''s
+          contract, not an industry term survey.'
+        source_url: https://www.meadowdalefarms.com/_files/ugd/42097c_d3c33ce477f8490fbcfd6b52bbe1db59.pdf
+        label: unlabeled
+      churn:
+        text: 'unknown: no US boarding-stable boarder churn/retention rate with period and logo/revenue basis
+          was found in free public sources; month-to-month terms and slow barn-moving in planning guides are
+          nearest proxies and are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Meadowdale Farms LLC agreement example: monthly board paid on or before the 1st of each month,
+          partial months pro-rated; one operator example, not an industry survey.'
+        source_url: https://www.meadowdalefarms.com/_files/ugd/42097c_d3c33ce477f8490fbcfd6b52bbe1db59.pdf
+        label: unlabeled
+      collection_risk:
+        text: 'Meadowdale Farms LLC agreement example: $5/day late fee after the 3rd, $35 returned-check fee,
+          and a South Carolina lien/foreclosure right over the horse and equipment when payment is 30+ days
+          overdue; evidence of contractual remedies, not a bad-debt rate.'
+        source_url: https://www.meadowdalefarms.com/_files/ugd/42097c_d3c33ce477f8490fbcfd6b52bbe1db59.pdf
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -153,3 +184,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

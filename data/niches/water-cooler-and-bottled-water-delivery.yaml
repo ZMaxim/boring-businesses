@@ -86,6 +86,41 @@ regions:
         note: Water delivery sales generally higher during warmer months; working capital fluctuates with
           seasonal volume (Primo Water Q3 2024 10-Q)
         source_url: https://app.quotemedia.com/data/downloadFiling?webmasterId=101020&ref=672d1416f651134e202de9ab&type=PDFC&symbol=PRMW%3ACA&companyName=Primo+Water+Corporation&formType=002-002-001097-001004&formDescription=MD%26A&dateFiled=2024-11-07
+    customer_acquisition:
+      discovery_channels:
+        text: 'Primo Brands/Water.com vendor pages: home/office customers self-serve online by ZIP code, choose
+          water/dispenser (rent or buy), delivery frequency and first date, and check out with payment details;
+          Primo''s 2024 investor transcript adds retail exchange/refill racks and dispensers in grocery/DIY
+          stores as recruitment channels for delivery.'
+        source_url: https://www.water.com/how-delivery-works/
+        label: unlabeled
+      contract_length:
+        text: 'Primo Water service agreement: agreement continues until customer cancels or Primo terminates;
+          customer may cancel at any time without penalty, effective at the end of the next full billing period,
+          paying through that period and returning equipment within 30 days. Primo''s 2024 transcript notes
+          larger commercial accounts may have set pricing/payment-term contracts.'
+        source_url: https://www.water.com/support/service-agreement/
+        label: unlabeled
+      churn:
+        text: 'Primo Water CEO at Raymond James conference, 2024-03-06 (public company): average retention
+          rate in Water Direct about 85%, with typical customer relationship about 4.5 years or more; period
+          and logo/revenue basis for the 85% figure were not stated in the transcript.'
+        source_url: https://irpages2.eqs.com/download/companies/270116a/Transcripts/rj129.prmw.pdf
+        label: unlabeled
+      payment_terms:
+        text: 'Primo Water service agreement: certain fees are charged to card/bank account immediately upon
+          receipt of product/service, remaining fees are due by the e-invoice due date and auto-charged to
+          the payment method on file, with an initial $50 hold released within 30 days and refundable bottle
+          deposits.'
+        source_url: https://www.water.com/support/service-agreement/
+        label: unlabeled
+      collection_risk:
+        text: 'Primo Water service agreement: late fee/interest on unpaid amounts, rejected card/bank-account
+          fees, full replacement/equipment-recovery charges for unreturned equipment, and on default (including
+          non-payment 60 days after due date) Primo may cease delivery, use a third-party collection agency,
+          and recover attorneys''/collection costs.'
+        source_url: https://www.water.com/support/service-agreement/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -147,3 +182,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

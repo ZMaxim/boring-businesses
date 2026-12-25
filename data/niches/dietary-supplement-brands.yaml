@@ -96,6 +96,40 @@ regions:
         note: January peak for weight-management/fitness/multivitamins; immune categories build September
           and peak November-February (RV Pharma supplement seasonality calendar)
         source_url: https://rvpharma.com/blog/seasonal-supplement-demand-calendar.html
+    customer_acquisition:
+      discovery_channels:
+        text: 'Vendor planning guide (Formulatr): consumers reached via own DTC website, Amazon FBA, and social
+          commerce (TikTok Shop/Instagram), with the brand funding acquisition; wholesale discovery is sell-in
+          to independent natural retailers, regional distributors (UNFI/KeHE) and larger chains, often after
+          DTC proof and reviews.'
+        source_url: https://formulatr.app/blog/dtc-vs-wholesale/
+        label: estimate
+      contract_length:
+        text: 'Guide (SIRKA, 2026): DTC offers span one-time purchase, month-to-month subscription, quarterly
+          plans and prepaid annual plans, with cancellation mechanics regulated; wholesale/retail agreement
+          length was not established in opened sources.'
+        source_url: https://s-i-r-k-a.com/en/blog/91-dont-subscribe-dtc-unicorns-scale
+        label: estimate
+      churn:
+        text: 'Guide estimate (SIRKA, 2026, US vitamin/supplement DTC subscriptions): average monthly subscriber
+          churn 5-8% on month-to-month plans, with 35-50 of 100 initial subscribers remaining after a year;
+          prepaid annual plans retain 75-85% after a year. Subscriber-logo basis, DTC only, not wholesale
+          accounts.'
+        source_url: https://s-i-r-k-a.com/en/blog/91-dont-subscribe-dtc-unicorns-scale
+        label: estimate
+      payment_terms:
+        text: 'Vendor planning guide (Formulatr): DTC card sales settle in 1-2 days; wholesale retailers expect
+          net 30, larger chains push net 60 or net 90, and some charge slotting fees of $500-$2,000 per SKU
+          or co-op contributions.'
+        source_url: https://formulatr.app/blog/dtc-vs-wholesale/
+        label: estimate
+      collection_risk:
+        text: 'Vendor marketing (MIDs, supplement payment processing): free-trial-to-subscription flows generate
+          ''didn''t authorize'' chargeback disputes that can exceed card-network thresholds and trigger processor
+          termination/MATCH listing; rebill declines from expired/replaced cards cause involuntary churn.
+          No industry chargeback rate was established.'
+        source_url: https://www.mids.com/solutions/nutra
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -157,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

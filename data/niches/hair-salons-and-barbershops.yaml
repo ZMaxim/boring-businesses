@@ -95,6 +95,39 @@ regions:
         note: Peak November-December holiday bookings; slow January-February; spring/wedding lift (Beyaoshy
           salon calendar citing NAILS Magazine/Square)
         source_url: https://beyaoshy.com/industries/salons-barbers
+    customer_acquisition:
+      discovery_channels:
+        text: 'Personal recommendations and online reviews lead: Square''s survey of 1,800 US consumers (published
+          2018) found nearly two-thirds most likely to ask friends/family, online reviews second, Google Reviews
+          the favourite review source (28%), then Facebook and Yelp; Facebook was the favourite social platform
+          for finding salons.'
+        source_url: https://squareup.com/gb/en/the-bottom-line/reaching-customers/attract-salon-customers
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no typical customer term was found in opened sources; appointment deposit/no-show
+          policies are a per-visit proxy, not evidence of a contract length or of no-contract terms across
+          salons/barbershops.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'No clean annual logo/revenue churn: Lunar''s 2026 compilation of salon-software vendor figures
+          reports first-visit-to-second-visit retention ranging 25%-45% (Boulevard 2023 vendor data, >11m
+          appointments, 45% average, return window undefined), so most new clients do not return for a second
+          visit on that basis.'
+        source_url: http://lunarcar.me/resources/salon-client-retention-rates.html
+        label: estimate
+      payment_terms:
+        text: 'Per appointment, with deposits increasingly taken at booking: Phorest (salon software vendor,
+          2026 guide) describes booking deposits and card-on-file for no-show charges, tailored by client/service;
+          it does not establish a universal deposit or balance timing.'
+        source_url: https://www.phorest.com/blog/salon-no-shows/
+        label: unlabeled
+      collection_risk:
+        text: 'Main evidenced risk is no-shows/late cancellations rather than invoiced bad debt: Phorest (vendor)
+          reports deposits linked to up to 69% fewer no-shows in its data and describes charging a percentage/full
+          price or keeping deposits under stated policies; no chargeback/bad-debt rate was found.'
+        source_url: https://www.phorest.com/blog/salon-no-shows/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -155,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

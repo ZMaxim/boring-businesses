@@ -95,6 +95,40 @@ regions:
         note: 'unknown: no sourced seasonal pattern found for independent agency revenue; renewals spread
           across policy anniversary dates, but no public seasonality benchmark was found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Referrals lead, then digital/Google and paid search: a 2026 compilation of Big ''I'' Agency
+          Universe Study results (1,376 independent-agency responses) reports referrals named top way to win
+          prospects by 56%, social/digital marketing a top-3 activity for 47% and Google Business Profile
+          29%; LocaliQ 2026 put Finance/Insurance search cost per lead at $74.44.'
+        source_url: https://christopholivierconsulting.com/insurance-agency-marketing-statistics/
+        label: unlabeled
+      contract_length:
+        text: 'Policy term, not an agency retainer: BillingMart''s P&C billing glossary (vendor) defines policy
+          term as usually six or twelve months, ending at expiration unless renewed, with cancellation possible
+          mid-term; agency-client engagement terms were not established.'
+        source_url: https://billingmart.com/insurance/glossary.md
+        label: unlabeled
+      churn:
+        text: Govantix (agency CRM vendor, 2026) estimates independent-agency personal-lines policy retention
+          of 84%-89% year over year (11%-16% annual policy/logo churn) and commercial-lines retention often
+          88%-92%, citing Big 'I' Agency Universe and adjacent trackers without a published sample.
+        source_url: https://insurance.govantix.net/blog/commission-lost-to-client-churn
+        label: estimate
+      payment_terms:
+        text: 'Commission from carrier, via direct bill or agency bill: BillingMart (vendor glossary) defines
+          direct bill as carrier bills/collects premium and pays agency commission, and agency bill as agency
+          bills/collects premium and pays carrier usually net of commission; down payment is due at/before
+          effective date on installment plans.'
+        source_url: https://billingmart.com/insurance/glossary.md
+        label: unlabeled
+      collection_risk:
+        text: 'Commission chargebacks: Lapidar (commission-reconciliation vendor, P&C guide 2026) explains
+          carriers take back commission on returned premium from mid-term/flat cancellations, non-payment
+          (depending on how commission was paid), endorsements and premium audits, sometimes months after
+          the event.'
+        source_url: https://getlapidar.com/guides/commission-chargebacks-explained/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -158,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

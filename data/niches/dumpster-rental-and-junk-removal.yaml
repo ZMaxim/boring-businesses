@@ -95,6 +95,40 @@ regions:
         note: Demand lowest Dec-Jan, highest Jul-Aug; dumpster searches high Mar-Aug, lowest Dec (Mile Zero
           Marketing Ahrefs US estimates 2024-2026)
         source_url: https://milezeromarketing.com/junk-removal/guides/junk-removal-marketing-by-season
+    customer_acquisition:
+      discovery_channels:
+        text: Captivite vendor guide (updated 2026) says homeowners find dumpster rental via Google Business
+          Profile/map searches such as 'dumpster rental near me', reviews and referrals, while repeat work
+          comes from contractors/remodelers, roofers, realtors/estate sellers and property managers; it does
+          not quantify paid-lead dependence.
+        source_url: https://captivite.com/blog/how-to-get-dumpster-rental-customers
+        label: unlabeled
+      contract_length:
+        text: 'Palm Beach Dumpsters terms (effective 2025) are per-job rather than a continuing contract:
+          standard rental period is 7 days unless the invoice states otherwise, extensions carry additional
+          daily fees, and pickup is scheduled on/after the last rental day; basis is one operator''s published
+          terms.'
+        source_url: https://pbdumpsterstr.com/terms-of-services/
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened source gave a US dumpster/junk-removal customer churn or repeat-rate with
+          period and basis; the homeowner one-off versus contractor repeat-account split described in vendor
+          guides is the nearest proxy and is not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Palm Beach Dumpsters terms (2025) charge rental fees in full at booking unless otherwise agreed,
+          with additional fees such as overweight charges invoiced on final disposal and payable within 7
+          days.
+        source_url: https://pbdumpsterstr.com/terms-of-services/
+        label: unlabeled
+      collection_risk:
+        text: Palm Beach Dumpsters terms (2025) apply a 1.5% per month finance charge to balances overdue
+          more than 15 days, plus weight-overage fees billed by the ton, trip fees for blocked/overfilled
+          containers and a $75 late-cancellation fee; upfront card payment limits but does not eliminate overage
+          collection risk, and no bad-debt rate is stated.
+        source_url: https://pbdumpsterstr.com/terms-of-services/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -156,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

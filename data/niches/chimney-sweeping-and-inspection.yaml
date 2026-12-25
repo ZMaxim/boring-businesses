@@ -106,6 +106,34 @@ regions:
         level: strong
         note: Oct-Dec typically 50%-70% of annual revenue; concentrated fall/early winter (ServiceGrid playbook)
         source_url: https://servicegrid.app/playbook/how-to-start-a-chimney-sweep-business
+    customer_acquisition:
+      discovery_channels:
+        text: Google Business Profile/listings and reviews, CSIA Find a Pro directory, annual reminders to
+          past customers, and referrals from realtors, home inspectors, hearth/stove dealers, HVAC and property
+          managers; event demand from home sales (OrahMade planning guide, 2026).
+        source_url: https://orahmade.com/how-to-start/chimney-sweep/first-customers
+        label: unlabeled
+      contract_length:
+        text: Per-job sweep/inspection (typically annual) with 24-hour cancellation in Midtown Chimney Services
+          franchise terms; optional Midtown membership is a 1-year subscription, terminable anytime without
+          refund of remaining term.
+        source_url: https://www.midtownsweeps.com/terms-conditions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no churn/retention rate found; annual booking rhythm and reminders indicate repeat
+          potential but no period logo/revenue churn was sourced.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Full payment on completion in Midtown franchise terms; deposit may be required, capped at 50%
+          unless work/materials/inspection already provided, special-order deposits non-refundable.
+        source_url: https://www.midtownsweeps.com/terms-conditions/
+        label: unlabeled
+      collection_risk:
+        text: 'Midtown terms: 1.5%/month interest on unpaid balances, possible mechanic''s lien where lawful,
+          collection/legal costs, returned-check fee and suspension of future services.'
+        source_url: https://www.midtownsweeps.com/terms-conditions/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -164,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

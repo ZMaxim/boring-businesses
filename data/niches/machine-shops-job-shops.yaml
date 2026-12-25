@@ -95,6 +95,37 @@ regions:
         note: 'unknown: no sourced seasonal pattern found; demand follows customer end markets rather than
           a single calendar cycle'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Vendor guide (Sequence Minds, 2026): OEM/plant work mainly via current suppliers, word of mouth,
+          engineer/operations referrals, approved-vendor lists and direct sales introductions before an RFQ;
+          Thomasnet, Xometry and MFG.com RFQ portals/directories are overflow channels where buyers seek fast
+          quotes, with paid placement/membership on some.'
+        source_url: https://www.sequenceminds.com/blog/companies-looking-for-machine-shops
+        label: estimate
+      contract_length:
+        text: 'Per-order basis in vendor guide (ProdGenius, 2026): work is quoted and confirmed at PO acceptance
+          job by job, with repeat orders from established accounts; no typical master-contract term or auto-renewal
+          was established in opened sources.'
+        source_url: https://www.prodgenius.ai/blog/job-shop-cash-flow-get-paid-faster/
+        label: estimate
+      churn:
+        text: 'unknown: no US job-shop customer churn/retention rate with period and logo or revenue basis
+          was found; repeat releases and approved-vendor status are proxies only.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Vendor guide (ProdGenius, 2026): many small/mid machine shops operate on net-30 or net-60,
+          net-30 described as the default, some regulars moved to net-15; deposits typically 25-50% upfront
+          for new customers or large jobs.'
+        source_url: https://www.prodgenius.ai/blog/job-shop-cash-flow-get-paid-faster/
+        label: estimate
+      collection_risk:
+        text: 'Vendor guide (ProdGenius, 2026): days sales outstanding benchmarks for job shops/contract manufacturers
+          typically 35-50 days, i.e. payment often lands after net-30 terms; follow-up escalation at net-35
+          is recommended. No bad-debt rate was found.'
+        source_url: https://www.prodgenius.ai/blog/job-shop-cash-flow-get-paid-faster/
+        label: estimate
   CA:
     operators:
       count: 3976
@@ -154,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

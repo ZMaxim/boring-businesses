@@ -90,6 +90,39 @@ regions:
         note: Peak leasing May-Aug, June busiest reservation month, December typically lowest occupancy (MMCG
           Invest / SpareFoot data summary)
         source_url: https://www.mmcginvest.com/post/micro-market-demand-and-seasonal-occupancy-trends-in-u-s-self-storage
+    customer_acquisition:
+      discovery_channels:
+        text: 'SSA 2025 Self Storage Demand Study as reported in the 2026 Self Storage Almanac: 28% of consumer
+          renters first learned of a facility driving by, online search engine was first source for 19% of
+          consumer and 20% of business renters, word of mouth and facility websites were other popular choices,
+          and online aggregators accounted for 4% of consumer and 8% of business renters.'
+        source_url: https://digital.modernstoragemedia.com/almanac/self-storage-almanac-2026lv/section-10-site-information/
+        label: unlabeled
+      contract_length:
+        text: Personal Mini Storage lease terms (updated 2026) set a minimum one-month term that automatically
+          renews month-to-month until terminated, with either party able to terminate on at least 15 days'
+          prior written notice; basis is one operator's published lease.
+        source_url: https://www.personalministorage.com/leaseagreement
+        label: unlabeled
+      churn:
+        text: YourCAIO industry analysis (2026) reports average tenant length of stay of 18.5 months nationally
+          in 2026 (Storable operator-network data 19.3 months), roughly double the 9-14 month average reported
+          in 2017; this is tenure of tenants, not a directly stated monthly/annual churn percentage.
+        source_url: https://www.yourcaio.co/news/self-storage-tenant-length-of-stay-2026-operating-model
+        label: unlabeled
+      payment_terms:
+        text: Personal Mini Storage lease (2026) requires rent prepaid on or before the first day of each
+          monthly anniversary date, with autopay available by card and rent delinquent if not paid on the
+          due date.
+        source_url: https://www.personalministorage.com/leaseagreement
+        label: unlabeled
+      collection_risk:
+        text: Personal Mini Storage lease (2026) charges a late fee of the greater of 20% of monthly rent
+          or $20 after 5 days, allows denial of access/overlock for nonpayment, and subjects stored property
+          to lien sale under state law, with only full payment before the published lien-sale date stopping
+          the sale; no delinquency rate is stated.
+        source_url: https://www.personalministorage.com/leaseagreement
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -149,3 +182,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

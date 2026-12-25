@@ -96,6 +96,37 @@ regions:
         note: Winter peak in cold states (ice, dead batteries Dec-Feb), second summer spike (heat, road trips);
           shoulder months late Mar-May and Sep-Oct quieter (towing seasonality guide)
         source_url: https://moretowcalls.com/guides/towing-seasonality-slow-season-plan/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Mixed dispatch channels in one operator''s terms (Tow Truck Master): customers request directly
+          by phone/site, while other work is law-enforcement-directed/police rotation, private-property impound,
+          and insurer/motor-club/employer third-party-paid jobs; channel shares are not stated.'
+        source_url: https://towtruckmaster.com/terms-and-conditions/
+        label: unlabeled
+      contract_length:
+        text: 'Retail work is per-job in the Tow Truck Master example: a binding job is created when the dispatcher
+          quotes, the customer accepts and dispatch is confirmed, with cancellation/gone-on-arrival charges
+          once dispatched; law-enforcement/property-owner tows are governed by applicable law and the agreement
+          with that third party.'
+        source_url: https://towtruckmaster.com/terms-and-conditions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no public US towing customer churn/retention rate was found; retail demand is incident-driven
+          and contract/rotation accounts are not reported with churn figures.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: In the Tow Truck Master example, retail payment is due on completion unless agreed otherwise
+          in advance, card authorization holds may be placed, and storage accrues daily until release on payment
+          in full; third-party (insurer/motor club) timing is not stated in these terms.
+        source_url: https://towtruckmaster.com/terms-and-conditions/
+        label: unlabeled
+      collection_risk:
+        text: Tow Truck Master's terms make the customer liable if a payment is declined/reversed or a third
+          party does not pay, plus collection costs, and state unclaimed stored vehicles are subject to lien,
+          notice, sale and disposal under state law, with liability for charges above sale proceeds.
+        source_url: https://towtruckmaster.com/terms-and-conditions/
+        label: unlabeled
   CA:
     operators:
       count: 1123
@@ -155,3 +186,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

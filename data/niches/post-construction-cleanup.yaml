@@ -116,6 +116,41 @@ regions:
           in January-February (NAHB analysis of Census data, Builder Magazine), with cleanup work lagging
           starts; warmer regions swing less'
         source_url: https://www.builderonline.com/money/crowe-in-a-seasonal-business-spring-is-king_o/
+    customer_acquisition:
+      discovery_channels:
+        text: BroomBook planning guide (2026) says work comes from commercial general contractors via bid
+          invitations on preconstruction platforms (BuildingConnected, PlanHub, The Blue Book, Dodge/ConstructConnect
+          and public bid portals), production/custom builders and remodelers via vendor agreements, referral
+          and repeat calls, plus property managers/owners and house flippers; it stresses platforms get invitations
+          while prior relationships usually get the award.
+        source_url: https://broombook.com/guides/post-construction-cleaning-jobs
+        label: unlabeled
+      contract_length:
+        text: BroomBook planning guide (2026) describes per-project subcontracts covering rough, final and
+          touch-up phases with separate scope/price, and production-builder vendor agreements at a fixed price
+          per plan or square foot; no standard multi-year term or auto-renewal is stated, so length is project/phase-based
+          on this evidence.
+        source_url: https://broombook.com/guides/post-construction-cleaning-jobs
+        label: unlabeled
+      churn:
+        text: 'unknown: no published customer churn/retention rate for US post-construction cleanup was found
+          in opened sources; the nearest proxy is repeat award by a GC/builder who has used the cleaner before,
+          which is relationship repeat work, not a churn measure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: BroomBook planning guide (2026) gives commercial GC work paid through pay applications net 30-60
+          with retainage, production builders net 30 after the builder's walk, custom builders/remodelers
+          on completion or net 15-30, property managers net 30, and flippers/investors on completion.
+        source_url: https://broombook.com/guides/post-construction-cleaning-jobs
+        label: unlabeled
+      collection_risk:
+        text: BroomBook planning guide (2026) says commercial cleaners are often paid only when the GC is
+          paid by the owner, retainage commonly 5% or 10% is held until project closeout, lien waivers are
+          signed with each payment and preliminary-notice deadlines govern lien rights by state; it advises
+          not letting one GC owe more than the cleaner can cover for 60 days.
+        source_url: https://broombook.com/guides/post-construction-cleaning-jobs
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -178,3 +213,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

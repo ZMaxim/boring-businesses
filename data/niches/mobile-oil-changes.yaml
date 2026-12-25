@@ -104,6 +104,38 @@ regions:
         note: Oil-change search demand peaks July, low December, ~1.26x peak-to-trough, mild seasonality (Clickem
           Google Trends analysis)
         source_url: https://clickem.io/auto-repair-shop-marketing/
+    customer_acquisition:
+      discovery_channels:
+        text: Bizzby (vendor planning guide, updated March 2026) lists Google Business Profile ranking for
+          'mobile oil change near me', Nextdoor/local Facebook groups, office-park flyers/facility-manager
+          pitches, apartment-complex monthly service days, and direct fleet-manager outreach to delivery/trades/sales
+          fleets.
+        source_url: https://bizzby.ai/start-a/mobile-oil-change-business
+        label: estimate
+      contract_length:
+        text: 'Bizzby''s 2026 guide proposes, rather than measures, recurring structures: a $30-$40/month
+          per-vehicle subscription for scheduled changes every 3,000-5,000 miles and fleet contracts (example:
+          20 vehicles on quarterly changes); retail jobs remain per-visit and no standard term/cancellation
+          rule was established.'
+        source_url: https://bizzby.ai/start-a/mobile-oil-change-business
+        label: estimate
+      churn:
+        text: 'unknown: no opened source gave a US mobile-oil-change customer or fleet-account churn/retention
+          rate with period and logo/revenue basis; subscription/fleet-contract proposals are not retention
+          evidence.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: the opened vendor guide establishes per-vehicle pricing and proposed monthly subscription/fleet
+          billing but not when retail or fleet customers actually pay (at completion vs net terms); no payment-timing
+          standard was promoted from pricing alone.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no opened US source reported late payment, chargebacks or bad debt for mobile oil
+          changes, for either retail per-visit work or fleet accounts.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -162,3 +194,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

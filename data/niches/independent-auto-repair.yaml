@@ -99,6 +99,39 @@ regions:
         note: Repair demand peaks in summer (July index high, Feb low, mild overall; AC work strongly June/July-peaked)
           per Clickem Google Trends analysis 2021-2026
         source_url: https://clickem.io/auto-repair-shop-marketing/
+    customer_acquisition:
+      discovery_channels:
+        text: Autivo (vendor planning guide for independent shops, 2026; numbers are its planning estimates)
+          ranks local search/Google Business Profile and reviews, retention/service reminders, referrals,
+          and paid Google/Facebook ads; its example $3,000/month split is 35% retention, 25% local SEO/reviews,
+          15% referrals, 15% paid ads, 10% community/content.
+        source_url: https://www.autivoapp.com/blog/auto-repair-shop-marketing-strategies
+        label: estimate
+      contract_length:
+        text: 'Retail work is per repair order, not a term contract: ServiceAgent''s guide describes a signed
+          work order/estimate at drop-off and invoice at completion, while fleet/business accounts are the
+          exception handled on account terms; no auto-renewal standard for retail customers was established.'
+        source_url: https://serviceagent.ai/tools/car-service-invoice-template/
+        label: estimate
+      churn:
+        text: 'unknown: no opened source gave a measured US independent-shop customer churn/retention rate
+          with period and logo/revenue basis; Autivo''s retention-marketing advice and lapsed-customer win-back
+          tactics are not a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: ServiceAgent (vendor guide) states most retail customers pay at pickup before keys are handed
+          back, deposits may be taken at drop-off for engine/transmission/special-order-parts jobs, and fleet/business
+          accounts often get net 15 or net 30.
+        source_url: https://serviceagent.ai/tools/car-service-invoice-template/
+        label: estimate
+      collection_risk:
+        text: 'Collection risk is mitigated by possession: ServiceAgent notes payment before keys are returned
+          and that in California a shop may hold a lien sale when the customer does not pay the authorized
+          cost if invoice requirements were met; fleet net-terms accounts are the exposed segment, with no
+          bad-debt rate given.'
+        source_url: https://serviceagent.ai/tools/car-service-invoice-template/
+        label: estimate
   CA:
     operators:
       count: null
@@ -160,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

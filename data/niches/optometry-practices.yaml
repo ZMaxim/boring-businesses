@@ -93,6 +93,38 @@ regions:
         note: Back-to-school exam rush in August and larger November-December rush as vision/FSA benefits
           expire; January slower as deductibles reset (Lucid optometry cash-flow guide)
         source_url: https://www.lucid.now/guides/cash-flow-forecasting-for-optometry-practices/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Clinical Media Hub vendor planning guide: new patients reach optometry practices via Google
+          search/profile and reviews, the practice website, referrals from patients and other providers (primary
+          care, pediatricians, co-managing eye surgeons), and vision-plan provider directories where members
+          look for in-network doctors.'
+        source_url: https://clinicalmediahub.com/blog/how-to-get-more-optometry-patients
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical vision-plan provider agreement term or exit notice period was established
+          from opened sources; recredentialing cycles are not contract length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no patient churn/retention rate with period and logo/revenue basis found; nearest proxy
+          is survey data on adults going years without an eye exam, which measures exam lapse, not practice
+          churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: typical days-to-payment was not established from opened sources; nearest proxies are
+          that vision plans pay under each provider agreement for routine exams/materials, medical plans cover
+          medical eye care, and self-pay/contact-lens fitting charges are collected from patients, with no
+          stated lag or amounts on public plan pages.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no payer denial, bad-debt or chargeback evidence for optometry was established from
+          opened sources; vision-plan audits/recredentialing are documented, but their payment-recoupment
+          frequency or size is not quantified.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: 6665
@@ -152,3 +184,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

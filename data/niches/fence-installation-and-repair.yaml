@@ -114,6 +114,37 @@ regions:
         note: Peak demand March-June/summer, lowest December-February; northern installs largely shut down
           with frozen ground, southern winter is workable off-season (FenceCalc seasonal guide)
         source_url: https://fencecalc.co/blog/best-time-to-buy-a-fence-seasonal-guide
+    customer_acquisition:
+      discovery_channels:
+        text: Strive Lead Gen fence guide, using Google Keyword Planner data for Sep 2025-Aug 2026, ranks
+          Google Business Profile/Map Pack first, then pay-per-lead Local Services Ads, paid search, builders/pool
+          companies/property managers, referrals/yard signs and pay-per-lead marketplaces with shared leads
+          (vendor guide basis).
+        source_url: https://www.striveleadgen.com/learn/industries/fencing/
+        label: estimate
+      contract_length:
+        text: 'Per-project written service agreement in All Fence Contractors'' Florida terms: customers signing
+          at their residence may cancel within 3 business days without penalty; after that, deposit refund
+          depends on whether materials were ordered/custom-fabricated (single-operator basis).'
+        source_url: https://allfencecontractors.com/terms-of-service/
+        label: unlabeled
+      churn:
+        text: 'unknown: no US logo or revenue churn series was found for fence installation/repair; repeat
+          repair-to-replacement work is a proxy only and does not measure churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: DoorstepHQ contract guide says typical solo-operator fence contracts use a 25-50% deposit at
+          signing before materials, an optional 25-30% progress payment on larger jobs when posts are set,
+          and final balance on completion day (guide/range basis; state deposit caps can override this).
+        source_url: https://doorstephq.com/blog/fence-installation-contract-for-contractors
+        label: estimate
+      collection_risk:
+        text: DoorstepHQ guide says if a customer refuses the final balance, options include a demand letter,
+          a mechanics lien in most states for unpaid construction work, or small-claims court, and notes late
+          charges of 1.5% per month in many contracts; no incidence rate is given.
+        source_url: https://doorstephq.com/blog/fence-installation-contract-for-contractors
+        label: estimate
   CA:
     operators:
       count: null
@@ -174,3 +205,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -87,6 +87,35 @@ regions:
         level: unknown
         note: 'unknown: no sourced seasonal pattern quantified in sources opened'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Local Google search/map pack and reviews are the main new-client route for general practice,
+          with breeder/rescue/shelter/groomer referrals and lapsed-patient reactivation; emergency/specialty
+          depends more on primary-vet referrals (Foundgrove veterinary marketing guide, vendor).
+        source_url: https://foundgrove.com/blog/how-to-get-more-veterinary-clients
+        label: unlabeled
+      contract_length:
+        text: Per-visit care as default, with optional wellness plans spreading preventive-care cost across
+          the year and pre-committing clients (Foundgrove guide); no standard fixed client contract evidenced.
+        source_url: https://foundgrove.com/blog/how-to-get-more-veterinary-clients
+        label: unlabeled
+      churn:
+        text: 'unknown: no US logo/revenue churn rate with period found in opened sources; nearest proxy is
+          lapsed-patient reactivation, which is not a churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Payment due at time of service is the recommended expectation; 50% deposit for elective/high-cost
+          procedures and third-party financing (CareCredit/Scratchpay) offered upfront (MSB collection-agency
+          guide, 2026).
+        source_url: https://msbureau.com/blog/veterinary-debt-collection-strategies/
+        label: unlabeled
+      collection_risk:
+        text: MSB (collection vendor) states average practice writes off 1-3% of revenue annually, higher
+          in emergency/specialty, mostly self-pay with little pet-insurance coverage; unpaid balances may
+          go to collections at 60-90 days, small claims, or state veterinary liens as last resort.
+        source_url: https://msbureau.com/blog/veterinary-debt-collection-strategies/
+        label: estimate
   CA:
     operators:
       count: 4328
@@ -151,3 +180,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

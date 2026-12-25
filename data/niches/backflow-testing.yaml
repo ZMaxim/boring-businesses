@@ -101,6 +101,34 @@ regions:
         note: Peak spring irrigation season mentioned as high-demand period for gauge availability (Beancount
           bookkeeping guide); annual due-date windows also drive timing
         source_url: http://beancount.io/blog/2026/09/17/backflow-testing-business-bookkeeping-certification-contracts-gauge-calibration-guide
+    customer_acquisition:
+      discovery_channels:
+        text: Utility compliance notices trigger demand; customers find testers via utility approved-tester
+          lists, Google search/Business Profile, property managers, fire-protection and irrigation referrals,
+          renewal reminders, and shared Angi/Thumbtack pay-per-lead for gaps (Prospect Labs guide).
+        source_url: https://prospectlabs.co/backflow-testing-leads/
+        label: unlabeled
+      contract_length:
+        text: 'Annual test cycle; AO Backflow & Fire terms (updated 2026): one-time work ends on completion,
+          recurring work auto-renews for successive equal terms unless 30 days'' non-renewal notice, customer
+          may terminate for convenience on 30 days without early-termination fee.'
+        source_url: https://aobackflowandfire.com/terms
+        label: unlabeled
+      churn:
+        text: 'unknown: no reliable churn rate found; a lead-vendor claim of high annual contract loss from
+          missed follow-up is explicitly warned against by its citer, so it is not promoted as churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: AO Backflow & Fire invoices before work, payment due within 30 days of invoice date, and may
+          require full payment at/before performance.
+        source_url: https://aobackflowandfire.com/terms
+        label: unlabeled
+      collection_risk:
+        text: AO terms allow suspension, maximum lawful interest, immediate-due subsequent invoices, termination
+          and recovery of legal/agency costs on past-due payments; no bad-debt rate evidenced.
+        source_url: https://aobackflowandfire.com/terms
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -163,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

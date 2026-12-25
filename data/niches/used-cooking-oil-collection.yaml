@@ -98,6 +98,40 @@ regions:
         level: unknown
         note: 'unknown: restaurant generation year-round, no sourced seasonal peak/trough found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'DAR PRO/Darling Ingredients vendor FAQ: customers sign up online in about 10 minutes, provide
+          authorized contact and fryer/volume details, and sign a sole-provider service agreement; Eazy Grease
+          vendor FAQ similarly offers phone/online signup under 10 minutes with free container installation
+          the same week. Opened sources show direct/online signup and sales-team setup, not tenders or lead
+          marketplaces.'
+        source_url: https://www.darlingii.com/darpro/faq
+        label: unlabeled
+      contract_length:
+        text: 'Conflicting operator models: Buffalo Biodiesel FAQ states exclusive purchase/sale agreements
+          run 5 years from signing, while Eazy Grease FAQ states it operates month to month with no long-term
+          contracts; DAR PRO requires a sole-provider service agreement but its FAQ does not state the term.'
+        source_url: https://buffalobiodiesel.com/frequently-asked-questions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US account churn/retention rate with period and basis was found in opened
+          sources; contract models conflict (long exclusive vs month-to-month), so churn cannot be inferred
+          from term length alone.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Buffalo Biodiesel FAQ: collector pays the restaurant, up to 4 payouts per year, only on customer
+          request by call/email/fax, paid within 30 days of request; Eazy Grease pays volume/quality-based
+          rebates to qualifying restaurants and same-day payment in its bulk program after weighing/testing.'
+        source_url: https://buffalobiodiesel.com/frequently-asked-questions/
+        label: unlabeled
+      collection_risk:
+        text: 'DAR PRO FAQ: used cooking oil has monetary value and is stolen and resold to local processors/biofuel
+          producers, prompting anti-theft container technology and sole-provider agreements to help prosecute
+          grease theft; Buffalo Biodiesel instructs customers to call police and file theft reports. This
+          is inventory/theft loss risk rather than invoice bad debt.'
+        source_url: https://www.darlingii.com/darpro/faq
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -154,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

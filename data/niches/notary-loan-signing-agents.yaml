@@ -94,6 +94,42 @@ regions:
         note: 'Tied to mortgage/home-buying volume: spring buying surge vs quieter winter months (Capital
           Lending News citing Freddie Mac application patterns)'
         source_url: https://capitallendingnews.com/seasonal-home-buying-patterns-mortgage-rate-changes/
+    customer_acquisition:
+      discovery_channels:
+        text: Notary Training School guide (training-vendor guide, updated 2026) says most new signing agents
+          get first assignments from signing services and platforms (e.g. Snapdocs, SigningOrder, NotaryDash)
+          that dispatch orders from title companies/lenders by text, email or app, often first-come or by
+          rating/proximity, while direct title-company relationships are built later by cold calling and networking;
+          the signing service keeps part of the fee, so work is intermediary-dependent rather than borrower-acquired.
+        source_url: https://notarytrainingschool.com/signing-services-to-join-a-guide-for-notary-signing-agents/
+        label: estimate
+      contract_length:
+        text: 'Select Signings (signing-service vendor page) example: agents join its network as independent
+          contractors, receive signing offers by email/text and choose which assignments to accept — per-assignment
+          work with no stated fixed term or exclusivity in the opened page, not an industry contract survey.'
+        source_url: https://www.selectsignings.com/notaries/
+        label: unlabeled
+      churn:
+        text: 'unknown: no US loan-signing client churn/retention rate with period and logo/revenue basis
+          was found in free public sources; assignment flow from signing services/platforms and later direct
+          title relationships are nearest proxies and are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Notary Training School guide (training-vendor guide, updated 2026) says the signing service
+          pays after the title company confirms receipt of documents, typically within 2-4 weeks, with some
+          services offering faster payment for a small fee; direct title work is presented as higher-paying
+          but no separate direct-payment timing is established there.
+        source_url: https://notarytrainingschool.com/signing-services-to-join-a-guide-for-notary-signing-agents/
+        label: estimate
+      collection_risk:
+        text: 'Signbrief unpaid-invoice playbook (vendor guide) says payment delays from signing services
+          are a leading forum complaint: most US services are described as net-30/net-45 from document receipt,
+          some net-60 or pay-on-funding stretching to 60-90 days, and stalls also come from waiting on title/lender
+          funding, missed AP batches, document issues or a service in financial trouble, with escalation to
+          the title company and small claims as later steps. No non-payment rate is given.'
+        source_url: https://signbrief.com/blog/unpaid-signing-service-invoices
+        label: estimate
   CA:
     operators:
       count: null
@@ -156,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

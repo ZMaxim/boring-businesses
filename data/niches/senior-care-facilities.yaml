@@ -113,6 +113,38 @@ regions:
         note: 'unknown: no sourced seasonal peak/trough pattern found; demand is needs-driven and occupancy
           is reported quarterly'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Families shortlist via referral-advisor calls, Google map pack for 'assisted living near me',
+          directories/state records and AI answers; referral services such as A Place for Mom/Caring.com are
+          paid by communities on move-in, so paid-referral dependence is material (Terrain assisted-living
+          playbook, updated 2026).
+        source_url: https://terrain.so/playbooks/assisted-living-facilities
+        label: unlabeled
+      contract_length:
+        text: 'Month-to-month residency agreement in Elderwood Assisted Living at Wheatfield (NY) sample:
+          resident may terminate with 30 days'' written notice; operator termination generally 30 days and
+          restricted reasons.'
+        source_url: https://www.elderwood.com/MediaUploads/elderwood-assisted-living-wheatfield_alp-admission-agreement.pdf
+        label: unlabeled
+      churn:
+        text: 'Logo/unit basis, monthly: 12 Oaks Senior Living averaged approximately 4 move-outs per 100
+          units per month and 22.5-month average assisted-living length of stay, reported by Senior Housing
+          News in 2026; operator-specific, not an industry churn rate.'
+        source_url: https://seniorhousingnews.com/2026/06/24/senior-living-operators-ready-new-unit-turnover-tactics-to-handle-incoming-demand/
+        label: estimate
+      payment_terms:
+        text: Monthly in advance by the 1st in the Elderwood sample agreement; Terrain notes Medicare generally
+          does not pay assisted-living custodial care and Medicaid help varies by state, with AHCA/NCAL reporting
+          about 17% of residents rely on Medicaid (2026 playbook).
+        source_url: https://www.elderwood.com/MediaUploads/elderwood-assisted-living-wheatfield_alp-admission-agreement.pdf
+        label: unlabeled
+      collection_risk:
+        text: Harris Beach Murtha via JD Supra warns residents falling behind can create mounting bad debt
+          and involuntary discharge/eviction processes under state law; recommends pre-move-in financial screening,
+          deposits/first month processed before admission, payment plans and counsel-led collection.
+        source_url: https://www.jdsupra.com/legalnews/a-balanced-approach-10-key-strategies-4027698/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -174,3 +206,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

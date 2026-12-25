@@ -100,6 +100,39 @@ regions:
         note: No universal slow season; office/school sales dip in holiday periods, summer lifts cold beverages,
           winter shifts to hot drinks, hospitals/warehouses steadier (eVending seasonal trends guide)
         source_url: https://evending.com/blogs/news/seasonal-trends-every-vending-operator-should-watch
+    customer_acquisition:
+      discovery_channels:
+        text: 'Vending Exchange (operator network/vendor): accounts are won first and the contract signed
+          once a business agrees; one route is its network giving operators access to businesses that have
+          asked for vending. No channel shares or paid-lead pricing are stated.'
+        source_url: https://vendingexchange.com/vending-info-for-businesses/how-vending-contracts-work
+        label: unlabeled
+      contract_length:
+        text: 'Vending Exchange, from 20 years'' industry experience: one year renewing automatically with
+          30-day removal notice is described as the standard for ordinary locations, but its Dec 2025-Nov
+          2026 request data found 64% of businesses wanting to replace their vendor said they had no contract
+          and 21% were unsure—a self-selected sample that conflicts with a universal signed-term norm.'
+        source_url: https://vendingexchange.com/vending-info-for-businesses/how-vending-contracts-work
+        label: estimate
+      churn:
+        text: 'unknown: no location-account churn/retention rate with period and logo/revenue basis found;
+          businesses requesting replacement vendors are a self-selected sample without a denominator or period,
+          so they do not establish churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'VendCompass planning guide using published university contracts: shoppers pay at the machine
+          (cash/card sales define the commission base) and operators pay host commission monthly in the examples—by
+          the 10th of the next month in the UT System 2017 model and Stephen F. Austin 2022 contract—while
+          small-site commission timing is as agreed.'
+        source_url: https://vendcompass.com/guides/vending-machine-location-contract
+        label: estimate
+      collection_risk:
+        text: 'VendCompass planning guide: collection risk is mainly commission-basis disputes (gross vs net
+          sales, card fees, refunds), refund handling, and theft/shortages, which the UT System model contract
+          places on the operator; equipment left after term end may be treated as abandoned under that model.'
+        source_url: https://vendcompass.com/guides/vending-machine-location-contract
+        label: estimate
   CA:
     operators:
       count: 756
@@ -159,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

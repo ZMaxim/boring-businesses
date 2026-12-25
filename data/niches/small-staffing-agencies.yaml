@@ -96,6 +96,43 @@ regions:
         note: Q1 seasonal dip after Q4, then Q2 rebound in ASA data; segment peaks vary by client industry
           (EZStaffingFactoring citing ASA 2026)
         source_url: https://ezstaffingfactoring.com/2026-staffing-industry-year-in-review-key-statistics-and-highlights/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Clientflow staffing business-development guide (vendor guide, 2026) says small/mid-sized US
+          staffing firms win clients two ways: direct outreach and referrals to hiring managers who own the
+          work, or managed MSP/VMS programs entered via supplier onboarding, rate cards and compliance; it
+          cites SIA that 57% of staffing buyers used an MSP and North American MSP spend was 90% supplier-funded
+          in 2025, so program fees can come out of supplier margin.'
+        source_url: https://clientflowacquisition.com/articles/staffing-agency-business-development/
+        label: estimate
+      contract_length:
+        text: 'TapTalent US temporary/temp-to-hire staffing agreement template (vendor template): the master
+          agreement runs one year and auto-renews for successive one-year terms unless either party gives
+          30 days'' non-renewal notice, either party may terminate for convenience on 30 days'' notice, and
+          individual assignments are separate orders that the client may end on short notice. Template terms,
+          not a survey of signed agreements.'
+        source_url: https://taptalent.ai/hr-forms-templates/staffing-agreement-template/
+        label: estimate
+      churn:
+        text: 'unknown: no US small-staffing-agency client churn/retention rate with period and logo/revenue
+          basis was found in free public sources; repeat job orders and MSP/VMS supplier-list status in vendor
+          guides are nearest proxies and are not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Dreach guide for small light-industrial staffing firms (vendor advice, published 2026, explicitly
+          not an industry average): ask plants for net 30 from invoice date with weekly invoicing and plan
+          cash on money landing in 35-45 days, while temps are paid weekly; it contrasts large public staffing
+          companies reporting 59-68 days DSO in 2026 and TrueBlue client terms generally 90 days or less.'
+        source_url: https://dreach.ai/guides/how-many-days-should-a-plant-take-to-pay-us
+        label: estimate
+      collection_risk:
+        text: Dreach guide (vendor advice, 2026) treats a net-30 plant client as slipping at 38-49 days and
+          advises adding no new temps at 50-60 days, giving notice and stopping at day 60 if unpaid, because
+          the agency funds weekly temp payroll before the client pays; larger clients asking 45-60 day terms
+          are presented as a cash-risk to price or cap. No bad-debt rate is given.
+        source_url: https://dreach.ai/guides/how-many-days-should-a-plant-take-to-pay-us
+        label: estimate
   CA:
     operators:
       count: 5736
@@ -157,3 +194,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

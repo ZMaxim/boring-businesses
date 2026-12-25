@@ -102,6 +102,47 @@ regions:
         note: Demand shifts with harvest/agricultural cycles and holiday food build, e.g. fall fruit/vegetable
           loading (ColdChain3PL seasonal guide)
         source_url: https://coldchain3pl.com/seasonal-cold-storage-demand-warehousing-strategies/
+    customer_acquisition:
+      discovery_channels:
+        text: Global B2B Group cold-chain partner-selection guide (planning/sourcing guide) describes buyers
+          building a longlist of operators serving their nodes, issuing one structured RFI to candidates,
+          scoring temperature capability, compliance, capacity, network fit, systems and commercials, auditing
+          two or three shortlisted sites, then normalising offers before contracting — tender/RFP-style selection
+          by food producers, distributors and retailers rather than walk-in or lead-platform discovery.
+        source_url: https://globalb2bgroup.com/cold-chain-partner-selection
+        label: estimate
+      contract_length:
+        text: 'Stockrow Americold business profile (public company, named): some customers make fixed commitments
+          to pay for guaranteed warehouse space and production-focused warehouses often operate under long-term
+          fixed-commitment arrangements, while other contracts are short term or lack fixed storage commitments;
+          revenue from fixed commitments was 57% in Q3 2026. No single typical term in years for independent/public
+          refrigerated warehouses is established.'
+        source_url: https://stockrow.com/COLD/business-profile
+        label: unlabeled
+      churn:
+        text: 'Stockrow Americold profile (public company, named): its 25 largest Warehouse segment customers
+          generated 52% of Warehouse segment revenue for the year ended December 31, 2025, and the weighted-average
+          length of relationships with those customers exceeded 35 years, with all top-25 on fixed-commitment
+          contracts in 2026. Top-customer relationship length at one large operator, not an industry logo/revenue
+          churn rate.'
+        source_url: https://stockrow.com/COLD/business-profile
+        label: unlabeled
+      payment_terms:
+        text: 'Syntaqx contract-logistics chapter summarising 2025 annual reports (as of November 2026): Americold
+          (public company, named) billing generally occurs monthly with payment terms generally 0-30 days,
+          under fixed-commitment arrangements for guaranteed space with handling/services on top; Lineage
+          handling is billed transactionally with billing no less frequently than monthly. Large-operator
+          terms, not a small-warehouse survey.'
+        source_url: https://www.syntaqx.com/books/logistics/contract-logistics
+        label: unlabeled
+      collection_risk:
+        text: Syntaqx contract-logistics chapter notes a warehouse storing goods for hire is a bailee under
+          UCC Article 7 with a lien for its charges, and that activity-based month-end billing invites invoice
+          disputes when counts cannot be traced; minimum storage guarantees also limit a terminating customer's
+          exposure to the guarantee amount at Lineage (public company, named). No late-payment or bad-debt
+          rate for cold-storage operators is given.
+        source_url: https://www.syntaqx.com/books/logistics/contract-logistics
+        label: unlabeled
   CA:
     operators:
       count: 269
@@ -160,3 +201,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

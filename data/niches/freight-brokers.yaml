@@ -92,6 +92,39 @@ regions:
         note: Peak late summer-early fall (Aug-Oct retail/holiday stocking) with second holiday push; quieter
           early year (TruckSmarter seasonal freight guide)
         source_url: https://www.trucksmarter.com/blog/seasonal-freight-patterns-insights-for-owner-operators
+    customer_acquisition:
+      discovery_channels:
+        text: 'LegalClarity describes three channels: paid digital load boards (broker subscriptions up to
+          $395/month in its account), direct shipper relationships won mainly by cold-calling shipping/logistics
+          managers and getting on routing guides, and referrals/trade-association networking; new brokers
+          start on boards and mature brokers rely more on direct accounts.'
+        source_url: https://legalclarity.org/how-freight-brokers-get-loads-boards-shippers-and-referrals/
+        label: unlabeled
+      contract_length:
+        text: 'Basis is one operator''s published shipper-broker agreement (Green Freight Logistics): 1-year
+          term, automatic successive 1-year renewals, either party may terminate on 30 days'' written notice
+          with or without cause; spot/board loads are separately per-shipment. Not shown to be a market-wide
+          standard.'
+        source_url: https://www.greenfreightlog.com/shipper-broker-transportation-agreement/
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened US source gave a shipper logo- or revenue-churn rate with a period for small
+          freight brokers; routing-guide/contract presence is not a retention rate and was not promoted to
+          one.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: LegalClarity states most brokers collect from shippers on net-30 terms (30 days after delivery)
+          while carriers expect net-15 or faster, so the broker floats the gap; Green Freight Logistics' own
+          agreement instead requires payment within 15 days of invoice, showing terms vary by account.
+        source_url: https://legalclarity.org/how-freight-brokers-get-loads-boards-shippers-and-referrals/
+        label: unlabeled
+      collection_risk:
+        text: LegalClarity warns extending credit to a slow-paying shipper without a credit check is a fast
+          route to trouble and notes industry tools track days-to-pay; the broker must still pay the carrier,
+          so shipper non-payment leaves the broker exposed (factoring at 1-5% of invoice is used to bridge/collect).
+        source_url: https://legalclarity.org/how-freight-brokers-get-loads-boards-shippers-and-referrals/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -152,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

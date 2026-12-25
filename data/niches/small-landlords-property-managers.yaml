@@ -96,6 +96,38 @@ regions:
         note: 'unknown: monthly rent collection is year-round but leasing/turnover seasonality not sourced
           with a level'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Tellus guide (updated 2026), drawing on California DRE landlord guidance, lists finding candidates
+          via other landlords with similar homes, the NARPM 'Search for a Property Manager' directory of member
+          firms, and real estate agents who handle local rental listings.
+        source_url: https://www.tellusapp.com/resources/passive-income/property-management/finding-a-good-property-manager
+        label: unlabeled
+      contract_length:
+        text: 'Tellus guide (2026) uses Arizona law as a checklist: agreements state a beginning and ending
+          date, automatic renewal requires a reminder at least 30 days before renewal in Arizona, and termination/early-termination-fee
+          terms should be specified; basis is state-law checklist rather than a national typical term.'
+        source_url: https://www.tellusapp.com/resources/passive-income/property-management/finding-a-good-property-manager
+        label: unlabeled
+      churn:
+        text: 'unknown: opened vendor material gave a unit/owner churn range without stating the period or
+          logo/revenue basis clearly enough to cite as annual churn, so no figure is promoted; owner-retention
+          benchmarks from unopened sources were not used.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Tellus guide (2026) says rent/deposits must go to a trust account, neutral escrow or directly
+          to the owner (within three business days under California rules it cites), owners should ask what
+          day each month owner payments go out, and monthly accounting reports/statements are recommended.
+        source_url: https://www.tellusapp.com/resources/passive-income/property-management/finding-a-good-property-manager
+        label: unlabeled
+      collection_risk:
+        text: 'Tellus guide (2026) frames collection risk through metrics owners should request: share of
+          rent collected by the due date, evictions filed relative to homes managed, tenant renewal share,
+          and warning signs such as owner payments consistently late or short or a bounced payment; no bad-debt
+          rate is stated.'
+        source_url: https://www.tellusapp.com/resources/passive-income/property-management/finding-a-good-property-manager
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -156,3 +188,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

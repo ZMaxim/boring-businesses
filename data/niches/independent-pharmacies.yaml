@@ -93,6 +93,41 @@ regions:
         note: Cold/flu season busy period, typically peaking December-February, with higher prescription volume
           and vaccination appointments from September (SingleCare pharmacy flu-season guide, citing CDC)
         source_url: https://www.singlecare.com/blog/how-to-prepare-your-pharmacy-for-cold-and-flu-season/
+    customer_acquisition:
+      discovery_channels:
+        text: 'WSPC cooperative guide drawing on Drug Topics (2019) examples and PBA Health (Mar 2026), explicitly
+          without measured new-patient results: local visibility/signage, patient referral cards, new-resident
+          mailings, community involvement, and Google Business Profile/reviews; a 2021 NCPA-commissioned survey
+          of 1,390 adults found 85% preferred a local pharmacist over mail order. PBM network inclusion/steering
+          also gates access (see payment/collection).'
+        source_url: https://www.wspcrx.com/resources/independent-pharmacy-marketing-ideas-low-budget
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical PBM network agreement term, auto-renewal or termination notice was established
+          from opened sources; nearest proxy is that network agreements/provider manuals govern terms, most
+          independents sign via a PSAO on a take-it-or-leave-it basis, and PBMs may change terms with short
+          notice.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no patient churn/retention rate with period and logo/revenue basis found; pharmacy
+          closures and PBM steering to mail/preferred networks are documented pressures but do not measure
+          an individual pharmacy''s customer churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'How Does This Industry Work summary: each prescription claim is adjudicated in seconds, the
+          patient copay is collected at the counter, and PBM payment follows days or weeks later (remittance
+          shown as weekly to biweekly) with fees netted out.'
+        source_url: https://www.howindustrieswork.com/pharmaceuticals/relationships/pbms-independent-pharmacies
+        label: unlabeled
+      collection_risk:
+        text: 'NCPA February 2024 survey of independent pharmacy owners/managers (about 815 responses): 99%
+          reported reduced point-of-sale reimbursement after the Jan 1, 2024 DIR rule, more than half said
+          plans/PBMs reimbursed below drug acquisition cost on at least 3 of every 10 prescriptions, and 85%
+          said the DIR hangover threatened viability; PBM audits can also recoup payments later.'
+        source_url: https://ncpa.org/sites/default/files/2024-02/Feb2024-DIRsurvey.Exec%20Summary.pdf
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -154,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

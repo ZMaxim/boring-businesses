@@ -97,6 +97,38 @@ regions:
         note: Chiropractic schedule thins in June/July travel (July often slowest), August back-to-school/fall-sports
           bump, January deductible reset and winter injuries (Beyaoshy chiropractic year guide)
         source_url: https://beyaoshy.com/blog/chiropractic-year-fsa-deductibles-snow-and-backpacks
+    customer_acquisition:
+      discovery_channels:
+        text: 'Clinical Media Hub vendor planning guide (chiropractic-specific; physical therapy not separately
+          measured): new patients reach practices via Google search/profile and reviews, the practice website,
+          referrals from patients and other providers (primary care, physical therapists, massage therapists,
+          trainers), and insurance-network directories.'
+        source_url: https://clinicalmediahub.com/blog/how-to-get-more-chiropractic-patients
+        label: estimate
+      contract_length:
+        text: 'unknown: no typical patient or payer contract term/auto-renewal found in opened sources; insurance-network
+          joining requires a contract and credentialing and care plans span multiple visits, but neither source
+          states a term length.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no patient churn/retention rate with period and logo/revenue basis found for chiropractic
+          or physical therapy; care-plan non-completion is discussed qualitatively without a measured rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: when payment is received was not established from opened sources; nearest proxies
+          are cash visit prices, in-network fee schedules, and Medicare claims for covered chiropractic adjustments,
+          with no stated payment lag.'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'APTA Administrative Burden Survey, July-August 2025 (856 respondents, physical therapy): respondents
+          reported an average of 12.9% of filed claims denied, 72.4% of denials appealed and 49.3% of appealed
+          denials overturned; nearly 83% agreed prior authorization had caused patients to abandon treatment.
+          Chiropractic denial rates are not covered.'
+        source_url: https://www.eventleaf.com/Attendee/Attendee/ViewSessionDocument?eId=a96HKEmXJvv6FE2dksWY8Q%3D%3D&sdId=L1Pd1sn8mFsoZdKRylYBFg%3D%3D
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -158,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

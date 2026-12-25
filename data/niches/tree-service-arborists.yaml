@@ -107,6 +107,42 @@ regions:
         note: Busiest April-June and September-October, off-season November-March, with storm-damage spikes
           possible any month and large regional variation (StumpIQ); stronger in northern markets
         source_url: https://www.stumpiq.com/tree-service-busiest-months
+    customer_acquisition:
+      discovery_channels:
+        text: Terrain vendor guide describes homeowner work from Google Business Profile/site, Google Local
+          Services Ads (pay per valid lead), lead marketplaces Angi/HomeAdvisor (shared, up to 4 pros on Angi)
+          and Thumbtack (pay per lead), and referrals; commercial work from HOA/property-manager relationships
+          and approved-vendor lists, city/county vendor registrations and public bids/term contracts, and
+          utility vegetation subcontracts.
+        source_url: https://terrain.so/guides/tree-service-lead-generation
+        label: unlabeled
+      contract_length:
+        text: Terrain vendor guide describes homeowners usually buying one job (removal/pruning/stump grind)
+          with the next job possibly years away, HOA/property-manager accounts on annual inspection/pruning
+          cycles renewing yearly, and cities buying trimming/removal as term contracts via bid; no standard
+          auto-renewal/cancellation rule is stated.
+        source_url: https://terrain.so/guides/tree-service-lead-generation
+        label: unlabeled
+      churn:
+        text: 'unknown: no published churn/retention rate was found in opened sources; nearest proxies are
+          qualitative claims that commercial accounts renew yearly and homeowner repeat value is low/medium
+          without follow-up, neither of which is a measured churn rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: ABC Business vendor template guide (updated December 2026) says many tree services bill homeowners
+          on completion, asking payment when the crew leaves or within a few days, while HOAs/property managers/commercial
+          sites get agreed written terms such as net 30; deposits are described for crane/large jobs, with
+          most small residential jobs carrying no deposit and one-day jobs needing no progress billing.
+        source_url: https://abcbusiness.ai/templates/tree-service-invoice-template/
+        label: unlabeled
+      collection_risk:
+        text: ABC Business vendor template guide (2026) treats late payment through invoice due dates, optional
+          late fees where state law allows and agreed in writing, and past-due reminder escalation; it notes
+          storm/emergency invoices with hours/photos are often sent by homeowners to insurers, creating insurer-documentation
+          dependence, but gives no late-payment or bad-debt rate.
+        source_url: https://abcbusiness.ai/templates/tree-service-invoice-template/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -167,3 +203,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -90,6 +90,39 @@ regions:
         note: Peak revenue spring and summer, heavily weather-dependent; winter significantly slower in northern
           climates, event catering steadier year-round (Stackrows food truck valuation template)
         source_url: https://stackrows.com/templates/valuation/food-truck
+    customer_acquisition:
+      discovery_channels:
+        text: 'OrahMade planning guide: early customers usually come through hosts controlling places with
+          hungry people—breweries, office parks/employers, apartments, farmers markets and festivals—plus
+          private catering hosts; schedules are posted via Google/Yelp/social, and booking platforms such
+          as Roaming Hunger may charge a booking fee and share of sales on some large vending events.'
+        source_url: https://orahmade.com/how-to-start/food-truck/first-customers
+        label: estimate
+      contract_length:
+        text: 'LegalClarity planning guide: private/event work is per-event hire agreement; a common cancellation
+          structure is full deposit forfeiture within often 14-30 days before the event, with partial refund
+          earlier. Recurring host-site terms are not quantified.'
+        source_url: https://legalclarity.org/how-to-fill-out-a-food-truck-hire-form-event-agreement/
+        label: estimate
+      churn:
+        text: 'unknown: no repeat-customer or host-account churn/retention rate with period and logo/revenue
+          basis found; loyalty/text-club advice in planning guides is not a churn measure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'LegalClarity planning guide: for catering contracts a 50% non-refundable deposit is common
+          (some charge a flat booking fee), with the balance due on the event day, within a set number of
+          days after, or in installments as written; at public events guests typically pay individually at
+          the window.'
+        source_url: https://legalclarity.org/how-to-fill-out-a-food-truck-hire-form-event-agreement/
+        label: estimate
+      collection_risk:
+        text: 'LegalClarity planning guide: main collection risks are cancellation/deposit disputes and low
+          foot traffic; minimum sales guarantees typically range $800-$2,000 (citing Washington State Food
+          Truck Association) with the host covering any shortfall, and late-payment penalties must be specified
+          in the form.'
+        source_url: https://legalclarity.org/how-to-fill-out-a-food-truck-hire-form-event-agreement/
+        label: estimate
   CA:
     operators:
       count: null
@@ -152,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

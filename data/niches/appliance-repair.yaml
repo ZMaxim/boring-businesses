@@ -92,6 +92,34 @@ regions:
         note: August busiest, February quietest; Aug 55% busier than Feb, 39.1% of requests May-Aug in 67,657
           requests 2023-2026 (Bozmanfix first-party data, FL/GA)
         source_url: https://bozmanfix.com/when-appliances-break/
+    customer_acquisition:
+      discovery_channels:
+        text: Breakdown-driven Google search/map pack, Google Local Services Ads (pay per lead), shared paid
+          marketplaces Angi/Thumbtack/Networx, plus property-manager/dealer/trade referrals and manufacturer
+          authorized-service dispatches (SmallBizWiz planning guide, 2026).
+        source_url: https://smallbizwiz.io/blog/appliance-repair-leads
+        label: unlabeled
+      contract_length:
+        text: 'Per-job: customer under no obligation to approve repair after diagnosis; approved repair governed
+          by estimate/work order, with <24-hour appointment cancellation possibly charged full service-call
+          fee (Ronin Appliance Repair, Illinois terms).'
+        source_url: https://www.roninappliance.com/terms-conditions
+        label: unlabeled
+      churn:
+        text: 'unknown: no customer churn/retention rate found; repeat/referral pipelines from property managers
+          and dealers are described qualitatively, without a period or logo/revenue basis.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Due immediately on completion in Ronin terms; diagnostic fee due if repair declined, special-order
+          parts may require deposit up to 50% with balance on completion.
+        source_url: https://www.roninappliance.com/terms-conditions
+        label: unlabeled
+      collection_risk:
+        text: 'Chargeback/payment-dispute risk is explicit in Ronin terms: company may submit records to processor/bank/collection
+          agency and suspend warranty on unpaid invoices; no bad-debt rate evidenced.'
+        source_url: https://www.roninappliance.com/terms-conditions
+        label: unlabeled
   CA:
     operators:
       count: 980
@@ -149,3 +177,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

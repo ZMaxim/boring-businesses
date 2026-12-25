@@ -103,6 +103,42 @@ regions:
           while interior work fills November-March; southern/coastal exterior work runs almost year-round
           (Painting Contractor Growth guide)
         source_url: https://www.paintingcontractorgrowth.com/guides/seasonality-slow-season-painting/
+    customer_acquisition:
+      discovery_channels:
+        text: Canvass King vendor planning guide (updated December 2026) lists past customers/old estimates
+          and written referrals first, canvassing streets around jobs and neighborhoods with visible paint
+          failure, yard signs/door hangers, partners (real estate agents, property managers, other trades),
+          Google Business Profile/reviews and photos, then Google Local Services/search ads and bought leads
+          last with a warning leads are often shared.
+        source_url: https://www.canvass-king.com/how-to-get-painting-leads/
+        label: unlabeled
+      contract_length:
+        text: 'Single-operator basis only: Huff Painting Co. (California, terms updated March 2026) contracts
+          per project under a written estimate/contract, requests at least 48 hours'' cancellation notice
+          before the scheduled start with a possible fee for costs incurred, and states no recurring term
+          or auto-renewal; FTC cooling-off cancellation for covered at-home sales is noted in the Canvass
+          King guide but is not cited here as contract length.'
+        source_url: https://huffpainting.co/terms-of-service
+        label: unlabeled
+      churn:
+        text: 'unknown: no published customer churn/retention rate for US residential painting contractors
+          was found in opened sources; repaint/repeat cycles and referrals are discussed qualitatively, but
+          they are not a churn measure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Single-operator basis only: Huff Painting Co.''s terms (March 2026) provide for a deposit before
+          work as specified in the estimate/contract, progress payments on larger projects by contract milestones,
+          and final payment due on satisfactory completion and final walk-through.'
+        source_url: https://huffpainting.co/terms-of-service
+        label: unlabeled
+      collection_risk:
+        text: 'Single-operator basis only: Huff Painting Co.''s terms impose a 1.5% per month late fee (or
+          California maximum if less) on balances past 30 days due, and reserve suspension/termination, mechanics''
+          lien filing under California law, and recovery of attorney''s fees/collection costs for non-payment;
+          no industry late-payment rate is given.'
+        source_url: https://huffpainting.co/terms-of-service
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -162,3 +198,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

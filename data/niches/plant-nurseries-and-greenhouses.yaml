@@ -96,6 +96,40 @@ regions:
         note: Spring (typically March-May) often delivers 40%-60%+ of annual revenue for traditional garden
           centers; winter is the trough (RetailHardHat opening guide)
         source_url: https://retailhardhat.com/garden-center-plant-nursery-opening-guide/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Eagle Creek Nursery and Landscape 2024 customer survey (65 respondents, single US operator,
+          check-all-that-apply): referral/word of mouth 69.23%, Google Search 56.92%, social media 10.77%;
+          asked how they learned of Eagle Creek specifically, referral/word of mouth 43.08%, drive-by 23.08%,
+          online search 16.92%. Retail basis only; wholesale trade discovery not measured.'
+        source_url: https://eaglecreekstrategy.element212.com/wp-content/uploads/2024/07/Eagle-Creek-Customer-Survey-2024.pdf
+        label: unlabeled
+      contract_length:
+        text: 'Pinelands Nursery wholesale policies example: no standing purchase term stated; trade account
+          required, quotes valid 30 days and do not reserve plants, orders taken for current season only (spring
+          from Jan 1, fall from Jul 1) and canceled if not picked up/delivered within season, custom-grown
+          orders non-cancelable once growing starts. One wholesale operator example.'
+        source_url: https://www.pinelandsnursery.com/pages/policies
+        label: unlabeled
+      churn:
+        text: 'unknown: no US nursery/greenhouse customer churn or retention rate with period and logo/revenue
+          basis was found; repeat seasonal retail shopping and trade accounts are nearest proxies and are
+          not promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Pinelands Nursery wholesale policies example: payment due at shipment or pickup, first orders
+          always paid at shipment/pickup, established-credit customers may qualify for Net 30 from invoice,
+          large advance orders over $5,000 and 60+ days out may require 25% non-refundable deposit. One wholesale
+          operator example; retail is pay-at-purchase in the same model.'
+        source_url: https://www.pinelandsnursery.com/pages/policies
+        label: unlabeled
+      collection_risk:
+        text: 'Pinelands Nursery wholesale policies example: past-due balances charged 1.5%/month (18% annually),
+          account returns to pay-at-shipment/pickup until current, customer liable for collection agency/attorney/court
+          costs if sent to collections, $50 returned-check fee; contractual evidence, not a bad-debt rate.'
+        source_url: https://www.pinelandsnursery.com/pages/policies
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -156,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

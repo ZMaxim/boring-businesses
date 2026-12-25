@@ -91,6 +91,36 @@ regions:
         note: Spring peak (coats, formalwear, proms, weddings, wardrobe change); July/summer weaker as customers
           travel and wear lighter clothing (SocCash seasonality section)
         source_url: https://www.soccash.com/business-entrepreneurship/cost-dry-cleaning-profit-margins/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Silver Path Marketing vendor planning guide: proximity/reliability and pickup-delivery convenience
+          drive choice; Google Business Profile and Google reviews are described as the primary trust signal
+          for new customers, with first visits often from people who moved or lack a local cleaner. No channel
+          shares are given.'
+        source_url: https://silverpathmarketing.com/blog/dry-cleaning-marketing
+        label: estimate
+      contract_length:
+        text: 'unknown: no public US source found stating a typical consumer contract term or auto-renewal;
+          nearest proxy is one operator''s pickup-cancellation terms, which do not establish an industry term.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no customer churn/retention rate with period and logo/revenue basis found; nearest
+          proxy is a vendor guide''s anecdotal claim that trusting customers stay years or decades, without
+          a measured rate.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'E-Laundry USA/Aristocrat Cleaners'' own US terms (single operator, not industry-wide): payment
+          is due upon delivery or pickup, or as otherwise agreed in writing.'
+        source_url: https://www.e-laundryusa.com/terms
+        label: unlabeled
+      collection_risk:
+        text: 'E-Laundry USA/Aristocrat Cleaners'' own US terms (single operator): accounts 30 days past due
+          incur a 3.5% invoice fee and accounts 90 days past due are turned over to a collection agency with
+          an additional 25% fee; unclaimed items may be donated/disposed of.'
+        source_url: https://www.e-laundryusa.com/terms
+        label: unlabeled
   CA:
     operators:
       count: 2115
@@ -151,3 +181,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

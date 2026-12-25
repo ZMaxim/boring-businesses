@@ -97,6 +97,35 @@ regions:
         note: Season roughly late spring to early fall / Apr-Oct in most of US, sealer needs warm dry weather;
           little/no winter income in cold climates (Honestly Profitable)
         source_url: http://honestlyprofitable.com/businesses/sealcoating-business/
+    customer_acquisition:
+      discovery_channels:
+        text: Commercial work via property-management companies, HOA/condo boards, direct commercial owners,
+          municipal/institutional bidding and GCs, won by proposals/relationships; residential via search
+          ads and neighbourhood visibility (Scavi Company paving guide).
+        source_url: https://scavicompany.com/blog/paving-and-asphalt-leads/
+        label: unlabeled
+      contract_length:
+        text: Per-project proposals/contracts; sealcoating repeats on a 2-3 year cycle and restriping periodically,
+          so repeat work is cycle-driven rather than a stated auto-renewing term (Scavi Company guide).
+        source_url: https://scavicompany.com/blog/paving-and-asphalt-leads/
+        label: unlabeled
+      churn:
+        text: 'unknown: no churn/retention rate found; nearest proxy is the multi-year sealcoat repeat cycle
+          and multi-property management relationships, neither measures logo or revenue churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Residential same-day pay balanced against commercial Net-30; Sealcoat Guru operator guide (2026)
+          says corporate Net-30 often runs 38-50 real days after AP packet approval and recommends 35-40%
+          mobilization deposit on commercial jobs >$3,000.
+        source_url: https://thesealcoatguru.com/blog/managing-net-30-commercial-invoices-without-going-broke/
+        label: estimate
+      collection_risk:
+        text: Slow commercial receivables can trap cash while materials/payroll are due; guide advises day-15/28/32
+          follow-up, 1.5% monthly late fee at day 45 where written, and checking state mechanic's-lien windows
+          (often 30-90 days for preliminary notice).
+        source_url: https://thesealcoatguru.com/blog/managing-net-30-commercial-invoices-without-going-broke/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -156,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

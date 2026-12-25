@@ -103,6 +103,38 @@ regions:
           quiet ordinary winter weekdays; grooming peaks Halloween-New Year (Coast2Coast pet-boarding funding
           guide, 2026)
         source_url: https://www.coast2coastfastfunding.com/blog/business-funding-for-pet-boarding-companies
+    customer_acquisition:
+      discovery_channels:
+        text: 'Marketplaces plus direct Google/social/referrals: BooknBuddy (pet-care software vendor, updated
+          Dec 2026) notes owners search Rover for sitters/boarders (20% US sitter fee, 11% owner fee listed
+          Dec 2026), while direct operators build demand via Google listing, local groups, social media and
+          referrals from vets/groomers/trainers; grooming-specific shares not given.'
+        source_url: https://www.booknbuddy.com/blog/how-to-leave-rover-start-independent-pet-care-business.html
+        label: unlabeled
+      contract_length:
+        text: 'Per stay/visit for boarding/grooming, prepaid packs or monthly memberships for daycare: RapidCents
+          (payments vendor) describes daycare memberships renewing monthly on stored card and prepaid day
+          packs, with amount, billing date, cancellation notice and unused-day rules set in the operator''s
+          written terms; no standard notice period found.'
+        source_url: https://rapidcents.com/industries/pet-services
+        label: unlabeled
+      churn:
+        text: 'unknown: no grooming/boarding/daycare customer churn rate on a stated period and logo/revenue
+          basis was found in opened sources; marketplace repeat-booking claims were not promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Deposit at booking, balance at pickup; daycare prepaid/monthly: RapidCents (payments vendor)
+          describes boarding deposits credited to the final bill, balance/add-ons/tip at pickup, grooming
+          paid at collection, and daycare packs paid once or memberships billed monthly.'
+        source_url: https://rapidcents.com/industries/pet-services
+        label: unlabeled
+      collection_risk:
+        text: 'Chargebacks and failed renewals: RapidCents (payments vendor) notes clients who forgot a no-show/late-cancel
+          policy may file chargebacks, add-on disputes occur at grooming checkout, and monthly daycare renewals
+          sometimes fail on replaced cards; no loss rate given.'
+        source_url: https://rapidcents.com/industries/pet-services
+        label: unlabeled
   CA:
     operators:
       count: 5749
@@ -164,3 +196,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -111,6 +111,38 @@ regions:
         level: unknown
         note: 'unknown: no sourced seasonal demand pattern found for window-treatment installation specifically'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Franchise marketing (Budget Blinds, citing its 2026 FDD): franchisees generate sales via local
+          digital marketing, online reviews, customer communications, home shows and word-of-mouth referrals,
+          plus trade relationships with designers, remodelers, builders and property managers; this is franchise-system
+          evidence, not an independent-operator channel mix.'
+        source_url: https://franchise.budgetblinds.com/blog/how-can-a-window-coverings-business-grow-beyond-the-first-project/
+        label: unlabeled
+      contract_length:
+        text: 'Per-project, no recurring term in one Georgia operator''s terms (Blind Pros of GA): quote accepted
+          per order, cancellable before products are ordered from the manufacturer for a refund minus 10%
+          processing fee; once ordered, custom-product deposits are non-refundable. Budget Blinds franchise
+          material likewise describes a project-based, non-recurring purchase.'
+        source_url: https://blindprosga.com/terms-of-service/
+        label: unlabeled
+      churn:
+        text: 'unknown: no churn/retention rate was found; purchases are project-based and not on a recurring
+          schedule, so repeat-project and referral rates would be the nearest proxy but were not quantified
+          in opened sources.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'One Georgia operator''s terms (Blind Pros of GA): 50% deposit on quote acceptance to start
+          the order, remaining 50% due on completion of installation unless otherwise agreed in writing.'
+        source_url: https://blindprosga.com/terms-of-service/
+        label: unlabeled
+      collection_risk:
+        text: 'One Georgia operator''s terms (Blind Pros of GA): accounts not paid in full within 30 days
+          of invoice may incur a late fee of 1.5% per month (18% annually) or the legal maximum; custom deposits
+          are non-refundable once ordered, limiting cancellation loss. No bad-debt rate was found.'
+        source_url: https://blindprosga.com/terms-of-service/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -170,3 +202,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

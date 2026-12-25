@@ -91,6 +91,36 @@ regions:
         note: US tattoo search interest peaks June-July and troughs October-November, about a quarter to a
           third below summer peak in November (Anton Gubin analysis of Google Trends, Dec 2021-Dec 2026)
         source_url: https://antongubin.com/blog/tattoo-slow-season
+    customer_acquisition:
+      discovery_channels:
+        text: 'Google search/maps, Instagram portfolios, walk-ins and referrals: Captivite (vendor marketing
+          guide, 2026) lists ''tattoo shop near me'' Google Business Profile, per-artist Instagram portfolios,
+          flash days/walk-ins, reviews and client/local-business referrals as the client sources; no channel
+          shares given.'
+        source_url: https://captivite.com/blog/how-to-get-tattoo-clients
+        label: unlabeled
+      contract_length:
+        text: 'unknown: no typical customer contract term was found; per-session and multi-session custom
+          work with transferable deposits is a proxy, not a standard term/cancellation contract.'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: no tattoo-studio customer churn/retention rate on a stated period and logo/revenue
+          basis was found in opened sources; repeat/collector behaviour is not a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Deposit at booking, balance on completion: Reserving (booking-software vendor) gives typical
+          US deposit ranges of $50-$200, roughly 20%-30% of quoted price, taken off the final bill, usually
+          non-refundable but transferable within the notice window.'
+        source_url: https://reserving.ai/tattoo-booking-software
+        label: estimate
+      collection_risk:
+        text: 'Unpaid holds/no-shows are the evidenced risk: Reserving (vendor) claims half of informally
+          ''held'' slots never get paid for and that deposits are kept on late cancel/no-show under stated
+          policy; no chargeback/bad-debt rate was found.'
+        source_url: https://reserving.ai/tattoo-booking-software
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -148,3 +178,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

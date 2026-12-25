@@ -97,6 +97,38 @@ regions:
         note: Most CSAs run late spring through early fall, roughly June-October, with weekly harvest boxes;
           winter is off-season for most regions (US Farm Trail CSA guide)
         source_url: https://www.usfarmtrail.com/learn/csa-community-supported-agriculture
+    customer_acquisition:
+      discovery_channels:
+        text: 'LocalHarvest (directory operator, July 2009 newsletter, dated): national directory of direct-market
+          farms/farmers markets searchable by zip/map, says many farms find it the most effective way for
+          new customers to find them and that word of mouth was the primary way new members found LocalHarvest
+          itself; basis is directory self-description, not a current channel-share survey.'
+        source_url: https://help.localharvest.org/hc/en-us/articles/235781507-Everything-You-Ever-Wanted-to-Know-about-LocalHarvest
+        label: unlabeled
+      contract_length:
+        text: 'Illinois Extension: CSA is a subscription-based farm share for a season of food, often weekly
+          pickup/delivery, with seasonal (often summer, increasingly winter), set-dollar and multi-farm variants;
+          commitment is the season/share, not an auto-renewing multi-year term in this description.'
+        source_url: https://extension.illinois.edu/food/csa-community-supported-agriculture
+        label: unlabeled
+      churn:
+        text: 'LocalHarvest/Lehigh University/University of Maryland survey of 850+ CSA farmers reported May
+          2013: member retention 2011-2012 was >75% for 41% of farms, 50-75% for about 30%, and <50% for about
+          30% (logo/member basis, season-to-season, self-reported distribution, not a single mean churn rate).'
+        source_url: https://www.localharvest.org/blog/lh/entry/newsletter-20130521
+        label: unlabeled
+      payment_terms:
+        text: 'Illinois Extension: members subscribe and pay upfront for a season of food; set-dollar shares
+          are paid at the beginning of the season and drawn down to $0 by season end. Installment variants
+          exist in other sources but are not quantified here.'
+        source_url: https://extension.illinois.edu/food/csa-community-supported-agriculture
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no US CSA/direct-sales late-payment, installment-default or bad-debt rate was found
+          in free public sources; upfront season payment is the nearest proxy for reduced receivables exposure
+          and is not promoted to a collection-risk figure.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -159,3 +191,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

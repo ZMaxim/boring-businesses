@@ -96,6 +96,38 @@ regions:
         note: September-November peak for print demand from trade shows, holiday marketing and year-end campaigns
           (ParcelPuffin print-shop calendar); client mix drives peaks
         source_url: https://blog.parcelpuffin.com/print-shop-content-calendar-april-peak-season/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Planning guide (DataLatte, 2026): Google Business Profile/branded local search win most low-cost
+          quote requests and walk-in/near-me jobs, paid search wins high-intent B2B enquiries (about $121
+          per enquiry at LocaliQ 2026 Business Services benchmarks), referrals and past-customer email drive
+          one-offs/reorders, and direct outreach builds repeat B2B accounts.'
+        source_url: https://datalatte.pro/blog/marketing-for-sign-and-print-shops
+        label: estimate
+      contract_length:
+        text: 'Per-job basis in vendor guide (AMZE Studio, 2026): each job runs on a signed quote/approved
+          proof with deposit and milestone terms; repeat business customers may instead be invoiced on completion
+          under agreed terms. No recurring contract term was established.'
+        source_url: https://www.amzestudio.com/guides/sign-shop-deposits-progress-billing/
+        label: estimate
+      churn:
+        text: 'unknown: no print/sign-shop customer churn/retention rate with period and logo or revenue basis
+          was found; repeat B2B reorder accounts are the nearest proxy and were not quantified as retention.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Vendor guide (AMZE Studio, 2026): small jobs full payment on order or at pickup; standard jobs
+          about half deposit with balance on completion; large jobs deposit plus progress payments with final
+          payment on installation; repeat accounts invoiced on completion on agreed terms.'
+        source_url: https://www.amzestudio.com/guides/sign-shop-deposits-progress-billing/
+        label: estimate
+      collection_risk:
+        text: 'Vendor guide (AMZE Studio, 2026): custom work has no resale value if the customer walks away,
+          deposits reduce unpaid-balance risk, and late progress payments are handled by pausing the next
+          stage where terms allow; most late payments are described as forgotten rather than refused. No bad-debt
+          rate was found.'
+        source_url: https://www.amzestudio.com/guides/sign-shop-deposits-progress-billing/
+        label: estimate
   CA:
     operators:
       count: null
@@ -153,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

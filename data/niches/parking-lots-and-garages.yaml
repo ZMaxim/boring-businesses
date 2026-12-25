@@ -91,6 +91,40 @@ regions:
         note: Downtown commercial weekday occupancy 10%-20% lower in summer; retail/holiday and event surges
           Nov-Dec and holiday weekends; airport peaks holiday travel (Parking Professional seasonal planning)
         source_url: https://parkingprofessional.com/operations/parking-operations-seasonal-planning/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Parking Professional comparison (updated 2026) says drivers find facilities through app search/discovery
+          rather than driving until they find a sign: SpotHero is a reservation/discovery marketplace for
+          daily, event and monthly rates, ParkMobile is session-based pay-by-phone, and ParkWhiz/Arrive embeds
+          inventory in navigation, airline, hotel and ticketing apps; app transactions typically carry 5-15%
+          commission, i.e. paid distribution.'
+        source_url: https://parkingprofessional.com/technology/parking-mobile-app-comparison/
+        label: estimate
+      contract_length:
+        text: Legacy Parking Company monthly parking agreement runs to the end of the month and continues
+          month-to-month until canceled by either party, with cancellations effective at month-end and 30
+          days' written notice required; basis is one operator's published agreement, covering monthly parkers
+          rather than transient parking.
+        source_url: https://thepinnaclebuilding.com/pdf/MonthlyParkingAgreement7-25.pdf
+        label: unlabeled
+      churn:
+        text: 'unknown: no opened source gave a US monthly-parker or facility-client churn/retention rate
+          with period and basis; month-to-month cancellability in operator agreements is the nearest proxy
+          and is not promoted to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Legacy Parking agreement requires monthly fees paid in full in advance by the 1st day of each
+          calendar month, with automated collection on the 1st business day and a credit card on file for
+          individual accounts.
+        source_url: https://thepinnaclebuilding.com/pdf/MonthlyParkingAgreement7-25.pdf
+        label: unlabeled
+      collection_risk:
+        text: Legacy Parking agreement imposes a late fee up to $35 after the 5th, allows immediate revocation
+          of parking privileges if not paid in full by the 5th, charges $35 on returned payments, and terminates
+          privileges if a returned instrument is not cured within 10 days of notice; no bad-debt rate is stated.
+        source_url: https://thepinnaclebuilding.com/pdf/MonthlyParkingAgreement7-25.pdf
+        label: unlabeled
   CA:
     operators:
       count: 391
@@ -153,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

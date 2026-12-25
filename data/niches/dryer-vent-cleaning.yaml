@@ -105,6 +105,34 @@ regions:
         note: 'unknown: no sourced seasonal peak/trough pattern found; often sold as off-season filler for
           chimney/HVAC trades'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Google Business Profile/reviews and word of mouth, then annual re-booking reminders; operator
+          account from Vent Pro NYC owner (12 years, Brooklyn) in VentCRM guide updated 2026 — anecdotal/single-operator
+          basis.
+        source_url: https://ventcrm.com/blog/how-to-start-a-dryer-vent-cleaning-business
+        label: unlabeled
+      contract_length:
+        text: Per-visit yearly service with re-booking reminder ~30 days before due at Vent Pro NYC; no fixed
+          customer term stated, online booking deposit credited to invoice (VentCRM operator guide, 2026).
+        source_url: https://ventcrm.com/blog/how-to-start-a-dryer-vent-cleaning-business
+        label: unlabeled
+      churn:
+        text: 'unknown: no churn/retention rate found; yearly re-booking is described qualitatively by one
+          operator without a retention percentage or period basis.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Vent Pro NYC takes $50 non-refundable Stripe deposit on online bookings credited to invoice (2026
+          operator guide)
+        source_url: https://ventcrm.com/blog/how-to-start-a-dryer-vent-cleaning-business
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no bad-debt/late-payment/chargeback evidence found in opened sources; deposit-on-booking
+          and pay-on-completion terms suggest collection is front-loaded, but no rate or dispute evidence
+          was sourced.'
+        source_url: null
+        label: unknown
   CA:
     operators:
       count: null
@@ -162,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

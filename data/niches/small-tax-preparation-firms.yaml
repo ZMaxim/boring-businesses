@@ -93,6 +93,44 @@ regions:
         note: 64% of gross revenue Feb-Apr, 21% May-Oct, 15% Nov-Jan for NATP respondents (2025 NATP Fee Study
           via Christoph Olivier summary)
         source_url: https://christopholivierconsulting.com/how-many-clients-does-a-tax-preparer-have/
+    customer_acquisition:
+      discovery_channels:
+        text: PulseRevOps tax-prep go-to-market playbook (planning guide for 2027) says independent shops'
+          main acquisition channels are referral bounties paid to existing clients, local search/Google Business
+          Profile for 'tax preparer near me' searches, and storefront physical presence/signage driving walk-ins,
+          with prior-year client reactivation each January; paid search is presented as narrow and expensive
+          relative to ticket size.
+        source_url: https://pulserevops.com/go-to-market-playbooks/gp0344
+        label: estimate
+      contract_length:
+        text: 'MannyPay tax-preparer payment guide (merchant-services vendor guide, 2026) describes a per-engagement
+          model: a signed engagement letter and fee disclosure plus e-file authorization for the return being
+          prepared/filed, with the fee covering preparation rather than IRS acceptance or a refund amount;
+          no multi-year client contract term is described, and clients are re-won each season.'
+        source_url: https://www.mannypay.io/beyond-the-swipe/industries/professional-services/tax-preparer-fees-refund-transfers-vs-collecting-payment-upfront/
+        label: estimate
+      churn:
+        text: 'unknown: no measured US small-tax-preparation client churn/retention rate with period and logo/revenue
+          basis was found in free public sources; the nearest proxy is a planning-guide annual retention target
+          for independent storefronts, which is a target rather than observed retention and is not promoted
+          to a churn figure.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'MannyPay guide (merchant-services vendor guide, 2026): preparers either collect the fee at
+          time of service by card, ACH, cash or check before e-filing (card deposits typically land within
+          a few business days), or use a refund-transfer bank product where the client pays nothing at the
+          counter and the bank deducts the preparation fee from the refund after the IRS releases it, for
+          an extra bank fee.'
+        source_url: https://www.mannypay.io/beyond-the-swipe/industries/professional-services/tax-preparer-fees-refund-transfers-vs-collecting-payment-upfront/
+        label: estimate
+      collection_risk:
+        text: 'MannyPay guide (merchant-services vendor guide, 2026): with refund transfers the fee may arrive
+          late, short or not at all if the return is rejected, the client switches preparers, or the refund
+          is reduced by an offset for other debts; upfront card payment instead carries chargeback risk, ACH
+          returned payments, and checks may bounce. No unpaid-fee rate is given.'
+        source_url: https://www.mannypay.io/beyond-the-swipe/industries/professional-services/tax-preparer-fees-refund-transfers-vs-collecting-payment-upfront/
+        label: estimate
   CA:
     operators:
       count: 4371
@@ -154,3 +192,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

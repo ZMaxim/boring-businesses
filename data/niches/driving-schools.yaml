@@ -95,6 +95,39 @@ regions:
         note: Search demand peaks March and June-July for summer lessons, slow September and November-December
           (Beyaoshy analysis of Google Keyword Planner US searches, Oct 2025-Sep 2026)
         source_url: https://beyaoshy.com/industries/driving-schools
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: no US-specific driving-school discovery channel share (Google/search, referrals, schools,
+          paid leads) was found in free public sources; non-US learner surveys and generic local-business
+          review data are nearest proxies and are not promoted to a US channel claim.'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'Master Driving School Chicago example: individual lessons are no-commitment pay-as-you-go,
+          while 3-5 class packages expire 3 months from purchase, late cancellation/no-show counts as a used
+          lesson, packages non-refundable but transferable for a $25 fee within the expiration period. One
+          operator example.'
+        source_url: https://masterdrivingschoolchicago.com/en/programs/driving-classes
+        label: unlabeled
+      churn:
+        text: 'unknown: no US driving-school student churn/retention rate with period and logo/revenue basis
+          was found; course completion/licensing is a one-time outcome and package expiry is the nearest proxy,
+          not promoted to churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Master Driving School Chicago example: individual lessons paid at time of service, package
+          pricing requires full payment upfront at purchase, and no installment plans are offered. One operator
+          example.'
+        source_url: https://masterdrivingschoolchicago.com/en/programs/driving-classes
+        label: unlabeled
+      collection_risk:
+        text: 'Master Driving School Chicago example: packages are stated non-refundable, no-shows/unconfirmed
+          lessons forfeit the full lesson fee, and upfront package payment is required, although the same
+          page says refunds are evaluated case-by-case; refund/forfeiture protection evidence, no chargeback
+          or bad-debt rate given.'
+        source_url: https://masterdrivingschoolchicago.com/en/programs/driving-classes
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -157,3 +190,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

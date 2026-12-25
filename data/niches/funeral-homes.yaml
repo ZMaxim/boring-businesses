@@ -95,6 +95,39 @@ regions:
         note: 'Deaths peak in winter: December-February about 15% higher per day than June-August, January
           busiest month each year 2023-2025 (ObituaryMonitor/CDC data via Kaggle dataset summary)'
         source_url: https://www.kaggle.com/datasets/obituarymonitor/us-obituary-seasonality-by-state-and-county
+    customer_acquisition:
+      discovery_channels:
+        text: 'Prior relationship, price/online research and hospice/community referrals: Johnson Consulting''s
+          summary of NFDA''s Consumer Awareness and Preferences Survey reports 16% chose by prior relationship
+          in 2025 (down from 27% in 2012), price was leading factor at 18%, 29% completed arrangements entirely
+          online in 2025, and hospice partnerships were highlighted.'
+        source_url: https://www.johnsonconsulting.com/nfda-survey/
+        label: unlabeled
+      contract_length:
+        text: 'At-need is per service; preneed runs until death/maturity: Service Corporation International''s
+          2024 10-K (public company) defines preneed maturity as delivery/performance typically at death,
+          and cancellation may be requested by the customer or initiated for failure to comply with payment
+          terms, with refunds governed by state law.'
+        source_url: https://www.sec.gov/Archives/edgar/data/89089/000008908925000011/sci-12312024x10k.pdf
+        label: unlabeled
+      churn:
+        text: 'unknown: no funeral-home customer/preneed-contract churn or cancellation rate on a stated basis
+          was established from opened sources; declining prior-relationship choice is not churn.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'At-need due at delivery/performance; preneed may be extended-term or insurance-funded: SCI''s
+          2024 10-K says atneed payment is generally due when merchandise is delivered/services performed,
+          preneed contracts may have extended payment terms with financing charges, and insurance-funded preneed
+          proceeds are reflected when funerals are performed.'
+        source_url: https://www.sec.gov/Archives/edgar/data/89089/000008908925000011/sci-12312024x10k.pdf
+        label: unlabeled
+      collection_risk:
+        text: SCI (public company, 2024 10-K) reported atneed funeral receivables of $35.950m with $1.558m
+          credit-loss reserve at Dec 31, 2024 and $4.257m funeral trade write-offs in 2024; receivables generally
+          past due after 30 days and trade receivables fully reserved at 180 days delinquent.
+        source_url: https://www.sec.gov/Archives/edgar/data/89089/000008908925000011/sci-12312024x10k.pdf
+        label: unlabeled
   CA:
     operators:
       count: 2598
@@ -154,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -93,6 +93,40 @@ regions:
         note: Material flow/prices typically firmer spring-early summer with construction, softest late Dec-Jan;
           commodity moves can override (MetalsWiki; conflicting price-series evidence noted in other sources)
         source_url: https://metalswiki.com/what-time-of-year-are-scrap-metal-prices-highest/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Keystone digital-marketing vendor guide: walk-in sellers find yards via urgent Google/phone
+          searches and Google Business Profile hours/prices/accepted metals, while industrial accounts (manufacturers,
+          fabricators, contractors, demolition crews) search less often, compare yards, and look for container/roll-off
+          service, pickup schedules and paperwork; industrial accounts are also found through referrals rather
+          than road signage.'
+        source_url: https://keystonedigitalmarketing.com/scrap-yard-metal-recycling-marketing/
+        label: unlabeled
+      contract_length:
+        text: 'How Does This Industry Work ferrous scrap contract guide: US mill-processor arrangements are
+          set at a monthly settlement, with monthly tonnage committed for that month and price agreed for
+          the month (sometimes index-linked); walk-in/spot sales are per-load transactions rather than term
+          contracts.'
+        source_url: https://www.howindustrieswork.com/steel-metals/contracts/ferrous-scrap-purchase-contract
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US churn/retention rate for scrap-yard sellers or industrial accounts
+          with period and basis was found in opened sources; walk-in supply is spot/price-driven and industrial
+          tonnage varies with production, neither of which is a reported churn metric.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'How Does This Industry Work guide: mill payment to processors is commonly net 15 to 45 days
+          after receipt and weighing at the mill scale; ISRI/ReMA contract guidelines give examples of net
+          30 days after shipment and net 15 days after mill receipt and require explicit payment terms.'
+        source_url: https://www.howindustrieswork.com/steel-metals/contracts/ferrous-scrap-purchase-contract
+        label: estimate
+      collection_risk:
+        text: 'How Does This Industry Work guide: mills inspect loads and can downgrade or reject non-conforming
+          material, with weight deductions for dirt/attachments and rejection/suspension for prohibited items,
+          so settlement can be reduced or withheld on quality grounds; no bad-debt rate was found.'
+        source_url: https://www.howindustrieswork.com/steel-metals/contracts/ferrous-scrap-purchase-contract
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -155,3 +189,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

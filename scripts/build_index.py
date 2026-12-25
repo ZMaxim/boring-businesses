@@ -20,9 +20,12 @@ CHECKS = ["unglamorous", "needed_not_wanted", "steady_demand",
           "physical_local_recurring_or_compliance", "run_by_operators"]
 ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup_capex",
                 "working_capital", "owner_earnings", "sale_multiple"]
+ACQ_FIELDS = ["discovery_channels", "contract_length", "churn", "payment_terms",
+              "collection_risk"]
 COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
            "operator_label", "skills", "buyer", "regulation", "recurring_revenue",
            "software_saturation", "economics_filled", "seasonality",
+           "customer_acquisition_filled",
            "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
 
 
@@ -54,6 +57,10 @@ def flatten(d, region, block):
                                 if block["economics"][m]["label"] != "unknown")
                             + (1 if block["economics"]["seasonality"]["level"] != "unknown" else 0),
         "seasonality": block["economics"]["seasonality"]["level"],
+        # Coverage only (0-5 fields with evidence), like economics_filled.
+        "customer_acquisition_filled": sum(
+            1 for m in ACQ_FIELDS
+            if block["customer_acquisition"][m]["label"] != "unknown"),
         "boring_verdict": d["boring"]["verdict"],
         "subreddits": "; ".join(s["name"] for s in d.get("subreddits", [])),
         "file": f"data/niches/{d['slug']}.yaml",

@@ -96,6 +96,41 @@ regions:
         note: US peak July RevPAR highest, January trough; Jersey Shore Aug occupancy ~75% vs <30% Oct example
           (AirDNA seasonality, 2026); ski markets winter peak
         source_url: https://www.airdna.co/blog/short-term-rentals-reshaping-seasonality-trends
+    customer_acquisition:
+      discovery_channels:
+        text: the regiSTR marketplace guide (2026) says owners source managers through local STR-specific
+          real estate agent referrals, the Vacation Rental Management Association directory, referral/vouch-based
+          market platforms, general web search, and reference checks with current clients.
+        source_url: https://theregistr.co/blog/how-to-hire-str-property-manager
+        label: unlabeled
+      contract_length:
+        text: the regiSTR guide (2026) calls contract terms of six to twelve months with clear renewal and
+          termination provisions the industry standard, and describes a fair termination clause as 60-90 days'
+          written notice with no penalty beyond fees for completed bookings, versus auto-renewing agreements
+          with early-exit fees.
+        source_url: https://theregistr.co/blog/how-to-hire-str-property-manager
+        label: estimate
+      churn:
+        text: RapidEye compilation (2026) of broker/buyer benchmarks reports annual unit churn of 15-25% treated
+          as normal in vacation-rental management M&A (CT Acquisitions, 2026), under 15% supporting premium
+          pricing and above 30% stalling deals; it notes no audited industry-wide churn survey exists and
+          public-company Vacasa's net home count fell about 12% in 2024, which understates gross churn.
+        source_url: http://rapideyeinspections.com/research/vacation-rental-owner-churn-statistics/
+        label: estimate
+      payment_terms:
+        text: Marrington Vacation Rentals operator guide (2026) says guest money sits with the platform until
+          the stay (Airbnb releases about 24 hours after check-in), then managers collect the month's stays,
+          deduct cleaners/vendors, taxes and their fee, and most pay owners monthly in the first half of the
+          following month, some twice monthly, very few per booking.
+        source_url: https://www.marringtonvacationrentals.com/blog/payout-timing-when-you-actually-get-paid/
+        label: unlabeled
+      collection_risk:
+        text: Marrington guide (2026) warns some contracts hold a maintenance reserve of a few hundred dollars
+          or more from owner payouts, and treats payouts slipping later each month or statements arriving
+          without a deposit as abnormal; collection risk here is mainly platform/refund timing and manager
+          remittance rather than owner bad debt, and no chargeback rate is stated.
+        source_url: https://www.marringtonvacationrentals.com/blog/payout-timing-when-you-actually-get-paid/
+        label: unlabeled
   CA:
     operators:
       count: null
@@ -158,3 +193,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

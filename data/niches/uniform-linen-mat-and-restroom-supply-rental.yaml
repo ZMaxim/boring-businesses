@@ -95,6 +95,40 @@ regions:
         level: unknown
         note: 'unknown: weekly contracts, no sourced seasonal peak/trough found'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Cintas outside-sales job posting via O*NET: new business is won by territory sales representatives
+          prospecting, developing and qualifying leads via CRM, cold-calling, in-person sales, product demonstrations,
+          negotiation and closing, with weekly sales goals/quotas — i.e. direct B2B selling rather than inbound
+          search or marketplaces.'
+        source_url: https://www.onetonline.org/link/jobinfo?id=77D82803EE7C4B4CA7C82D3726747522206
+        label: unlabeled
+      contract_length:
+        text: 'LineGuard vendor contract comparison (updated December 2026): Cintas and UniFirst typically
+          36-60 months, auto-renewing unless written notice is sent 60-120+ days prior (often certified mail/specified
+          address), with early-termination buyout formulas based on remaining weeks/months.'
+        source_url: https://www.getlineguard.com/audit/compare/cintas-vs-unifirst
+        label: estimate
+      churn:
+        text: 'Baseline analysis of UniFirst (public company, generated 2026-09-21): customer retention has
+          historically remained in the mid-90% range and continued to improve; period and logo/revenue basis
+          are not stated on the opened page, and this is a large public operator, not independent laundries.'
+        source_url: https://baseline.a5labs.com/app/company/UNF.US/barriers-to-switching
+        label: estimate
+      payment_terms:
+        text: 'Cintas SEC filing for fiscal year ended 2023-05-31: route-servicing performance period generally
+          corresponds with the monthly invoice period, with rental revenue recognized as services are performed
+          at contractual rates; LineGuard (2026) describes weekly per-piece garment rates within those invoices.
+          No single net-days term was established from opened sources.'
+        source_url: https://www.sec.gov/Archives/edgar/data/723254/000072325423000025/R25.htm
+        label: unlabeled
+      collection_risk:
+        text: 'Cintas SEC filing (FY2023): exposure to credit losses is primarily through trade receivables;
+          allowance for credit losses combines historical collection-rate estimates (nominal when current,
+          increasing substantially as accounts age) with reserves for specific uncollectible accounts, written
+          off when deemed uncollectible.'
+        source_url: https://www.sec.gov/Archives/edgar/data/723254/000072325423000025/R25.htm
+        label: unlabeled
   CA:
     operators:
       count: 204
@@ -153,3 +187,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

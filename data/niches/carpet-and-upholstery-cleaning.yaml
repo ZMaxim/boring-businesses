@@ -99,6 +99,36 @@ regions:
         note: Spring peak, Sep-Nov second peak, Jan-Feb slowest; peak months 40%-60% more revenue than slow
           months in typical residential operation (Coast2Coast funding guide, 2026)
         source_url: https://www.coast2coastfastfunding.com/blog/business-funding-for-carpet-cleaning-companies
+    customer_acquisition:
+      discovery_channels:
+        text: 'Referrals/repeat and Google search/maps, plus Facebook proof and Local Services Ads; Attorney
+          Assistant guide cites ServiceTitan 2023 (>1,000 US residential-service contractors: 71% volume word-of-mouth,
+          39% revenue repeat) and Jobber 2026 (59% owners name referrals/repeat leading lead source) — broader
+          residential-service/cleaning basis, not carpet-only.'
+        source_url: https://attorneyassistant.com/blog/how-to-find-clients-for-cleaning-business
+        label: unlabeled
+      contract_length:
+        text: Residential per-job; commercial annual contract with auto-renewal or per-job purchase order,
+          with 24-hour residential and 48-72-hour commercial cancellation windows in CarpetCleaningDigital
+          template guide (2026, planning guide).
+        source_url: https://carpetcleaningdigital.com/carpet-cleaning-service-agreement-template/
+        label: unlabeled
+      churn:
+        text: 'unknown: no carpet-cleaning churn rate found; repeat-revenue shares from broader cleaning/residential-service
+          surveys are a proxy only and do not give logo/revenue churn by period.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Due on completion for residential; Net-15/Net-30 for commercial, 1.5%/month late fee and returned-check
+          fees in template guide (CarpetCleaningDigital, 2026).
+        source_url: https://carpetcleaningdigital.com/carpet-cleaning-service-agreement-template/
+        label: unlabeled
+      collection_risk:
+        text: Payment defaults, chargebacks (Stripe/Square disputes up to 60 days later), scope/damage disputes;
+          signed agreement used for collections/small claims and chargeback defence (CarpetCleaningDigital
+          guide, 2026).
+        source_url: https://carpetcleaningdigital.com/carpet-cleaning-service-agreement-template/
+        label: unlabeled
   CA:
     operators:
       count: 530
@@ -155,3 +185,29 @@ regions:
         level: unknown
         note: 'unknown: economics not yet researched for CA; figures from other regions are not copied across'
         source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for CA; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
