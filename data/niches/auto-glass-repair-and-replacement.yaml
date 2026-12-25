@@ -546,61 +546,60 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific repeat-purchase interval source was found for this niche'
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://rescue.epark.jp/columns/glass/glass-dannetsu/47
+        text: ¥15,000-¥30,000 windshield chip repair and ¥70,000-¥200,000 windshield replacement at dealers
+          and car-goods stores (EPARK Kurashi no Rescue, 2026); guide ranges varying by vehicle and glass
+          type
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://rescue.epark.jp/columns/glass/glass-dannetsu/47
+        text: Per-job repair or replacement quoted by glass type and damage (EPARK Kurashi no Rescue, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://okwindow.jp/glass-trouble/window-glass-repair-2/
+        text: Customers are served through dealers, auto-glass specialists and car-goods stores (Glass Repair
+          365 guide, 2026)
+      payment_terms:
+        label: unlabeled
+        source_url: https://okwindow.jp/glass-trouble/window-glass-repair-2/
+        text: Vehicle insurance can be used for glass repair, but the resulting grade drop can raise later
+          premiums, so repair cost and premium increase should be compared (Glass Repair 365 guide, 2026)

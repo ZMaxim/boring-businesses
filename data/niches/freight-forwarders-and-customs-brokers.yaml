@@ -550,60 +550,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥7,100 per export declaration and ¥14,200 per import declaration on the operator standard customs
+          fee table (Nickel and Lyons, 2026)
+        source_url: https://www.nickel.co.jp/wp/wp-content/uploads/2026/09/021d69679829ac15515e8e5059ca1062.pdf
+        label: verified
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Customs fees are charged per declaration case on the operator standard fee table (Nickel and
+          Lyons, 2026)
+        source_url: https://www.nickel.co.jp/wp/wp-content/uploads/2026/09/021d69679829ac15515e8e5059ca1062.pdf
+        label: verified
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Registration as a first-class freight forwarding operator requires standard net assets of at
+          least ¥3,000,000, stated as a financial requirement rather than equipment capex (Climb administrative
+          scrivener guide, 2026)
+        source_url: https://visanavi-law.com/specific-skills/column-unsou-kyoka-riyou-unsou
+        label: unlabeled
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: In commercial imports the customs broker often advances duty and import consumption tax and
+          later invoices the importer for the advance plus customs fees, tying up working capital (JpContext
+          customs payment guide, 2026)
+        source_url: https://m.jpcontext.com/q/%E9%96%A2%E7%A8%8E%E3%81%AF%E3%81%84%E3%81%A4%E6%89%95%E3%81%86/
+        label: unlabeled
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: The importer later pays the broker invoice combining advanced duty and tax with customs fees,
+          with monthly closing payment used in some cases (JpContext customs payment guide, 2026)
+        source_url: https://m.jpcontext.com/q/%E9%96%A2%E7%A8%8E%E3%81%AF%E3%81%84%E3%81%A4%E6%89%95%E3%81%86/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Broker-advanced duty and import consumption tax are recovered only on later invoicing to the
+          importer (JpContext customs payment guide, 2026)
+        source_url: https://m.jpcontext.com/q/%E9%96%A2%E7%A8%8E%E3%81%AF%E3%81%84%E3%81%A4%E6%89%95%E3%81%86/
+        label: unlabeled

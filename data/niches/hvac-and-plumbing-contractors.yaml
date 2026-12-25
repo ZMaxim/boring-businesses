@@ -561,60 +561,66 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Residential air-conditioner standard installation about ¥13,000-20,000 for smaller units and
+          ¥18,000-33,000 for larger units, excluding the unit itself (Kurashi no Market magazine, 2026)
+        source_url: https://curama.jp/aircon-install/magazine/594/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating how often a typical customer repurchases this service was
+          found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating gross margin on a gross-only basis was found; net or operating
+          figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Independent air-conditioning contractor initial investment about ¥3,000,000-6,000,000 including
+          tools, vehicle, insurance and working funds (Sasaki Kuuchou guide, 2026)
+        source_url: https://sasaki-kuuchou.com/blog/107800
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Reserve of about ¥1,500,000-2,000,000 for the first six months of operating funds in air-conditioning
+          startup planning (Sasaki Kuuchou guide, 2026)
+        source_url: https://sasaki-kuuchou.com/blog/107800
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating owner earnings for a typical operator in this niche was found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Japan construction-sector EV/EBITDA sale multiple of about 4-7x (M&A Souken, 2026); sector-level,
+          not niche-specific
+        source_url: https://masouken.com/M&Aの相場価格
+        label: estimate
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Air-conditioner installation demand peaks in the June-August summer busy season, with a secondary
+          moving-season peak (Koumuten-kun guide, 2026)
+        source_url: https://koumutenkun.com/eakon-torituke-yoyaku/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Subcontract installation work from builders and retailers alongside direct customer work, with
+          subcontract unit prices quoted per unit (Sasaki Kuuchou guide, 2026)
+        source_url: https://sasaki-kuuchou.com/blog/107800
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-installation job contract priced per unit for standard work (Kurashi no Market magazine,
+          2026)
+        source_url: https://curama.jp/aircon-install/magazine/594/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn rate was found for this niche in the sources checked'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Japanese construction subcontract guidance calls for cash payment where possible and promissory-note
+          terms within 60 days (MLIT construction compliance guideline, 2021)
+        source_url: http://www.qsr.mlit.go.jp/n-park/construction/pdf/170329_1.pdf
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Japan source quantifying collection losses or bad-debt risk for this niche was
+          found'
         source_url: null
         label: unknown

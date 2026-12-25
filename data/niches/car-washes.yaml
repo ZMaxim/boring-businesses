@@ -537,61 +537,66 @@ regions:
     software_saturation: some
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        source_url: https://note.com/bmcamp/n/nb8d0d918e0f1
+        text: Direct wash cost is about 10% of sales in the Kidou Senshatai mobile waterless-wash franchisor
+          model, before owner labour, fuel and royalty (Business Model Camp analysis of franchisor model,
+          2026)
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        source_url: https://note.com/bmcamp/n/nb8d0d918e0f1
+        text: ¥410,000 per month modelled owner-operator profit at five washes a day in the Kidou Senshatai
+          franchisor model, before advertising costs added by the analyst (Business Model Camp analysis of
+          franchisor model, 2026)
+      purchase_frequency:
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific repeat-purchase interval source was found for this niche'
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: estimate
+        source_url: https://note.com/bmcamp/n/nb8d0d918e0f1
+        text: ¥1,100,000 startup cost including tax for a Kidou Senshatai mobile waterless-wash franchise,
+          excluding the vehicle and insurance (Business Model Camp analysis of franchisor model, 2026)
+      typical_ticket:
+        label: estimate
+        source_url: http://gamepeepr.com/howto/serufugasorinsutandosensha-89953/
+        text: ¥300-¥600 self-service water wash, ¥700-¥1,200 wax and water-repellent course and ¥1,300-¥2,500
+          glass-coating course at self-service petrol stations (Gamepeepr self-service wash guide, 2026);
+          guide ranges
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://kpoptrends.com/economy/serufusensharyoukintejunkizuwofusegukotsu-94317/
+        text: Per-wash retail purchase at self-service and coin wash sites (KpopTrends self-service wash guide,
+          2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://note.com/bmcamp/n/nb8d0d918e0f1
+        text: Mobile operators are trained in attracting home-visit and event wash customers and in selling
+          to commercial facilities (Business Model Camp analysis of franchisor model, 2026)
+      payment_terms:
+        label: unlabeled
+        source_url: https://kpoptrends.com/economy/serufusensharyoukintejunkizuwofusegukotsu-94317/
+        text: Coin wash sites may require coins or a dedicated prepaid card (KpopTrends self-service wash
+          guide, 2026)

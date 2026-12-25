@@ -540,60 +540,62 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥9,839 average dispensing medical cost per prescription nationally, split between technical
+          fees and drug costs (Ministry of Health, Labour and Welfare tally reported by MK Management, 2025)
+        source_url: https://mkmanage.jp/column/pharmacy-claims-mix-cash
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Oral medicines averaged 28.8 days supplied per prescription, implying roughly monthly refill
+          cycles for continuing medication (MHLW dispensing MEDIAS, 2025)
+        source_url: https://www.wic-net.com/material/static/00024373/00024373.pdf
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About 36.8% gross margin for incorporated insurance pharmacies, derived from drug purchases
+          of 63.2% of sales (MHLW medical-economics survey reported by Pharma Takayuki, 2024)
+        source_url: https://note.com/pharma_takayuki/n/n09d58d8c344d
+        label: estimate
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥15,000,000-¥20,000,000 typical pharmacy opening funds (freee pharmacy opening-cost guide, 2025)
+        source_url: https://www.freee.co.jp/kb/kb-launch/pharmacy-cost/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥3,000,000-¥5,000,000 a month in operating funds, with at least three months secured before
+          opening (freee pharmacy opening-cost guide, 2025)
+        source_url: https://www.freee.co.jp/kb/kb-launch/pharmacy-cost/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Prescription flow often depends on the neighbouring hospital or clinic, so location beside a
+          prescriber drives volume (Pharm-Ten pharmacy opening guide, 2026)
+        source_url: https://pharm-ten.com/kaigyo.html
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-prescription dispensing under the national dispensing-fee schedule, with no consumer contract
+          described (MK Management prescription-price guide, 2026)
+        source_url: https://mkmanage.jp/column/pharmacy-claims-mix-cash
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Dispensing remuneration is transferred one to two months after dispensing, while payroll and
+          rent fall due sooner (freee pharmacy opening-cost guide, 2025)
+        source_url: https://www.freee.co.jp/kb/kb-launch/pharmacy-cost/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
         source_url: null
         label: unknown

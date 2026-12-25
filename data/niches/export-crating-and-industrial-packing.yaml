@@ -529,61 +529,61 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://hikaku-hub.com/export-crating-service/
+        text: Repeat monthly shipments for machinery and precision-equipment exporters, alongside one-off
+          export jobs (Hikaku Hub export-crating survey, 2026)
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://hikaku-hub.com/export-crating-service/
+        text: ¥25,000 per cubic metre as a budget floor for an overseas wooden crate from the one surveyed
+          firm publishing a unit price, with barrier packing, heat-treatment proof and transport excluded
+          (Hikaku Hub export-crating survey, 2026)
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://hikaku-hub.com/export-crating-service/
+        text: Per-shipment crating quote based on crate volume, weight, destination treatment and rust-prevention
+          specification (Hikaku Hub export-crating survey, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://hikaku-hub.com/export-crating-service/
+        text: Buyers compare official crating-company pages and obtain quotes from two or three firms on the
+          same drawing because published unit prices are rare (Hikaku Hub export-crating survey, 2026)
+      payment_terms:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific payment-terms source was found for this niche'

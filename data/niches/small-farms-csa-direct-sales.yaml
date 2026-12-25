@@ -542,61 +542,61 @@ regions:
     software_saturation: crowded
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://www.bread-espresso.jp/articles/899/
+        text: Regular subscription delivery with selectable intervals such as every other week (Bread-Espresso
+          food-delivery comparison, 2026)
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        label: unlabeled
+        source_url: https://www.bread-espresso.jp/articles/901/
+        text: ¥2,980, ¥3,980 and ¥4,980 Tabechoku Concierge vegetable-box plans, tax and shipping included
+          (Bread-Espresso vegetable-delivery comparison, 2026)
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://toremaga.com/services/tabechoku/
+        text: Producer subscription purchases can be paused repeatedly and cancelled after the second delivery
+          is received (Toremaga Tabechoku guide, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.bread-espresso.jp/articles/899/
+        text: Direct-from-farmer online marketplace listings on Tabechoku, where producers set their own prices
+          and shipping (Bread-Espresso food-delivery comparison, 2026)
+      payment_terms:
+        label: unlabeled
+        source_url: https://toremaga.com/services/tabechoku/
+        text: Subscription deliveries are paid by credit card only on Tabechoku (Toremaga Tabechoku guide,
+          2026)

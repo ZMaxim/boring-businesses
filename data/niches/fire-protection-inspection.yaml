@@ -566,60 +566,65 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Fire equipment inspection per visit for a condominium of 1,000-2,000 sqm about ¥30,000-80,000,
+          rising with floor area and use (Kansai Electric Power Solutions guide, 2024)
+        source_url: https://sol.kepco.jp/useful/anpis/w/syobosetsubitenkenhiyo/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Legally required equipment inspection twice a year and comprehensive inspection once a year
+          (Kansai Electric Power Solutions guide, 2024)
+        source_url: https://sol.kepco.jp/useful/anpis/w/syobosetsubitenkenhiyo/
+        label: verified
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating gross margin on a gross-only basis was found; net or operating
+          figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating startup capital for this specific niche was found'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly operating funds of about ¥200,000-500,000 for labour, vehicle, tools, insurance and
+          office rent for an independent fire equipment engineer (Next Business, 2024)
+        source_url: https://next-business.co.jp/kaigyo/23868/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Independent fire equipment engineer annual income about ¥4,500,000-7,000,000 when direct orders
+          predominate, lower for subcontract-only work (fufumumu_design guide, 2026)
+        source_url: https://fufumumu-design.com/shobo-ko2-job-nenshuu/
+        label: estimate
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating a sale multiple for this specific niche was found'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: none
+        note: Statutory inspection cycle spreads work across the year rather than a seasonal peak (Kansai
+          Electric Power Solutions guide, 2024)
+        source_url: https://sol.kepco.jp/useful/anpis/w/syobosetsubitenkenhiyo/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Subcontracting from fire equipment companies, direct sales to building owners and management
+          companies, and inspection matching platforms (fufumumu_design guide, 2026)
+        source_url: https://fufumumu-design.com/shobo-ko2-job-nenshuu/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Annual maintenance contract running to the fiscal year end in a municipal fire equipment inspection
+          contract example (Naha City contract draft, 2025)
+        source_url: https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/003/721/000002keiyakusyo.pdf
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn rate was found for this niche in the sources checked'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment within 30 days of invoice, in two instalments after comprehensive inspection and at
+          contract end, in a municipal contract example (Naha City, 2025)
+        source_url: https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/003/721/000002keiyakusyo.pdf
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Japan source quantifying collection losses or bad-debt risk for this niche was
+          found'
         source_url: null
         label: unknown

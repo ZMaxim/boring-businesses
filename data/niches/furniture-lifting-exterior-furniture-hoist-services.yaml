@@ -685,60 +685,61 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥25,000 total in the operator example for hoisting a sofa to the second floor in Nakano, Tokyo,
+          excluding tax (Furniture Hoist Center price list, 2026)
+        source_url: https://www.kagu-lift.com/
+        label: verified
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Work is quoted and booked per hoisting job after a LINE photo estimate and reservation (Furniture
+          Hoist Center, 2026)
+        source_url: https://www.kagu-lift.com/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Moving demand concentrates in March to April, when the guide describes the peak season for household
+          moves that drive hoisting work (Minoreru Lab moving acquisition guide, 2026)
+        source_url: https://minoreru.com/hikkoshi-shukyaku/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Customers send photos by LINE for an estimate, then reserve after a hearing on item, place and
+          conditions (Furniture Hoist Center, 2026)
+        source_url: https://www.kagu-lift.com/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Single-job booking from estimate and reservation through the visit and work on the day (Furniture
+          Hoist Center, 2026)
+        source_url: https://www.kagu-lift.com/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment follows confirmation of the finished work, with a receipt issued at payment (Furniture
+          Hoist Center, 2026)
+        source_url: https://www.kagu-lift.com/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown

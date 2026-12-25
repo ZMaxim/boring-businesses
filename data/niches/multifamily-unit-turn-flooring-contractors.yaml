@@ -556,60 +556,64 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Cushion-floor replacement about ¥3,300-4,950 per sqm including materials and labour, about ¥30,000-80,000
+          for a six-tatami room (Tachiai Plus restoration guide, 2026)
+        source_url: https://tachiai-plus.jp/column/cushion-floor-cost/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating how often a typical customer repurchases this service was
+          found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating gross margin on a gross-only basis was found; net or operating
+          figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating startup capital for this specific niche was found'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating required working capital for this niche was found'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating owner earnings for a typical operator in this niche was found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Japan construction-sector EV/EBITDA sale multiple of about 4-7x (M&A Souken, 2026); sector-level,
+          not niche-specific
+        source_url: https://masouken.com/M&Aの相場価格
+        label: estimate
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Unit-turn restoration work concentrates in spring, with March-May accounting for a large share
+          of annual jobs in an operator analysis (Ratio Bisou, 2026)
+        source_url: https://ratio-b.co.jp/move-out-inspection-peak-season/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Subcontractor recruitment by restoration and rental-management firms through construction matching
+          sites such as Tsukulink, often for long-term continuing work (Tsukulink listings, 2026)
+        source_url: https://tsukulink.net/constructions?job_type_ids[]=212&prefecture_ids[]=11&prefecture_ids[]=13
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Ongoing subcontractor relationship for repeated unit-turn jobs, described as long-term continuing
+          work in recruitment listings (Tsukulink, 2026)
+        source_url: https://tsukulink.net/constructions?job_type_ids[]=212&prefecture_ids[]=11&prefecture_ids[]=13
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn rate was found for this niche in the sources checked'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Month-end closing with payment at the following month-end is a common term in restoration subcontractor
+          listings (Tsukulink, 2026)
+        source_url: https://tsukulink.net/constructions?job_type_ids[]=212&prefecture_ids[]=11&prefecture_ids[]=13
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Japan source quantifying collection losses or bad-debt risk for this niche was
+          found'
         source_url: null
         label: unknown

@@ -539,61 +539,63 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://www.betideas.com/howto/untenmenkyohiyou-73334/
+        text: One licence course per licence category, with extra lessons charged per additional hour if the
+          standard hours are exceeded (BetIdeas licence-cost guide, 2026)
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        level: strong
+        note: Residential licence camp prices rise to ¥350,000-¥400,000 or more in February-March and August-September
+          student holidays and fall to ¥200,000-¥240,000 in off-season months (BetIdeas licence-cost guide,
+          2026)
+        source_url: https://www.betideas.com/howto/untenmenkyohiyou-73334/
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://www.betideas.com/howto/untenmenkyohiyou-73334/
+        text: ¥300,000-¥330,000 central range for commuting automatic-transmission licence courses and ¥320,000-¥350,000
+          for manual courses (BetIdeas licence-cost guide, 2026)
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://www.betideas.com/howto/untenmenkyohiyou-73334/
+        text: Single enrolment course through graduation testing, with retest and extra-lesson charges if
+          needed (BetIdeas licence-cost guide, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.seriousaboutcoffee.com/automotive/tokorozawajidoushagakkou-67299/
+        text: Student, early-enrolment, referral and pair discounts are used to attract enrolments, expanding
+          in quieter months (Serious About Coffee Tokorozawa driving-school comparison, 2026)
+      payment_terms:
+        label: estimate
+        source_url: https://www.betideas.com/howto/untenmenkyohiyou-73334/
+        text: School-affiliated instalment loans are available at a guide effective annual rate of 8.0%-13.5%
+          (BetIdeas licence-cost guide, 2026)

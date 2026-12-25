@@ -545,60 +545,65 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥47,000-¥97,000 for a single-person move within the same region in the normal season (Tokyo
+          Gas moving cost guide, 2026)
+        source_url: https://home.tokyo-gas.co.jp/column/gas_power/2050
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Household moves are single relocation events priced by household size, distance and season (Tokyo
+          Gas moving cost guide, 2026)
+        source_url: https://home.tokyo-gas.co.jp/column/gas_power/2050
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥7,000,000 pre-opening spend in the worked two-vehicle franchise example covering joining, vehicles,
+          materials, office and hiring preparation, presented as an assumption example rather than a market
+          average (I-Lab moving franchise funding guide, 2026)
+        source_url: https://sogyo.jp/column/aichi-moving-franchise-startup-loan/
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥3,000,000 cash retained after opening in the worked franchise example for peak-season wages,
+          subcontractors and fuel (I-Lab moving franchise funding guide, 2026)
+        source_url: https://sogyo.jp/column/aichi-moving-franchise-startup-loan/
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: March to April is the peak season and March moving volume is about twice a normal month in the
+          cited transport ministry material (Minoreru Lab moving acquisition guide, 2026)
+        source_url: https://minoreru.com/hikkoshi-shukyaku/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Bulk quote comparison sites, own website quote forms, Google Business Profile, past-customer
+          referrals and local real-estate or property managers (Minoreru Lab moving acquisition guide, 2026)
+        source_url: https://minoreru.com/hikkoshi-shukyaku/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Single move contract from estimate through the moving day, with corporate work sought as continuing
+          relocation referrals (Minoreru Lab moving acquisition guide, 2026)
+        source_url: https://minoreru.com/hikkoshi-shukyaku/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment in principle on the moving day when goods are received, by the method written on the
+          estimate, with card payment available at major operators (Shinachiku moving payment guide, 2026)
+        source_url: https://shinachiku.com/42bf9bbb25af81c58a8af165a847806e
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: No deposit or earnest money is charged at estimate under the standard moving terms, so collection
+          depends on payment on the moving day (Shinachiku moving payment guide, 2026)
+        source_url: https://shinachiku.com/42bf9bbb25af81c58a8af165a847806e
+        label: unlabeled

@@ -531,60 +531,64 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥2,986,000 average total ceremony and reception cost for couples holding both, including food,
+          dress and other items beyond venue hire alone (Cerulean Tower Tokyu Hotel wedding-cost guide citing
+          Recruit Bridal Souken, 2026)
+        source_url: https://wedding.ceruleantower-hotel.com/news/detail.php?nid=210
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Single wedding booking per couple, with venue search and decision made many months before the
+          ceremony date (Weddie wedding-date guide citing Zexy survey, 2026)
+        source_url: https://www.weddie.app/ja/blog/how-to-choose-a-wedding-date
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: November, October and May together account for over a third of weddings in the cited survey,
+          with January the quietest month (Weddie wedding-date guide citing Zexy survey, 2026)
+        source_url: https://www.weddie.app/ja/blog/how-to-choose-a-wedding-date
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Bridal fairs and venue visits, where couples compare estimates and provisional date holds before
+          contracting (Fam Wedding venue-contract checklist, 2026)
+        source_url: https://fam-wedding.com/wedding-contract/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Venue decided on average about eight months before the ceremony in the cited survey, after a
+          search beginning about ten months before (Weddie wedding-date guide citing Zexy survey, 2026)
+        source_url: https://www.weddie.app/ja/blog/how-to-choose-a-wedding-date
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: ¥50,000-¥200,000 application or booking deposit at contract, with the balance commonly paid
+          in full one to two weeks before the ceremony (Fam Wedding venue-contract checklist, 2026)
+        source_url: https://fam-wedding.com/wedding-contract/
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Deposit at contract and full balance before the ceremony in the cited guide limit post-event
+          collection exposure, with cancellation charges rising toward the date (Fam Wedding venue-contract
+          checklist, 2026)
+        source_url: https://fam-wedding.com/wedding-contract/
+        label: unlabeled

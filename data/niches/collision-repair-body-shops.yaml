@@ -527,61 +527,61 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific repeat-purchase interval source was found for this niche'
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: estimate
+        source_url: https://atsoho.com/blog/auto-body-painter-ai-side-job-startup-rates
+        text: ¥500,000-¥1,500,000 guide range to start small in a rented garage and over ¥10,000,000 for a
+          full factory with premises and large equipment (AtSOHO body-and-paint startup guide, 2026)
+      typical_ticket:
+        label: unlabeled
+        source_url: https://bodyshopjack.com/column/tsushima-bankin/
+        text: From ¥44,000 to repaint a scratched bumper and from ¥66,000 to repaint a scratched door without
+          dents, tax included (Body Shop Jack, 2026)
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://modolly-h.com/column/page/14
+        text: Per-repair work begins after the insurer approves the repair content and amount in insurance
+          cases (Bankin Kobac Handa column, 2025)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://bodyshopjack.com/column/tsushima-bankin/
+        text: Work arrives directly and through dealer outsourcing to affiliated body shops (Body Shop Jack,
+          2026)
+      payment_terms:
+        label: unlabeled
+        source_url: https://modolly-h.com/column/page/14
+        text: Insurance money is generally paid by the insurer directly to the repair shop, with the customer
+          paying any deductible to the shop (Bankin Kobac Handa column, 2025)

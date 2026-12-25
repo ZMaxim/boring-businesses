@@ -531,60 +531,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥1,858-¥6,463 total fee per physical-care visit depending on duration, at the highest regional
+          unit price in the provider price list (Nissei Care home-care price list via MHLW care portal, 2026)
+        source_url: https://www.kaigokensaku.mhlw.go.jp/upload/jigyosyofile/13/1372100022_00_110/ImportantMatterFile/2.pdf
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Recurring visits set in a care plan agreed with a care manager, rather than one-off purchases
+          (NoLang care-marketing guide, 2026)
+        source_url: https://no-lang.com/learn/care-facility-marketing-guide
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: ¥3,000,000-¥5,000,000 initial cost to open a home-care office (ZEST home-care opening guide,
+          2026)
+        source_url: https://zest.jp/column/nursingcare-opening
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 3-6 months of rent and payroll as working capital, because care remuneration arrives in the
+          month after next (ZEST home-care opening guide, 2026)
+        source_url: https://zest.jp/column/nursingcare-opening
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Care managers and hospital community-liaison offices are the main referral route, with families
+          also searching directly (NoLang care-marketing guide, 2026)
+        source_url: https://no-lang.com/learn/care-facility-marketing-guide
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Contract with the provider follows the care plan, with visit days and times set in that plan
+          (NoLang care-marketing guide, 2026)
+        source_url: https://no-lang.com/learn/care-facility-marketing-guide
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Care-insurance remuneration is paid in the month after next, leaving the opening months with
+          little income (ZEST home-care opening guide, 2026)
+        source_url: https://zest.jp/column/nursingcare-opening
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: About 90% of revenue is social-insurance care remuneration, so collection is mainly from the
+          public payer rather than households (ZEST home-care opening guide, 2026)
+        source_url: https://zest.jp/column/nursingcare-opening
+        label: unlabeled

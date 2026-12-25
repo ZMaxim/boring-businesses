@@ -551,61 +551,62 @@ regions:
     software_saturation: few
     economics:
       currency: JPY
-      typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
+      purchase_frequency:
+        label: verified
+        source_url: https://toyota.jp/after_service/shaken/summary
+        text: Shaken inspection three years after new registration and every two years thereafter for private
+          passenger cars (Toyota after-service shaken guide, accessed 2026)
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        level: moderate
+        note: Shaken inspection windows are especially crowded at fiscal year-end in March, so booking with
+          margin is advised (Hamakuru shaken guide, 2026)
+        source_url: https://hamakuru.com/guide/car-inspection-period
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://nara-daihatsu.co.jp/column/column-list/k-car_inspection
+        text: ¥70,000-¥90,000 guide range for a kei-car shaken inspection at a dealer, including statutory
+          fees and basic charges (Nara Daihatsu, 2026)
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Japan-specific collection-risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://nara-daihatsu.co.jp/column/column-list/k-car_inspection
+        text: Maintenance packs bundle periodic inspections and oil changes over a course period running to
+          a later shaken inspection (Nara Daihatsu, 2026)
+      discovery_channels:
+        label: unlabeled
+        source_url: https://nara-daihatsu.co.jp/column/column-list/k-car_inspection
+        text: Maintenance-pack customers receive postcard or similar notices when inspection timing approaches
+          (Nara Daihatsu, 2026)
+      payment_terms:
+        label: unlabeled
+        source_url: https://nara-daihatsu.co.jp/column/column-list/k-car_inspection
+        text: Maintenance-pack fees are paid in full upfront at enrolment and cannot be combined with other
+          discounts (Nara Daihatsu, 2026)

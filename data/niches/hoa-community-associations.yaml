@@ -549,60 +549,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About ¥11,500 per unit per month average management fee plus about ¥13,000 per unit per month
+          repair reserve, in the cited Ministry of Land, Infrastructure, Transport and Tourism condominium
+          survey summary (ImmoJapon condo fees guide citing MLIT survey published 2024, 2026). The management
+          association is a statutory owners body, not a purchasable business
+        source_url: https://immojapon.com/articles/charges-copropriete-japon-kanrihi
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Monthly management fee and repair-reserve contributions from every unit owner (ImmoJapon condo
+          fees guide, 2026)
+        source_url: https://immojapon.com/articles/charges-copropriete-japon-kanrihi
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific gross-margin source was found for this niche'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific startup-capex source was found for this niche'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific working-capital source was found for this niche'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific owner-earnings source was found for this niche'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no defensible Japan-specific sale-multiple source was found for this niche'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no defensible Japan-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Membership is automatic on buying a unit under the Condominium Ownership Act; day-to-day work
+          is usually delegated to a professional management company (ImmoJapon condo fees guide, 2026)
+        source_url: https://immojapon.com/articles/charges-copropriete-japon-kanrihi
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Membership lasts for as long as the unit is owned (ImmoJapon condo fees guide, 2026)
+        source_url: https://immojapon.com/articles/charges-copropriete-japon-kanrihi
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn source was found for this niche'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: 'Two separate monthly charges: management fee for running costs and repair reserve for cyclical
+          major works (ImmoJapon condo fees guide, 2026)'
+        source_url: https://immojapon.com/articles/charges-copropriete-japon-kanrihi
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: 'Arrears are material: the cited MLIT fiscal 2023 condominium survey found a share of buildings
+          had at least one unit three months or more behind on management fees or reserves, stated as thirty
+          point one percent of surveyed buildings, not of units (Liv Plus summary of MLIT survey, 2026)'
+        source_url: https://liv-plus.jp/column/after_buying_condo3/
+        label: estimate

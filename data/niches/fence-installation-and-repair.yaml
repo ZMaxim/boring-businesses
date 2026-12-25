@@ -560,60 +560,63 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'Installed fence for a 10m run including ancillary work and overheads: mesh about ¥90,000-200,000,
+          aluminium about ¥225,000-590,000, privacy fence about ¥310,000-740,000 (Saitama Gaikou Navi simulator
+          guide, 2026)'
+        source_url: https://saitama-gaikou-navi.com/columns/fence-cost-guide/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating how often a typical customer repurchases this service was
+          found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating gross margin on a gross-only basis was found; net or operating
+          figures were not substituted'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating startup capital for this specific niche was found'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating required working capital for this niche was found'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        text: 'unknown: no Japan source stating owner earnings for a typical operator in this niche was found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Japan construction-sector EV/EBITDA sale multiple of about 4-7x (M&A Souken, 2026); sector-level,
+          not niche-specific
+        source_url: https://masouken.com/M&Aの相場価格
+        label: estimate
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        note: 'unknown: no Japan source quantifying seasonal demand for fence installation was found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Online exterior-works quote comparison and simulator sites where homeowners compare fence types
+          and prices before requesting estimates (Saitama Gaikou Navi, 2026)
+        source_url: https://saitama-gaikou-navi.com/columns/fence-cost-guide/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-project installation contract for a defined fence run (Saitama Gaikou Navi, 2026)
+        source_url: https://saitama-gaikou-navi.com/columns/fence-cost-guide/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no defensible Japan-specific churn rate was found for this niche in the sources checked'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Exterior works commonly paid in stages of 20% at contract, 30% during works and 50% on completion
+          (Tsuboi Kensetsu exterior payment guide, 2026)
+        source_url: https://tsuboi-kensetsu.com/blog/104180
+        label: estimate
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Japan source quantifying collection losses or bad-debt risk for this niche was
+          found'
         source_url: null
         label: unknown
