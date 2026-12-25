@@ -425,3 +425,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 3000
+      text: 'DSLV Bundesverband Spedition und Logistik, July 2024: represented 3,000 leading German forwarding
+        and logistics firms (Speditions- und Logistikbetriebe) through its regional associations, spanning
+        global groups, owner-run forwarding houses (Speditionshäuser) with fleets, and sea/air/customs/warehouse
+        specialists (See-, Luftfracht-, Zoll- und Lagerspezialisten); this is an association-represented
+        figure, not a census of all forwarders/customs brokers, and excludes non-members and small firms
+        outside DSLV'
+      source_url: https://www.dslv.org/fileadmin/Redaktion/PDFs/06_DSLV/DSLV_Leistungsprofil_Verbandsstruktur_2024-07.pdf
+      label: verified
+    incumbent_software: LIS WinSped (Speditionssoftware), Riege Scope, WiseTech CargoWise, Descartes and
+      German AEB customs/trade software evidenced for German forwarding and customs work; TIMOCOM is a freight-exchange
+      platform, not back-office software
+    pain_signals:
+    - text: In a 2026 IHK Niedersachsen/GVN survey of transport-logistics firms, operators ranked fuel costs,
+        personnel/minimum-wage costs, skilled-worker shortages, infrastructure problems and regulatory hurdles
+        as their biggest pressures
+      urls:
+      - https://www.ihk.de/osnabrueck/standortpolitik/branchen/verkehrsstandort/rotation-verkehr-6060576
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Germany: Gewerbeanmeldung and IHK membership for forwarding (Spedition); customs work via ATLAS
+        and authorised-economic-operator/customs representation rules, GüKG permission/EU licence and a
+        qualified Verkehrsleiter if running own trucks over the threshold, plus Berufsgenossenschaft Verkehr
+        and GoBD/E-Rechnung duties'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

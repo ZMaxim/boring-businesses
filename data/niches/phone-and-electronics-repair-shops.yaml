@@ -419,3 +419,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 1365
+      text: 'Destatis structural survey 2019 (WZ 2008): 426 legal units whose main activity was repair of
+        telecommunications equipment (95.12, incl. phones) plus 939 for repair of consumer electronics (95.21),
+        summed here; excludes repair shops classified mainly as retail and is dated, so it understates today''s
+        Handyreparatur storefronts.'
+      source_url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Dienstleistungen/Publikationen/Downloads-Dienstleistungen-Struktur/reparatur-gueter-2090460197004.pdf?__blob=publicationFile&v=3
+      label: unlabeled
+    incumbent_software: RepairCMS and TekPair (German-language repair-shop software for Handyreparatur tickets,
+      IMEI, parts and invoicing); generic repair-workshop software, not phone-only
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to phone and electronics repair shops was found in free
+        public search; other regions' pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Germany: mainly Gewerbeanmeldung and IHK membership for independent Handyreparatur shops; no
+        sector concession, though consumer warranty, data-protection and battery/e-waste rules apply and
+        manufacturer authorisation governs original-parts programmes.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

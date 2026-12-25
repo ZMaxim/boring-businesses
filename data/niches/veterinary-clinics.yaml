@@ -411,3 +411,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 10348
+      text: 'Bundestierärztekammer (BTK) statistics at 31 December 2024, summed across the state veterinary
+        chambers: 10,348 veterinary practices (Tierarztpraxen); several chamber figures are marked as estimated
+        (Angaben geschätzt) and one chamber excludes chain locations, so the total is an estimate and excludes
+        veterinary clinics (Tierkliniken) counted separately.'
+      source_url: https://www.bundestieraerztekammer.de/btk/statistik/downloads/2024.pdf
+      label: estimate
+    incumbent_software: 'German veterinary practice software (Tierarztpraxis-Software): Vetera, easyVET
+      (VetZ), vetpraxis.de, inBehandlung and debevet, with GOT fee-schedule billing, pharmacy and laboratory
+      links.'
+    pain_signals:
+    - text: 'Paraphrase: practising-vet associations warned that fewer vets are setting up their own practices,
+        practice numbers are falling in most chamber districts, and the GOT fee schedule must realistically
+        cover rising energy, staff, material and bureaucracy costs to keep rural cover viable.'
+      urls:
+      - https://vetline.de/lohnt-sich-die-eigene-tierarztpraxis-noch
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Licensed profession (Approbation under the Federal Veterinary Surgeons' Code, Bundestierärzteordnung),
+        state chamber registration of practices, the statutory fee schedule (Gebührenordnung für Tierärzte,
+        GOT), and veterinary-medicines and antibiotic-reporting duties.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

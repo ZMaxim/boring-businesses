@@ -424,3 +424,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 46546
+      text: 46,546 persons registered as Versicherungsmakler in the DIHK Versicherungsvermittlerregister
+        at 1 July 2024, as reported from DIHK register data; registrations of persons, not agencies/firms,
+        including solo Makler and excluding gebundene Vertreter (103,231), Vermittler mit Erlaubnis, Versicherungsberater
+        and produktakzessorische Makler.
+      source_url: https://finanzkun.de/artikel/zahl-der-versicherungsvermittler-faellt-auf-rekordtief/
+      label: unlabeled
+    incumbent_software: Maklerverwaltungsprogramme (MVP) in Germany including Ameise (blau direkt), assfinet
+      ams, CORPIT, Smart Admin, Professional Works, Insurgo and Keasy, plus Maklerpool platforms
+    pain_signals:
+    - text: German insurance-broker associations complain of over-regulation and state mistrust, including
+        court limits on calling Makler independent, and argue for dual licensing so brokers could combine
+        Courtage and fee advice instead of being locked into one remuneration form.
+      urls:
+      - https://www.igvm.de/verbaende-legen-nach/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: GewO §34d Erlaubnis and IHK Versicherungsvermittlerregister entry for Versicherungsmakler, distinct
+        from gebundene Vertreter, with IDD conduct/documentation duties, Sachkunde and continuing-training
+        duties, Vermögensschadenhaftpflicht, and recurring political debate over Provisionsdeckel/commission
+        bans.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -412,3 +412,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 3157
+      text: Destatis (Monatserhebung im Tourismus) counted 3157 open holiday campsites (geöffnete Campingplätze
+        für Urlaubscamping) in Germany as of July 2025, summed across Länder from its state table; only
+        sites with at least 10 pitches (Stellplätze) are in scope, so small sites and standalone motorhome
+        pitches (Wohnmobilstellplätze) outside campsites are excluded, and sites rather than distinct operators
+        are counted.
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/454*/table/45412-0024
+      label: verified
+    incumbent_software: Campsite software (Campingplatz-Verwaltungssoftware) used in Germany includes Camping.care,
+      CompuSoft, Grondia, MyCampSoft, Camping-Digital and CruiseCamp PRO, with portal links to PiNCAMP/ACSI/Booking.com
+      (platforms).
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: A Bundestag tourism-committee report paraphrased industry calls to cut bureaucratic hurdles
+        in approving motorhome pitches (Reisemobil-Stellplätze), noting the land-use planning procedure
+        is very time-consuming and regularly requires numerous expert reports.
+      urls:
+      - https://dserver.bundestag.de/btd/20/044/2004454.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: State camping/weekend-site ordinances (Camping- und Wochenendplatzverordnungen), building/planning
+        law (Bauordnung/Bebauungsplan) for sites and Stellplätze, guest-registration (Meldeschein) and local
+        visitor tax (Kurtaxe), plus hygiene, fire and water/sewage rules.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -409,3 +409,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: there is no standalone German backflow-testing trade; testing of backflow preventers
+        (Rückflussverhinderer) sits inside plumbing/heating firms (SHK-Handwerk, Trinkwasserhygiene). Proxy
+        only, not this niche''s count: Destatis Handwerkszählung 2024 counted 42,332 installer and heating-builder
+        firms (Installateur und Heizungsbauer, HwO Anlage A).'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: 'Generic SHK/trades software (generic for this niche): Labelwin and MOSER for plumbing/heating
+      firms with customer-service and maintenance modules, plus generic trades tools such as HERO and ToolTime;
+      no evidenced German backflow-testing niche software was found.'
+    pain_signals:
+    - text: 'Paraphrase: the SHK trade association (ZVSHK) said firms face falling orders, high bureaucracy
+        and policy uncertainty while about half still report unfilled vacancies, with the skilled-worker
+        shortage a structural brake.'
+      urls:
+      - https://www.linkedin.com/posts/zentralverband-sanit%C3%A4r-heizung-klima_shk-handwerk-2025-umsatz-und-auftr%C3%A4ge-r%C3%BCckl%C3%A4ufig-activity-7457329619269005312-cVsr
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Work on drinking-water installations is for registered specialist firms (Installateur und Heizungsbauer,
+        Handwerksordnung Anlage A Meisterpflicht) under the Drinking Water Ordinance (Trinkwasserverordnung),
+        DVGW rules and DIN EN 1717 / DIN EN 806-5, which in practice require annual functional checks of
+        backflow preventers and system separators.
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -403,3 +403,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 4511
+      text: Zentralverband Karosserie- und Fahrzeugtechnik (ZKF), citing ZDH Handwerkskammer roll data,
+        reported 4,511 businesses (Betriebe) in the Karosserie- und Fahrzeugbauer-Handwerk as at 1 January
+        2026 for 2025; this registered-Handwerk definition includes manufacturing body/vehicle builders
+        as well as collision repair and paint shops, and the ZKF notes some inactive businesses remain in
+        the roll.
+      source_url: https://www.zkf.de/files/redaktion_oeffentlich/Branchenbericht/ZKF-Branchenbericht_Kennzahlen_2024.pdf
+      label: verified
+    incumbent_software: Audatex C@risma (management/calculation system for Karosserie- und Lackierfachbetriebe
+      in Germany); DAT SilverDAT (repair-cost calculation used with insurers); PDR.cloud (digital workshop
+      for body/paint, SilverDAT interface and insurer-steered claims); RepairMatrix (cloud workshop software
+      for body, paint and hail damage with DAT calculation)
+    pain_signals:
+    - text: ZKF member body and paint shops reported order backlogs alongside energy and material cost rises,
+        parts shortages, liquidity strain from pre-financing and a shortage of skilled staff, while insurer-steered
+        work often fixed hourly rates at the start of the year that did not reflect later cost increases.
+      urls:
+      - https://www.zkf.de/files/redaktion_oeffentlich/NEWS-Verlinkungen_03-12-2021/ZKF-Pressemitteilung_Deutliche_Engpaesse_in_den_Unternehmen.pdf
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Collision repair is Meisterpflicht Handwerk in Germany: Karosserie- und Fahrzeugbauer and Maler
+        und Lackierer are Anlage A trades (Handwerksordnung) requiring Handwerkskammer registration and
+        a Meister or equivalent, plus Berufsgenossenschaft cover, paint-booth/VOC and hazardous-substance
+        rules, and insurer/manufacturer repair standards.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

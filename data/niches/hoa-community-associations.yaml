@@ -424,3 +424,97 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no current official count of Wohnungseigentümergemeinschaften (WEG, the German HOA
+        equivalent) was found. Proxy only, not this niche''s count: a 2016 Bundestag motion stated WEG existed
+        in over 1.5 million buildings in Germany, alongside about 9 million owner-occupied flats; buildings
+        are not a verified count of associations, and professional WEG-Verwaltung by Hausverwaltungen is
+        a separate operator layer.'
+      source_url: https://dserver.bundestag.de/btd/18/080/1808084.pdf
+      label: unknown
+    incumbent_software: 'German Hausverwaltung/WEG software: DOMUS, Immoware24 and Haufe/Aareon PowerHaus
+      for WEG Jahresabrechnung, Wirtschaftsplan, Hausgeld and owner meetings, plus casavi for owner/tenant
+      communication.'
+    pain_signals:
+    - text: VDIV's Branchenbarometer reports most Immobilienverwaltungen overloaded by staff shortages,
+        with many dropping unprofitable small-WEG mandates or refusing new ones, leaving small Eigentümergemeinschaften
+        struggling to find a professional Verwalter.
+      urls:
+      - https://www.verbandsbuero.de/immobilienverwaltung-2025-branchenbarometer-zu-fachkraeftemangel-und-digitalisierung/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: WEG are statutory communities under the Wohnungseigentumsgesetz (WEG-Gesetz, reformed by WEMoG);
+        professional managers (Hausverwaltung/WEG-Verwalter) need a GewO §34c permit, continuing training,
+        and since the WEG reform owners can demand a certified manager (zertifizierter Verwalter, IHK exam)
+        — more formalised than a typical US HOA, though self-management remains possible for small WEG.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

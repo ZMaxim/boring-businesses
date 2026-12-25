@@ -427,3 +427,95 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no count of small 3PL/public-warehousing operators (kleine Logistikdienstleister/Kontraktlogistik)
+        in Germany was found. Proxy only, not this niche''s count: Destatis counted 100305 enterprises in
+        section H Verkehr und Lagerei (transport and storage, WZ 2008) with VAT pre-returns and/or employees
+        in 2024, a far broader population including all transport firms.'
+      source_url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Unternehmen/Unternehmensregister/Tabellen/stat-unternehmen-beschaeftigten-groessenklassen-wz08.html
+      label: unknown
+    incumbent_software: Warehouse management systems (Lagerverwaltungssoftware/WMS) used by German 3PLs
+      include German providers such as COGLAS, CIM PROLAG World, Bitergo and Wegloc for smaller fulfilment
+      operators, plus generic/enterprise WMS such as SAP EWM, Infor and Körber.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: An IHK Niedersachsen/GVN survey of transport-logistics firms in 2026 found high energy and personnel
+        costs, skilled-labour shortage, infrastructure problems and growing regulatory requirements squeezing
+        margins and liquidity, with fuel, wage/minimum-wage and staffing named as the biggest challenges.
+      urls:
+      - https://www.ihk.de/osnabrueck/standortpolitik/branchen/verkehrsstandort/rotation-verkehr-6060576
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Building/fire and workplace-safety law for warehouses, working-time and minimum-wage rules,
+        and goods-specific duties (dangerous goods, food/pharma GDP, customs for bonded warehousing); no
+        general 3PL operating licence.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

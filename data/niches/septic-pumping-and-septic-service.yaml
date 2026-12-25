@@ -412,3 +412,92 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no German count of septic pumping and service operators (Kleinkläranlagen Wartung)
+        was found. Proxy only, not this niche''s count: the federal environment ministry reported a 97 percent
+        population connection rate to public Kanalisation in 2013, with about 3 percent served by Kleinkläranlagen,
+        so demand is a rural niche rather than a mass septic market'
+      source_url: https://www.bundesumweltministerium.de/themen/wasser-und-binnengewaesser/statistik/statistik-abwasserentsorgung
+      label: unknown
+    incumbent_software: DiWa (Digitales Wartungsprotokoll für Kleinkläranlagen) is evidenced in Germany
+      for digital maintenance protocols and remote monitoring of small treatment plants
+    pain_signals:
+    - text: No German operator complaint specific to septic pumping and septic service was found in free
+        public search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Wasserhaushaltsgesetz and Länder water laws, Abwasserverordnung Anhang 1, DIN 4261 and DIBt
+        approvals govern Kleinkläranlagen; maintenance by a Fachkundiger, effluent checks, sludge disposal
+        and municipal Abwassersatzungen apply, while most homes are on Kanalisation
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
