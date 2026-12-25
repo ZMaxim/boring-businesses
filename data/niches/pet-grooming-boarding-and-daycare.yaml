@@ -336,3 +336,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 20000
+      text: Kennel Club Argentino's 2026 technical report on the Argentine canine ecosystem estimates 20,000
+        to 35,000 peluqueros caninos activos (active dog groomers, main or part-time activity); 20,000 is
+        the lower end of that range, not a census. It counts individual groomers, not grooming/boarding/daycare
+        establishments — boarding is far smaller (one operator estimated about 10 properly equipped dog
+        hotels nationally) — and informal home groomers and unhabilitated guarderías are only partly captured.
+      source_url: https://kennelclubargentino.org.ar/ecosistema-canino-en-argentina/
+      label: estimate
+    incumbent_software: 'MascotaMás (Argentine system verified on its opened page for peluquerías caninas,
+      pet shops and guarderías caninas: booking with señas via Mercado Pago, grooming boards by professional,
+      guardería/hotel check-in/check-out and occupancy, pet records and reminders) https://mascotamas.com
+      ; Click & Pet and VOXO also target Argentine pet businesses in search results.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Habilitated Argentine guarderías compete with informal ones charging roughly half, often without
+        invoice, contract, habilitación or controls, leaving owners unable to claim when animals are kept
+        in inadequate, unhygienic or overcrowded conditions (La Plata reporting, paraphrased).
+      urls:
+      - https://www.eldia.com/informacion-general/te-vas-de-vacaciones-como-elegir-quien-cuidara-a-tu-mascota-informacion-general_1797940454
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: municipal habilitación and zoning for guarderías/pensionados (often classed with
+        animal refuges; requirements vary by municipality and some jurisdictions have no specific provincial
+        rule), veterinary oversight and vaccination/sanitary records for boarded animals, ARCA registration;
+        grooming-only premises face ordinary commercial licensing.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

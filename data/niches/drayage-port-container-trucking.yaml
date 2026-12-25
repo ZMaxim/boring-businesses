@@ -333,3 +333,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no count of Argentine empresas de transporte de contenedores (port container-trucking/drayage
+        firms) was found; the activity is not separately registered, sitting inside general transporte automotor
+        de cargas (road freight) by empresas and fleteros (owner-operators), much of it informal or subcontracted,
+        so any registry would understate it. No proxy is given because no opened source counted a close-enough
+        population.'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Transoft TMS (Argentine transport system whose cargas generales mode explicitly
+      targets firms moving contenedores: viajes, costos, anticipos, liquidaciones a fleteros) verified on
+      its opened site; America GIS ERP/transporte and Enter TM were found in Spanish search as general freight
+      systems, not drayage-specific.'
+    pain_signals:
+    - text: No Argentine operator complaint specific to drayage / port container trucking was found in free
+        public search; US/Canada pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No national freight-operator registry since the RUTA was eliminated in December 2024 (Decreto
+        1109/2024); operators still need professional driving licence, RTO/VTV, mandatory insurance and
+        carta de porte, CNRT road controls apply, international freight needs CNRT permits, and port-terminal
+        access/turnos and customs (despachante de aduana) rules govern container moves.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -330,3 +330,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 75
+      text: Revista Mercado, reporting a Claves consultancy sector study from around 2011 (it discusses
+        2010 inflation and expectations for 2011), said Argentina's operadores logísticos sector comprised
+        a group of 75 empresas, mostly domestic operators with forwarders/integrators and aeroexpress firms
+        making up the rest, in a mature, medium-concentration market. Definition is formal logistics operators
+        (storage plus transport/value-added services), not small public warehouses specifically; it excludes
+        small/informal depósitos, transport-only carriers and in-house warehousing, and is too old to describe
+        the current count.
+      source_url: https://mercado.com.ar/varios/logistica-especializacion-en-la-busqueda-del-margen-perdido
+      label: estimate
+    incumbent_software: 'NOMION WMS (Argentina, verified on its opened site: 3PL multi-client warehousing,
+      locations/FEFO, guided picking, client portal and automatic 3PL liquidación for estadía/movements)
+      https://www.nomion.com.ar/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CEDOL/Claves reporting described Argentine logistics operators as a mature market with low unit
+        margins (return on sales a few tenths below 4%) and growing difficulty passing cost increases, including
+        wage settlements, through to tariffs (paraphrased, c.2011).
+      urls:
+      - https://mercado.com.ar/varios/logistica-especializacion-en-la-busqueda-del-margen-perdido
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal/provincial habilitación for depósitos and logistics parks (fire, safety, zoning),
+        labour and ART rules, transport regulation when carriage is included, customs rules for depósito
+        fiscal operations, and sector rules for stored goods (e.g. ANMAT for pharmaceuticals, food habilitación);
+        ARCA tax registration and electronic invoicing/remitos apply.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

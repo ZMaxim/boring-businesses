@@ -329,3 +329,105 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 2536
+      text: 'Dir.ar''s Argentine database (2026 base, v96) lists 2,536 cerrajeros tradicionales (traditional
+        locksmiths: cerrajerías with premises plus 24-hour services, car opening and copia de llaves/key
+        cutting) across the 24 jurisdictions, within a wider 3,677-contact base that also includes alarmas
+        (595), herrajes y cerraduras (341, hardware/locks) and portones automáticos (205, automatic gates).
+        It is a commercial directory compiled from buscadores, Maps, Páginas Amarillas and similar sources,
+        not an official INDEC/ARCA or Cámara de Cerrajerías total, and it excludes locksmiths with no findable
+        listing and informal mobile operators.'
+      source_url: https://dir.ar/producto/base-cerrajeros-y-afines-argentina/
+      label: unlabeled
+    incumbent_software: 'No Argentine cerrajería (locksmith)-specific management system was verified on
+      an opened page; Dir.ar markets its database to proveedores de insumos, maquinaria, software y servicios
+      (suppliers of inputs, machinery, software and services) for the trade. Generic (labelled generic):
+      Emplag technical-services software (visits, inventory, AFIP invoicing) was verified on its opened
+      page.'
+    pain_signals:
+    - text: 'Argentine consumer guides warn that emergency cerrajería (locksmithing) has a bait-price pattern:
+        a low advertised desde (from) price changes by phone or at the door, the operator refuses a total,
+        arrives unidentified, proposes breaking the cerradura (lock) without trying non-destructive opening,
+        demands advance payment and gives no factura (invoice).'
+      urls:
+      - https://www.oficiogo.com/guias/te-quedaste-afuera-cerrajero/
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No national cerrajero (locksmith) matrícula (licence) was found, unlike gasistas matriculados
+        (licensed gas installers). A cerrajería premises needs municipal habilitación (business permit)
+        for the rubro (category, e.g. cerrajería, venta y reparación), tax registration and consumer-protection
+        compliance (written presupuesto/quote, factura/invoice); reputable operators verify the customer's
+        right to enter (DNI/address proof). The Cámara de Cerrajerías de Buenos Aires exists as a trade
+        chamber, not a licensing body.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

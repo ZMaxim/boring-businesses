@@ -316,3 +316,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of window-cleaning (limpieza de vidrios, including en altura) operators
+        was found; in Argentina the work is usually a line inside general empresas de limpieza / servicios
+        generales rather than a separately counted trade. Proxy only, not this niche''s count: SIGEN''s
+        audit of 2023 national-government cleaning contracts, reported by TN in December 2024, found 355
+        empresas de limpieza included across 2,985 convenios for 144 public bodies — general cleaning firms
+        that won state contracts, excluding private-only, residential, informal and window-only operators,
+        so it neither bounds nor estimates the window-cleaning total.'
+      source_url: https://tn.com.ar/politica/2024/12/08/investigan-gastos-de-hasta-88000-millones-en-limpieza-en-el-ultimo-ano-del-gobierno-de-alberto-fernandez/
+      label: unknown
+    incumbent_software: 'No window-cleaning-specific Argentine system was verified on an opened page. Adjacent/generic
+      only: FGNTech (Argentina) shows a custom web system built for one empresa de limpieza — cotizaciones,
+      contratos, turnos, fichaje con ubicación, sueldos and client portal — i.e. bespoke cleaning-company
+      software, not a packaged window-cleaning product.'
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to Window cleaning was found in free public search;
+        US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Municipal habilitación for the business plus labour/safety rules that bite hardest for work
+        at height: SRT occupational-risk requirements, ART coverage, height-work procedures and PPE, and
+        the limpieza collective agreement (CCT de maestranza) for employed operarios; consorcio/building
+        access rules apply on site. No national window-cleaner licence was found.'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

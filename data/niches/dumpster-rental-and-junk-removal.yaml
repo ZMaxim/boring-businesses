@@ -326,3 +326,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of dumpster-rental/junk-removal operators (alquiler de
+        volquetes/contenedores, retiro de escombros) was found; registration is municipal. Proxy only, not
+        this niche''s count: the Municipalidad de San Francisco (Córdoba) reported four empresas registradas
+        for contenedores/volquetes in that city, together placing about 100 contenedores per day in the
+        vía pública under Ordenanza 6933; that local registered definition excludes informal fletes/retiro
+        de escombros, corralones renting volquetes as a side line, and operators in every other municipality.'
+      source_url: https://www.sanfrancisco.gov.ar/noticia/contenedores-en-la-via-publica-el-municipio-regula-su-habilitacion-y-correcta-disposicion-5710
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: San Francisco's municipality requires volquete firms to register, habilitate trucks, email daily
+        container locations, use uniquely identified containers and route loads to the relleno sanitario
+        or an authorised escombros site, with fines of 100 to 500 unidades for non-compliance (paraphrased).
+      urls:
+      - https://www.sanfrancisco.gov.ar/noticia/contenedores-en-la-via-publica-el-municipio-regula-su-habilitacion-y-correcta-disposicion-5710
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal ordenanzas typically require inscription in a registro de volquetes/prestadores, habilitación
+        of the firm and trucks, insurance, container identification/dimensions/reflective markings, permits
+        and time limits for occupation of the vía pública, and authorised final disposal of escombros/residuos,
+        with fines for breaches; hazardous waste is excluded and separately regulated.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

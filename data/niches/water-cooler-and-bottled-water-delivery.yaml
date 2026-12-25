@@ -316,3 +316,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine soderías/bidón water-delivery and dispenser firms was
+        found in INDEC/OEDE/ARCA/CAME or association sources; supply ranges from national bottled-water
+        brands to local soderías/aguateros with fixed reparto routes, many informal or monotributista, with
+        no national operator register. No proxy is given because no opened source counted a close-enough
+        population.'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Multiple Argentine sodería-specific systems were evidenced: Nexo Repartos (verified
+      on opened site: ruta por día/zona, fiado/cuenta corriente, envases en comodato, dispenser rental control,
+      ARCA Factura C), plus Reparto by TrackMyVend, Repartia 360, Repartito and Aquaenvio found in search
+      with route, QR collection and bidón-control features.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Argentine sodería-software vendors describe the core operator pain as losing track of bidones/envases
+        en comodato and customer debts in notebooks/Excel, with one vendor claiming a typical sodería loses
+        5-10% of envases a year for lack of control (paraphrased, vendor-reported).
+      urls:
+      - https://reparto.trackmyvend.com/ar/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Bottled/bidón water is a food product: Código Alimentario Argentino Chapter XII (arts. 982-986,
+        esp. 983 agua de bebida envasada) sets quality, labelling, RNE/RNPA registration and plant hygiene/director
+        técnico requirements, enforced by ANMAT/INAL and provincial/municipal bromatología with audits and
+        microbiological/physicochemical sampling; distribution vehicles and premises need municipal habilitación.
+        Pure dispenser rental/delivery of third-party water is lighter, mainly commercial and food-handling
+        rules.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

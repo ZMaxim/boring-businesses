@@ -319,3 +319,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine count of CSA-style subscription farms exists; the US CSA form has no
+        direct equivalent registry in Argentina, where the closest local forms are agricultura familiar
+        (family farming) selling through ferias, bolsones (produce boxes), nodos de consumo and circuitos
+        cortos de comercialización (short supply chains). Proxy only, not this niche''s count: INTA cites
+        RENAF 2022 figures of about 450,000 agricultores/as de la agricultura familiar campesina e indígena
+        with registered work, and family farming at roughly 60% of explotaciones agropecuarias (EAP); only
+        a small, uncounted share sells direct/subscription, and informal direct sales are understated.'
+      source_url: https://cartera.inta.gob.ar/proyectos/2023-PE-L06-I065/es
+      label: unknown
+    incumbent_software: Chasqui (e-commerce platform from Universidad Nacional de Quilmes/INTA for agricultura
+      familiar virtual stores and collective/node buying) verified on an opened FONTAGRO page; Agrojusto
+      (direct-sale platform for small producers/cooperatives) was found in Spanish search but not verified
+      on an opened page.
+    pain_signals:
+    - text: CAME's regional-economies director said in December 2026 that producers receive only about a
+        fifth of the final shelf price, blaming logistics, provincial Ingresos Brutos tax and intermediarios
+        (intermediaries) for the gap between campo (farm) and góndola (shelf) prices.
+      urls:
+      - https://diariosanrafael.com.ar/productores-reciben-apenas-el-213-del-precio-que-pagan-los-consumidores-a-lo-que-se-suma-la-baja-del-consumo-y-la-apertura-indiscriminada-de-la-importacion/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: SENASA/RENSPA registration for production, provincial/municipal bromatología (food-safety) habilitación
+        for processed/packaged foods and feria permits for direct sale; Ley 27.118 recognises agricultura
+        familiar and RENAF registration, and many small producers operate under monotributo social. Rules
+        vary by province/municipality.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

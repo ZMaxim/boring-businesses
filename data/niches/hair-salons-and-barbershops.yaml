@@ -321,3 +321,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 35000
+      text: L'Oréal Argentina's 2016 Beauty Report, reported by InfoNegocios and reviewed in a 2026 sector
+        analysis, put peluquerías (hair salons) at around 35,000 in Argentina with no published methodology;
+        the same review notes competing figures of over 31,000 salons (2007) and over 78,000 (CAPA/UPA,
+        2020), none with published method, and that INDEC's 2020-2021 economic census and ARCA's CLAE 960201
+        code do not publish a salon count. Definition is salons, not individual hairdressers; chair-rental,
+        home-based and at-home informal operators are likely undercounted, and barbershops are not separately
+        counted.
+      source_url: https://rodolfourrea.com/2026/11/23/el-sector-que-no-se-mide-por-que-la-peluqueria-argentina-opera-a-ciegas/
+      label: estimate
+    incumbent_software: AgendaPro, Turnito, Gendu, Fresha, Booksy and Tricosense are all offered to Argentine
+      peluquerías/barberías (hair salons/barbershops) with online booking, reminders, till and per-professional
+      commissions, compared on an opened Argentine page with peso pricing checked November 2026 https://trico-sense.com/blog/mejores-sistemas-de-gestion-para-peluquerias-y-barberias/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Argentine salon owners operate without sector data: no official count of salons, no published
+        price or density benchmarks, so owners set prices by copying neighbours without calculating chair-hour
+        costs, in a mostly informal, atomised trade of one-person salons, chair rental and home work (2026
+        sector analysis, paraphrased).'
+      urls:
+      - https://rodolfourrea.com/2026/11/23/el-sector-que-no-se-mide-por-que-la-peluqueria-argentina-opera-a-ciegas/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Argentina: municipal habilitación comercial (commercial licensing) for the premises and ARCA
+        tax registration; no national professional licence or colegio for hairdressers was found. Products
+        used/sold must be ANMAT-registered cosmetics from habilitated establishments (Resolución 155/98),
+        and employed staff fall under the peluquería collective agreements.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

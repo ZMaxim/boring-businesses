@@ -319,3 +319,105 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de distribuidores/vendedores de tratamiento
+        de agua y filtración domiciliaria integral, canal que combina marcas con red de distribuidores independientes,
+        comercios sanitarios y venta online. Proxy más cercano, no es el conteo del nicho: el Directorio
+        de empresas por rubro (diciembre de 2026) lista 273 empresas de captación, depuración y distribución
+        de agua de fuentes subterráneas, actividad distinta de la venta/instalación domiciliaria; excluye
+        distribuidores independientes y vendedores online informales, cuya existencia evidencian las prohibiciones
+        de ANMAT a marcas sin registro (unknown: no Argentine count of water-treatment/filtration dealers
+        was found; closest directory proxy is 273 groundwater capture/purification/distribution firms, a
+        different activity, excluding independent and informal online sellers).'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: Sin software argentino específico para distribuidores de filtración verificado en
+      página abierta; Emplag, plataforma genérica de servicios técnicos (visitas recurrentes, rutas, inventario,
+      facturación AFIP, recordatorios de vencimiento), verificada en su página abierta (generic technical-services
+      platform, labelled as such) https://emplag.com/
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: ANMAT prohibió en 2026 el uso, comercialización, publicidad y distribución de dispositivos de
+        acondicionamiento de agua domiciliaria y filtros de varias marcas vendidos online sin registro sanitario
+        ni establecimiento habilitado identificable, por no poder garantizar eficacia, seguridad ni trazabilidad
+        (paraphrased; regulatory crackdown affecting unregistered filtration sellers).
+      urls:
+      - https://www.ellitoral.com/salud/anmat-agua-filtros-prohibicion-comercializacion-domisanitarios-registro-seguridad_0_gDDILD9vAU.html
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Los dispositivos de acondicionamiento de agua de red domiciliaria y filtros son productos domisanitarios:
+        deben estar registrados ante ANMAT, con fabricante/importador habilitado, rotulado y trazabilidad;
+        ANMAT puede prohibir y ordenar retiro de productos sin registro. Suma habilitación comercial municipal,
+        inscripción fiscal ARCA y normas de plomería/instalación según jurisdicción (ANMAT registration
+        for home water-conditioning devices/filters as domisanitary products, plus municipal licensing and
+        tax registration).'
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

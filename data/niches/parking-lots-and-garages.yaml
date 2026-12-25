@@ -318,3 +318,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of parking-lot/garage operators (playas de estacionamiento,
+        garajes comerciales, cocheras) was found. Proxy only, not this niche''s count: an undated CAEFYM
+        republication of CABA planning figures put theoretical parking capacity in the City of Buenos Aires
+        at 1,158,128 places, of which 527,172 were in garajes comerciales, and quoted AGES, the garage owners''
+        chamber, saying 1,100 garages had closed in prime locations (about 320,000 places); places are not
+        operators, the geography is CABA only, and informal street/valet parking and unhabilitated cocheras
+        are excluded.'
+      source_url: https://www.caefym.org.ar/acciones.php?action=detalle&id=63
+      label: unknown
+    incumbent_software: 'SIRIA Parking (Argentine, verified on its opened site: plate entry, barcode ticket,
+      time-based charging, monthly abonados, shift cash-up and optional ARCA electronic invoicing for playas/cocheras)
+      https://siriaos.app/sistemas/parking'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: CABA garage owners quoted by AGES said commercial garages were closing and being redeveloped
+        while remaining sites ran with 10-20% idle places, as wages, non-deductible IVA/Ingresos Brutos
+        and insurance costs rose against largely immobile capital (paraphrased).
+      urls:
+      - https://www.caefym.org.ar/acciones.php?action=detalle&id=63
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación as garaje comercial/playa de estacionamiento with building, fire-safety
+        and capacity rules (CABA has specific technical rules, e.g. for EV chargers in authorised garages),
+        labour rules for playeros/encargados including ARCA minimum-worker indicators for garages, consumer
+        price-display rules and ARCA tax registration/invoicing.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

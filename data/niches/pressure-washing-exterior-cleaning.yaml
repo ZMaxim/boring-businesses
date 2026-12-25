@@ -331,3 +331,98 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no se encontró un conteo nacional argentino de empresas de hidrolavado/limpieza exterior,
+        actividad que suele ofrecerse dentro de limpieza integral, mantenimiento edilicio o como oficio
+        informal a domicilio. Proxy más cercano, no es el conteo del nicho: Dir.ar, base 2026 (v96) de fuentes
+        públicas, lista 347 empresas B2B de servicios de limpieza sin separar hidrolavado de fachadas/frentes;
+        excluye operadores informales con hidrolavadora propia sin empresa visible y puede contener datos
+        antiguos (unknown: no Argentine count of pressure-washing firms was found; closest proxy is 347
+        B2B cleaning firms with no pressure-washing split, excluding informal owner-operators).'
+      source_url: https://dir.ar/producto/base-limpieza-y-ambiental-argentina/
+      label: unknown
+    incumbent_software: Sin software argentino específico de hidrolavado verificado en página abierta; Emplag
+      es una plataforma genérica de servicios técnicos (clientes, visitas, rutas, inventario, facturación
+      electrónica AFIP) verificada en su página abierta (generic technical-services platform, labelled as
+      such) https://emplag.com/
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to Pressure washing / exterior cleaning was found in
+        free public search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Inscripción fiscal ARCA/monotributo y habilitación municipal si hay local; fachadas/altura suman
+        normas de higiene y seguridad, EPP/arnés y andamios seguros, seguros de accidentes personales/ART
+        según contratación, y ordenanzas municipales sobre uso de agua/veredas según jurisdicción (tax registration,
+        municipal licensing, height-work safety and local water/sidewalk rules).
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

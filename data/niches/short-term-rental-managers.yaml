@@ -330,3 +330,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentine national count of short-term-rental managers (administradores de alquiler
+        temporario/property managers) was found; the occupation spans freelancers, small firms and inmobiliarias.
+        Proxy only, not this niche''s count: LA NACION reported in 2023, citing monitor Invertire, 19,618
+        temporario units offered in the City of Buenos Aires, up 37% that year, managed in part by freelance
+        and small-company temporary managers who are not inmobiliarias; units are not managers, the geography
+        is CABA only, and owner-managed and informal/unregistered units are not separated.'
+      source_url: https://www.lanacion.com.ar/propiedades/property-manager-el-trabajo-inesperado-que-irrumpio-ante-el-boom-de-alquileres-temporarios-nid11092023/
+      label: unknown
+    incumbent_software: 'HouseSuite PMS (Argentina, verified on its opened site for apart-hoteles/alquiler
+      temporario: Booking/Airbnb channel manager, housekeeping board, shift cash control and ARCA invoicing
+      A/B/C/T) https://www.housesuitepms.com/soluciones/apart-hoteles'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Buenos Aires temporary managers said income is unstable because occupancy is non-linear (about
+        62% average, with a 70% break-even occupancy described as hard to reach), oversupply pushed prices
+        down, and neighbours/consorcios hostile to short-term rentals created conflicts and legal letters
+        (paraphrased, 2023).
+      urls:
+      - https://www.lanacion.com.ar/propiedades/property-manager-el-trabajo-inesperado-que-irrumpio-ante-el-boom-de-alquileres-temporarios-nid11092023/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Alquiler temporario turístico is regulated jurisdictionally: in CABA, Ley 6255 requires inscription
+        in the Registro de Propiedades de Alquileres Temporarios Turísticos (RAT) with the registration
+        number shown in listings, temporario income is subject to 21% IVA unlike permanent housing rental,
+        building consorcio reglamentos may prohibit it, and managers who are corredores fall under martillero/corredor
+        matrícula rules.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

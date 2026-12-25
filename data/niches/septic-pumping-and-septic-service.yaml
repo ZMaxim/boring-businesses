@@ -319,3 +319,96 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine desagote de pozos sépticos/ciegos (septic pumping)
+        firms/camiones atmosféricos was found; operators register municipality by municipality where they
+        discharge, many are sole-trader truck owners, and informal desagotadores sit outside registers.
+        No proxy is given because no opened source counted a close-enough population.'
+      source_url: null
+      label: unknown
+    incumbent_software: No Argentine septic/desagote-specific software was verified on an opened page; evidenced
+      incumbents are WhatsApp/phone booking and generic field-service scheduling, routing and ARCA invoicing
+      (labelled generic), plus municipal digital registries for discharge access in some cities.
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to septic pumping & septic service was found in free
+        public search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación and registration of the firm, each camión atmosférico and drivers, annual
+        vehicle inspection, numbered circulation guides/load-discharge forms and service records, and discharge
+        only at authorised plants/sites (never storm drains, watercourses or sewer manholes), as in Armstrong
+        Ordenanza 1463 (effective 2020, under Santa Fe Resolución 145/2007); industrial liquids are expressly
+        excluded and need separate hazardous/effluent authorisation. PPE and vehicle hygiene/sealing rules
+        apply, with fines and possible inhabilitación.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

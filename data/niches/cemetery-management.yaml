@@ -327,3 +327,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: Fondo Nacional de las Artes (national government,
+        2024) states Argentina has approximately 2,218 municipios con cementerios públicos y privados (municipalities
+        with public and private cemeteries); that is a count of municipalities with cemeteries, used here
+        as a labelled proxy for cemetery sites, not a cemetery census — a municipality may run several cemeteries
+        and private cementerios parque (over 400 already in 2012 sector estimates) sit inside the same total.
+        Informal/rural burial grounds are excluded.'
+      source_url: https://www.argentina.gob.ar/sites/default/files/2024/09/concurso_destinado_a_la_valoracion_de_cementerios_templos_y_espacios_sagrados_modificado.pdf
+      label: unknown
+    incumbent_software: 'GEFU (Argentine funeraria/cementerio SaaS verified on its opened page: parcelas
+      with holder and contract, previsión/seguros, cuotas and cobranzas, ARCA e-invoicing) https://gefu.com.ar/
+      ; SFUN offers an Argentine cementerio-parque module and SIGeMi a municipal cementerio module in search
+      results.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Many Argentine cemeteries are deteriorated or abandoned for lack of conservation resources,
+        diagnostic programmes and security, with the national arts fund framing rescue of funerary heritage
+        across the country's roughly 2,218 municipalities with cemeteries (2024, paraphrased).
+      urls:
+      - https://www.argentina.gob.ar/sites/default/files/2024/09/concurso_destinado_a_la_valoracion_de_cementerios_templos_y_espacios_sagrados_modificado.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Argentina: cemeteries are mainly municipal (ordenanzas on concessions, nichos/parcelas, tasas
+        de mantenimiento, inhumación/exhumación and cremation permits), with provincial health/environmental
+        rules for private cementerios parque and crematorios; private operators also need municipal habilitación
+        and ARCA registration.'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

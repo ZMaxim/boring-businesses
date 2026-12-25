@@ -323,3 +323,103 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: the US-style mobile-home/manufactured-housing park appears absent as a counted category
+        in Argentina; no national count was found. Closest local forms are casas rodantes/motorhomes parked
+        in campings or recreational lots, tiny houses on private lots, and barrios cerrados/countries, none
+        of which is a manufactured-housing park. Proxy only, qualitative: LA NACION reported in 2025 that
+        Argentina has no national law specifically regulating living in a casa rodante, municipalities generally
+        allow them only temporarily in habilitated campings/recreational spaces, and residence in a barrio
+        cerrado depends on its internal reglamento and is not habitual; informal/permanent occupation on
+        unhabilitated land would be excluded from any formal count.'
+      source_url: https://www.lanacion.com.ar/propiedades/es-legal-vivir-en-una-casa-rodante-nid24062025/
+      label: unknown
+    incumbent_software: 'No Argentine mobile-home-park-specific system was verified. Generic, labelled generic:
+      NextGestion (Argentine, verified on its opened site for consorcios, countries/barrios cerrados and
+      alquileres: expensas by lot, access control, amenities reservations, owner/tenant accounts) https://nextgestion.ar/'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: 'People living in casas rodantes in Argentina face a legal grey zone: a motorhome is a registrable
+        movable good, not an inmueble, so it cannot by itself fix a legal domicile for DNI/ANSES-type procedures,
+        and municipalities apply disparate rules that can sanction long stays on unhabilitated land (paraphrased,
+        2025).'
+      urls:
+      - https://www.lanacion.com.ar/propiedades/es-legal-vivir-en-una-casa-rodante-nid24062025/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'No national mobile-home-park regime was found: Ley Nacional de Tránsito 24.449 governs casa
+        rodante circulation/dimensions/technical conditions, the Civil and Commercial Code treats it as
+        a movable registrable good rather than an inmueble, and municipal ordenanzas, urban/building codes
+        and barrio-cerrado reglamentos decide where it may stay, with hygiene/waste and service-connection
+        rules; a commercial site would still need municipal habilitación.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

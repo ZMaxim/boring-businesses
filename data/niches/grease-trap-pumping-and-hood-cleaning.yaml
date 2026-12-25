@@ -328,3 +328,101 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine grease-trap pumping and commercial hood-cleaning firms
+        was found in INDEC/OEDE/ARCA/CAME or association sources; in CABA hood work is done by ELCCA firms
+        registered with the AGC, while grease interceptors are serviced by desagote/plumbing and waste firms,
+        with informal operators outside any register. Proxy only, not this niche''s count: the Buenos Aires
+        City Government page opened for this row confirms a downloadable ELCCA list updated 11/09/2026 and
+        that only the registered ELCCA chosen for an installation may issue its digital cleaning certificate,
+        but it publishes no total on the opened page and covers CABA hoods only, excluding grease traps
+        and the rest of Argentina.'
+      source_url: https://buenosaires.gob.ar/justicia/agencia-gubernamental-de-control/certificado-de-limpieza-de-campanas
+      label: unknown
+    incumbent_software: No Argentine grease-trap/hood-cleaning-specific software was verified on an opened
+      page; the evidenced incumbent system is the official CABA AGC ELCCA/installations portals for QR registration
+      and digital cleaning certificates, plus generic field-service scheduling/invoicing (labelled generic).
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No Argentine operator complaint specific to grease trap pumping & hood cleaning was found in
+        free public search; US/Canada pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal habilitación and bromatology/fire rules for gastronomic premises; in CABA, campanas/conductos
+        must be registered, cleaned at the frequency set by the Building Code technical regulation by extinction-system
+        type, and certified digitally by a registered ELCCA with QR displayed, with sanctions for undeclared
+        installations or expired certificates. Grease interceptors/cámaras desengrasadoras are required
+        before discharge to sewers under local sanitary/effluent rules, and removed grease must go to authorised
+        disposal; hazardous-waste rules (Ley 24.051 and provincial equivalents) apply only if the stream
+        is classified as such.
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

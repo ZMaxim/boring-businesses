@@ -330,3 +330,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: Proxy only, not this niche''s count: broader storage directory: a December 2026 Argentine
+        business directory listed 445 empresas under ''Servicios de almacenamiento y depósito n.c.p.'' among
+        298,424 companies in 300 rubros. That is all storage/deposit services, not cold-storage (dadores
+        de frío/cámaras frigoríficas) specifically; it includes dry warehousing, its registry basis/method
+        is unstated on the opened page, and it likely misses own-use frigorífico chambers, fruit-packing
+        cold rooms and informal storage, so the cold-storage operator count is not established.'
+      source_url: https://comercios.tecsoluciones.org/empresas
+      label: unknown
+    incumbent_software: 'Cold-chain WMS verified on opened Argentine pages: Dettron markets a frigorífico
+      WMS (multi-temperatura, FEFO, lot traceability, multi-owner billing for third-party cold storage,
+      100+ depósitos claimed) and operators such as Grupo Frioneto describe WMS pallet tracking with real-time
+      temperature sensors/alarms and auditable SENASA records. Generic WMS/ERP options also exist, labelled
+      adjacent.'
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: An Argentine cold-chain WMS vendor argues that without an integrated system each chamber's records
+        sit in spreadsheets separate from stock, so a temperature deviation takes hours to trace to affected
+        lots, causing unnecessary mermas and oversized preventive blocks — vendor-described traceability
+        pain (2026, vendor page).
+      urls:
+      - https://www.dettron.com/wms-frigorificos-cadena-de-frio
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Food cold storage is sanitary-regulated: SENASA habilitation by ciclo (e.g. Ciclo III dador
+        de frío for third-party/export storage), INAL RNE for import/export food, HACCP and auditable temperature/traceability
+        records, plus municipal habilitación and ammonia/refrigeration safety rules; pharma cold chain adds
+        ANMAT good-storage-practice requirements.'
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -316,3 +316,100 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 400
+      text: Approximately 400 home-hospitalisation firms (empresas de internación domiciliaria) serving
+        around 150,000 patients were considered to operate across Argentina in an undated ISALUD magazine
+        interview with the president of CADEID (Cámara Argentina de Empresas de Internación Domiciliaria);
+        she stressed the figures were estimates (estimaciones) because there is no centralised registry
+        (registro centralizado) and provincial health ministries do not always report to the national providers
+        register, so informal providers (prestadores informales) would understate the total.
+      source_url: https://ftp.isalud.edu.ar/news/links/revista/75/files/basic-html/page27.html
+      label: estimate
+    incumbent_software: Softwerk MedicHome, Inthegra HealthCare, UribaSalud and SAPRE Cloud (software de
+      internación domiciliaria), evidenced on Argentine pages for visit scheduling (agenda de visitas),
+      provider networks (red de prestadores) and insurer/PAMI billing (facturación)
+    pain_signals:
+    - text: CADEID's president said Argentine home-care firms (empresas de internación domiciliaria) operate
+        without a centralised registry (registro centralizado), provincial registers do not always feed
+        the national providers register (Registro Nacional de Prestadores), and accreditation by care complexity
+        (acreditación según complejidad) remained pending while most firms claimed to provide everything.
+      urls:
+      - https://ftp.isalud.edu.ar/news/links/revista/75/files/basic-html/page27.html
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Health-provider licensing by the jurisdiction where the firm is based (habilitación municipal/provincial),
+        registration in the Superintendencia de Servicios de Salud national providers register (Registro
+        Nacional de Prestadores), contracted professionals with provincial registration (matrícula), and
+        insurer/PAMI authorisation, audit and clinical-record rules; home hospitalisation (internación domiciliaria)
+        is included in the mandatory medical programme (PMO).
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

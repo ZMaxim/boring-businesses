@@ -314,3 +314,102 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: null
+      text: 'unknown: a standalone optometry-practice form (consultorio de optometría) with a national operator
+        count was not found in Argentina; the closest forms are optical shops (ópticas) staffed by opticians/contactologists
+        (ópticos/contactólogos) working from an ophthalmologist''s prescription (receta de médico oftalmólogo).
+        Proxy only, not this niche''s count: Grupo Franja reported around 2021 that Argentina had approximately
+        450 optometrists (optómetras), 3,000 opticians (ópticos) and 5,000 contactologists (contactólogos);
+        that counts professionals, not practices, and unregistered/informal visual campaigns (operativos
+        visuales ilegales) would understate informal supply.'
+      source_url: https://grupofranja.net/crisis-del-sector-optico-argentino/
+      label: unknown
+    incumbent_software: Opticalora, Optica360, Lensiar, Optisys and OptiWeb (sistemas de gestión para ópticas),
+      evidenced in an Argentine comparison and vendor pages for prescriptions (recetas), laboratory job
+      envelopes (sobres de laboratorio), stock, insurer settlements (liquidaciones de obras sociales) and
+      ARCA invoicing
+    pain_signals:
+    - text: The president of the Misiones opticians' college (Colegio de Ópticos de Misiones) estimated
+        in December 2026 that eyeglass dispensing (expendio de anteojos) had fallen 20-30% year on year
+        and warned of growing illegal visual-check campaigns (operativos ilegales de controles visuales)
+        without an ophthalmologist's prescription or registered opticians (ópticos matriculados).
+      urls:
+      - https://www.elterritorio.com.ar/noticias/2026/12/05/931373-pticas-de-misiones-estiman-caida-de-hasta-30por_ciento-en-el-expendio-de-anteojos
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Optical shops (ópticas) need jurisdictional health/commercial licensing (habilitación) and a
+        registered optician (óptico matriculado) through provincial opticians' colleges (colegios de ópticos)
+        where they exist; prescribing refraction (prescripción de graduación) is reserved to ophthalmologists
+        (médicos oftalmólogos) in the cited provincial practice, so optometrists (optómetras) have limited
+        independent scope.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

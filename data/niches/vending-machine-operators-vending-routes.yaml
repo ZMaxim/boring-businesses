@@ -319,3 +319,99 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  AR:
+    operators:
+      count: 300
+      text: More than 300 vending firms (empresas de vending / expendedoras automáticas) were calculated
+        to operate in Argentina in a Revista Pymes article published in 2008, covering mainly coffee, soft
+        drinks and, to a lesser extent, sweets, salads and yoghurts; the source says 'se calcula' (it is
+        calculated/estimated), excludes later entrants and closures, and informal marginal operators (operadores
+        marginales) mentioned in the same article would understate a formal count.
+      source_url: https://infokioscos.com.ar/254/vender-mas-con-expendedoras-automaticas-de-cafe-golosinas-o-gaseosas.html
+      label: estimate
+    incumbent_software: Foschia web control and telemetry (control web y telemetría) and Vendify VendingOS
+      remote stock/sales monitoring (gestión remota de stock y ventas), evidenced on Argentine vending vendor/operator
+      pages
+    pain_signals:
+    - text: An Argentine vending operator in the Cámara de Expendedores complained that marginal operators
+        (operadores marginales) set up without social-security cover or registered employees (empleados
+        en blanco), harming firms that comply with the rules; other operators stressed that each machine
+        must reach a minimum monthly billing (facturación mensual) and that imported machines and dollar-linked
+        inputs lengthen payback.
+      urls:
+      - https://infokioscos.com.ar/254/vender-mas-con-expendedoras-automaticas-de-cafe-golosinas-o-gaseosas.html
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for AR'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No specific national vending-operator licence was found; municipal commercial licensing (habilitación
+        comercial), food hygiene rules for packaged/fresh products (bromatología), electrical safety, host-site
+        permission and ARCA tax invoicing apply, with stricter rules where fresh food or public-space placement
+        is involved.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
