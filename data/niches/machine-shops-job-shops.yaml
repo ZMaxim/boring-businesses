@@ -39,7 +39,7 @@ regions:
       text: 17,156 employer shops (Census 2023)
       source_url: https://data.census.gov/profile/332710_-_Machine_shops?codeset=naics%7E332710
       label: unlabeled
-    incumbent_software: JobBoss2, ProShop ERP, TaktWare
+    incumbent_software: "JobBoss2, ProShop ERP, TaktWare"
     pain_signals:
     - text: Owners call ERP/MRP expensive, clunky and forcing workflows to fit the software
       urls:
@@ -55,7 +55,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -158,7 +158,7 @@ regions:
         OHSA/WSIB, WorkSafeBC, Quebec CNESST), municipal zoning/fire/building rules, environmental rules
         for coolants/waste; ISO/AS9100-type certification is customer-driven, not a general federal licence
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -352,7 +352,7 @@ regions:
         UOM metalworkers' collective agreement applies to employees. No national job-shop licence, but industrial
         habilitación is a real gate.
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: ARS
       typical_ticket:
@@ -441,7 +441,7 @@ regions:
         for craft businesses), alongside machinery-safety, occupational-safety and environmental rules for
         machining.
     recurring_revenue: unknown
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: EUR
       typical_ticket:
@@ -512,7 +512,7 @@ regions:
         manufacturers that are not job shops.'
       source_url: https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040480527&fileKind=2
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "SmartF, エムネットくらうど, サクスマ, TECHS-BK, TPiCS-X"
     pain_signals:
     - flags:
       - paraphrase
@@ -531,7 +531,7 @@ regions:
       note: No sector licence for machining; factory location, noise, wastewater and occupational-safety
         rules apply, with export-control screening for sensitive parts.
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: JPY
       typical_ticket:

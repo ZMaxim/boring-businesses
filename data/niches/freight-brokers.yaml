@@ -35,7 +35,7 @@ regions:
       text: 25,074 active broker authorities (FMCSA, May 2026)
       source_url: https://ai.fmcsa.dot.gov/RegistrationStatistics
       label: unlabeled
-    incumbent_software: Rose Rocket, Turvo, Revenova
+    incumbent_software: "Rose Rocket, Turvo, Revenova"
     pain_signals:
     - text: Small brokers call TMS tools complex, buggy and slow to add features; Rose Rocket criticised
         for per-record pricing
@@ -52,7 +52,7 @@ regions:
       level: unknown
       note: office-based brokerage, but recurring and compliance-bound
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -158,7 +158,7 @@ regions:
         service intermediaries for heavy-vehicle transport to be on CTQ list, other provinces checked
         license truck operators not brokers; US loads require FMCSA broker registration/financial security
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: some
     economics:
       currency: CAD
       typical_ticket:
@@ -229,8 +229,7 @@ regions:
         carrier registrations are not this niche''s count and MEI/informal intermediaries are uncounted'
       source_url: null
       label: unknown
-    incumbent_software: 'Fretebras TMS (sistema de gestão de transporte) for Brazilian carriers/agents:
-      driver/vehicle records, CT-e/MDF-e issuance, insurance endorsement and driver payment'
+    incumbent_software: "Fretebras TMS (sistema de gestão de transporte) for Brazilian carriers/agents: driver/vehicle records, CT-e/MDF-e issuance, insurance endorsement and driver payment"
     pain_signals:
     - text: Brazilian freight-platform guidance describes fake cargo agents (falso agenciador) charging
         upfront 'release' fees and triangulated intermediaries who pose as an honest driver to the carrier
@@ -251,7 +250,7 @@ regions:
       note: Municipal alvará and tax registration; if operating as a carrier, ANTT RNTRC registration, CIOT
         and the federal minimum freight floor (piso mínimo de frete) apply, plus cargo insurance rules
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -438,7 +437,7 @@ regions:
         its own vehicles over the weight threshold; IHK membership, GoBD/E-Rechnung and Berufsgenossenschaft
         Verkehr duties apply as applicable'
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: EUR
       typical_ticket:
@@ -525,7 +524,7 @@ regions:
       note: 'Japan: first-class freight forwarding (第一種貨物利用運送事業) requires registration and second-class
         requires a permit under the Freight Forwarding Business Act (貨物利用運送事業法).'
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: some
     economics:
       currency: JPY
       typical_ticket:

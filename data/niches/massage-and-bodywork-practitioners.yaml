@@ -38,7 +38,7 @@ regions:
       text: 193,535 businesses (IBISWorld 2025; mostly solo)
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/massage-services/6028/
       label: unlabeled
-    incumbent_software: MassageBook, Mangomint
+    incumbent_software: "MassageBook, Mangomint"
     pain_signals:
     - text: Therapists say MassageBook charges new-client fees even for their own referrals
       urls:
@@ -54,7 +54,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: USD
       typical_ticket:
@@ -159,7 +159,7 @@ regions:
         provinces/territories (Nova Scotia restricted title cited in 2023 source), plus privacy, insurance-billing
         (e.g. TELUS eClaims) and municipal business rules.
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: some
     economics:
       currency: CAD
       typical_ticket:
@@ -261,7 +261,7 @@ regions:
         by consumer and health-profession boundaries (e.g. physiotherapy acts reserved to CREFITO registrants),
         and health data in anamnesis is sensitive under LGPD.
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: some
     economics:
       currency: BRL
       typical_ticket:
@@ -358,7 +358,7 @@ regions:
         local, and a hard boundary with kinesiología/fisioterapia (Ley 24.317 and provincial colleges) for
         therapeutic treatment of pathologies; invasive procedures are reserved to physicians.
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: some
     economics:
       currency: ARS
       typical_ticket:
@@ -518,7 +518,7 @@ regions:
         which are not officially counted.
       source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei/24/dl/kekka3.pdf
       label: verified
-    incumbent_software: ''
+    incumbent_software: "Reserve.M, リピッテ, Square予約, RESERVA, リザービア"
     pain_signals:
     - flags:
       - paraphrase
@@ -537,7 +537,7 @@ regions:
         Ahaki Act (あはき法) and clinic opening notification to the health centre; unlicensed bodywork must
         stay within non-therapeutic relaxation.
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: JPY
       typical_ticket:

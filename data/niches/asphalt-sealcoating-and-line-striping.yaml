@@ -42,7 +42,7 @@ regions:
         paving businesses (2026), which also includes driveway and parking-lot paving'
       source_url: https://revenuebase.ai/companies/seal-coating-contractors/united-states
       label: estimate
-    incumbent_software: Jobber, QuoteIQ, GoPave, SaaSphalt
+    incumbent_software: "Jobber, QuoteIQ, GoPave, SaaSphalt"
     pain_signals:
     - text: 'Sealcoating and line striping owner on r/WhichCRM (May 2026): "I need to present all three
         options to my clients in ONE PDF"; says the current tool cannot build multiple package options
@@ -59,7 +59,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -158,7 +158,7 @@ regions:
         via RBQ where applicable, municipal permits/bylaws for lots and road work; no national sealcoating
         licence evidenced
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -232,7 +232,7 @@ regions:
         falling under urbanisation works classes, so no clean operator population exists for the US niche.'
       source_url: https://concla.ibge.gov.br/busca-online-cnae.html?view=classe&tipo=cnae&versao=10&classe=42111&chave=4330404
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic Brazilian road-maintenance software (generic, not sealcoating-specific): Exati (Curitiba; asphalt paving/resurfacing, signage and field-team work orders)"
     pain_signals:
     - text: No Brazilian operator complaint specific to asphalt sealcoating and line striping was found
         in free public search; US/Canada pain was not reused
@@ -251,7 +251,7 @@ regions:
         is signed by an engineer/architect; public-road work adds municipal/state road authority (and DNIT
         on federal highways) contracting rules.
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -419,9 +419,7 @@ regions:
         6,097 road-builder firms (Straßenbauer, HwO Anlage A).'
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
-    incumbent_software: 'Generic German trades/construction software (generic, not asphalt-specific): HERO,
-      ToolTime and Craftnote are marketed to trades generally; no evidenced German sealcoating/line-striping
-      niche software was found.'
+    incumbent_software: "Generic German trades/construction software (generic, not asphalt-specific): HERO, ToolTime and Craftnote are marketed to trades generally; no evidenced German sealcoating/line-striping niche software was found."
     pain_signals:
     - text: No German operator complaint specific to asphalt sealcoating and line striping was found in
         free public search; other regions' pain was not reused
@@ -439,7 +437,7 @@ regions:
         builder (Straßenbauer), is a licensed master-craftsman trade (Handwerksordnung Anlage A), and public-road
         marking follows technical rules and prequalification (e.g. ZTV M, BASt-approved materials).
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -530,7 +528,7 @@ regions:
       note: Construction Business Act (建設業法) licence (舗装工事業) required above the small-works threshold, plus
         road-traffic and occupational safety rules for work on roads.
     recurring_revenue: 'no'
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: JPY
       typical_ticket:

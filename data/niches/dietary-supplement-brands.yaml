@@ -40,7 +40,7 @@ regions:
       text: No official count; ~7,000 FDA-known facilities (2016 FDA official, via WholeFoods Magazine)
       source_url: https://www.wholefoodsmagazine.com/articles/7830-fda-official-comments-on-new-dietary-supplements-office-at-crn-summit
       label: unlabeled
-    incumbent_software: BatchBuddy
+    incumbent_software: "BatchBuddy"
     pain_signals:
     - text: No owner complaint verified; only vendor material on cGMP records
       urls: []
@@ -57,7 +57,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: USD
       typical_ticket:
@@ -164,7 +164,7 @@ regions:
         Facts transition to 2028, adverse-reaction reporting, Vanessa''s Law recall/label-change powers;
         proposed cost-recovery fees paused late 2025 per CHFA.'
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -265,7 +265,7 @@ regions:
         and a qualified technical manager (responsável técnico), with post-market seizure/suspension for
         irregular products.'
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -360,7 +360,7 @@ regions:
         with labelling, permitted-ingredient/dose and advertising-claim limits; ANMAT can prohibit and withdraw
         unregistered or falsely labelled products nationwide.'
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: unknown
     economics:
       currency: ARS
       typical_ticket:
@@ -430,7 +430,7 @@ regions:
         firms with at least 20 employees, excluding importers, small brands and contract-manufactured labels.'
       source_url: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_45_p002.html
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "beCPG (food-supplement formulation/labelling for EU markets), COSMO ERP Nutrition (German food-industry ERP with recipe/batch management) and Lemoniq.ai (supplement formulation/compliance software used by EU private-label manufacturers) serve supplement brands/manufacturers in Germany/EU."
     pain_signals:
     - text: The manufacturers' working group in the food industry association says its real problems are
         illegal online trade and impermissible or misleading advertising, including by influencers, rather
@@ -450,7 +450,7 @@ regions:
         pre-market approval, but manufacturers/importers must notify BVL before first placing on the market,
         and labelling and health-claims rules apply with operator responsibility for safety.'
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -521,7 +521,7 @@ regions:
         businesses.'
       source_url: https://www.jhnfa.org/r-39.pdf
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "QMSmart, MP-Connect for Pharma"
     pain_signals:
     - flags:
       - paraphrase
@@ -540,7 +540,7 @@ regions:
         function claims need the Foods with Function Claims filing (機能性表示食品) or FOSHU approval (特定保健用食品),
         and drug-like efficacy claims are prohibited under the Pharmaceuticals and Medical Devices Act (薬機法).
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: JPY
       typical_ticket:

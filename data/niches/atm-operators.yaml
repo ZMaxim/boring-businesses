@@ -43,7 +43,7 @@ regions:
         down from 418 a decade earlier)
       source_url: https://www.atmmarketplace.com/articles/finding-the-right-exit-strategy-for-independent-atm-deployers/
       label: unlabeled
-    incumbent_software: PAI, Prineta, Switch Commerce; fleet tool CashIn
+    incumbent_software: "PAI, Prineta, Switch Commerce; fleet tool CashIn"
     pain_signals:
     - text: 'Paraphrase (vendor page): CashIn says most operators run their fleet across several processors,
         with several logins, several report formats, and a spreadsheet holding it all together'
@@ -61,7 +61,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -146,7 +146,7 @@ regions:
       text: 'unknown: number of independent/white-label ATM operator firms not found. Proxy only: Financial
         Consumer Agency of Canada citing Bank of Canada says approximately 60,000 ATMs in Canada, about
         18,000 bank-owned; machines are not operator firms and one operator can run many machines.'
-    incumbent_software: ''
+    incumbent_software: "BlueVerse (Nautilus Hyosung, via VI Banking Canada), Brink's Canada ATM monitoring"
     pain_signals:
     - flags:
       - paraphrase
@@ -167,7 +167,7 @@ regions:
         Quebec has specific white-label ATM legislation. Bank-owned ATMs sit under federal financial-institution
         regulation.'
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -366,7 +366,7 @@ regions:
         networks (often via an administering financial entity), and meet BCRA security/homologation and
         payment-service-provider reporting requirements.'
     recurring_revenue: 'yes'
-    software_saturation: few
+    software_saturation: unknown
     economics:
       currency: ARS
       typical_ticket:
@@ -438,7 +438,7 @@ regions:
         and Cardtronics/Cardpoint a small named minority.'
       source_url: https://www.bundesbank.de/resource/blob/935260/9074631b288e1d47cc30c9318f4c71bd/472B63F073F071307366337C94F8C870/bf2e0102-data.pdf
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Diebold Nixdorf SMART Managed Services/Vynamic, KAL Kalignite (via EVO Payments in Europe incl. Germany), Auriga WWS Next Gen and Euronet Ren ATM Management serve ATM operators/IADs in Germany/Europe."
     pain_signals:
     - text: No German operator complaint specific to ATM operators was found in free public search; other
         regions' pain was not reused
@@ -456,7 +456,7 @@ regions:
         requiring BaFin authorisation as a payment institution unless done under a credit-institution licence
         under the KWG, plus anti-money-laundering, security and cash-handling rules.
     recurring_revenue: 'yes'
-    software_saturation: few
+    software_saturation: crowded
     economics:
       currency: EUR
       typical_ticket:
@@ -526,7 +526,7 @@ regions:
         reported 163,447 ATMs installed at the end of March 2025 in an FSA survey of 1,141 institutions.'
       source_url: https://www.fsa.go.jp/news/r7/ginkou/20250905/01.pdf
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "SocioFuture 共通ATMサービス（共通MPI）, OKI, 日立チャネルソリューションズ"
     pain_signals:
     - flags:
       - paraphrase
@@ -545,7 +545,7 @@ regions:
         Act (銀行法) or requires arrangements through licensed financial institutions, with FSA supervision,
         AML and security requirements.
     recurring_revenue: 'yes'
-    software_saturation: few
+    software_saturation: some
     economics:
       currency: JPY
       typical_ticket:

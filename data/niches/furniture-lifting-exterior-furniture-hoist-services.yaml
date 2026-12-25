@@ -58,7 +58,7 @@ regions:
         operators.'
       source_url: https://www.lobbyregister.bundestag.de/suche/R006650
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic German moving/rental software handling Möbellift jobs (generic, not hoist-specific): ProTakip (Umzugssoftware with Möbellift surcharges), Xlado (German removals dispatch software) and Booqable (rental software with German offering) serve such operators in Germany."
     pain_signals:
     - text: No German operator complaint specific to furniture-lifting/exterior furniture hoist services
         was found in free public search; other regions' pain was not reused
@@ -77,7 +77,7 @@ regions:
         when set up on public streets; if combined with removals over the truck-weight threshold, GüKG rules
         can also apply'
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -146,7 +146,7 @@ regions:
       text: 'unknown: no public count found. Common specialist trade in the UK (furniture hoist hire).'
       source_url: null
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic UK removals software (generic, not hoist-specific): Move Agent, Removals Manager, MoveVault, HiveSuite and Wolfkite (UK removals/man-and-van platforms; access/floor/lift notes and crew scheduling, no hoist-specific product evidenced)"
     pain_signals: []
     buyer:
       role: business-owner
@@ -157,7 +157,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: crowded
     economics:
       currency: GBP
       typical_ticket:
@@ -226,7 +226,7 @@ regions:
       text: 'unknown: no public count found. Common specialist trade in Israel (מנוף הרמה).'
       source_url: null
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "CRMOnline הובלות (Israeli moving-company CRM; quote wizard includes מנוף/crane line, Hebrew/Russian, ₪ pricing) and Movilo (Israeli הובלות/fleet system incl. מנופים sector, ₪ pricing) — generic moving software, not hoist-specific"
     pain_signals: []
     buyer:
       role: business-owner
@@ -237,7 +237,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: ILS
       typical_ticket:
@@ -485,10 +485,7 @@ regions:
         with no separate CNAE or registry, and informal/MEI operators are uncounted'
       source_url: null
       label: unknown
-    incumbent_software: No standalone furniture-hoist (içamento de móveis) software was found in Brazil;
-      hoisting is handled inside moving-company operations, where moving quotes list hoisting ropes/external
-      lift as equipment and Brazilian moving systems such as Fragasoft MUDANÇAS manage the move's volume
-      quote, inventory and checklist
+    incumbent_software: "No standalone furniture-hoist (içamento de móveis) software was found in Brazil; hoisting is handled inside moving-company operations, where moving quotes list hoisting ropes/external lift as equipment and Brazilian moving systems such as Fragasoft MUDANÇAS manage the move's volume quote, inventory and checklist"
     pain_signals:
     - text: Brazilian moving-company guidance notes condominiums can legitimately require an insurance policy,
         a liability term and sometimes a structural report before façade furniture hoisting (içamento de
@@ -509,7 +506,7 @@ regions:
       note: Municipal alvará/MEI registration, condominium and street-use permissions for exterior hoisting,
         and work-at-height safety rules (NR-35) for crews; no dedicated federal licence found
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: BRL
       typical_ticket:
@@ -578,7 +575,7 @@ regions:
         service of moving and freight companies, with informal operators outside any register.'
       source_url: https://www.mudanzasyfleteslafuerza.com.ar/
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "Generic moving-company software serving Argentina/LatAm (generic, not hoist-specific): TRACKEA (mudanzas/fletes crews, inventory, GPS) and Togahi (CRM/WhatsApp panel for Argentine mudanzas y fletes firms)"
     pain_signals:
     - text: No Argentine operator complaint specific to Furniture lifting / exterior furniture hoist services
         was found in free public search; US/Canada pain was not reused
@@ -597,7 +594,7 @@ regions:
         by building consortia and administrators, health and safety rules for work at height and, depending
         on the municipality, a permit to occupy the public street with the equipment.'
     recurring_revenue: 'no'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: ARS
       typical_ticket:

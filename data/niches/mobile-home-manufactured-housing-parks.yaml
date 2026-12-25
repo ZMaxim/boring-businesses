@@ -41,7 +41,7 @@ regions:
       text: ~44,000 communities, ~4.3M homesites (MHI); ~75% held by small private owners (Callan)
       source_url: https://www.manufacturedhousing.org/wp-content/uploads/2025/09/US-fact-Sheet.pdf
       label: unlabeled
-    incumbent_software: Rent Manager, ManageAmerica, Renter Insight
+    incumbent_software: "Rent Manager, ManageAmerica, Renter Insight"
     pain_signals:
     - text: A 200-pad operator calls Rent Manager's UI slow and 'windows 98'; small parks say it is $75+/user/month
         and run spreadsheets instead
@@ -58,7 +58,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: USD
       typical_ticket:
@@ -140,7 +140,7 @@ regions:
       text: 'unknown: no national Canada manufactured/mobile-home park count found on an opened page.
         Proxy only: Ecotrust Canada (2025) says BC has approximately 900 manufactured home parks and over
         a quarter of Canada''s manufactured homes; BC-only proxy is not promoted into a national count'
-    incumbent_software: ''
+    incumbent_software: "DoorLoop, Innago"
     pain_signals:
     - flags:
       - paraphrase
@@ -163,7 +163,7 @@ regions:
         Act covers mobile-home/land-lease sites with rent-increase, maintenance, termination and tribunal
         rules; municipal zoning also restricts new/expanded parks'
     recurring_revenue: 'yes'
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -262,7 +262,7 @@ regions:
         de lotes) adds land-subdivision approval and registration (parcelamento do solo) and environmental/fire
         requirements (licenciamento ambiental e AVCB) depending on scale.'
     recurring_revenue: unknown
-    software_saturation: few
+    software_saturation: unknown
     economics:
       currency: BRL
       typical_ticket:
@@ -358,7 +358,7 @@ regions:
         and barrio-cerrado reglamentos decide where it may stay, with hygiene/waste and service-connection
         rules; a commercial site would still need municipal habilitación.'
     recurring_revenue: 'yes'
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: ARS
       typical_ticket:
@@ -429,9 +429,7 @@ regions:
         Länder), the sites within which mobile homes and permanent pitches are typically located.'
       source_url: https://genesis.destatis.de/datenbank/online/statistic/454*/table/45412-0024
       label: unknown
-    incumbent_software: No standalone German mobile-home-park software found; campsite PMS such as Camping.care,
-      CompuSoft, Grondia and CruiseCamp PRO handle Mobilheime, Dauercamper and long-term pitches within
-      Campingplatz software.
+    incumbent_software: "No standalone German mobile-home-park software found; campsite PMS such as Camping.care, CompuSoft, Grondia and CruiseCamp PRO handle Mobilheime, Dauercamper and long-term pitches within Campingplatz software."
     pain_signals:
     - flags:
       - no-operator-complaint
@@ -450,7 +448,7 @@ regions:
         on campsites is generally restricted, so the form stays holiday/second-home use rather than manufactured
         housing.
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: some
     economics:
       currency: EUR
       typical_ticket:
@@ -521,7 +519,7 @@ regions:
         not as resident-owned-home parks, so no count is forced.'
       source_url: https://www.parkhomes.jp/column/knowledge/2610_building/
       label: unknown
-    incumbent_software: ''
+    incumbent_software: "UnlockOS"
     pain_signals:
     - text: Whether a trailer house counts as a building under the Building Standards Act depends on size,
         form and installation, and local authorities judge it differently, so siting a unit long-term carries

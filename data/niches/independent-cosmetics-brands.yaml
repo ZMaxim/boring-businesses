@@ -40,7 +40,7 @@ regions:
       text: FDA reports 21,000+ active cosmetic facility registrations
       source_url: https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products
       label: unlabeled
-    incumbent_software: Chemdex (safety assessment)
+    incumbent_software: "Chemdex (safety assessment)"
     pain_signals:
     - text: No owner complaint found; small firms under $1M average sales are largely exempt from registration
       urls: []
@@ -56,7 +56,7 @@ regions:
       level: unknown
       note: ''
     recurring_revenue: unknown
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: USD
       typical_ticket:
@@ -141,8 +141,7 @@ regions:
       text: 'unknown: IBISWorld Canada proxy is 258 Cosmetic & Beauty Product Manufacturing businesses
         in 2025 (NAICS 32562CA, includes large firms such as L''Oreal Canada and manufacturers, not independent
         brands that outsource/import); proxy not promoted'
-    incumbent_software: Shopify (evidenced in a Canada cosmetics-selling guide; general commerce platform,
-      not cosmetics-specific compliance software)
+    incumbent_software: "FormulaNorth, Shopify (general commerce platform)"
     pain_signals:
     - flags:
       - paraphrase
@@ -163,7 +162,7 @@ regions:
         therapeutic/SPF-type claims can reclassify products as drugs/NHPs; Quebec French-language rules
         add requirements'
     recurring_revenue: partly
-    software_saturation: unknown
+    software_saturation: few
     economics:
       currency: CAD
       typical_ticket:
@@ -361,7 +360,7 @@ regions:
         permitted-ingredient lists, labelling with legajo number, and cosmetovigilance; ANMAT prohibits
         and seizes unregistered products.'
     recurring_revenue: partly
-    software_saturation: some
+    software_saturation: few
     economics:
       currency: ARS
       typical_ticket:
@@ -432,8 +431,7 @@ regions:
         detergent makers, so it excludes non-member indie brands.'
       source_url: https://www.ikw.org/en/annual-report/2025/2026/about-ikw
       label: unknown
-    incumbent_software: CPNP (platform, EU Cosmetic Products Notification Portal); no Germany-specific software
-      for independent cosmetics brands was evidenced in free public search
+    incumbent_software: "CPNP (platform, EU Cosmetic Products Notification Portal); no Germany-specific software for independent cosmetics brands was evidenced in free public search"
     pain_signals:
     - text: German beauty and home-care manufacturers, via an IKW-commissioned study, say accumulating EU
         rules are a heavy cost burden, hitting mid-sized makers harder per euro of revenue than large groups,
@@ -548,7 +546,7 @@ regions:
         and advertising controls under the Pharmaceuticals and Medical Devices Act (薬機法); simple resale
         of already-marketed products is lighter.'
     recurring_revenue: partly
-    software_saturation: crowded
+    software_saturation: few
     economics:
       currency: JPY
       typical_ticket:

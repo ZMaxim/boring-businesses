@@ -337,6 +337,8 @@ def check_region(path, region, block):
         text(path, reg.get("note"), f"{where}.regulation.note", allow_empty=True)
     one_of(path, block.get("recurring_revenue"), ["yes", "partly", "no", "unknown"], f"{where}.recurring_revenue")
     one_of(path, block.get("software_saturation"), ["few", "some", "crowded", "unknown"], f"{where}.software_saturation")
+    if block.get("software_saturation") not in (None, "unknown") and not str(block.get("incumbent_software") or "").strip():
+        err(path, f"{where}.software_saturation is set but incumbent_software is empty")
     check_economics(path, block.get("economics"), f"{where}.economics")
     check_customer_acquisition(path, block.get("customer_acquisition"),
                                f"{where}.customer_acquisition")
