@@ -407,3 +407,187 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 15906
+      text: 15906 ambulatory care services (ambulante Pflegedienste, including ambulante Betreuungsdienste
+        since the definition change noted by Destatis) in Germany at the December reference date in 2025
+        per Destatis Pflegestatistik; includes private, non-profit and public providers, not private independents
+        only.
+      source_url: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Pflege/Tabellen/pflegeeinrichtungen-deutschland.html?view=main[Print]
+      label: verified
+    incumbent_software: German Pflegesoftware for ambulatory services includes MEDIFOX DAN (MD Ambulant),
+      euregon .snap ambulant, Connext Vivendi, myneva and CGM VIYU, covering tour planning, mobile documentation
+      and SGB V/XI billing.
+    pain_signals:
+    - text: German care providers and associations warn that rising numbers of people needing care meet
+        a growing shortage of qualified staff (Fachkräftemangel/Pflegenotstand), and that extra administrative
+        and documentation duties worsen the staffing problem instead of relieving it.
+      urls:
+      - https://www.pkv.de/positionen/gesetzentwurf-der-bundesregierung-zur-befugniserweiterung-und-entbuerokratisierung-in-der-pflege/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Zulassung/Versorgungsvertrag with Pflegekassen under SGB XI and home-nursing contracts under
+        SGB V, qualified nursing management (Pflegedienstleitung), quality inspections by the Medizinischer
+        Dienst, staffing and documentation rules, and Telematikinfrastruktur connection duties.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 37264
+      text: 'MHLW 2024 survey of long-term-care facilities/offices: 37264 active home-visit care offices
+        (訪問介護) in Japan at 1 October 2024; offices, not companies, counted per service. Excludes visiting-nursing
+        stations (訪問看護) and other home services counted separately, so the full home-care/home-health niche
+        is larger than this figure.'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service24/dl/press.pdf
+      label: verified
+    incumbent_software: ほのぼのNEXT (Honobono NEXT), カイポケ (Kaipoke), 介舟ファミリー (Kaishu Family), Care-wing and
+      other Japanese care record/billing systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Japanese care-software comparisons describe care-worker shortages and record, handover and billing
+        administration eating time that should go to care itself, with home-visit work needing phone-based
+        records away from the office.
+      urls:
+      - https://carebase.willgroup.co.jp/column/1493/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: designation, staffing and fee rules under the Long-Term Care Insurance Act (介護保険法) for
+        home-visit care/nursing, care-manager care plans, municipal/prefectural oversight, and medical-insurance
+        rules for visiting nursing.'
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -408,3 +408,184 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 37423
+      text: 37423 dental practices and MVZ (Zahnarztpraxen und MVZ) in Germany at the end of 2024 per KZBV
+        Statistisches Jahrbuch table as reported in a detailed secondary summary; statutory-insurance practices
+        are captured, purely private practices may not be, and MVZ/chains are included alongside solo practices.
+      source_url: https://franken-magazin.de/blog/weniger-zahnarztpraxen-in-franken-als-vor-20-jahren/
+      label: unlabeled
+    incumbent_software: Dental practice systems (Praxisverwaltungssysteme) in Germany are led by Dampsoft
+      DS-Win and CGM Z1, with solutio charly, EVIDENT and CGM ivoris (orthodontics) also established; KZBV
+      billing certification and Telematikinfrastruktur connection are required.
+    pain_signals:
+    - text: German contract dentists via KZBV complain that excessive bureaucracy and an impractical digitalisation
+        strategy, including repeated Telematikinfrastruktur outages, drive early practice closures and deter
+        young dentists from setting up practices.
+      urls:
+      - https://www.kzbv.de/pressemitteilungen/vertragszahnaerzteschaft-fordert-kurswechsel-in-der-gesundheitspolitik/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Approbation and chamber membership, KZV contract-dentist admission and SGB V billing/budget
+        rules, GOZ for private billing, hygiene/radiation-protection rules, and mandatory Telematikinfrastruktur/ePA
+        applications with certified practice software.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 66378
+      text: 'MHLW Survey of Medical Institutions: 66378 active dental clinics (歯科診療所) in Japan at 1 October
+        2024; facilities, not owners, including corporate/medical-corporation clinics alongside solo practices.
+        Excludes hospital dental departments.'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/24/dl/02sisetu06.pdf
+      label: verified
+    incumbent_software: モリタ DOC-5 (Morita), ノーザ WiseStaff (Northa), ミック palette (Mic), メドレー DENTIS (Medley)
+      and other Japanese dental receipt-computer/electronic-chart systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: A Japanese dental-management report describes staff shortages, especially dental hygienists
+        and assistants, ageing clinic directors, rising material costs and new medical-DX equipment/skill
+        burdens driving clinic closures.
+      urls:
+      - https://lpcsharaku.com/new/wp-content/uploads/2025/08/歯科経営情報レポート2025年7月号_経営.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: dentist licence and clinic opening notification under the Medical Care Act (医療法) and
+        Dentists Act (歯科医師法), health-insurance fee schedule and online claims, infection-control, radiation
+        and advertising rules, My Number insurance-card/DX requirements.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

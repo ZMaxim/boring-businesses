@@ -412,3 +412,186 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: there is no standalone German trade form or register for carpet and upholstery cleaning
+        (Teppich- und Polsterreinigung); it is offered inside building-cleaning firms (Gebäudereinigung)
+        and textile cleaners. Proxy only, not this niche''s count: Destatis Handwerkszählung 2024 counted
+        34,289 building-cleaner firms (Gebäudereiniger, HwO Anlage B1).'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: unknown
+    incumbent_software: 'German building-cleaning software (Gebäudereinigungs-Software, not carpet-specific):
+      Mendato, PlanD, fortytools, CleanManager and Profacilo for objects, shifts, time recording and payroll.'
+    pain_signals:
+    - text: 'Paraphrase: building-cleaning employers (BIV) justified a restrained wage offer with falling
+        orders, customers cutting services and rising social-security contributions, in a failed collective-bargaining
+        round over the sector minimum wage.'
+      urls:
+      - https://en.handwerksblatt.de/operational-management/gebaeudereiniger-tarifstreit-spitzt-sich-zu
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: Building cleaning is a licence-free craft (Handwerksordnung Anlage B1, no Meisterpflicht); main
+        constraints are chamber registration, the sector minimum wage (Branchenmindestlohn Gebäudereinigung)
+        while in force, and general labour and chemical-safety law.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japanese statistic counts carpet and upholstery cleaning specialists; the work
+        is a menu item of house-cleaning chains (ハウスクリーニング) and building-cleaning firms. Proxy only, not
+        this niche''s count: 24,274 private establishments in JSIC 922 building services (建物サービス業) at 1
+        June 2021 in the Economic Census, mainly commercial building cleaning and management, excluding
+        most household-focused cleaners classified in other categories.'
+      source_url: https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      label: unknown
+    incumbent_software: Japanese house-cleaning booking and job-management tools such as CleanBook and WORKURU,
+      plus demand platforms くらしのマーケット and ユアマイスター.
+    pain_signals:
+    - text: 'Paraphrase: Japanese house-cleaning work is highly seasonal (year-end and moving season) with
+        many part-time workers, and low entry barriers mean many small operators and franchisees compete
+        for customers.'
+      urls:
+      - https://rokudaka.com/jobs/house-cleaner/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No licence for carpet cleaning; building-cleaning businesses serving larger buildings may register
+        under the Act on Maintenance of Sanitation in Buildings (建築物における衛生的環境の確保に関する法律), and consumer-contract
+        law applies to household work.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

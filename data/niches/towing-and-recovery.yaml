@@ -416,3 +416,183 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no official Germany-wide count of Abschleppdienste was found, as many workshops offer
+        towing as a sideline; Proxy only, not this niche''s count: the VBA (Verband der Bergungs- und Abschleppunternehmen)
+        had 1225 member organisations on 3 June 2026 per the Bundestag lobby register, covering only organised
+        member firms.'
+      source_url: https://www.lobbyregister.bundestag.de/suche/R000565
+      label: unknown
+    incumbent_software: Matusch E.P.O.S. dispatch (Dispo) software for German Abschlepp- und Bergungsunternehmen;
+      otherwise generic field-service/dispatch tools
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      text: No German operator complaint specific to towing and recovery was found in free public search;
+        other regions' pain was not reused
+      urls: []
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: 'Germany: Gewerbeanmeldung and IHK/HWK membership depending on workshop activity, suitable driving
+        licences and vehicle rules; police/municipal towing work is won via framework contracts and quality
+        criteria rather than a sector concession.'
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 2151
+      text: 'Industry survey quoted in a 2013 inter-ministry paper on the Japan Standard Industrial Classification:
+        2151 towing establishments (レッカー車業) in Japan in 2011, found by prefectural associations phoning
+        operators regardless of membership, most mainly towing. Dated, and towing is not a separate JSIC
+        category; JAF and insurer road-service networks and repair shops doing towing are not cleanly separated.'
+      source_url: https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kijun_13/siryou_2c.pdf
+      label: unlabeled
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - no-operator-complaint
+      - old
+      text: No Japanese operator complaint specific to towing firms was found in the sources checked; the
+        official classification paper discusses statistical categorisation and disaster-response role rather
+        than operator pain.
+      urls:
+      - https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kijun_13/siryou_2c.pdf
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: no dedicated towing licence; operators sit under general business, vehicle, road-traffic
+        and emergency-vehicle rules, with expressway removal and insurer/JAF contractor requirements shaping
+        work. Towing is classed as a business service, not transport, in JSIC.'
+    recurring_revenue: partly
+    software_saturation: unknown
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

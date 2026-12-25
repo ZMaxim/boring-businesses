@@ -423,3 +423,185 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 750
+      text: 'AMÖ (Bundesverband Möbelspedition und Logistik) lobby-register entry, last updated 2026: about
+        750 member firms (rund 750 Mitgliedsunternehmen) from furniture and special logistics (Möbel- und
+        Speziallogistik) and adjacent markets including storage/self-storage and relocators; this is an
+        association membership figure for moving companies (Umzugsunternehmen/Möbelspeditionen), not a census,
+        and excludes non-member, solo, side-business and informal movers'
+      source_url: https://www.lobbyregister.bundestag.de/suche/R006650
+      label: verified
+    incumbent_software: 'Moving software (Umzugssoftware) evidenced in Germany: MovingStar/Movingstar.app
+      for furniture forwarders (Möbelspediteure), Xlado and Relofair/Relo OS for moving companies (Umzugsunternehmen),
+      covering surveys, dispatch, quotes and E-Rechnung'
+    pain_signals:
+    - text: AMÖ complained that some low-price removal rivals in conurbations ignore the legal rules, leaving
+        staff uninsured and issuing no invoice/VAT, which lets them offer disproportionately low prices
+        against compliant movers
+      urls:
+      - https://www.berliner-mieterverein.de/magazin/online/mm1205/120522a/
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Germany: Gewerbeanmeldung and IHK membership, GüKG permission/EU licence and qualified Verkehrsleiter
+        when using trucks over the threshold, carrier liability/insurance under HGB removal rules, Berufsgenossenschaft
+        Verkehr, Schwarzarbeit ID/record duties in transport/logistics, parking-suspension permits and GoBD/E-Rechnung'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: moving firms are licensed as freight truck operators and are not counted separately
+        in a verified national total. Proxy only, not this niche''s count: the Japan Trucking Association''s
+        quality-certification scheme covered 326 certified moving operators at 1,649 offices, excluding
+        uncertified movers.'
+      source_url: https://bestcarweb.jp/fullload/1696254
+      label: unknown
+    incumbent_software: ハコプラ (vehicle/job matching used by moving firms)
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Moving operators report chronic labour shortages and driver-hours limits forcing them to cap
+        or refuse peak-season jobs despite demand.
+      urls:
+      - https://news.yahoo.co.jp/expert/articles/445b5a61fbaac6bc0f958b4506924306e6225f3f
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: general freight permit under the Motor Truck Transportation Business Act (貨物自動車運送事業法),
+        standard moving terms (標準引越運送約款), and driver-hours/improvement-standard rules.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

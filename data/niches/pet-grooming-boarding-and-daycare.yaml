@@ -431,3 +431,188 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no official count was found for the combined niche of Hundesalons, Tierpensionen and
+        Hundetagesstätten in Germany; a German start-up guide states there is no amtliche Zählung of Tierpensionen,
+        Tierhotels and Hundetagesstätten, and grooming salons are a separate free trade, so solo and side
+        businesses cannot be separated.'
+      source_url: https://www.selbststaendig.de/geschaeftsideen/tierpension
+      label: unknown
+    incumbent_software: German-language Tierpension/Hundetagesstätte booking tools such as Anolla (generic
+      booking system) and RosaVet/Son Espace Pension pages for boarding/daycare reservations, kennel plans
+      and invoicing; no dominant Germany-specific incumbent was evidenced
+    pain_signals:
+    - text: No German operator complaint specific to pet grooming, boarding and daycare was found in free
+        public search; other regions' pain was not reused
+      urls: []
+      flags:
+      - no-operator-complaint
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Tierpensionen/Hundetagesstätten need a Tierschutzgesetz §11 permit with Sachkunde and veterinary-authority
+        approval, TierSchHuV housing rules and Gewerbe registration; pure Hundesalon grooming is a free
+        trade with animal-welfare knowledge duties and local clarification on whether §11 applies.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no count isolating pet grooming, boarding and daycare operators in Japan was found,
+        because the regulated category also covers pet sitters and other custody businesses. Proxy only,
+        not this niche''s count: the Ministry of the Environment (環境省) counted 32,576 Type-1 animal-handling
+        registrations for custody (第一種動物取扱業「保管」, covering pet hotels, groomers who take custody of animals,
+        and pet sitters) at 1 April 2025, out of 51,198 total Type-1 animal-handling establishments; registrations
+        are by establishment and business type, so one establishment can appear under several types.'
+      source_url: https://www.env.go.jp/nature/dobutsu/aigo/2_data/statistics/files/r07/2_1_1.pdf
+      label: unknown
+    incumbent_software: アニマルボード (Animal Board), Pet Reserve / EPARKペットライフ, Salon de Net for Pet, PetShopNote
+      and similar pet-salon reservation and customer-record systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: Pet salons juggle phone bookings, paper customer/pet charts, vaccination records and service
+        times that vary by breed, size and coat, which reservation-system vendors cite as the burden their
+        tools remove.
+      urls:
+      - https://tada-reserve.jp/blog/pet/?utm_source=rss&utm_medium=rss&utm_campaign=pet
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: 'Japan: grooming with custody, boarding and daycare fall under Type-1 animal-handling registration
+        (第一種動物取扱業) under the Act on Welfare and Management of Animals (動物愛護管理法), requiring registration
+        per establishment and business type, a qualified animal-handling manager (動物取扱責任者), facility/care
+        standards and inspections.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

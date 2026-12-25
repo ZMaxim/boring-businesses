@@ -416,3 +416,184 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 16601
+      text: 16601 public pharmacies (Apotheken/Betriebsstätten) in Germany at the end of 2025 per ABDA based
+        on Land pharmacy-chamber reports; sites include branch pharmacies (Filialapotheken) under an owner-pharmacist,
+        and corporate chains are barred by the Fremdbesitzverbot, so sites are owner-operated but not all
+        single-site independents.
+      source_url: https://www.abda.de/fuer-apotheker/arzneimittelkommission/amk-nachrichten/detail/2025-apothekenzahl-sinkt-auf-16601-betriebsstaetten.pdf
+      label: verified
+    incumbent_software: German Apotheken-EDV includes Pharmatechnik IXOS, CGM LAUER WINAPO ux / CGM STELLA,
+      ADG A3000/S3000 and NOVENTI awinta/PROKAS, covering inventory, e-prescription and Telematikinfrastruktur.
+    pain_signals:
+    - text: 'German pharmacists via ABDA describe an Apothekensterben: the fixed dispensing fee was barely
+        raised for over a decade while pharmacy costs rose sharply, making an economic operation impossible
+        for more and more pharmacies and forcing closures.'
+      urls:
+      - https://www.abda.de/fuer-apotheker/arzneimittelkommission/amk-nachrichten/detail/2025-apothekenzahl-sinkt-auf-16601-betriebsstaetten.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Apothekengesetz with Fremdbesitzverbot (owner must be a pharmacist, limited branches), operating
+        licence, Arzneimittelgesetz and Apothekenbetriebsordnung, regulated prices/dispensing fee, night/emergency
+        duty, and e-prescription/Telematikinfrastruktur duties.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 63203
+      text: 'MHLW Report on Public Health Administration FY2024: 63203 pharmacies (薬局) in Japan at end-FY2024;
+        all licensed pharmacies including chains and drugstore dispensing counters, with independent pharmacies
+        not separated. Excludes drugstores without a pharmacy licence (店舗販売業).'
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/24/dl/houdou.pdf
+      label: verified
+    incumbent_software: ウィーメックス Pharnes (Wemex), EMシステムズ ReceptyNEXT/MAPs for PHARMACY, ユニケ P-CUBE n, ネグジット総研
+      調剤くん and other Japanese dispensing receipt-computer/electronic medication-history systems
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Japanese pharmacy-system analysis describes integration pain when receipt computer and medication-history
+        systems come from different makers, with interface trouble hard to attribute between vendors, plus
+        recurring update costs at fee-schedule revisions.
+      urls:
+      - https://ngunji.com/idea/pharamacysystem/
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Japan: pharmacy licence, pharmacist staffing and dispensing rules under the Pharmaceuticals
+        and Medical Devices Act (薬機法) and Pharmacists Act, health-insurance dispensing fees, electronic
+        prescriptions and online medication guidance rules.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

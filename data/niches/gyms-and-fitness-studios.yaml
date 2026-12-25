@@ -415,3 +415,184 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 9127
+      text: 9127 commercially operated fitness and health facilities (Fitnessstudios/Fitness- und Gesundheitsanlagen)
+        in Germany in 2024, per DSSV with Deloitte and DHfPG Eckdaten study; counts facilities, not owning
+        companies, and includes chains and special-interest studios.
+      source_url: https://www.dssv.de/wp-content/uploads/2025/03/pm_eckdaten_2025.pdf
+      label: verified
+    incumbent_software: Magicline is the established German gym-management system for contract studios (Fitnessstudios)
+      with SEPA collection and check-in, while Eversports Manager (platform, with marketplace) serves class-based
+      studios with online booking.
+    pain_signals:
+    - text: Consumer advice centres warn members about long minimum terms, automatic renewal and price-increase
+        clauses in fitness contracts, with cancellation rules tightened for newer contracts.
+      urls:
+      - https://www.verbraucherzentrale-hessen.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudios-was-in-vertraegen-nicht-erlaubt-ist-21641
+      flags:
+      - paraphrase
+      - customer-side
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No sector licence for gyms (Fitnessstudios); mainly trade registration, premises/safety rules
+        and consumer-contract law on terms, renewal and cancellation (BGB AGB rules) apply.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 12543
+      text: 12,543 privately owned fitness facilities (フィットネス施設) nationwide as of August 2024, per Yano
+        Research Institute's survey of facilities and operating companies; this counts facilities, not owning
+        companies, and includes comprehensive clubs, small facilities, 24-hour gyms, yoga and Pilates studios
+        and other types such as personal-training gyms.
+      source_url: https://www.yanoresearch.com/en/press-release/show/press_id/3651
+      label: unlabeled
+    incumbent_software: hacomono is a widely used Japanese platform for fitness and studio operators covering
+      online joining, reservations, monthly-fee payments and unmanned entry; STORES予約 and 会費ペイ serve smaller
+      studios.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - customer-side
+      text: Personal-training gyms face consumer disputes over pushy sales, hard-to-cancel contracts and
+        refunds for unused sessions, with consultation cases rising.
+      urls:
+      - https://trainera.fit/blogs/personal-training-contract-cancellation-japan
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: light
+      note: No sector licence for gyms (フィットネスクラブ); premises, fire-safety and pool-hygiene rules apply where
+        relevant, and membership contracts are governed by consumer-contract law.
+    recurring_revenue: 'yes'
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

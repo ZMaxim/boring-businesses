@@ -418,3 +418,186 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 44589
+      text: 'Destatis Handwerkszählung 2024: 44,589 electrical-technician firms (Elektrotechniker, HwO Anlage
+        A) in Germany, the core of the electrical trades (Elektrohandwerk); this excludes information-technology
+        technicians and electrical-machine builders, whom the ZVEH counts in its broader E-Handwerke total.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: verified
+    incumbent_software: 'German electrical/SHK trades software: Labelwin/Label Mobile and MOSER and pds
+      for electrical firms with customer service, testing and wholesale interfaces, plus generic trades
+      tools (generic) HERO, ToolTime, Craftnote and plancraft.'
+    pain_signals:
+    - text: 'Paraphrase: electrical firms cannot fill most building-electrics vacancies because suitably
+        qualified unemployed candidates are lacking nationwide, so existing teams absorb the work with overtime
+        and postponed deadlines.'
+      urls:
+      - https://miotalent.de/en/electricians-wanted-why-the-market-cannot-fill-your-role/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Licensed master-craftsman trade (Elektrotechniker, Handwerksordnung Anlage A Meisterpflicht),
+        entry in the network operator's installer register for grid connection work, and VDE/DGUV electrical-safety
+        and testing rules.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 65497
+      text: 'Ministry of Land, Infrastructure, Transport and Tourism (国土交通省) construction licence survey
+        (建設業許可業者数調査), 31 March 2025: 65,497 firms held an electrical works licence (電気工事業); firms are counted
+        once per licence type held so multi-trade firms appear in several trades, and small works below
+        the licence threshold by unlicensed operators are excluded.'
+      source_url: https://www.mlit.go.jp/report/press/content/001889275.pdf
+      label: verified
+    incumbent_software: 'Japanese construction management software (施工管理アプリ): ANDPAD, SPIDERPLUS, ダンドリワーク
+      and KANNA, used for schedules, photos, drawings and subcontractor orders.'
+    pain_signals:
+    - text: 'Paraphrase: Japanese electrical contracting faces a shrinking, ageing construction workforce
+        and scarcity of licensed electricians and chief electrical engineers, with overtime caps since 2024
+        tightening site capacity despite strong orders.'
+      urls:
+      - https://ma-platform.com/industry-report/denki-koji-doukou/
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Construction Business Act (建設業法) licence for electrical works (電気工事業, a designated trade), Electricians
+        Act (電気工事士法) licensing of workers, Electrical Work Business Act (電気工事業の業務の適正化に関する法律) registration
+        and a chief electrician (主任電気工事士) per office.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

@@ -120,4 +120,9 @@ Verdicts: **Boring** passes all five, or is only mildly short on one. **Borderli
 - [ ] Customer-acquisition fields are sourced or `unknown`; churn carries period and basis and no proxy was converted into a churn rate.
 - [ ] No suitability rating or personal judgment in the entry.
 - [ ] Only free public pages read by hand; no sign-ups, paid credits, bulk scraping or contacting people.
+- [ ] If this adds a region: the whole region row is researched, including per-niche `economics` (region currency) and `customer_acquisition`; those blocks are not all `unknown`, and no figure was copied from another region.
 - [ ] Index regenerated; validator passes; existing files unchanged except for an added region when that was the task.
+
+## Adding a region
+
+**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency) and `customer_acquisition` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics and customer-acquisition blocks are all `unknown`; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.

@@ -419,3 +419,185 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no total German count of scrap yards and recyclers (Schrotthandel/Recyclinghöfe) was
+        found. Proxy only, not this niche''s count: BDSV reported 680 member companies at 27 June 2024 for
+        steel recycling and disposal, excluding non-members, non-ferrous VDM members and kommunale Recyclinghöfe'
+      source_url: https://www.lobbyregister.bundestag.de/media/3e/e9/653667/Lobbyregister-Registereintraege-Detailansicht-R002473-2025-12-11_11-46-41.pdf
+      label: unknown
+    incumbent_software: tegos enwis) and Insert BMS are German Entsorgungssoftware used in recycling and
+      waste operations for orders, weighing and material-flow documentation (generic to recycling, not scrap-yard-only)
+    pain_signals:
+    - text: German steel-recycling firms via BDSV have pressed for simpler and faster environmental permitting,
+        arguing that approval procedures for plant changes and capacity increases are a burden even where
+        recycling cuts emissions
+      urls:
+      - https://www.lobbyregister.bundestag.de/media/3e/e9/653667/Lobbyregister-Registereintraege-Detailansicht-R002473-2025-12-11_11-46-41.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: Kreislaufwirtschaftsgesetz and EfbV certification, BImSchG permitting for shredders and larger
+        yards, Abfallnachweisverordnung/eANV and waste-shipment rules, ElektroG/Altfahrzeug rules for specific
+        streams, and immission, water and fire-protection requirements for storage and processing
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no single registry count covering all scrap yards and recyclers (鉄スクラップ, non-ferrous,
+        paper, plastics) was found. Proxy only, not this niche''s count: the Japan Iron and Steel Recycling
+        Institute (日本鉄リサイクル工業会) put small/mid-size iron-recycling firms at 1,500-2,000 nationwide in September
+        2026 hearing material, with 775 association member companies as of 31 August 2026, excluding non-ferrous
+        and other-material recyclers.'
+      source_url: https://www.env.go.jp/content/000432981.pdf
+      label: unknown
+    incumbent_software: ''
+    pain_signals:
+    - text: The iron-recycling association says most firms are small, margins are thin because valuable
+        scrap must be bought rather than charged for, and succession, sorting investment and fair competition
+        with improper yards are pressing issues.
+      urls:
+      - https://www.env.go.jp/content/000432981.pdf
+      flags:
+      - paraphrase
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Scrap dealing engages the Secondhand Articles Dealer Act (古物営業法) permit for buying used goods,
+        waste permits under the Waste Management Act (廃棄物処理法) when material is waste, vehicle-recycling
+        and home-appliance recycling laws for those streams, plus local ordinances on outdoor scrap yards
+        (ヤード条例), noise, fire and export controls.
+    recurring_revenue: 'no'
+    software_saturation: few
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown

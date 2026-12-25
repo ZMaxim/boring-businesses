@@ -429,3 +429,184 @@ regions:
           copied across'
         source_url: null
         label: unknown
+  DE:
+    operators:
+      count: 31583
+      text: 'Destatis Handwerkszählung 2024: 31,583 Maler und Lackierer (painters and varnishers, Maler-
+        und Lackiererhandwerk) enterprises in Germany, Anlage A; only enterprises with VAT returns and/or
+        socially insured or marginal employees in the reporting year, and the figure covers residential,
+        commercial and industrial painting, not residential work alone.'
+      source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
+      label: verified
+    incumbent_software: WinWorker is the established branch software for Malerbetriebe (especially with
+      tenders); generic Handwerkersoftware such as HERO, ToolTime and Craftnote is also marketed to painters.
+    pain_signals:
+    - flags:
+      - paraphrase
+      - old
+      text: In the BV Farbe/forsa annual survey, painting firms cited the difficult private-customer order
+        situation and rising labour costs as the main burdens, with non-essential renovation work increasingly
+        postponed.
+      urls:
+      - https://www.surface-technology.info/topics/specials/paintexpo-2024/article?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=4622&cHash=36c18084abe55647a700abb92d807a49
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for DE'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Maler und Lackierer is Anlage A of the Handwerksordnung (Meisterpflicht, Handwerksrolle entry
+        via the HWK), plus chemical/coating and scaffolding safety rules.
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: 74593
+      text: 74,593 operators held a painting-works construction licence (塗装工事業) at the end of March 2025,
+        per the MLIT construction-licence survey as reported with that source; this counts licence holders
+        including general contractors who also hold other trades, and excludes small painters doing only
+        minor works below the licence threshold, so it overstates specialist residential painters.
+      source_url: https://ma-platform.com/industry-report/gaiheki-toso-doukou/
+      label: unlabeled
+    incumbent_software: 見積棟梁 外装版 is a Japanese estimating tool for exterior-wall and roof painting proposals,
+      linking site-survey inputs to quotations and customer records.
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: Painting firms compete for a shrinking pool of construction skilled workers, with older workers
+        forming a large share and few entrants under thirty, while overtime caps now apply to construction.
+      urls:
+      - https://news.jp/i/1486116495105049456
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for JP'
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Painting works (塗装工事業) need a Construction Business Act licence (建設業許可) above the minor-works
+        threshold, with a qualified chief engineer per office; door-to-door sales are regulated under the
+        Specified Commercial Transactions Act (特定商取引法).
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for JP; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for JP; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
