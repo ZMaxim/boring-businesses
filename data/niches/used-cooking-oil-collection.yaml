@@ -261,63 +261,62 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Used cooking oil from medium-sized Brazilian commerce and condominiums estimated at R$2.50 to
+          R$3.80 per litre
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Licensed recyclers and biodiesel plants run scheduled collections from commercial generators
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Buyers are licensed recyclers, biodiesel producers, soap makers and waste management firms running
+          scheduled collections
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Large commercial generators sign regular supply contracts at per-litre prices
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Generator is paid per litre; a Sao Jose dos Campos programme pays R$1.00 per litre via app balance
+          withdrawable by Pix
+        source_url: https://www.sjc.sp.gov.br/noticias/2026/setembro/17/descarte-correto-de-oleo-tem-incentivo-em-sao-jose/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Payment flows to the generator after collection and validation, so the collector carries purchase
+          cost rather than receivables
+        source_url: https://www.sjc.sp.gov.br/noticias/2026/setembro/17/descarte-correto-de-oleo-tem-incentivo-em-sao-jose/
+        label: unlabeled
   AR:
     operators:
       count: null

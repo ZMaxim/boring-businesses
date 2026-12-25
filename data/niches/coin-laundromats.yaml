@@ -262,63 +262,61 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$20 to wash or dry ten-kilogram basket, R$40 wash plus dry at Sao Paulo Lavo unit (Lavo, 2026);
+          detergent included, unit price varies
+        source_url: https://lavobrasil.com.br/mirandopolis/
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no sourced cycles per customer frequency found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: About R$180,000 average to set up self-service laundry, up to R$210,000 in franchise cited from
+          Abralav (Agencia Midia Makers, 2026); size and machines vary
+        source_url: https://agenciamidiamakers.com.br/blog/quanto-custa-montar-lavanderia-self-service
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no region-specific seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Street storefront self-service unit open around the clock (Lavo, 2026); discovery share not
+          stated
+        source_url: https://lavobrasil.com.br/mirandopolis/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per-cycle self-service purchase, no membership stated (Lavo, 2026); condo models differ
+        source_url: https://lavobrasil.com.br/mirandopolis/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no region-specific sourced figure found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Card or Pix at self-service totem before cycle (Lavo, 2026); cash acceptance not stated
+        source_url: https://lavobrasil.com.br/mirandopolis/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Prepaid totem payment by card or Pix (Lavo, 2026); chargeback risk not quantified
+        source_url: https://lavobrasil.com.br/mirandopolis/
+        label: unlabeled
   AR:
     operators:
       count: null

@@ -258,61 +258,58 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Municipal nursery seedling values in São Paulo examples range R$ 9 to R$ 30 per seedling depending
+          on species and pot class
+        source_url: https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZONvixftsTK8MQD9BzNoZor-3IB1Pwe0eFMBnAnBmc75pseQmih52jbxHXweFn_cCxi9s3r0nFPZvoITIfd_NoYBKOagVlsRVDPFAXjVQON2cDpth_eF8I2ofplXQ7HS
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no repeat-purchase frequency source found'
         source_url: null
         label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazil figure was found in the sources checked; the only source found was a dynamic RSS tag feed, not a stable article'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable local source found for this metric'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no reliable local seasonality source found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Nursery sales to retail and municipal buyers; distribution channels are a named topic in a Sebrae
+          ornamental plants guide
+        source_url: https://bibliotecas.sebrae.com.br/chronus/ARQUIVOS_CHRONUS/IDEIAS_DE_NEGOCIO/PDFS/ideia-de-negocio_producao-de-plantas-e-flores-ornamentais.pdf
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per seedling or plant purchase; no contract term stated in source
+        source_url: https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZONvixftsTK8MQD9BzNoZor-3IB1Pwe0eFMBnAnBmc75pseQmih52jbxHXweFn_cCxi9s3r0nFPZvoITIfd_NoYBKOagVlsRVDPFAXjVQON2cDpth_eF8I2ofplXQ7HS
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no churn source found for retail nursery sales'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no payment-terms source found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no collection-risk source found'
         source_url: null
         label: unknown
   AR:

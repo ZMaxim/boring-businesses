@@ -261,61 +261,62 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 35-60 average ticket for a neighbourhood drugstore (TudoFacil pharmacy guide, 2026); guide
+          range, location dependent
+        source_url: https://tudofacil.app.br/app/farmacia-facil
+        label: unlabeled
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: strong monthly recurrence from continuous-use medicine customers (TudoFacil pharmacy guide,
+          2026); recurrence described, visits not quantified
+        source_url: https://tudofacil.app.br/app/farmacia-facil
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: category margins of 8-20% on branded medicines, 30-50% on generics and similars, and 40-60%
+          on perfumery and OTC (TudoFacil pharmacy guide, 2026); category ranges, blended margin not stated
+        source_url: https://tudofacil.app.br/app/farmacia-facil
+        label: unlabeled
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 210,000 total initial investment in a Sebrae-based model including initial stock and working
+          capital (Empresas do Brasil citing Sebrae, 2026); planning reference for a standard store
+        source_url: https://www.empresasdobrasil.com.br/artigo/como-abrir-uma-farmacia-em-2027-anvisa-farmaceutico-e-custos
+        label: estimate
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: R$ 45,000 working capital within the Sebrae-based initial-investment model (Empresas do Brasil
+          citing Sebrae, 2026); model line item
+        source_url: https://www.empresasdobrasil.com.br/artigo/como-abrir-uma-farmacia-em-2027-anvisa-farmaceutico-e-custos
+        label: estimate
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: net margin ranges are not owner earnings; no sourced owner figure found'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no Brazilian independent-pharmacy sale multiple found'
         source_url: null
         label: unknown
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        note: 'unknown: no Brazilian pharmacy seasonality evidence found in sources reviewed'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced channel mix for Brazilian independent pharmacies found'
         source_url: null
         label: unknown
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: per-purchase retail sale with monthly recurrence from continuous-use customers (TudoFacil pharmacy
+          guide, 2026); no customer contract
+        source_url: https://tudofacil.app.br/app/farmacia-facil
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no Brazilian pharmacy customer churn rate found'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian pharmacy settlement terms found'
         source_url: null
         label: unknown
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no sourced Brazilian pharmacy collection-loss rate found'
         source_url: null
         label: unknown
   AR:

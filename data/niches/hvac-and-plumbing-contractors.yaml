@@ -273,61 +273,59 @@ regions:
     economics:
       currency: BRL
       typical_ticket:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Split air-conditioning installation labour R$ 250-450 for a small unit and R$ 550-950 for larger
+          units in Brazilian price tables
+        source_url: https://tacontratado.com.br/instalacao-ar-condicionado-preco/
+        label: estimate
       purchase_frequency:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: Preventive maintenance recommended at least once a year, with filter cleaning every fifteen
+          days
+        source_url: https://tacontratado.com.br/instalacao-ar-condicionado-preco/
+        label: unlabeled
       gross_margin:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable Brazil-specific startup cost source found for HVAC and plumbing contractors'
         source_url: null
         label: unknown
       working_capital:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       owner_earnings:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       sale_multiple:
-        text: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for BR; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: In heat-wave periods scheduling lead times and service prices tend to rise due to high demand
+          in the Southeast
+        source_url: https://tacontratado.com.br/ar-condicionado/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Online price-table platforms listing registered air-conditioning professionals
+        source_url: https://tacontratado.com.br/instalacao-ar-condicionado-preco/
+        label: unlabeled
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Per installation or maintenance service, with optional annual preventive maintenance plan
+        source_url: https://tacontratado.com.br/instalacao-ar-condicionado-preco/
+        label: unlabeled
       churn:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        text: Labour priced per installation by capacity, excluding the appliance itself
+        source_url: https://tacontratado.com.br/ar-condicionado/
+        label: unlabeled
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for BR; evidence from other regions is not
-          copied across'
+        text: 'unknown: no reliable region-specific source found for this metric'
         source_url: null
         label: unknown
   AR:
