@@ -48,7 +48,11 @@ regions:
       - https://www.softwareadvice.com/fleet-management/limo-anywhere-profile/reviews/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -144,7 +148,11 @@ regions:
       text: No Canadian limo operator complaint/forum found; sources found were municipal licensing pages
         and customer-side booking guides about licensing, insurance and hidden fees
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Municipal/provincial, not federal: e.g. Toronto Municipal Code Ch.546 licenses limousine
@@ -231,7 +239,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará and local passenger-transport/app rules vary by city; drivers need CNH with

@@ -58,7 +58,11 @@ regions:
       - old
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: FOG and fire-code compliance, recurring
@@ -157,7 +161,11 @@ regions:
         compliance guidance and vendor software pages
       urls:
       - https://greasetraplocator.com/grease-trap-compliance-canada/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Mostly provincial plumbing/building/fire codes plus municipal sewer bylaws: e.g. Toronto
@@ -246,7 +254,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará plus vigilância sanitária expectations for food premises (periodic caixa de

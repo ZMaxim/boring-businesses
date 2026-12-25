@@ -52,7 +52,11 @@ regions:
       - paraphrase
       - no-operator-complaint
       - mostly-positive
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -153,7 +157,11 @@ regions:
         grades.'
       urls:
       - https://1stqualitysafety.ca/isnetworld-vs-avetta-vs-complyworks/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: Provincial energy regulators and OHS (e.g. Alberta), workers' compensation/WCB clearance,
@@ -246,7 +254,11 @@ regions:
       - https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/R25.htm
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Strict federal sector regime: ANP regulation of oil and gas activities, environmental licensing

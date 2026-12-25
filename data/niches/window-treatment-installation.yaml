@@ -62,7 +62,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Product safety rather than installer licensing: the CPSC mandatory standard at 16 CFR Part
@@ -159,7 +163,11 @@ regions:
       text: No Canadian operator complaint/forum signal found in free public sources searched; sources
         found were product-safety and franchise/retail material.
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Federal Corded Window Coverings Regulations SOR/2019-97 under Canada Consumer Product Safety
@@ -255,7 +263,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: Mainly municipal alvará/inscrição and ISS for installation services; small installers may operate

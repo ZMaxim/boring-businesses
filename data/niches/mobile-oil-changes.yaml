@@ -57,7 +57,11 @@ regions:
       - paraphrase
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Used-oil generator and transporter rules apply (federal 40 CFR Part 279 plus state rules);
@@ -151,7 +155,11 @@ regions:
       text: No Canadian mobile oil-change operator complaint/forum found; sources were fixed-shop chains
         and individual mobile operator listings
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Provincial environmental/waste rules for used oil, filters and containers (disposal to land/sewer
@@ -240,7 +248,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará/MEI, environmental licensing and mandatory reverse-logistics/disposal for used

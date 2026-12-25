@@ -52,7 +52,11 @@ regions:
       - old
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: regulated waste pickup, recurring route
@@ -146,7 +150,11 @@ regions:
       - no-operator-complaint
       text: No Canadian used-cooking-oil collector operator complaint found on free public pages searched
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Provincial/municipal waste, spill, transport and food-premises grease-storage rules apply;
@@ -237,7 +245,11 @@ regions:
       flags:
       - paraphrase
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará and licenciamento ambiental for collection, storage and beneficiamento, vigilância

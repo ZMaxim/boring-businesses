@@ -47,7 +47,11 @@ regions:
       flags:
       - old
       - mostly-positive
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: waste collection, recurring, compliance
@@ -148,7 +152,11 @@ regions:
         drivers who leave for city pay/benefits squeezed fixed-price municipal contracts'
       urls:
       - https://www.torontoenvironment.org/private_trash_haulers_were_supposed_to_save_toronto_taxpayers_millions_rubbish_suggests_a_new_report
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: Provincial environmental approvals/registrations for waste transportation and disposal, municipal
@@ -241,7 +249,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: Licenciamento ambiental (state/municipal, IBAMA/CTF where applicable), municipal alvará and

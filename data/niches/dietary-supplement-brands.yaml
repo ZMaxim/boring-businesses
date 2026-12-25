@@ -48,7 +48,11 @@ regions:
       - paraphrase
       - vendor-seeded
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -149,7 +153,11 @@ regions:
         changes could save an estimated $20-50M in duplicate redesigns.
       urls:
       - https://chfa.ca/news-post/a-year-of-advocacy-progress-and-building-a-stronger-industry/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Federal Natural Health Products Regulations: pre-market product licence/NPN (or DIN-HM) per
@@ -245,7 +253,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'Federal ANVISA regime: supplements (suplementos alimentares) are foods under RDC 243/2018 and

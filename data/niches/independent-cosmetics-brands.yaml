@@ -47,7 +47,11 @@ regions:
       flags:
       - paraphrase
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -147,7 +151,11 @@ regions:
         status, INCI lists, bilingual labels and approved claims consistent when formulas change
       urls:
       - https://www.thriftizer.com/blog/beauty-on-shopify-in-canada-cosmetic-notification-bilingual-labels
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: 'Federal Food and Drugs Act/Cosmetic Regulations: manufacturers/importers must notify Health
@@ -245,7 +253,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: heavy
       note: 'ANVISA, not MoCRA: RDC 907/2024 and related rules make market access product-by-product (prior

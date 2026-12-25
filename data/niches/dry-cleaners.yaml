@@ -43,7 +43,11 @@ regions:
       flags:
       - paraphrase
       - old
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -139,7 +143,11 @@ regions:
         care
       urls:
       - https://www.ibisworld.com/canada/industry/dry-cleaners/1730/
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Federal Environment and Climate Change Canada PERC regulations for facilities using tetrachloroethylene
@@ -227,7 +235,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal operating licence (alvará de funcionamento), fire approval (AVCB) where required,

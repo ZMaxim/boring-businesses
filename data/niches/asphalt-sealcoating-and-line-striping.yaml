@@ -50,7 +50,11 @@ regions:
       urls:
       - https://www.reddit.com/r/WhichCRM/comments/1tiyrls/an_estimate_platform_with_options_packages_in_one/
       flags: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -143,7 +147,11 @@ regions:
       text: No Canadian operator complaint specific to sealcoating/line-striping was found in free public
         search
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Provincial/municipal contractor and business licensing varies; Quebec construction licensing
@@ -229,7 +237,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Municipal alvará plus, for road/parking marking, ABNT standards (e.g. NBR 11862 paint, NBR 9050

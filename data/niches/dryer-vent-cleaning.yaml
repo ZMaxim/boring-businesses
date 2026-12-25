@@ -58,7 +58,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: Licensing appears jurisdiction-dependent and was not verified against official sources; an
@@ -149,7 +153,11 @@ regions:
       - no-operator-complaint
       text: No Canadian dryer-vent operator complaint was found in free public search
       urls: []
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: No national/provincial dryer-vent-cleaning trade licence evidenced; municipal business licensing
@@ -234,7 +242,11 @@ regions:
       urls: []
       flags:
       - no-operator-complaint
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: light
       note: No dryer-vent-specific licensing was evidenced; adjacent appliance-repair work sits under municipal

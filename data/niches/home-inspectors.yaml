@@ -43,7 +43,11 @@ regions:
       - https://www.reddit.com/r/HomeInspections/comments/1s90jwg/fucking_spectora/
       flags:
       - paraphrase
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for US'
+      source_url: null
+      label: unknown
     regulation:
       level: unknown
       note: ''
@@ -141,7 +145,11 @@ regions:
         an independent operator complaint.
       urls:
       - https://www.expertcheck.app/blog/inspection-software-comparison-canada-2026.html
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for CA'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: No national licence. BC and Alberta require provincial home-inspector licensing (Alberta also
@@ -235,7 +243,11 @@ regions:
       flags:
       - paraphrase
       - vendor-seeded
-    buyer: ''
+    buyer:
+      role: unknown
+      text: 'unknown: software buyer not yet researched for BR'
+      source_url: null
+      label: unknown
     regulation:
       level: moderate
       note: Technical laudos/inspeção predial require CREA (engineer, ART) or CAU (architect, RRT) registration
