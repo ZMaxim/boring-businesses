@@ -38,7 +38,7 @@ regions:
       text: 12,409 Medicare-certified agencies (CMS, Sept 2026); private-duty not counted
       source_url: https://data.cms.gov/provider-data/dataset/6jpm-sxkc
       label: unlabeled
-    incumbent_software: "AxisCare, HHAeXchange, Alora"
+    incumbent_software: AxisCare, HHAeXchange, Alora
     pain_signals:
     - text: 'Owners say EVV tools are unreliable: GPS clock-in failures and poor sync'
       urls:
@@ -54,7 +54,7 @@ regions:
       level: unknown
       note: care need, regulation, recurring
     recurring_revenue: 'yes'
-    software_saturation: some
+    software_saturation: unknown
     economics:
       currency: USD
       typical_ticket:
@@ -161,7 +161,7 @@ regions:
         as Ontario PHIPA), employment and occupational health rules; no single federal home-care agency
         licence.
     recurring_revenue: 'yes'
-    software_saturation: few
+    software_saturation: some
     economics:
       currency: CAD
       typical_ticket:
@@ -249,7 +249,7 @@ regions:
         technical responsible and regulated professionals under their councils (CRM, COREN, CREFITO etc.);
         caregiver-only work has separate labour limits and cannot perform nursing procedures.'
     recurring_revenue: 'yes'
-    software_saturation: few
+    software_saturation: some
     economics:
       currency: BRL
       typical_ticket:
@@ -527,7 +527,7 @@ regions:
         home-visit care/nursing, care-manager care plans, municipal/prefectural oversight, and medical-insurance
         rules for visiting nursing.'
     recurring_revenue: 'yes'
-    software_saturation: some
+    software_saturation: crowded
     economics:
       currency: JPY
       typical_ticket:
