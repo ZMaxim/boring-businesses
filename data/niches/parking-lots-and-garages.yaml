@@ -511,14 +511,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: hourly coin parking (コイン式駐車場) is not a notification/registration business in Japan,
-        so no official operator count exists. Proxy only, not this niche''s count: a Japan Parking Business
-        Association survey reported via MLIT put coin-parking operating companies at 150-360 in 2020 based
-        on equipment makers'' customer lists, excluding sole proprietors and excluding monthly (月極) parking
-        operators and garage owners.'
-      source_url: https://www.mlit.go.jp/toshi/content/001494238.pdf
-      label: unknown
+      count: 69000
+      text: "Estimated about 69,000 paid-parking sites/establishments in Japan (MLIT 2020 input survey for the input-output tables, population frame for paid-parking businesses, surveyed in 2021; sites rather than operating companies, and free or purely monthly-contract parking outside the paid-parking frame may be excluded — JSIC 693 is the parking-business class)."
+      source_url: https://www.mlit.go.jp/k-toukei/r2yuuryouchusyajouchousa.html
+      label: estimate
     incumbent_software: CarParking One (monthly-parking contracts/billing); ielove Parking (いえらぶParking,
       monthly-parking leasing and management); Amano parking management systems (アマノ, hourly parking entry/exit
       and payment equipment/systems)

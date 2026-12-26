@@ -506,15 +506,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: Japan does not count small accounting and bookkeeping firms separately from tax firms;
-        the core regulated form is the tax accountant office (税理士事務所) or tax accountant corporation (税理士法人),
-        overlapping with certified public accountant offices (公認会計士事務所), while unlicensed bookkeeping support
-        cannot perform reserved tax services. Proxy only, not this niche''s count: a secondary summary of
-        the 2021 Economic Census (経済センサス) put tax accountant offices at 28,244 establishments in 2021, most
-        of them small; this overlaps the small-tax-preparation niche and excludes unlicensed bookkeepers.'
-      source_url: https://zeirishi-navi.jp/2616/
-      label: unknown
+      count: 29438
+      text: "29,438 certified tax accountant offices in Japan at 1 June 2021 (2021 Economic Census for Business Activity, JSIC 724 certified public accountants' and tax accountants' offices, tax accountants' offices sub-category, as reported in secondary analysis of the census; in Japan these offices are the main small accounting and bookkeeping firms for SMEs, and the count excludes CPA-only audit firms and unlicensed bookkeeping-only services, and includes offices of all sizes)."
+      source_url: https://note.com/straydog_lab/n/n273e656a2860
+      label: unlabeled
     incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS accounting/tax
       systems, with adviser client-management consoles such as TKC OMS and freee顧問先管理
     pain_signals:
