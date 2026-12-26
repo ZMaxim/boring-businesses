@@ -317,15 +317,9 @@ regions:
   AR:
     operators:
       count: null
-      text: 'unknown: Proxy only, not this niche''s count: CABA consorcios only: an August 2026 survey of
-        Buenos Aires City''s Registro Público de Administradores consulted 8,505 matrículas, obtained 7,823
-        fichas (5,379 with at least one consorcio declared, 2,444 with zero, 682 without a returned ficha)
-        and found 52,174 consorcios de propietarios declared in those fichas. That counts declared propiedad-horizontal
-        consorcios in CABA only — the HOA analogue — excluding the rest of Argentina, countries/barrios
-        cerrados under other regimes, undeclared consorcios and self-administered buildings not in administrator
-        fichas; informal administration is not captured.'
-      source_url: https://palermonline.com.ar/wordpress/expensas-bajo-la-lupa-796-administradores-concentran-el-52-de-los-consorcios-relevados-en-caba/
-      label: unknown
+      text: 'More than 250,000 horizontal-property consortia (consorcios de propiedad horizontal, the Argentine equivalent of HOA/community associations) in Argentina, per the Inspeccion General de Justicia (IGJ), published 27 January 2025 on Argentina.gob.ar; national scope, and count is left null because the source gives a lower bound (more than 250,000), not an exact total.'
+      source_url: https://www.argentina.gob.ar/noticias/iniciativa-de-la-igj-para-que-los-consorcios-de-propietarios-de-todo-el-pais-puedan-contar
+      label: verified
     incumbent_software: Crowded Argentine consorcio-administration software verified on an opened December
       2026 comparison of 13 active systems (PropietarIA, CONSO, Adminia Manager, ConsorcioAbierto, Octopus,
       AdminProp, KM44, Consorcix, ExpensasFlow, Redconar, Consorcios en Red, e-Consorcio, Urbian) covering
