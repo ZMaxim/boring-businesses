@@ -130,12 +130,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.horsejournals.com/popular/horse-industry/equestrian-canadas-2023-study-canadas-vibrant-horse-industry
-      text: 'unknown: no boarding-stable-only count found; Equestrian Canada 2023 study reporting gave
-        no number of horse-owning properties/facilities, noting about 47% of horses boarded in 2022 and
-        riders/trainers used about 1,884 commercial horse operations, which is not a boarding-stable census'
+      count: 931
+      text: 'Heels Down Mag directory, listings checked October 2026: 931 of 3,036 listed Canadian riding stables/equestrian centres/boarding barns offer horse boarding; directory coverage only, so unlisted/private boarding barns are excluded and many listed facilities also offer lessons/training.'
+      source_url: https://heelsdownmag.com/clubs/ca/
+      label: unlabeled
     incumbent_software: StableSecretary, equineGenie, BarnManager
     pain_signals:
     - flags:

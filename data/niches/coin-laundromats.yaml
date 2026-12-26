@@ -136,12 +136,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.statcan.gc.ca/o1/en/plus/2177-sort-out-these-stats-doing-your-laundry-laundromat-or-home
-      text: 'unknown: no coin-laundromat-only count found. Proxy: Statistics Canada counted 1,092 business
-        locations in June 2022 in the coin-operated laundries and dry cleaners industry, which combines
-        laundromats with coin-operated dry cleaners, so this broader industry count is not promoted.'
+      count: 1097
+      text: '1,097 business locations in Canada in June 2023 in the coin-operated laundries and dry cleaners industry, Statistics Canada Canadian Business Counts (with and without employees combined); NAICS 812310 self-service coin-operated laundry and dry-cleaning facilities, so it includes coin-operated dry cleaners and most locations have no payroll employees (with-employees-only locations are far fewer).'
+      source_url: https://www.statcan.gc.ca/o1/en/plus/4454-counting-it-old-school
+      label: verified
     incumbent_software: PayRange app payment (evidenced at a Toronto laundromat); many stores remain coin/card/change-machine
       based
     pain_signals:

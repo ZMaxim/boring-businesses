@@ -134,12 +134,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/industry/surveying-mapping-services/1407/
-      text: 'unknown: no Canada-wide count of land-surveying firms only found; proxy only - IBISWorld
-        Canada 2026 counted 1,714 businesses in broader Surveying & Mapping Services (NAICS 54137CA) including
-        cadastral, topographic, hydrographic, photogrammetry and mapping, so not promoted to count'
+      count: 1276
+      text: 'Innovation, Science and Economic Development Canada (Statistics Canada financial performance data), 2024: 1,276 businesses in surveying and mapping (except geophysical) services, NAICS 54137, with annual revenue $30,000-$5,000,000; excludes firms outside that revenue range and includes mapping/GIS/aerial/photogrammetric services alongside land surveying, while geophysical surveying (NAICS 54136) is excluded.'
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/performance/rev/54137
+      label: verified
     incumbent_software: MicroSurvey CAD, FieldGenius and STAR*NET (MicroSurvey Software, West Kelowna,
       BC)
     pain_signals:

@@ -137,12 +137,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 9493
+      text: 'Statistics Canada, June 2023: 9,493 locations in the fitness and recreational sports centres industry (NAICS 713940) across Canada; locations not companies, employee/non-employee split not stated in the article, and the class also includes gymnasiums, weight-training centres, pools, skating rinks and spas.'
       source_url: https://www.statcan.gc.ca/o1/en/plus/5329-working-out-numbers-your-gym-resolution
-      text: 'unknown: Statistics Canada proxy is 9,493 fitness and recreational sports centre locations
-        in June 2023, a broader industry also including gymnasiums, weight-training centres, pools, skating
-        rinks and spas; locations are not gym/studio operators, proxy not promoted'
+      label: verified
     incumbent_software: Mindbody, ABC Glofox, Zen Planner, Wodify, PushPress, Gymdesk, Memberora and others
       listed for Canadian owners in a 2026 Canada pricing comparison (vendor-published, mostly USD pricing)
     pain_signals:

@@ -134,12 +134,10 @@ regions:
         label: unknown
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/number-of-businesses/electronic-computer-repair-services/1702/
-      text: 'unknown: IBISWorld Canada 2025 counts 2,607 Electronic & Computer Repair Services businesses,
-        a broader proxy including computers, office machines, medical/scientific/precision equipment and
-        TVs, not phone/electronics repair shops alone'
+      count: 3586
+      text: '3,586 electronic and precision equipment repair and maintenance establishments in Canada (ISED Canadian Industry Statistics, 2025; NAICS 8112 total establishments as published, employer and non-employer combined; covers repair of electronic equipment including phones, computers, TVs and stereos, plus precision instruments, so it is broader than phone repair alone and excludes retailers that mainly sell new electronics).'
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/8112
+      label: verified
     incumbent_software: RepairDesk (states customers in Canada), ToolboxPOS (CAD-priced for Canadian phone/repair
       stores)
     pain_signals:

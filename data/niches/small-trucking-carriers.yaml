@@ -140,13 +140,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/484
-      text: 'unknown: no Canada count isolating small carriers found; proxy is ISED/Statistics Canada
-        Canadian Industry Statistics 2025 reporting 153,867 establishments for all truck transportation
-        (NAICS 484), 99.5% with 0-99 employees, which includes large carriers and all freight types and
-        is not a small-carrier count'
+      count: 126708
+      text: '126,708 small trucking carriers in Canada in 2019, out of 134,058 trucking carriers in total (Statistics Canada table 23-10-0292-01 on Canadian trucking carriers, as reported by Claight; small-carrier scope as defined in that Statistics Canada carrier series, covering general and specialized freight trucking; figure is from 2019, the latest year in that series, not a current-year count).'
+      source_url: https://hub.claight.com/statistics/local-specialized-freight-trucking-in-canada
+      label: unlabeled
     incumbent_software: Geotab, ISAAC Instruments, Samsara, Motive, Powerfleet/Fleet Complete (BigRoad),
       TruckMate, Rose Rocket, Axon, Tailwind and Loadlink evidenced for Canadian fleets/carriers
     pain_signals:

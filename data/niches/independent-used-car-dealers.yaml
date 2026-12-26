@@ -136,12 +136,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 7610
+      text: 'IBISWorld 2026: 7,610 Used Car Dealers businesses in Canada under NAICS 44112, establishments primarily retailing used automobiles/SUVs/light trucks; excludes new-car dealers (NAICS 44111, who also sell used cars) and independent ownership is not separated from dealer groups.'
       source_url: https://www.ibisworld.com/canada/industry/used-car-dealers/1004/
-      text: 'unknown for independent-only dealers: proxy IBISWorld Canada Used Car Dealers NAICS 44112CA
-        counted 7,610 businesses in 2026, but includes larger/franchise-linked used operations such as
-        AutoCanada and is not independent-only, so not promoted to count'
+      label: unlabeled
     incumbent_software: ScaleDMS, Dealerpull, AutoBunny, VosDealer, Dealersway and Dealertrack DMS are
       marketed to Canadian independent/used dealers, with Ontario OMVIC forms in some products
     pain_signals:

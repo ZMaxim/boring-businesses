@@ -138,13 +138,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 29701
+      text: 'IBISWorld 2026: 29,701 Automotive Repair & Maintenance businesses in Canada under NAICS 81111, mechanical/electrical repair and maintenance; independent ownership is not separated from chains/franchises, and body/paint/glass repair (NAICS 81112) is excluded.'
       source_url: https://www.ibisworld.com/canada/industry/automotive-repair-maintenance/1689/
-      text: 'unknown for independent-only shops: proxy IBISWorld Canada Automotive Repair & Maintenance
-        NAICS 81111CA counted 29,701 businesses in 2026, but it is broader than independent auto repair
-        and includes other repair/maintenance types and non-independent operators, so not promoted to
-        count'
+      label: unlabeled
     incumbent_software: Protractor, AutoLeap, GEM-CAR, COSTAR PRO, Mitchell 1 Manager SE and MechanicZen
       are compared/marketed for Canadian independent shops
     pain_signals:

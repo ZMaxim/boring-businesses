@@ -136,12 +136,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/562
-      text: 'unknown for independents specifically: proxy only, ISED NAICS 562 broader waste/remediation
-        was 5,797 establishments in 2025 on opened page, but that includes majors and all hazardous/non-hazardous
-        collection, so not promoted'
+      count: 1976
+      text: 'IBISWorld 2026: 1,976 Waste Collection Services businesses in Canada under NAICS 56211, collecting/hauling non-hazardous and hazardous waste locally including transfer stations; independent ownership is not separated from large integrated/municipal-contract haulers, and waste treatment/disposal (NAICS 5622) is excluded.'
+      source_url: https://www.ibisworld.com/canada/industry/waste-collection-services/1506/
+      label: unlabeled
     incumbent_software: E-Trip (Canadian CAD waste/roll-off dispatch); Descartes fleet/routing products
       evidenced in Canadian logistics/waste-adjacent operations
     pain_signals:

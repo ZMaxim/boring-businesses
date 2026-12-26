@@ -140,12 +140,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/industry/general-warehousing-storage/1224/
-      text: 'unknown: IBISWorld Canada 2025 counts 1,337 businesses in broader General Warehousing & Storage
-        (NAICS 49311CA, incl. bonded/general warehousing, related term third-party logistics provider),
-        not small 3PL/public warehouses alone; proxy not promoted to count'
+      count: 1343
+      text: '1,343 general warehousing and storage businesses in Canada with $30,000-$5 million annual revenue (Statistics Canada Financial Performance Data published by Innovation, Science and Economic Development Canada, 2024; NAICS 49311 general warehousing and storage, i.e. public/contract warehousing of general merchandise, matching small 3PL/public warehousing; the revenue band excludes micro-operators under $30,000 and large 3PLs over $5 million revenue, and refrigerated, farm-product and other specialized warehousing and self-storage are classified elsewhere).'
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/performance/rev/49311
+      label: verified
     incumbent_software: Logiwa, Fishbowl, NetSuite WMS, Manhattan Active WM, SAP EWM, Blue Yonder, Canary7
       (GTA-marketed)
     pain_signals:

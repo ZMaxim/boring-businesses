@@ -129,13 +129,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 1586
+      text: 'IBISWorld 2026: 1,586 Street Vendors businesses in Canada under NAICS 72233, establishments primarily preparing/serving meals and snacks from motorized vehicles or non-motorized carts; includes carts and street vendors, not food trucks only, and excludes fixed-location restaurants.'
       source_url: https://www.ibisworld.com/canada/industry/street-vendors/1683/
-      text: 'unknown: no reliable Canada count of food trucks alone found; proxy is IBISWorld Canada Street
-        Vendors (NAICS 72233CA) 2026 reporting 1,586 businesses, but that includes motorized vehicles
-        and non-motorized carts such as hot-dog carts and ice-cream trucks, so it is broader than food
-        trucks'
+      label: unlabeled
     incumbent_software: Square for Restaurants, Toast and Clover evidenced for Canadian food trucks/mobile
       food vendors
     pain_signals:

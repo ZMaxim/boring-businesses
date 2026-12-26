@@ -130,12 +130,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      text: 'unknown: no defensible count of Canadian dental practices found. IBISWorld reports 33,751
-        dental practices in Canada, which looks implausibly high against the number of practising dentists,
-        so that figure is not used as the count.'
-      source_url: https://www.ibisworld.com/canada/industry/dental-offices/1557/
-      label: unknown
+      count: 18104
+      text: '18,104 dental offices with employees in Canada in June 2026, Statistics Canada Canadian Business Counts table 33-10-1176-01 as reported by Klindeck in 2026; NAICS 621210 offices of dentists, locations with employees only, excluding non-employer dentist incorporations and counting each location of a group practice separately.'
+      source_url: https://klindeck.com/blogs/news/residents-per-dental-office-canada-by-province
+      label: unlabeled
     incumbent_software: ABELDent, ClearDent, Tracker, Dentrix, Open Dental
     pain_signals:
     - flags:

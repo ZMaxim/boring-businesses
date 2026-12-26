@@ -137,13 +137,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 62102
+      text: '62,102 accounting, tax preparation, bookkeeping and payroll services establishments in Canada in 2025, 99.4% of them with 0-99 employees (Innovation, Science and Economic Development Canada, Canadian Industry Statistics, 2025; NAICS 5412, covering accounting and bookkeeping firms; scope also includes tax-preparation-only and payroll-only firms, and the establishment count includes non-employer sole practitioners as well as employer firms).'
       source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/5412
-      text: 'unknown: no exact small-firm count verified; proxy only — ISED Canadian Industry Statistics
-        (Statistics Canada special tabulation) lists 62,102 establishments in 2025 for the broader NAICS
-        5412 accounting, tax preparation, bookkeeping and payroll services, which also includes tax/payroll
-        firms and all sizes, so it is not promoted to count'
+      label: verified
     incumbent_software: QuickBooks Online/Desktop, Xero, Sage (incl. Sage 50), TaxCycle, ProFile, Taxprep
     pain_signals:
     - flags:

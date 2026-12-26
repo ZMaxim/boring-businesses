@@ -134,13 +134,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/industry/mental-health-substance-abuse-clinics/1568/
-      text: 'unknown: no count of Canadian therapy/counselling practices (including solo private practices)
-        found. Proxy: IBISWorld estimated 661 Mental Health & Substance Abuse Clinics businesses in Canada
-        in 2026 (NAICS 62142CA outpatient clinics), which is not the same population as private therapy/counselling
-        practices, so it is not promoted.'
+      count: 15809
+      text: '15,809 offices of mental health practitioners (except physicians) businesses in Canada with $30,000-$5 million annual revenue (Statistics Canada Financial Performance Data published by ISED, 2024, via CoolCode Business Bench; NAICS 62133, covering psychologists, psychotherapists, counsellors and psychiatric social workers in private practice; excludes psychiatrist/psychotherapist physicians classified in NAICS 62111 and practices outside the revenue band).'
+      source_url: https://coolcode.ca/businessbench/records/62133/
+      label: unlabeled
     incumbent_software: Jane App (used by a Canada-wide therapy collective for scheduling, charting, telehealth,
       billing and invoicing)
     pain_signals:

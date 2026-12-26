@@ -139,12 +139,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/8122
-      text: 'unknown: no Canada-wide count of cemetery-management operators found; proxy only - ISED/Statistics
-        Canada Canadian Industry Statistics 2025 counted 2,050 establishments in broader NAICS 8122 Funeral
-        services, which includes funeral homes, cemeteries and crematoria, so not promoted to count'
+      count: 627
+      text: '627 cemeteries and crematoria businesses operating in Canada in summer 2026, Statistics Canada (Canadian Business Counts, tables 33-10-1174-01 and 33-10-1175-01, with and without employees combined); NAICS 812220 cemeteries and crematoria, excluding funeral homes (812210) and excluding municipal/church/historic cemetery sites that are not counted as businesses.'
+      source_url: https://www.statcan.gc.ca/o1/en/plus/9361-day-dead
+      label: verified
     incumbent_software: CemeteryIQ (Ontario/BAO reporting); CIMS Cemetery Software (Canadian cemeteries);
       Pérennia (designed in Canada, Quebec); CemSites (Canadian servers)
     pain_signals:

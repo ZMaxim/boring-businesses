@@ -136,13 +136,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://hub.claight.com/statistics/plant-and-flower-growing-in-canada
-      text: 'unknown: no clean nurseries-plus-greenhouses-only count promoted; proxy Claight citing StatCan
-        Canadian Business Counts gave 2,338 businesses in 2025 for NAICS 11142 plant/flower growing including
-        sod and field cut flowers, and citing AAFC 2024 gave 1,794 nurseries and 1,544 greenhouse flower
-        operations within 3,800 ornamental operations'
+      count: 4675
+      text: '4,675 greenhouse, nursery and floriculture production establishments in Canada (ISED Canadian Industry Statistics, 2025; NAICS 1114 total establishments as published, employer and non-employer combined; covers growing nursery crops, flowers and crops of any kind under cover in greenhouses, and excludes retail nursery stores and garden centres that mainly resell stock bought from others).'
+      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/1114
+      label: verified
     incumbent_software: Priva, Ridder, Hoogendoorn, Argus Control Systems
     pain_signals:
     - flags:
