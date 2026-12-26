@@ -137,14 +137,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://hoa.to/canada
-      text: 'unknown: US-style HOA does not exist nationally in this form in Canada; the equivalent bodies
-        are provincial condominium corporations, BC strata corporations and Quebec syndicates of co-owners,
-        with some Alberta/freehold homeowners associations by covenant. No national count of all such
-        bodies was found on an opened page, so provincial condo/strata counts are proxies only and not
-        promoted into count'
+      count: 55000
+      text: 'Foundation for Community Association Research, Community Association Fact Book 2020: estimate of 55,000 condominium associations in Canada, the dominant Canadian form of community association; excludes the separately estimated ~150 planned-community associations and housing cooperatives, and provincial condo/strata/syndicate registries are not consolidated nationally.'
+      source_url: https://foundation.caionline.org/wp-content/uploads/2021/08/FB20_Countries.pdf
+      label: estimate
     incumbent_software: MyCoridor, CondoAide, CoAgora, hoa.to (Canada condo/strata platforms evidenced
       on opened/search pages)
     pain_signals:

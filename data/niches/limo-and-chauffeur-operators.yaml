@@ -135,11 +135,10 @@ regions:
         label: estimate
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/number-of-businesses/taxi-limousine-services/1951/
-      text: 'unknown: IBISWorld Canada 2025 counts 60,442 Taxi & Limousine Services businesses, a broader
-        proxy including taxis/rideshare-type drivers, not limo/chauffeur operators alone'
+      count: 937
+      text: '937 limousine service businesses in Canada with $30,000-$5 million annual revenue (Statistics Canada Financial Performance Data published by ISED, 2024, via CoolCode Business Bench; NAICS 48532 limousine service, i.e. passenger transport by limousine / car with driver except taxicabs; excludes businesses outside the revenue band and scheduled airport/hotel limousine services classified in NAICS 48599).'
+      source_url: https://coolcode.ca/businessbench/records/48532/
+      label: unlabeled
     incumbent_software: Limo Anywhere, Moovs (listed for Canada on SourceForge/Capterra Canada)
     pain_signals:
     - flags:

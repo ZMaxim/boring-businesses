@@ -130,11 +130,9 @@ regions:
   CA:
     operators:
       count: null
-      label: unknown
-      source_url: https://www.ibisworld.com/canada/industry/storage-warehouse-leasing/1351/
-      text: 'unknown: IBISWorld Canada 2026 counts 1,757 businesses in broader Storage & Warehouse Leasing
-        (NAICS 53113CA, primarily self-storage, incl. warehouse leasing), not self-storage operators alone;
-        proxy not promoted to count'
+      text: 'Estimated more than 4,400 purpose-built self-storage facilities in Canada in 2026, of which about 69% are owned by independent owner-operators (JBW Commercial / Canadian Storage Information, 2026 estimate of the Canadian self-storage market; facility count, not a count of independent owner businesses, and no exact independent-owner total is published, so no single count is given).'
+      source_url: https://canadianstorageinfo.ca/data/economic-impact/canada/
+      label: estimate
     incumbent_software: SiteLink, storEDGE (Storable), QuickBooks/Sage alongside
     pain_signals:
     - flags:

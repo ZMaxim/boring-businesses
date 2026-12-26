@@ -134,11 +134,9 @@ regions:
   CA:
     operators:
       count: null
-      label: unknown
-      source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/8121
-      text: 'unknown: no Canada med-spa-only official count found; proxy ISED Canadian Industry Statistics
-        2025 counted 73,291 establishments in NAICS 8121 personal care services (hair, esthetic, massage,
-        diet counselling, ear piercing etc.), far broader than med spas'
+      text: 'Estimated 1,500-2,500 medical spa clinics in Canada (Better Businesses, med spa marketing guide checked September 2026, citing unnamed industry estimates; Statistics Canada has no NAICS code for medical spas, so no official count exists and the range''s clinic definition is not specified).'
+      source_url: https://betterbusinesses.ca/blog/medical-spa-aesthetics-clinic-marketing-canada
+      label: estimate
     incumbent_software: Jane App, Fresha, Vagaro, Aesthetic Record
     pain_signals:
     - flags:

@@ -142,13 +142,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.ourcommons.ca/documentviewer/en/45-1/INDU/meeting-28/evidence
-      text: 'unknown: service departments are not counted separately from dealerships in sources found;
-        niche does not exist as a standalone counted operator class in Canada. Proxy only: CADA told Parliament
-        in 2026 it represents 3,400 franchise new car and truck dealers across Canada writing 31 million
-        repair orders.'
+      count: 3778
+      text: '3,778 franchised new-vehicle dealerships in Canada in 2025, per the 2025 CADA Data Report (Canadian Automobile Dealers Association) as reported by trade publication Canadian Auto Dealer in 2026; counted as dealership rooftops, each operating a service department, and excluding used/independent dealers and direct-sale (e.g. EV-only) service centres.'
+      source_url: https://canadianautodealer.ca/2026/10/beyond-the-tariff-headlines-cada-data-reveals-deeper-forces-reshaping-canadas-automotive-retail-market/
+      label: unlabeled
     incumbent_software: CDK Drive, Reynolds and Reynolds ERA-IGNITE, PBS Systems, Quorum XSellerator,
       SERTI (Quebec), Dealertrack DMS, DealerSocket
     pain_signals:

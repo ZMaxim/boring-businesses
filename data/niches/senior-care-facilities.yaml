@@ -151,13 +151,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
-      source_url: https://www.cihi.ca/en/long-term-care-homes-in-canada-how-many-and-who-owns-them
-      text: 'unknown: no single count covering Canadian LTC, assisted living and retirement homes found.
-        Proxy: CIHI counted 2,076 long-term care homes in 2021, but only publicly funded homes providing
-        24-hour nursing care; it explicitly excludes assisted living, supportive housing and retirement
-        homes, so this narrower subset is not promoted.'
+      count: 2856
+      text: '2,856 retirement community businesses in Canada in 2026 (IBISWorld, Retirement Communities in Canada, 2026; NAICS 62331 community care facilities for the elderly, i.e. assisted living and residential personal care homes; excludes facilities primarily providing inpatient or skilled nursing care, classified in NAICS 62311).'
+      source_url: https://www.ibisworld.com/canada/industry/retirement-communities/1599/
+      label: unlabeled
     incumbent_software: PointClickCare (reported deployed in 2,600 homes in Canada, extensive in Ontario,
       Alberta and BC)
     pain_signals:

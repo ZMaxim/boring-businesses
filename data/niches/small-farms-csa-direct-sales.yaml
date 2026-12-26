@@ -135,13 +135,10 @@ regions:
         label: unknown
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 25917
+      text: '25,917 farms in Canada reported direct sales to consumers in 2020, 13.6% of all farms, including 1,088 farms reporting community supported agriculture (CSA)/food baskets (Statistics Canada, 2021 Census of Agriculture, 2020 reference year; direct-sales scope covers on-site stands/stores/u-pick, farmers'' markets and direct deliveries; not limited to small farms, as the census does not split direct-sales farms by size in this release).'
       source_url: https://www150.statcan.gc.ca/n1/pub/96-325-x/2021001/article/00014-eng.htm
-      text: 'unknown: niche spans CSA plus other direct sales and small-farm size is not defined in source;
-        Statistics Canada 2021 Census of Agriculture (2020 reference year) counted 1,088 farms reporting
-        CSA/food baskets and 25,917 farms reporting any direct sales, neither of which is a small-farm
-        CSA/direct-sales operator count'
+      label: verified
     incumbent_software: Local Line
     pain_signals:
     - flags:

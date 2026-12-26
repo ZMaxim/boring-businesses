@@ -135,13 +135,10 @@ regions:
         label: unlabeled
   CA:
     operators:
-      count: null
-      label: unknown
+      count: 23397
+      text: 'IBISWorld 2026: 23,397 Insurance Brokers & Agencies businesses in Canada under NAICS 52421, agencies/brokerages whose staff are not employed by the carriers they represent; includes life, health and pension product agencies as well as property/casualty brokerages, and counts businesses not licensed individuals.'
       source_url: https://www.ibisworld.com/canada/industry/insurance-brokers-agencies/1331/
-      text: 'unknown: no count of independent agencies only found; proxy only - IBISWorld Canada 2026
-        counted 23,397 Insurance Brokers & Agencies businesses (NAICS 52421CA) including individuals and
-        businesses selling annuities/insurance across P&C and life/health, not independent agencies alone,
-        so not promoted to count'
+      label: unlabeled
     incumbent_software: Applied Epic; Applied TAM; Power Broker; TBW (The Broker's Workstation); Brokercore;
       sigXP (Keal/Vertafore) - all named as systems Canadian brokerages use
     pain_signals:
