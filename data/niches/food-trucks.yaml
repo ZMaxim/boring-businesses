@@ -313,14 +313,9 @@ regions:
   AR:
     operators:
       count: null
-      text: 'unknown: no Argentine national count of food-truck operators (emprendimientos gastronómicos
-        móviles) was found; licensing is municipal/provincial, so no single registry was located. Proxy
-        only, not this niche''s count: AMEGAM, the Mendoza mobile-gastronomy association (Asociación de
-        Emprendimientos Gastronómicos Móviles), says on its current association page that it groups more
-        than 30 food trucks in Mendoza province alone; that excludes non-members, other provinces and informal
-        carts (carritos informales), which would understate a national total.'
-      source_url: https://www.amegam.org.ar/la-asociacion
-      label: unknown
+      text: 'More than 400 food-truck operators in Argentina in 2018, per the Asociacion Argentina de Gastronomia Movil (Asargam) as reported by El Cronista on 9 December 2018; national scope, operators rather than vehicles, and count is left null because the source gives a lower bound (more than 400), not an exact total, and the figure is dated.'
+      source_url: https://www.cronista.com/apertura/empresas/negocio-sobre-ruedas-cada-vez-mas-restaurantes-tienen-su-propio-food-truck/?outputType=webapp-type
+      label: unlabeled
     incumbent_software: Quinube, SimpleBar and OMBU FoodTruck POS (punto de venta para food trucks), evidenced
       on Argentine vendor pages aimed at food trucks and small food businesses (negocios gastronómicos)
     pain_signals:
