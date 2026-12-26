@@ -516,10 +516,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: 384367
-      text: "384,367 registered hair/beauty premises in Japan at end-March 2024: 274,070 beauty salons plus 110,297 barbershops, Ministry of Health, Labour and Welfare FY2023 Report on Public Health Administration as reported by the Japan Esthetic Association newsletter (December 2024); counts are licensed premises (JSIC 781 barbering / 782 beauty services scope), a small number of dual-registered barber/beauty premises are counted in each category, and premises are not firms (chains operate many)."
-      source_url: https://ajesthe.jp/cms_main/wp-content/uploads/2024/11/2024%E5%B9%B412%E6%9C%88%E5%88%86%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9.pdf
-      label: unlabeled
+      count: null
+      text: "107,995 barbershops and 277,752 beauty salons in Japan at end-March 2025 (Ministry of Health, Labour and Welfare FY2024 Report on Public Health Administration, environmental-health facilities); 381 premises are dual-registered as both a barbershop and a beauty salon, and the source gives no combined total, so count is left null rather than summing the two categories. Counts are licensed premises, not firms (chains operate many)."
+      source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/24/dl/kekka3.pdf
+      label: verified
     incumbent_software: SALON BOARD (サロンボード, Recruit's reservation, customer, shift and register system
       tied to Hot Pepper Beauty), Reservia (リザービア, multi-channel booking aggregation across Hot Pepper Beauty,
       minimo, Google, LINE and phone)
