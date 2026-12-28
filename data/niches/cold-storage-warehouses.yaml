@@ -519,15 +519,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no single count of cold-storage warehouse operators in Japan was found, because association
-        membership, warehouse registrations, buildings and census establishments are different units. Proxy
-        only, not this niche''s count: Japan Refrigerated Warehouses Association (日本冷蔵倉庫協会) member statistics,
-        as summarised in a secondary industry source, counted 1,215 member commercial refrigerated-warehouse
-        establishments (営業冷蔵倉庫) at 31 December 2025, excluding non-member operators and counting establishments
-        rather than companies.'
-      source_url: https://reitou-souko.info/column/gyokai.html
-      label: unknown
+      count: 1264
+      text: "1,264 refrigerated (cold storage) warehouse operators in Japan in total, per MLIT warehouse business management indicators for FY2023 (published 31 March 2025), which surveyed 81 of the 1,264 operators; scope is operators registered under the Warehouse Business Act for refrigerated warehousing (public/commercial cold storage), excluding ordinary warehouses (5,739 operators) and in-house cold stores not offering warehousing to third parties."
+      source_url: https://www.mlit.go.jp/seisakutokatsu/freight/content/001901906.pdf
+      label: verified
     incumbent_software: Uni蔵, COOL! Manager, ロジザードZERO, AWMS, ci.Himalayas/R2, 蔵スター and similar warehouse-management
       systems with multi-owner inventory, storage/handling fee calculation, temperature-zone and lot/expiry
       management

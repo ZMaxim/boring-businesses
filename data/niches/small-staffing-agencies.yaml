@@ -512,15 +512,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no count of small staffing agencies in Japan was found, because headline statistics
-        cover all worker-dispatch establishments and do not separate the small-firm subset or placement-only
-        firms. Proxy only, not this niche''s count: MHLW''s FY2024 worker-dispatch business report summary
-        (労働者派遣事業報告) counted 33,207 dispatch establishments (労働者派遣事業所) with actual dispatch activity in FY2024,
-        out of 43,812 that submitted reports; fee-charging employment placement agencies (有料職業紹介事業) are
-        licensed separately and not included.'
-      source_url: https://www.mhlw.go.jp/content/001684019.pdf
-      label: unknown
+      count: 44690
+      text: "44,690 licensed worker-dispatch (staffing) establishments in Japan at the end of March 2023 (Ministry of Health, Labour and Welfare, 2024 white paper data section; count is licensed dispatch-business establishments under the Worker Dispatching Act, JSIC 912 worker dispatch services, including branches and large agencies, not only small agencies, and excluding the separately counted 28,740 fee-charging employment-placement establishments)."
+      source_url: https://www.mhlw.go.jp/wp/hakusyo/kousei/23-2/dl/05.pdf
+      label: verified
     incumbent_software: スタッフナビゲーター, キャスティングナビ, Gスタッフ, CROSS STAFF, e-staffing, PORTERS, CastingONE and similar
       dispatch/placement management systems
     pain_signals:

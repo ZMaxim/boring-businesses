@@ -502,12 +502,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: independent repair shops are not separated from dealer and chain workshops in the
-        national registry. Proxy only, not this niche''s count: MLIT counted 92,412 certified specified-maintenance
-        factories (認証工場) at end-FY2024, including dealers and chains as well as independents.'
-      source_url: https://www.mlit.go.jp/jidosha/content/001898909.pdf
-      label: unknown
+      count: 72174
+      text: "72,174 independent (non-dealer) certified auto-repair establishments in Japan at 30 June 2023, Japan Automobile Service Promotion Association FY2023 survey of the 91,849 statutory specified-maintenance establishments: 56,620 specialist repair shops plus 15,554 combined-business shops, excluding 16,000-plus dealer establishments and in-house (own-fleet) workshops; establishments, not firms (one firm may run several sites)."
+      source_url: https://www.jaspa.or.jp/Portals/0/resources/jaspahp/member/data/pdf/R05jittaityousa.pdf
+      label: verified
     incumbent_software: symphony整備請求 (estimating, billing, customer/vehicle and in-out management)
     pain_signals:
     - flags:

@@ -516,13 +516,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no count of small 3PL/public-warehousing operators alone was found; warehousing statistics
-        cover all sizes and much 3PL is done by transport firms. Proxy only, not this niche''s count: ordinary-warehouse
-        (普通倉庫) operators totalled 5,888 companies at end-FY2023 in a ports handbook table sourced to MLIT,
-        including large operators and excluding refrigerated-only and non-registered storage/3PL activity.'
+      count: 5888
+      text: "5,888 ordinary (general) warehouse operators in Japan at the end of FY2023 (Ministry of Land, Infrastructure, Transport and Tourism figures reproduced in the Ports and Harbours Association of Japan's 2025 ports statistics; ordinary warehousing is Japan's licensed public-warehousing category under the Warehouse Business Act, JSIC 47 warehousing, and the count includes operators of all sizes, not only small 3PLs. The 5,888 total includes specialised ordinary-warehouse subcategories counted within it — silo/storage-tank (104), hazmat tank (48), hazmat building (262) and open-air (211) alongside class 1-3 warehouses (5,611), with operators holding multiple subcategory licences counted once in the total — and excludes only refrigerated warehouse operators (1,301) and water-surface warehouse operators (4), which are counted separately)."
       source_url: https://www.phaj.or.jp/book/seigo/suji2025_seigo.pdf
-      label: unknown
+      label: unlabeled
     incumbent_software: LOGILESS (order and warehouse management for EC fulfilment); COOOLa (WMS including
       3PL multi-client operations); CLOUD SLIMS (Seino group's WMS for 3PL/logistics centres); Cloud Thomas
       (クラウドトーマス, WMS for small-to-large warehouses)

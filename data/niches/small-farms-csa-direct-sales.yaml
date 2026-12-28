@@ -510,13 +510,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: US-style CSA is not counted as a distinct category in Japan; the closest forms are
-        farm direct-sales outlets (農産物直売所) and subscription vegetable boxes (定期便/野菜セット). Proxy only, not
-        this niche''s count: MAFF''s sixth-industrialisation survey reported 20,960 farm direct-sales entities
-        in FY2024, including co-operative and seasonal outlets, not only small farms or CSA.'
-      source_url: https://kankobusiness.com/guides/food/local-food-tourism/
-      label: unknown
+      count: 20960
+      text: "20,960 farm direct-sales entities in Japan in FY2024 (Ministry of Agriculture, Forestry and Fisheries sixth-industrialization survey, as reported in secondary summary; count is entities operating farm-product direct-sales outlets, including agricultural cooperatives as well as farm operators, rounded to the nearest ten in the source, and excludes CSA-only, online-only and farmers'-market-only direct sellers and the far larger population of small farms that do not sell direct)."
+      source_url: https://no-lang.com/learn/farm-sixth-industry-branding
+      label: unlabeled
     incumbent_software: "アグリノート, KSAS, Z-GIS, xarvio FIELD MANAGER, Agrion"
     pain_signals:
     - flags:

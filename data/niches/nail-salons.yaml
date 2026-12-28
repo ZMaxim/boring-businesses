@@ -498,15 +498,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no single authoritative count of nail salons in Japan was found, because official
-        establishment statistics undercount home and one-person salons while association figures estimate
-        all service facilities. Proxy only, not this niche''s count: the Japan Nailist Association (日本ネイリスト協会,
-        JNA) Nail White Paper 2025 (ネイル白書2025), as summarised in a secondary industry source, estimated
-        37,300 nail-service facilities in 2023; this is an association estimate of facilities, not a registry
-        of salon operators.'
-      source_url: https://biz.relax-job.com/hiring-nailist
-      label: unknown
+      count: 37300
+      text: "Estimated 37,300 nail-service facilities in Japan in 2023 (Japan Nailist Association, Nail White Paper 2025, as reported in trade coverage; includes nail salons and other providers offering nail services, and is an association estimate rather than official statistics — the Economic Census JSIC 7894 nail-services class captures only part of the sector)."
+      source_url: https://www.mkbeauty.jp/en/salon/nail-market-size-japan/
+      label: estimate
     incumbent_software: SALON BOARD (サロンボード), Reservia (リザービア), RESERVA, Square予約, STORES予約 and other salon
       reservation/POS systems
     pain_signals:

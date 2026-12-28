@@ -502,14 +502,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no current count of uniform/linen/mat/restroom-supply rental operators as one niche
-        was found; Japanese statistics cover linen supply (リネンサプライ) broadly. Proxy only, not this niche''s
-        count: an MHLW meeting record put linen-supply establishments at 4,320 in FY2016, counting establishments
-        not firms and including hotel/hospital linen, with uniform, mat (ダストコントロール) and restroom-supply
-        rental only partly overlapping.'
+      count: 4320
+      text: "4,320 linen-supply establishments in Japan in FY2016 (Japan Linen Supply Association figures as summarised in Ministry of Health, Labour and Welfare expert-meeting minutes, 25 June 2018; businesses that rent textile products such as sheets, uniforms and towels, collect them after use, launder and finish them, and rent them again; establishments, not companies, and mat/restroom-supply-only operators outside the linen-supply category are not captured)."
       source_url: https://www.mhlw.go.jp/stf/newpage_03340.html
-      label: unknown
+      label: unlabeled
     incumbent_software: Cammax for Linen (キャムマックス For LINEN, cloud sales/contract/billing management for
       linen-supply firms)
     pain_signals:

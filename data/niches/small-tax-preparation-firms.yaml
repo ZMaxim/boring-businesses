@@ -515,15 +515,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: Japan has no separate mass-market seasonal tax-preparer category; paid tax preparation
-        is mainly by tax accountants (税理士) and tax accountant corporations (税理士法人), and no count of small
-        tax-preparation firms distinct from accounting/bookkeeping offices was found. Proxy only, not this
-        niche''s count: the National Tax Agency (国税庁) reported 82,513 registered tax accountants and 5,287
-        tax accountant corporations at March 2026; registered individuals and corporations are not firms,
-        and their offices overlap the accounting/bookkeeping niche.'
-      source_url: https://www.nta.go.jp/about/introduction/torikumi/report/report2026/pdf/07.pdf
-      label: unknown
+      count: 29438
+      text: "29,438 certified tax accountant offices in Japan at 1 June 2021 (2021 Economic Census for Business Activity, JSIC 724 certified public accountants' and tax accountants' offices, tax accountants' offices sub-category, as reported in secondary analysis of the census; tax preparation for others is legally reserved to certified tax accountants in Japan, so these offices are the tax-preparation firm population, including offices of all sizes and excluding in-house corporate tax departments)."
+      source_url: https://note.com/straydog_lab/n/n273e656a2860
+      label: unlabeled
     incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS tax-filing
       systems with e-Tax electronic filing workflows
     pain_signals:

@@ -492,12 +492,9 @@ regions:
   JP:
     operators:
       count: null
-      text: 'unknown: no official national count of food trucks (キッチンカー) in Japan was found; food licences
-        are issued per prefecture/public-health-centre city and not aggregated nationally. Proxy only, not
-        this niche''s count: a secondary summary reports MHLW extracting roughly 11500 valid vehicle-based
-        food licences from its application system as a reference figure, with paper applications missing.'
-      source_url: https://note.com/bright_wren6725/n/nb39055a69dac
-      label: unknown
+      text: "estimate: NHK reported in 2026 that the number of kitchen cars (food trucks) in Japan is said to exceed 10,000 vehicles; operating permits are issued by prefectures/health-centre cities with no published national total, and vehicles are not operators (one operator may run several), so this lower-bound estimate is given with count null."
+      source_url: https://news.web.nhk/newsweb/na/nd-20261125de81104
+      label: estimate
     incumbent_software: SHOP STOP (Mellow pitch-matching platform for food trucks), モビマル (Mobimaru pitch/vehicle
       matching)
     pain_signals:

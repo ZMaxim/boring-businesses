@@ -521,15 +521,9 @@ regions:
   JP:
     operators:
       count: null
-      text: 'unknown: the US-style med spa is not a standard Japanese form; the closest local form is the
-        physician-led aesthetic-medicine clinic (美容医療クリニック, cosmetic surgery 美容外科 and cosmetic dermatology
-        美容皮膚科), while non-physician aesthetic salons (エステサロン) cannot perform medical procedures. Proxy only,
-        not this niche''s count: MHLW''s 2023 Medical Facility Survey (医療施設調査), as cited in a secondary
-        industry summary, counted 2,016 general clinics advertising cosmetic surgery (美容外科) at 1 October
-        2023, excluding clinics offering aesthetic medicine only under dermatology or other department labels
-        and excluding non-medical salons.'
-      source_url: https://asset.funaisoken.ne.jp/official/cw/jiryuyosoku-2026/byoin-clinic-keiei/jy-dermatology_S033.pdf
-      label: unknown
+      text: "Estimated at least 9,073 aesthetic-medicine clinics in Japan in December 2026 (ETANA survey of map/public listings cross-checked against the MHLW medical-information network and clinic websites; cosmetic surgery, cosmetic dermatology and medical hair removal, excluding non-medical esthetic/hair-removal salons and clinics whose aesthetic offer could not be confirmed, so it is a lower bound and count is left null). For comparison, MHLW counted 2,016 general clinics advertising cosmetic surgery in 2023, a narrower declared-specialty scope."
+      source_url: https://prtimes.jp/main/html/rd/p/000000010.000142789.html
+      label: estimate
     incumbent_software: medicalforce (メディカルフォース, reservations, electronic medical records, questionnaires,
       billing and LINE messaging for aesthetic and other self-pay clinics)
     pain_signals:

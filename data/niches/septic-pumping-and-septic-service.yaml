@@ -497,13 +497,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: septic (浄化槽) maintenance and cleaning are separately registered/permitted and firms
-        overlap, so no single de-duplicated operator count was found. Proxy only, not this niche''s count:
-        MOE survey results for FY2019 listed 12,345 registered maintenance/inspection firms (保守点検業者) and
-        5,412 permitted cleaning firms (清掃業者), with overlap between the two not stated.'
-      source_url: https://www.env.go.jp/recycle/jokaso/publicity/event/pdf/20201109_koen_kochi.pdf
-      label: unknown
+      count: 5291
+      text: "5,291 licensed septic tank (johkaso) cleaning operators in Japan at the end of FY2015 (Ministry of the Environment survey of johkaso installation and related businesses; count is operators licensed for johkaso cleaning/pumping, with some overlap with the separately counted 12,435 registered maintenance/inspection operators and 28,356 registered installation contractors, and excluding sewer-only and general waste haulers)."
+      source_url: https://www.env.go.jp/press/103420.html
+      label: verified
     incumbent_software: Mr. Aqua (ミスターアクア, septic maintenance scheduling, field work, billing and government
       reports); EP3/EcoMaster (浄化槽維持管理システム, office and field system for inspection/cleaning records)
     pain_signals:

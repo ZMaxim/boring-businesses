@@ -526,15 +526,10 @@ regions:
         label: unknown
   JP:
     operators:
-      count: null
-      text: 'unknown: no count isolating pet grooming, boarding and daycare operators in Japan was found,
-        because the regulated category also covers pet sitters and other custody businesses. Proxy only,
-        not this niche''s count: the Ministry of the Environment (環境省) counted 32,576 Type-1 animal-handling
-        registrations for custody (第一種動物取扱業「保管」, covering pet hotels, groomers who take custody of animals,
-        and pet sitters) at 1 April 2025, out of 51,198 total Type-1 animal-handling establishments; registrations
-        are by establishment and business type, so one establishment can appear under several types.'
-      source_url: https://www.env.go.jp/nature/dobutsu/aigo/2_data/statistics/files/r07/2_1_1.pdf
-      label: unknown
+      count: 32576
+      text: "32,576 registered pet-keeping (保管) establishments in Japan at 1 April 2025 (Ministry of the Environment, Class 1 animal-handling business registrations; the keeping category covers pet hotels/boarding, pet sitters, daycare and grooming/trimming that holds animals, so grooming that never holds animals and unregistered operators are outside the count)."
+      source_url: https://www.env.go.jp/nature//dobutsu/aigo/2_data/statistics/files/r07/2_1_1.pdf
+      label: verified
     incumbent_software: アニマルボード (Animal Board), Pet Reserve / EPARKペットライフ, Salon de Net for Pet, PetShopNote
       and similar pet-salon reservation and customer-record systems
     pain_signals:
