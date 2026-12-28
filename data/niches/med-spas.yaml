@@ -219,19 +219,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: null
-      text: 'unknown: the US-style med spa is not a distinct licensed category in Brazil, so no med-spa
-        operator count exists; the closest local forms are clínicas de estética, clínicas de harmonização
-        facial/orofacial (HOF), dermatology/aesthetic-medicine clinics and non-medical aesthetic studios.
-        Proxy only, not this niche''s count: Marktech/Franquias em Dados, from Receita Federal open CNPJ
-        data, competence October 2026, counted 377,223 active establishments declaring CNAE 9602-5/02 (atividades
-        de estética e outros serviços de cuidados com a beleza: skin cleansing, facial massage, makeup,
-        depilation, aesthetic/slimming massage, non-hotel spas and other beauty treatments) as main activity,
-        of which 300,264 were current MEI and 1,951 branches; it excludes dermatology clinics with surgical/complementary-exam
-        resources (CNAE 8630-5/01) and manicure/pedicure (9602-5/01), secondary-activity and informal operators,
-        and an active CNPJ does not prove trading.'
-      source_url: https://www.marktech.tech/franquias/mercados/estetica/
-      label: unknown
+      count: 4221
+      text: "Estimated 4,221 non-surgical aesthetic-service clinics identified in Brazil in a 2022 national study (HC-UFPE, published in Revista Brasileira de Cirurgia Plastica via SciELO) that screened Google Maps listings across all 26 states and the Federal District and deduplicated them; scope is clinics/franchise units offering non-surgical aesthetic procedures (27.3% franchise-affiliated), so solo practitioners without a clinic listing and unlisted operators are missed and it is an identified-clinic estimate, not an official register count."
+      source_url: https://new.scielo.br/j/rbcp/a/nVwqQqMgWPNvkTPDqGFVQcQ/?lang=pt
+      label: estimate
     incumbent_software: 'Brazil niche-specific aesthetic-clinic systems: Clinicorp (agenda, electronic record,
       treatment plans, digital signature, finance, commissions, NFS-e), Belle Software, FullPro (agenda,
       patient record, anamnesis, before/after photos, procedures, finance/CRM), Clínica Total/RoyalSoft

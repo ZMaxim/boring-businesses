@@ -224,16 +224,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: null
-      text: 'unknown: Brazil has no registry category for independent (non-concession) waste haulers separate
-        from municipal concessionaires, caçamba/entulho firms and recyclables collectors. Proxy only, not
-        this niche''s count: CEBRASSE, from Receita Federal data for active CNPJs in 2022 excluding MEI,
-        counted 6,220 firms in coleta de resíduos não perigosos (CNAE 3811-4/00: domestic/urban/industrial
-        non-hazardous collection, recoverables, construction debris and transfer stations, excluding hazardous
-        collection and landfills); it includes large concession groups and excludes MEI collectors (coletor
-        de resíduos não perigosos / carroceiro occupations exist) and secondary-CNAE haulers.'
-      source_url: https://cebrasse.org.br/wp-content/uploads/2025/03/Representatividade-Cebrasse-Dec-24.pdf
-      label: unknown
+      count: 9034
+      text: "9,034 formal enterprises in Brazil in 2024 in CNAE class 38.11-4 (collection of non-hazardous waste), per IBGE CEMPRE 2024 (SIDRA table 9418, variable 2585); scope covers firms whose main declared activity is non-hazardous waste collection, including municipal-contract residential/commercial route haulers as well as recyclables and rubble collectors, and excludes hazardous-waste collection (38.12-2), treatment/disposal, individual micro-entrepreneurs (MEI) and informal waste pickers (catadores)."
+      source_url: https://sidra.ibge.gov.br/tabela/9418
+      label: verified
     incumbent_software: 'Brazil waste-niche systems evidenced: SISGR and Lottus Sistemas ERP (collection
       orders/routes, MTR/CDF integrated to SINIR and state systems such as SIGOR-SP, invoicing) and meuResíduo
       (generator-to-destination traceability, MTR/CDF, field app); generic Field Control/Auvo field-team

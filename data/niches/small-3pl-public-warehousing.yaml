@@ -227,17 +227,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: null
-      text: 'unknown: no BR count for this niche as defined (count covers logistics operators of all sizes).
-        Proxy only, not this niche''s count: About 1,500 logistics-operator companies (operadores logísticos)
-        in Brazil in the ABOL/ILOS ''Perfil dos Operadores Logísticos 2026'' (Associação Brasileira de Operadores
-        Logísticos with Instituto de Logística e Supply Chain), of which smaller operators (operadores de
-        menor porte) are about 60% of the market; the total covers all sizes and integrated transport-plus-storage/stock
-        management (transporte, armazenagem e gestão de estoque), so it is not a small-only or public-warehousing-only
-        (armazém geral) count, and pure carriers (transportadoras) and in-house warehouses are not separated
-        in the headline.'
+      count: 1500
+      text: "Estimated about 1,500 logistics operators (operadores logisticos) in Brazil, per ABOL (Brazilian Association of Logistics Operators) with ILOS, Perfil dos Operadores Logisticos 2026 (ABOL release, 14 December 2026); scope is integrated logistics operators offering transport, warehousing and inventory management, of all sizes (ABOL notes smaller operators are about 60% of the market), so it is broader than small 3PL/public warehousing alone and excludes pure warehouse landlords and in-house distribution centres. The source says 'cerca de' (about), so the count is an association estimate."
       source_url: https://abolbrasil.org.br/publicacoes/abol-pede-prorrogacao-de-credito-outorgado-de-icms-e-adiamento-da-reforma-tributaria
-      label: unknown
+      label: estimate
     incumbent_software: Brazilian WMS (sistema de gestão de armazém) evidenced for multi-client/3PL warehousing
       includes BrainWMS (EW Informática) for third-party logistics providers with several clients/stock
       owners in one warehouse, BytePlan WMS for multi-deposit/multi-client operations (vários depósitos

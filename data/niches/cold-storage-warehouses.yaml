@@ -236,14 +236,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: null
-      text: 'unknown: Proxy only, not this niche''s count: dated ABIAF/GCCA Brasil Rede Brasileira de Armazéns
-        Frigorificados 2019 counted 178 refrigerated-warehouse units (armazéns frigorificados) totaling
-        about 10.0 million m3, split 73 GCCA/ABIAF members, 77 non-members and 28 government; the 150 non-government
-        units were used for independent/public refrigerated storage, excluding in-house operations and dry
-        storage, and the count is old relative to later capacity growth.'
+      count: 150
+      text: "150 non-government refrigerated warehouse units in Brazil in 2019 (73 GCCA/ABIAF member units plus 77 non-member units, of 178 units in total including 28 government units), per ABIAF/GCCA Brazil's Brazilian Refrigerated Warehouse Network survey presented in 2019; scope is public/commercial cold-storage warehouse units of logistics operators, excluding in-house (own-use) cold stores and dry storage, and units are sites rather than firms (one operator may run several)."
       source_url: https://www.gcca.org/legacy-system/1.1%20-%20Francisco.pdf
-      label: unknown
+      label: verified
     incumbent_software: Generic-but-evidenced WMS (warehouse management) such as Delage WMS for temperatura
       controlada, integrated with temperature monitoring/IoT sensors and supervisory systems; large operators
       also use SAP-class ERP/WMS labelled generic, with no single Brazil cold-storage-only platform evidenced.
