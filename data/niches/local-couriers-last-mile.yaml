@@ -144,10 +144,14 @@ regions:
     incumbent_software: Routific (Vancouver-based route optimization/delivery management serving couriers)
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian local-courier operator complaint found; employee reviews for large carriers (Canada
-        Post/Purolator) are not independent operator pain
-      urls: []
+      - paraphrase
+      - old
+      text: Barry Warren, president of Canadian Courier Ltd. in Newfoundland and Labrador, told Parliament's
+        Finance Committee on 2023-10-13 that customers dictate what he can charge while fuel/carbon costs
+        and parts prices climb (a turbo from $1,800 to $6,800), leaving $16,302 in unbudgeted September costs
+        and forcing choices about layoffs (paraphrased).
+      urls:
+      - https://openparliament.ca/committees/finance/44-1/107/the-chair-18/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

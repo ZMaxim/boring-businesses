@@ -143,11 +143,14 @@ regions:
       a Canadian accounting firm; motor-club dispatch/invoicing integrations are important
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canada-specific towing-operator complaint was found in the searched public sources; material
-        found was mainly consumer-protection and Ontario certification/rate-transparency material, not
-        operator pain
-      urls: []
+      - paraphrase
+      text: 'Paraphrase: Ontario Recovery Group and the Canadian Towing Association, in a submission dated
+        March 27, 2026, opposed proposed Ontario towing/storage rate caps, saying labour, training, insurance,
+        equipment, financing, fuel, emissions compliance and storage-facility costs including property taxes
+        have moved materially upward, and independent towers that must recover costs through towing and storage
+        would be hit hardest.'
+      urls:
+      - https://ontariorecoverygroup.com/wp-content/uploads/2026/08/ORG-Response-to-Proposal-to-Set-Maximum-Rates-Submitted-March-27-2026.pdf
     buyer:
       role: business-owner
       text: "Towing company owner in Canada: Canada towing-software listings describe Towbook/TRAXERO built with dispatchers, operators, managers and owners in mind for towing/roadside companies."

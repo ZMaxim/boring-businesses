@@ -135,10 +135,17 @@ regions:
     incumbent_software: "Jobber, Housecall Pro, ServiceTitan, Workiz, FieldEdge, Tradify (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
+      - paraphrase
+      - old
+      - vendor-seeded
       - no-operator-complaint
-      text: No Canadian operator complaint specific to appliance repair was found in free public search;
-        US pain was not reused
-      urls: []
+      text: In British Columbia's Lower Mainland, Fraser Valley and Sea to Sky corridor, a 604 Now Expert
+        Advice piece published 2021-11-26 in partnership with local professionals reported fewer factory-trained
+        appliance repair technicians available amid pandemic-era demand, inexperienced servicers without factory
+        authorization or service bulletins, and appliance parts stores constantly running out of parts and
+        accessories.
+      urls:
+      - https://604now.com/appliance-repair-vancouver-bc-serious-problem/
     buyer:
       role: owner-operator
       text: "Owner-operator of a small Canadian home-service business: Endeavor Canada describes Edmonton/Toronto-based Jobber's customers as mostly owner-operators running teams of one to twenty across 50+ industries; appliance repair is a Jobber field-service trade, so buyer is inferred from that Canada-based vendor targeting."

@@ -142,11 +142,16 @@ regions:
     pain_signals:
     - flags:
       - paraphrase
-      - no-operator-complaint
-      text: No Canada-specific caterer operator complaint was found; IBISWorld's public summary notes
-        caterers raised menu prices to offset higher food and labour costs, limiting profitability
+      - vendor-seeded
+      text: 'Canadian caterers run on thin, cost-sensitive margins: ISED 2024 financial-performance data for
+        4,009 caterers (NAICS 72232, $30k-$5M revenue), summarized by Ottawa caterer OH! Catering, shows average
+        expenses at 91.8% of revenue (cost of sales 45.6%, indirect labour 19.2%, rent 7.5%) and 25.2% losing
+        money; Restaurants Canada''s Q4 report, released 2026-02-12 for the broader Canadian foodservice sector,
+        found labour costs cited by 89% of operators and food costs by 88%, with 44% of restaurants at a loss
+        or breaking even as of November 2025.'
       urls:
-      - https://www.ibisworld.com/canada/industry/catering-services/1682/
+      - https://ohcatering.ca/journal/is-catering-profitable-canada
+      - https://www.restaurantscanada.org/2025-foodservice-sales-buffered-by-gst-holiday-as-rising-operating-costs-and-tariffs-cut-into-profits-restaurants-brace-for-more-obstacles-in-2026/
     buyer:
       role: business-owner
       text: "Catering business owner in Canada: Caterer Manager publishes CAD pricing (CAD $199 entry) in its catering-software cost comparison, indicating Canadian caterers are the paying customers; exact decision-maker inferred."

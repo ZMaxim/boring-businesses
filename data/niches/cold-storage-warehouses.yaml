@@ -158,10 +158,16 @@ regions:
     incumbent_software: "Scotia Enterprise Manager, NutraSoft WMS, Datex Footprint WMS"
     pain_signals:
     - flags:
+      - paraphrase
       - no-operator-complaint
-      text: No Canadian cold-storage operator complaint/forum/review found in free public search; generic
-        vendor WMS claims were not used as Canada pain evidence
-      urls: []
+      text: Farm Credit Canada reported on 2026-11-10 that energy is one of the largest and most volatile
+        costs for Canadian cold storage operators because refrigeration runs around the clock, with Canadian
+        electricity selling prices about 36% above their 2014 level, while ISED 2024 data for small and medium
+        refrigerated warehousing put indirect operating expenses at 73.9% of revenue, led by labour and commissions
+        at 19.0% and rent at 13.9%; FCC also noted smaller operators may find it harder to invest in value-added
+        services and automation.
+      urls:
+      - https://www.fcc-fac.ca/en/knowledge/economics/cold-storage-canada
     buyer:
       role: business-owner
       text: "Warehouse company owner/executive: Ramp Systems case study says Canadian food-grade/temperature-controlled warehouse provider Advantec Supply Chain's founders reviewed WMS vendors and selected Ramp Enterprise WMS."

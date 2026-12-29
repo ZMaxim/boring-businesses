@@ -143,10 +143,15 @@ regions:
       verified on opened page)
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No verifiably Canadian print/sign shop operator complaint found; shop-management forum complaints
-        found did not establish Canadian location, so not reused.
-      urls: []
+      - paraphrase
+      text: 'Paraphrase: Sign Media Canada''s 2025 salary survey of hundreds of Canadian sign professionals
+        (published Jan 13, 2026) listed pain points including difficulty finding and retaining qualified employees,
+        especially installers and entry-level staff; clients delaying or refusing payment while demanding
+        faster service at lower prices; competitors undercutting on price; time pressure, last-minute requests
+        and heavy admin; and limited margins making it hard to reward staff or maintain quality, with many
+        owners going years without raises.'
+      urls:
+      - https://www.signmedia.ca/state-of-the-industry-report-2025-salary-survey/
     buyer:
       role: business-owner
       text: "Print/sign shop owner in Canada: shopVOX's Canada page targets Canadian sign/print/apparel shops with GST/PST/HST and Canadian supplier catalogues, quoting an Ontario sign shop owner and hundreds of shops across Canada."

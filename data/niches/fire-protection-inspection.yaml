@@ -151,12 +151,15 @@ regions:
     incumbent_software: "Fireventory, Inspect Point, InspectExtinguishers, InspectTrail"
     pain_signals:
     - flags:
-      - no-operator-complaint
       - paraphrase
-      text: No Canadian fire-protection-inspection operator complaint/forum signal found in free public
-        search; evidence found was code/credential guidance only.
+      - vendor-seeded
+      text: 'Paraphrase (Leger survey commissioned by Classic Fire + Life Safety, conducted August 8-11, 2025,
+        n=1,508 Canadians): fire-protection employers struggle to recruit because only 30% of Canadians are
+        familiar with fire alarm technicians as a career, 22% with sprinkler fitters, and 11% would know where
+        to start pursuing either field, which the company links to workforce shortages needed to meet rising
+        demand.'
       urls:
-      - https://firealarmacademy.ca/guides/who-can-work-on-fire-alarms-ontario
+      - http://www.businesswire.com/news/home/20250923593987/en/Skilled-Trades-Continues-Strong-Comeback-but-Careers-in-Critical-Fire-Safety-Lack-Visibility
     buyer:
       role: owner-operator
       text: "Fire protection contractor owner-operator in Canada: Inspect Point says it serves fire/life-safety contractors in the US and Canada with ULC standards for Canadian fire alarm work, listing owner-operators among its customer types."

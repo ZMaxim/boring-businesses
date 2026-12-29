@@ -144,11 +144,14 @@ regions:
       to Canadian electrical/trades businesses)
     pain_signals:
     - flags:
-      - no-operator-complaint
-      - customer-side
-      text: No Canadian electrical-contractor operator complaint was verified on an opened page in free
-        public search; customer-side unlicensed-work complaints were not treated as operator pain
-      urls: []
+      - paraphrase
+      text: 'Paraphrase (Ontario Electrical League issue note, May 2025): Ontario electrical contractors face
+        a significant, accelerating labour shortage (over 28,000 new workers needed by 2028, 57% to replace
+        retiring journeypersons) plus tariff-driven sharp increases in copper wiring, aluminum conduit and
+        structural steel prices, forcing many contractors to renegotiate contracts, pass costs to clients
+        and reduce their workforce.'
+      urls:
+      - https://www.oel.org/en/files/issue-note-2025-small-businesses-big-issues.pdf
     buyer:
       role: owner-operator
       text: "Owner of a small Ontario electrical contracting business: TradesStack's Ontario guide is explicitly for owners from a Master Electrician working alone to a shop with a few trucks, comparing Jobber/Housecall Pro/FieldPulse with Canadian payments/tax."

@@ -142,11 +142,15 @@ regions:
     incumbent_software: Limo Anywhere, Moovs (listed for Canada on SourceForge/Capterra Canada)
     pain_signals:
     - flags:
+      - paraphrase
       - no-operator-complaint
-      - customer-side
-      text: No Canadian limo operator complaint/forum found; sources found were municipal licensing pages
-        and customer-side booking guides about licensing, insurance and hidden fees
-      urls: []
+      text: 'Paraphrase (City of Toronto, page modified 2026-12-08): Toronto limousine owners pay $1,471.59
+        to apply for a licence in 2026 and $574.93 to renew, must prove $2,000,000 commercial general liability
+        insurance, submit an annual Safety Standards/Annual Inspection Certificate no more than 36 days old
+        (licence can be suspended if not provided within seven days of its due date), use winter tires December
+        1 to April 30, and face vehicle age limits.'
+      urls:
+      - https://www.toronto.ca/services-payments/permits-licences-bylaws/limousine-service-company-owner-driver/limousine-owner/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

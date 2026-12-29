@@ -162,10 +162,19 @@ regions:
       RSSQL reported by a Winnipeg records/shredding operator
     pain_signals:
     - flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
       - no-operator-complaint
-      text: No Canadian operator complaint/forum signal found in free public search; evidence located
-        was vendor/customer compliance material only
-      urls: []
+      text: 'For Canadian document-destruction vendors, an Electronics Recycling Association guide published
+        2026-12-09 explains the compliance burden behind PIPEDA Principle 4.7.5 care-in-disposal duties: buyers
+        are advised by the Privacy Commissioner of Canada to use contractors with verifiable credentials,
+        secure transfer, and monitoring/auditing contract clauses, while NAID AAA certification (voluntary,
+        not legally required in Canada) demands scheduled and unannounced audits, certificates of destruction,
+        auditable chain-of-custody from pickup to destruction, employee background checks, confidentiality
+        agreements and security training, with endorsements specific to on-site vs facility paper shredding.'
+      urls:
+      - https://www.era.ca/naid-certification-vs-vendor-credentials-canada/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

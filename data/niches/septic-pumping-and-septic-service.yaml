@@ -144,10 +144,16 @@ regions:
     incumbent_software: "Jobber, Housecall Pro, ServiceTitan, Workiz (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian septic operator complaint/forum signal found on free public pages searched; customer-side
-        and vendor pages only
-      urls: []
+      - paraphrase
+      - old
+      text: 'Paraphrase: Joe Henry, owner of Kingfish Pumping in Carleton Place, Ontario, said in a Sep 9,
+        2024 Onsite Installer profile that disposal rules were the big concern — Ontario once wanted to ban
+        landspreading but lacks enough treatment plants, and rules keep changing; March-May half-load road
+        restrictions conflict with emergency pump-outs that cannot be postponed; customers build decks or
+        even houses over tanks; and finding good employees and keeping up with regulations is getting harder
+        for small firms, which he expects larger companies to replace.'
+      urls:
+      - https://www.onsiteinstaller.com/editorial/2024/09/use-common-sense-on-land-application-rules-and-weight-restrictions
     buyer:
       role: owner-operator
       text: "Septic service operator business in Quebec/Canada: Quebec-built Cadence names septic services among businesses that rent/service scattered equipment it is built for, priced by fleet size in CAD."

@@ -155,11 +155,15 @@ regions:
     incumbent_software: "Jobber, CrewWizards, Housecall Pro"
     pain_signals:
     - flags:
-      - no-operator-complaint
-      - vendor-seeded
-      text: No Canadian pet-waste-removal operator complaint found in public search; operator pages found
-        were marketing/franchise material.
-      urls: []
+      - paraphrase
+      text: 'Paraphrase: Cameron Banville, sole operator of Ottawa dog-waste service Scoop Dog, said in a
+        Dec 11, 2026 interview that Ottawa winters slow the work — clients must shovel gates so he can enter,
+        ice/snow-blocked entry draws a $10 charge, waste accumulates buried under snow into a spring-melt
+        mess (200 spring clean-ups the prior year), fallen leaves camouflage waste, and many people do not
+        know the service exists so marketing is constant; whether he can hire spring help depends on snowfall-driven
+        rush volume.'
+      urls:
+      - https://ncrnow.ca/2026/12/11/meet-cameron-banville-the-man-behind-scoop-dog/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

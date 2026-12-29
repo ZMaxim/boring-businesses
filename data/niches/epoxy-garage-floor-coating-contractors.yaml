@@ -151,12 +151,15 @@ regions:
     incumbent_software: "Jobber, Housecall Pro (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
-      - no-operator-complaint
       - paraphrase
-      text: No Canadian epoxy-garage-floor operator complaint/forum signal found in free public search;
-        evidence found was franchisor/marketing material only.
+      - vendor-seeded
+      text: 'Paraphrase (GTA contractor Monarch Epoxy Coatings, 2026 guide): epoxy garage floors in Canada
+        need a minimum application temperature of about +10°C held through a cure of up to a week, which the
+        contractor says eliminates October through April as viable installation windows in most Canadian cities,
+        while repeated -20°C to +5°C freeze-thaw cycles can micro-crack rigid epoxy and let moisture and road
+        salt underneath.'
       urls:
-      - https://www.bprotek.com/from-garage-to-national-leader-how-we-became-canadas-1-concrete-resurfacing-franchise/
+      - https://monarchepoxycoatings.ca/polyaspartic-vs-epoxy-floor-coating/
     buyer:
       role: owner-operator
       text: "Owner-run concrete coating/epoxy contractor in Canada: Echelon says it is built in Delta, BC for owner-run trades in Canada and the US, quoting/invoicing for concrete coating and epoxy pros."

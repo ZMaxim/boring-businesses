@@ -149,9 +149,14 @@ regions:
     incumbent_software: "Jobber, Housecall Pro (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian dryer-vent operator complaint was found in free public search
-      urls: []
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase (Ontario operator Vacu-Man, which also handles dryer vent cleaning): legitimate Ontario
+        duct/dryer-vent operators compete against $99 bait-price operators, and Vacu-Man says it went to court
+        after several such operators used its name to solicit business on Kijiji and Facebook, settling out
+        of court; it argues the $99 operators have given the whole trade a scam reputation.'
+      urls:
+      - https://vacuman.com/news/air-duct-cleaning-scam/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

@@ -141,10 +141,16 @@ regions:
       via NWPCA partnership
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian pallet operator complaint/forum post found in public search; only industry/lumber-market
-        commentary, not used as operator pain.
-      urls: []
+      - paraphrase
+      - old
+      text: 'Paraphrase: Dave Uppal, president of Pioneer Pallet in Vancouver, said in Dec 2016 his biggest
+        issues were land, labour and lumber — land unattainably expensive, labour (especially unskilled) extremely
+        difficult to find so the firm was always undermanned, and low-grade lumber pre-sold abroad driving
+        prices up; in Jul 2018 CWPCA general manager Scott Geffros likewise called labour and lumber the Canadian
+        sector''s top two issues, with many 5-10-employee firms too small and busy to build better businesses.'
+      urls:
+      - https://palletenterprise.com/articledatabase/articles/2016_12_7_8_26_12.asp
+      - https://palletenterprise.com/articledatabase/articles/2018_7_2_6_12_22.asp
     buyer:
       role: business-owner
       text: "Canadian pallet manufacturer member business: CWPCA offers its members Pallet Design System at preferred pricing in English/French via NWPCA partnership, so member pallet companies, not the association board, are inferred buyers."

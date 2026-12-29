@@ -151,13 +151,15 @@ regions:
       companies)
     pain_signals:
     - flags:
-      - no-operator-complaint
-      - customer-side
       - paraphrase
-      text: No Canadian operator complaint found; located material was customer-side municipal FOG/fire-code
-        compliance guidance and vendor software pages
+      - vendor-seeded
+      text: 'Paraphrase (Ken Craig, owner of Grease Trap Solutions serving Banff National Park/Bow Valley
+        and expanding into Calgary): his main local competition is the kitchen dishwasher or maintenance person
+        handed a shop vac, who may only skim the surface while settled solids leave the trap half full, and
+        he calls for licensed haulers and checking service records because existing Calgary/Toronto FOG rules
+        lack follow-through enforcement.'
       urls:
-      - https://greasetraplocator.com/grease-trap-compliance-canada/
+      - https://foundersmag.com/better-enforcement-could-close-the-gap-in-commercial-grease-management/
     buyer:
       role: business-owner
       text: "Grease trap pumping company owner in Canada: ServiceCore says it is trusted by liquid waste companies across the U.S. and Canada and built for grease trap pumping companies, listing owners among its users."
