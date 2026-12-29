@@ -232,10 +232,11 @@ regions:
       meuResíduo (MTR/CDF via SINIR/state systems, route/field app, licence and document control); no RSS-only
       Brazilian hauler system was evidenced, and generic Field Control/Auvo are labelled generic.'
     pain_signals:
-    - text: No Brazilian operator complaint specific to medical waste haulers was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase (A Verdade reporting on Alagoas state hospitals, 2026-12-29): Veolia, responsible for collection, transport and final disposal of infective healthcare waste, suspended regular collection after not receiving state payments amid repeated delays to suppliers, leaving tonnes of hospital waste retained in temporary shelters at state units including Hospital do Idoso in Maceió."
+      urls:
+      - https://averdade.org.br/2026/12/crise-na-saude-de-alagoas-hospitais-enfrentam-acumulo-de-lixo-hospitalar/
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: business-owner

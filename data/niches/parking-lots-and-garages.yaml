@@ -244,11 +244,11 @@ regions:
       and multi-site reporting; smaller Brazilian parking apps such as ParkCloud cover entry/exit, hourly/daily
       charging and monthly parkers (mensalistas). Generic payment/accounting tools are labelled generic.
     pain_signals:
-    - text: No Brazilian operator complaint specific to Parking lots & garages was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "After Constitutional Amendment 141 was promulgated on 16 October 2026 ending the 6x1 schedule, Sindepark Rio (Rio de Janeiro garage/parking employers' union) warned parking operators that cutting the maximum week from 44 to 40 hours with pay maintained raises the direct cost of each hour worked by 10%, and that in-person coverage across varied hours, weekends and holidays will force roster redesign, extra hiring or overtime, with total payroll impact depending on each site."
+      urls:
+      - https://www.sindeparkrio.org.br/artigo.php?tit=aprovado-o-fim-da-escala-6x1-o-que-muda-para-o-setor-de-estacionamentos-e-como-se-preparar-para-as-novas-regras
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: business-owner
       text: "The parking operator/owner buys; CloudPark sells its dashboard, barriers/LPR and monthly-parker contracts to Brazilian estacionamentos, pitched as control of 'seu negócio' and all your pátios."

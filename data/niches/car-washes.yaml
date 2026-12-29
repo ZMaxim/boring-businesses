@@ -235,11 +235,13 @@ regions:
     incumbent_software: VeltaCar, Jump Car and Plataforma CERA — Brazilian lava-rápido/estética automotiva
       systems with queues, scheduling, service orders, commissions and WhatsApp reminders.
     pain_signals:
-    - flags:
+    - text: "Vendor-seeded paraphrase: Ambientano, an environmental consultancy selling separator design and licensing help, revised its lava-rápido guide on 2026-08-17 to say Brazilian car washes need an oil-water separator (caixa separadora) as a condition of environmental licensing in states such as São Paulo and Rio de Janeiro, with total installed cost estimated at R$6,000-R$40,000 depending on size, documented cleaning at least every six months (quarterly at high volume), hazardous-waste disposal records, and fines it put at up to R$50,000 plus possible partial or total interdiction for operating without one. No Brazilian car-wash operator or association complaint was quoted."
+      urls:
+      - https://ambientanosolucoes.com.br/caixa-separadora-agua-oleo/
+      flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
-      text: No Brazilian operator complaint specific to car washes was found in free public search; US/Canada
-        pain was not reused
-      urls: []
     buyer:
       role: owner-operator
       text: "The lava-rápido owner (dono) buys; Jump Car says its finance tools help the dono see money in and out, with plans from R$49/month for lava-rápidos and estética automotiva."

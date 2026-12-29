@@ -248,10 +248,12 @@ regions:
       labelled generic here: Field Control (marketed in Brazil to desentupidoras for technician location,
       checklists and service orders) and Auvo (Brazilian external-team management).'
     pain_signals:
-    - text: No Brazilian operator complaint specific to grease trap pumping and hood cleaning was found
-        in free public search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase (AGENERSA inspection report, Rio de Janeiro, inspection 2026-02-23 and report 2026-03-02, relaying the manager of Restaurante Maximus in Copacabana): the restaurant reported complete sewer blockage roughly every 15 days requiring an outsourced unclogging company; its grease trap was undersized versus the roughly 520-litre special grease trap required under NBR 8160 for its meal volume, and the regulator ordered notice to resize and clean it."
+      urls:
+      - https://www.rj.gov.br/agenersa/sites/default/files/arquivos_paginas_basicas/RF011-2026.pdf
       flags:
+      - paraphrase
+      - customer-side
       - no-operator-complaint
     buyer:
       role: unknown
