@@ -584,11 +584,12 @@ regions:
       label: unknown
     incumbent_software: "Generic moving-company software serving Argentina/LatAm (generic, not hoist-specific): TRACKEA (mudanzas/fletes crews, inventory, GPS) and Togahi (CRM/WhatsApp panel for Argentine mudanzas y fletes firms)"
     pain_signals:
-    - text: No Argentine operator complaint specific to Furniture lifting / exterior furniture hoist services
-        was found in free public search; US/Canada pain was not reused
-      urls: []
+    - text: "A Rosario moving/hoisting operator's December 2026 guide says exterior furniture lifting jobs hinge on each building consortium's rules — authorisation, permitted days and hours, insurance or company documentation and neighbour notice must be settled before the truck arrives — and that rain or strong wind forces postponement because a suspended load over a pavement and a worker at the railing cannot be improvised safely. Scope caveat: vendor-authored guide by an operator selling the service, not an independent complaint or association statement."
+      urls:
+      - https://www.fletesrosario.ar/blog/como-subir-un-sillon-por-el-balcon/
       flags:
-      - no-operator-complaint
+      - paraphrase
+      - vendor-seeded
     buyer:
       role: unknown
       text: "unknown: no Argentina source naming the software buyer was found in the sources checked"

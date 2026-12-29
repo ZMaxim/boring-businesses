@@ -348,11 +348,12 @@ regions:
       covers toldos and cortinas de vidrio/cerramientos — supplier price-list import, cotizaciones, medición/instalación
       agenda and ficha de obra — which is neighbouring shading/enclosure work, not interior window treatments.'
     pain_signals:
-    - flags:
+    - text: "Paraphrase (adjacent scope: Argentine textile and home-furnishings manufacturing, not curtain installers specifically): AIM Digital reported in 2026, on first-semester data, that Fundación Pro Tejer and the Federación de Industrias Textiles Argentinas (FITA) complained imports had reached about 70% of the textile market, finished home furnishings imports rose 26% by volume, local production fell 24.4% year-on-year with only 39% of installed capacity in use, and domestic makers still carry high tax, logistics and financing costs while competing with allegedly under-invoiced imports and duty-free platforms; FITA demanded enforcement and fair-competition conditions."
+      urls:
+      - https://aimdigital.com.ar/economia/textiles-denuncian-competencia-fraudulentardquo.htm
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No Argentine operator complaint specific to Window treatment installation was found in free
-        public search; US/Canada pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "The cerramientos/toldos installation company owner decides: CerraSoft Latinoamérica (Buenos Aires distributor) pitches empresas de cortinas de vidrio, pérgolas y toldos a system for 'tu empresa' and 'tu margen', from cotización to instalación agenda (CerraSoft)."

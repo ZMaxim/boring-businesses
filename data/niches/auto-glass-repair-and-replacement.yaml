@@ -344,10 +344,11 @@ regions:
       (claims) in it, verified on an opened 2026 trade page. No independent Argentine auto-glass shop-management
       system was verified.'
     pain_signals:
-    - text: No Argentine operator complaint specific to auto glass repair & replacement was found in free
-        public search; US/Canada pain was not reused
-      urls: []
+    - text: "In July 2025 FAATRA president Salvador Lupo said Argentine independent repair workshops could not access the technical information, software downloads and programming needed to put replaced parts back into service, leaving them at a disadvantage against official dealer networks as vehicles became more electronic. Scope caveat: adjacent category — independent auto-repair workshops generally, not auto-glass specialists specifically, though sensor/camera-equipped glass work faces the same calibration-access issue only by inference and that inference is not stated in the source."
+      urls:
+      - https://fmimpacto107.com.ar/adios-al-taller-mecanico-la-tecnologia-de-los-autos-modernos-pone-en-riesgo-a-unos-200-000-empleos-en-argentina/
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown

@@ -351,11 +351,12 @@ regions:
       ; Emplag y Persat son plataformas genéricas de servicios técnicos (generic field-service platforms,
       labelled as such) https://emplag.com/'
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Argentine operator complaint specific to Pest control was found in free public search; US/Canada
-        pain was not reused
-      urls: []
+    - text: "Paraphrase: Raúl Domínguez and Luis Horny, board members of CAEMIP (Cámara de Empresas de Manejo Integrado de Plagas y Ambiente), told Rosario's municipal Health commission in July 2024 that two ordinances fundamental to their activity — on pest/vector control and on cleaning and disinfecting water tanks — had not been properly promulgated or regulated by the municipal executive and were stalled in an unknown circuit, despite a dengue outbreak making vector control urgent. Scope is pest control plus the adjacent water-tank cleaning/disinfection work the chamber also covers."
+      urls:
+      - https://www.concejorosario.gov.ar/recibieron-a-la-camara-de-empresas-de-manejo-integrado-de-plagas-y-ambiente/
+      flags:
+      - paraphrase
+      - old
     buyer:
       role: business-owner
       text: "The pest-control company owner decides: Rupipest's Argentina page prices per técnico/administrador for pest-control empresas; the responsible técnico signature is a compliance role, not the buyer (Rupipest)."

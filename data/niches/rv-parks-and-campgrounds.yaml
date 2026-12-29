@@ -329,11 +329,11 @@ regions:
     incumbent_software: 'CampingPro by Kaelco (Rosario, Argentina, verified on its opened site: reservas,
       cabañas/parcelas availability, huéspedes, estadías, cobros and turnos) https://kaelco.com.ar/campingpro/campingpro.html'
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Argentine operator complaint specific to RV parks and campgrounds was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase: 0223 reported on 2025-12-03 that Mar del Plata campground operators, including Carlos Pilaftsidis of Aquópolis/Aerópolis/El Griego, attacked the city's new ordinance enabling dedicated motorhome lots, saying councillors did not understand what motorhome operation requires in safety, water separation, electrical risk, waste, lighting and services, after surviving a difficult winter and de-seasonalising by adding services while the city's roughly 20 campgrounds declined; he also said season prices rose only 30-35% while costs rose in dollars, and staffing depends on how easily seasonal workers can be taken on and released."
+      urls:
+      - https://www.0223.com.ar/nota/2025-12-3-17-57-0-duenos-de-campings-contra-playones-para-motorhome-es-una-tomada-de-pelo
+      flags:
+      - paraphrase
     buyer:
       role: business-owner
       text: "The campground business owner decides: CampingPro by Kaelco (Rosario, Argentina) pitches 'gestionar su camping' — reservations, parcelas, cabañas, cobros and reportes for staff/administration (Kaelco)."

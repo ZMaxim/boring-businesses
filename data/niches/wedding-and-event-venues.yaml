@@ -338,11 +338,11 @@ regions:
       agenda with double-booking alerts, quotes, deposits/installments, clients, reservation contracts,
       suppliers/inventory, per-cover pricing and pesos/dollars). Search also found Bisec and GestorSalon.'
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Argentine operator complaint specific to Wedding & event venues was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "In August 2026 Ernesto Cortínez, president of the Cámara de Salones de Eventos de San Juan (CASE), said venue activity had fallen about 40%, parties over 100 guests had nearly disappeared, families and institutions cut add-on services, and owners were trimming margins, offering card payment plans and raising prices below inflation to avoid closing. Scope caveat: San Juan province venues (the chamber says it groups about 80% of provincial establishments), reported alongside similar accounts from the national venue federation FADIDE."
+      urls:
+      - https://elmonterizo.com/los-salones-de-eventos-de-san-juan-sufren-un-duro-golpe-la-actividad-cayo-un-40-y-las-fiestas-ya-no-son-lo-que-eran
+      flags:
+      - paraphrase
     buyer:
       role: business-owner
       text: "The venue business owner decides: Brinden, software for salones de eventos in Argentina, pitches 'tu salón' where 'vos decidís quién cobra, quién gasta y quién cambia montos', paid as a plan in pesos (Brinden)."

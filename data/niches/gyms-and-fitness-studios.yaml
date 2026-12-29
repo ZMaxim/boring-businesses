@@ -336,11 +336,12 @@ regions:
       in Latin America. Search surfaced several more Argentine/LatAm gym systems (GymGestión, Artics, Gestión
       Deportiva, custom CP CODE), so the category is crowded.'
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Argentine operator complaint specific to Gyms & fitness studios was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase: Puntal Villa María reported on 2024-05-06 that Villa María gym owners Ernesto Morello (Frecuencia), Andrés Bianchi (Heed) and Agustín Ludueña (Central Gym) said utility bills had risen 300-400% in four months and rent 25% per quarter while they could raise memberships only about 7-8% a month without making them unaffordable; Morello said paying the electricity bill went from needing 3-4 members to 12, equipment items such as elastic bands rose 400-500%, members churn month to month or ask to pay late, and nothing was left to reinvest in machines."
+      urls:
+      - https://www.puntalvillamaria.com.ar/gimnasio/gimnasios-preocupacion-el-sector-las-subas-los-servicios-n216636
+      flags:
+      - paraphrase
+      - old
     buyer:
       role: business-owner
       text: "The gym owner: GymVibes, Argentine gym software, addresses 'dueños de gimnasios de Argentina' directly and gives the dueño a login/app for members, payments and metrics (GymVibes)."

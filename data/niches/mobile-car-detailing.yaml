@@ -321,10 +321,11 @@ regions:
       not specific to home service — with online appointments, a board by licence plate, customer app, payments
       with Mercado Pago and ARCA electronic invoicing https://washpro.com.ar/
     pain_signals:
-    - text: No Argentine operator complaint specific to Mobile car detailing was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "In November 2026 Ámbito reported Argentine car-wash and detailing owners saying falling purchasing power had cut visit frequency (some customers waiting up to 60 days), specialised shops' booking lead time had shrunk from 15-20 days to about a week, and operators were holding prices and quality to avoid losing regulars. Scope caveat: adjacent category — fixed car washes/detailing shops, not mobile detailing operators specifically."
+      urls:
+      - https://www.ambito.com/autos/lavaderos-argentina-cuanto-cuesta-lavar-el-vehiculo-y-como-impacta-la-caida-del-consumo-n6349251
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: owner-operator

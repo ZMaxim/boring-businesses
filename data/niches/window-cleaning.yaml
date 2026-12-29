@@ -329,11 +329,14 @@ regions:
       contratos, turnos, fichaje con ubicación, sueldos and client portal — i.e. bespoke cleaning-company
       software, not a packaged window-cleaning product.'
     pain_signals:
-    - flags:
+    - text: "Paraphrase: SER BAHÍA, a Bahía Blanca height-work provider writing for building consortia on 2026-12-08, said facade/window cleaning above two metres cannot be priced on glass area alone: operators must document tax registration, height-rated civil-liability insurance, ART/personal-accident cover, any municipal licence and a signed work protocol/risk analysis, inspect roof anchors and access in advance, cordon the drop zone, coordinate building hours, and suspend work for strong wind, rain or poor visibility; vague per-square-metre quotes end in extras. This is vendor guidance to customers, with no Argentine window-cleaning operator or association complaint quoted."
+      urls:
+      - https://www.serbahia.com.ar/blog-contratar-trabajos-en-altura-en-un-consorcio.php
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
       - no-operator-complaint
-      text: No Argentine operator complaint specific to Window cleaning was found in free public search;
-        US/Canada pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "For Argentine cleaning companies generally (no window-cleaning-specific source found), FGNTech's system has a 'Panel del dueño' where the dueño sees the whole business and approves cotizaciones and sueldos (FGNTech)."
