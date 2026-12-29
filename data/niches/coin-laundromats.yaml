@@ -417,12 +417,9 @@ regions:
   DE:
     operators:
       count: null
-      text: 'unknown: no current official count of coin laundromats (Waschsalons/Waschcenter, SB-Waschsalons)
-        in Germany was found. Proxy only, not this niche''s count: a 2012 Öko-Institut study reported operator/expert
-        Schätzungen ranging from about 300 to 500-700 self-service laundromats, with no register behind
-        them.'
+      text: "estimate: self-service laundromats (SB-Waschsalons) in Germany were estimated at 500-700 in a 2012 Oeko-Institut study (other Schätzungen/expert opinions), which also recorded a conflicting estimate of about 300 from Eco-Express, then the largest provider; the range is given with count null. The estimate is old and no official register exists to update it."
       source_url: https://www.oeko.de/oekodoc/1601/2012-456-de.pdf
-      label: unknown
+      label: estimate
     incumbent_software: "WeWash (Bosch/BSH, Munich) and Miele appWash are German cashless booking/payment/operator platforms for communal laundry rooms and laundromat-style operations in Germany."
     pain_signals:
     - text: The head of the German Waschcenter operators' association described turnover as stable but the
