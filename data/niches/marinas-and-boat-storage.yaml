@@ -31,10 +31,15 @@ boring:
 regions:
   US:
     operators:
-      count: null
-      text: ~10,000–12,000 marinas under a broad definition (Marina World)
-      source_url: https://www.marinaworld.com/news/the-worlds-biggest-domestic-marina-market
-      label: unlabeled
+      count: 3739
+      text: 3,739 marina establishments with paid employees in the United States in 2023, U.S.
+        Census Bureau County Business Patterns (NAICS 713930 Marinas, operating docking and/or
+        storage facilities for pleasure craft, with or without fuel and marine-supply retail and
+        boat repair, maintenance or rental); counted as employer locations, excluding nonemployer
+        owner-run docks and government-operated marinas, so the total number of marina facilities
+        including public and no-payroll sites is higher.
+      source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics~713930
+      label: verified
     incumbent_software: "Dockwa, DockMaster"
     pain_signals:
     - text: Operators call legacy DockMaster clunky, behind on features, and buggy after updates
