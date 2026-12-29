@@ -418,12 +418,9 @@ regions:
   DE:
     operators:
       count: null
-      text: 'unknown: no total count of German vending operators (Automatenaufsteller/Operator) was found.
-        Proxy only, not this niche''s count: about 200 independent vending service companies are BDV members
-        and together make up about two thirds of the market, per BDV descriptions in the Bundestag lobby
-        register; non-members are excluded.'
-      source_url: https://www.lobbyregister.bundestag.de/media/2e/da/556427/Lobbyregister-Registereintraege-Detailansicht-R003037-2025-06-27_11-18-45.pdf
-      label: unknown
+      text: "More than 1,000 mostly medium-sized vending operators (Automaten-Dienstleister/Operatoren) in Germany run drinks and food vending machines on their own account, per the BDV market overview 2023; a lower bound rather than an exact total, so count is left null. The BDV separately notes it has about 400 members, of which ca. 215 are independent Automaten-Dienstleister, together accounting for roughly two-thirds of the market."
+      source_url: https://www.bdv-vending.de/wp-content/uploads/2023/10/bdv_Marktueberblick_Dt_2023.pdf
+      label: unlabeled
     incumbent_software: Vending telemetry/payment platforms used in Germany include Nayax (NayaxVend/MoMa),
       Televend telemetry and IVM Micrologistics; cashless payment is bundled with telemetry.
     pain_signals:
