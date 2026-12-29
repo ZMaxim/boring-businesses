@@ -236,10 +236,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: 150
-      text: "150 non-government refrigerated warehouse units in Brazil in 2019 (73 GCCA/ABIAF member units plus 77 non-member units, of 178 units in total including 28 government units), per ABIAF/GCCA Brazil's Brazilian Refrigerated Warehouse Network survey presented in 2019; scope is public/commercial cold-storage warehouse units of logistics operators, excluding in-house (own-use) cold stores and dry storage, and units are sites rather than firms (one operator may run several)."
+      count: null
+      text: "unknown: no current Brazil count of cold-storage warehouse operators (firms) was found. Proxy only, not this niche's count: the ABIAF/GCCA Brazilian Refrigerated Warehouse Network survey presented in 2019 counted 178 refrigerated warehouse units (73 member, 77 non-member, 28 government), excluding in-house cold stores and dry storage; units are sites, not firms (one operator may run several), and the count is dated 2019."
       source_url: https://www.gcca.org/legacy-system/1.1%20-%20Francisco.pdf
-      label: verified
+      label: unknown
     incumbent_software: Generic-but-evidenced WMS (warehouse management) such as Delage WMS for temperatura
       controlada, integrated with temperature monitoring/IoT sensors and supervisory systems; large operators
       also use SAP-class ERP/WMS labelled generic, with no single Brazil cold-storage-only platform evidenced.

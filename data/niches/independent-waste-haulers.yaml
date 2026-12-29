@@ -224,10 +224,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: 9034
-      text: "9,034 formal enterprises in Brazil in 2024 in CNAE class 38.11-4 (collection of non-hazardous waste), per IBGE CEMPRE 2024 (SIDRA table 9418, variable 2585); scope covers firms whose main declared activity is non-hazardous waste collection, including municipal-contract residential/commercial route haulers as well as recyclables and rubble collectors, and excludes hazardous-waste collection (38.12-2), treatment/disposal, individual micro-entrepreneurs (MEI) and informal waste pickers (catadores)."
+      count: null
+      text: "unknown: Brazil has no registry category for independent (non-concession) waste haulers separate from municipal concessionaires and other collectors. Proxy only, not this niche's count: IBGE CEMPRE 2024 (SIDRA table 9418, variable 2585) counted 9,034 formal enterprises in CNAE class 38.11-4 (collection of non-hazardous waste); scope includes municipal-contract route haulers and large concession groups as well as recyclables and rubble collectors, and excludes hazardous-waste collection, individual micro-entrepreneurs (MEI) and informal waste pickers."
       source_url: https://sidra.ibge.gov.br/tabela/9418
-      label: verified
+      label: unknown
     incumbent_software: 'Brazil waste-niche systems evidenced: SISGR and Lottus Sistemas ERP (collection
       orders/routes, MTR/CDF integrated to SINIR and state systems such as SIGOR-SP, invoicing) and meuResíduo
       (generator-to-destination traceability, MTR/CDF, field app); generic Field Control/Auvo field-team
