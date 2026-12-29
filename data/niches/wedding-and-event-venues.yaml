@@ -37,9 +37,13 @@ regions:
   US:
     operators:
       count: null
-      text: Estimates range from ~21,600 to 45,000+ depending on definition
-      source_url: https://myvenuehq.com/wedding-venues-per-wedding-by-state
-      label: estimate
+      text: 28,376 event venues in the United States, as cited in a 2022 SEC Form C filing drawing
+        on IBISWorld and The Wedding Report data; there is no official government count of wedding
+        venues (the Census Bureau does not track them as their own industry), definitions vary
+        widely between dedicated wedding venues and any hotel, restaurant, farm or hall that hosts
+        weddings, and the figure is dated, so no single count is recorded.
+      source_url: https://www.sec.gov/Archives/edgar/data/1925263/000109690622001284/vue_formcdeck.pdf
+      label: unlabeled
     incumbent_software: "Tripleseat, Toast Events"
     pain_signals:
     - text: Small venues say Tripleseat is expensive and built for larger venues

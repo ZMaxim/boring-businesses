@@ -31,10 +31,13 @@ boring:
 regions:
   US:
     operators:
-      count: null
-      text: No direct count; 72.5% of 202,485 dentists own their practice (ADA)
-      source_url: https://www.ada.org/resources/research/health-policy-institute/dental-practice-research
-      label: unlabeled
+      count: 135665
+      text: 135,665 dental practice establishments with paid employees in the United States in 2023,
+        U.S. Census Bureau County Business Patterns (NAICS 621210 Offices of Dentists, general and
+        specialized dentistry and dental surgery); counted as employer locations, so group practices
+        count once per location and nonemployer solo practices with no payroll are excluded.
+      source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics~621210
+      label: verified
     incumbent_software: "Dentrix, Open Dental, Eaglesoft"
     pain_signals:
     - text: Dentrix Ascend criticised for cost and disruptive updates; Open Dental liked
