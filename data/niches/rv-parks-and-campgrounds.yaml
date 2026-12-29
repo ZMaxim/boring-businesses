@@ -240,11 +240,11 @@ regions:
       veículo e energia), monthly/seasonal contracts (mensalistas), FNRH guest registration (FNRH), Pix/card
       payment and NFS-e; generic hotel PMS/channel managers are labelled generic/adjacent.
     pain_signals:
-    - text: No Brazilian operator complaint specific to RV parks & campgrounds was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "In a MaCamp article published 5 October 2026, Brazilian campground owners were reported as saying daily rates that can exceed R$200 for a family with a motorhome/trailer reflect much higher costs of keeping a site running — bathrooms, hot showers, water/sewage and electrical networks, cleaning, security, pool maintenance, taxes, insurance and staff — including fixed costs while empty and sharp seasonality outside holidays, while campers increasingly expect water, power, sewage disposal, Wi-Fi and other amenities but resist paying more."
+      urls:
+      - https://macamp.com.br/camping-esta-caro-demais-campistas-reclamam-e-proprietarios-dizem-que-a-conta-nao-fecha/
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: business-owner
       text: "The campground owner (dono do camping) is the buyer audience; CampFlow publishes a guide 'para o dono' and sells reservation/pitch, FNRH and Pix/NFS-e management to Brazilian campings and pousadas."

@@ -240,10 +240,12 @@ regions:
       label: unknown
     incumbent_software: "Generic Brazilian road-maintenance software (generic, not sealcoating-specific): Exati (Curitiba; asphalt paving/resurfacing, signage and field-team work orders)"
     pain_signals:
-    - text: No Brazilian operator complaint specific to asphalt sealcoating and line striping was found
-        in free public search; US/Canada pain was not reused
-      urls: []
+    - text: "Vendor-seeded paraphrase: Effecti, a Brazilian bidding platform, wrote on 2026-12-21 that road-marking contractors are paid by measured square metre, so margin depends on area actually painted, material thickness and retroreflectance achieved, minus hours lost to rain, traffic and removing old paint; application requires 10-40°C, humidity up to 90% and dry pavement, bids also carry traffic-safety setup, material test reports, capability certificates and possible free rework under warranty if markings wear early from execution or material failure. No Brazilian operator or association complaint was quoted."
+      urls:
+      - https://effecti.com.br/licitacao-sinalizacao-viaria/
       flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
     buyer:
       role: unknown

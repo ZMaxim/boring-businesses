@@ -243,11 +243,12 @@ regions:
       Fragasoft MARINAS also target marinas and dry-stack storage (garagens náuticas). Generic accounting/ERP
       is labelled generic and is not counted as niche software.
     pain_signals:
-    - text: No Brazilian operator complaint specific to Marinas & boat storage was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase (Fórum Náutico Paulista meeting in São Sebastião in December 2024, reported 2025-01-10, with Marina Supmar engineer Paulo Console): marina and boat-garage regularisation in Brazil is a long, complex process spanning SPU Union waterfront land, where occupation is precarious versus aforamento, charges and licences for use of the water surface with fines if irregular, and environmental licences from bodies such as CETESB and IBAMA; Supmar said it only secured legal certainty for its Guarujá operation after a long process."
+      urls:
+      - https://nautica.com.br/regularizacao-marinas-forum-nautico-paulista/
       flags:
-      - no-operator-complaint
+      - paraphrase
+      - old
     buyer:
       role: business-owner
       text: "The marina owner/manager (dono e gestor de marina) is addressed directly by EasyMarine, which pitches batch monthly-fee billing and a manager app to Brazilian marinas and dry-stack garages."

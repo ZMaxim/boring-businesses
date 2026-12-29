@@ -262,10 +262,13 @@ regions:
       (gestão de documentos) for inventory, retrieval and destruction certificates (certificado de destruição).
       Generic route/CRM/accounting tools are labelled generic.
     pain_signals:
-    - text: No Brazilian operator complaint specific to Document shredding was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "Vendor-seeded paraphrase: Granza, a Brazilian corporate-waste vendor, wrote on 2026-11-08 that LGPD-compliant destruction of sensitive paper and media requires a documented chain of custody rather than ordinary recycling: tracked dedicated collection with numbered seals and signed receipt, a restricted-access certified destruction site with monitored/recorded destruction, and a per-batch final-destination certificate identifying lot, date, method and technical lead, plus certificate portals, monthly volume reports and audit support; it warns generic certificates and unlicensed transporters leave the generator exposed in ANPD or client audits. This is a vendor guide aimed at document-owning customers, with no Brazilian shredding operator or association complaint quoted."
+      urls:
+      - https://granza.com.br/blog/custos-lgpd-na-gestao-de-residuos-corporativos-sensiveis/
       flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
       - no-operator-complaint
     buyer:
       role: institution

@@ -238,11 +238,12 @@ regions:
       fleets (transporte executivo / locadora com motorista): branded booking app and WhatsApp orders, driver
       dispatch rules, live operations panel and Pix/card payments'
     pain_signals:
-    - text: No Brazilian operator complaint specific to limo and chauffeur operators (transporte executivo
-        / motorista particular) was found in free public search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase (ABLOVEX, the Brazilian executive-vehicle rental and corporate-mobility association, and operator tg.mob, reported 2026-12-15 and 2026-12-18): São Paulo executive-transport operators, who say they have sought specific municipal regulation for over a decade, staged a December 2026 motorcade because the absence of rules for pre-contracted, identified-passenger transfers creates legal insecurity, fines, vehicle seizures and interruption of contracted services; tg.mob said its vehicles were seized at Congonhas Airport in 2025 and fines exceeded R$14,000 despite presenting contracts and invoices."
+      urls:
+      - https://www.mercadoeeventos.com.br/transportes-terrestres/transporte-executivo-realiza-carreata-em-sao-paulo-e-cobra-regulamentacao-da-atividade/
+      - https://www.mercadoeeventos.com.br/noticias/locadoras-noticias/tg-mob-participa-de-carreata-por-regulamentacao-do-transporte-executivo-em-sao-paulo/
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: business-owner
       text: "The executive-transport company owner/management rents the platform; +Mobi sells a white-label passenger/driver app and company panel to empresas de transporte executivo, priced by operation size (drivers/cities)."

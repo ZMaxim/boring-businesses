@@ -244,10 +244,13 @@ regions:
       label: unknown
     incumbent_software: "Generic Brazilian cleaning-service software (generic, not chimney-specific): Field Control (limpeza profissional field teams) and ProTakip (pt-br residential-cleaning management)"
     pain_signals:
-    - text: No Brazilian operator complaint specific to chimney sweeping and inspection was found in free
-        public search; US/Canada pain was not reused
-      urls: []
+    - text: "Vendor-seeded paraphrase: Castellar Lareiras, a Brazilian wood-fireplace manufacturer based in Barão, Rio Grande do Sul, warns in its 2026 installation and operation manual that creosote build-up in the chimney is unpredictable in amount and speed, should be checked monthly while the owner is learning the fireplace, and the chimney must be inspected and cleaned at least once a year and checked for obstructions after long inactivity; it calls chimney cleaning difficult and dangerous and advises hiring a professional chimney cleaner for the work and first system inspection. This is manufacturer guidance to fireplace owners, with no Brazilian chimney-sweep operator or association complaint quoted."
+      urls:
+      - https://castellarlareiras.com.br/assets/img/produtos/arquivos/LoqR_lareira-a-lenha-bassano-glass-externa.pdf
       flags:
+      - paraphrase
+      - vendor-seeded
+      - customer-side
       - no-operator-complaint
     buyer:
       role: unknown
