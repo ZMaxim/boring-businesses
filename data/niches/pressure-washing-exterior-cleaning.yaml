@@ -432,11 +432,19 @@ regions:
     incumbent_software: PlanD and Mendato (building-cleaning software, not specific to pressure washing);
       generic Handwerkersoftware such as HERO is also marketed to cleaning firms.
     pain_signals:
-    - flags:
+    - text: 'Adjacent (industrial high-pressure water jetting (Hochdruck-Wasserstrahl) for concrete removal,
+        facade renovation and tank/engineering-structure work, not residential/commercial exterior pressure-washing
+        routes alone): Frank Ackermann, managing director of Fritz Wiedemann & Sohn GmbH, told European Business
+        in an interview published 2 September 2025 that his firm had acquired Wannenwetsch in Meiningen, described
+        as one of Germany''s most significant high-pressure water-jet companies, to secure skills in-house
+        and reduce subcontractor dependence, and that the skilled-worker shortage in Germany (Fachkräftemangel)
+        presented challenges especially as willingness to travel for assembly/site work (Montagebereitschaft)
+        became increasingly rare.'
+      urls:
+      - https://www.european-business.com/en/interviews/fritz-wiedemann-sohn-gmbh/full-steam-ahead-to-success
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to pressure washing / exterior cleaning was found in free
-        public search; other regions' pain was not reused
-      urls: []
     buyer:
       role: manager
       text: "The Geschäftsführer of the Reinigungsunternehmen (generic Gebäudereinigung): Mendato coverage quotes Geschäftsführer Carlos Lopez of Hamburg cleaning firm Picco Bello accessing plans/documents in its apps, i.e. management-level adoption (Mendato via finanznachrichten.de)."

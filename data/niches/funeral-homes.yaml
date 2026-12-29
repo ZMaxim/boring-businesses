@@ -430,11 +430,16 @@ regions:
     incumbent_software: Rapid Data PowerOrdo/Rapid Next, Pacemo Flow, CleverOne, Revean, bestattungs.app,
       BestattungONE and LUMO for German Bestattungsunternehmen case, document, Trauerdruck and billing workflows
     pain_signals:
-    - text: No German operator complaint specific to funeral homes was found in free public search; other
-        regions' pain was not reused
-      urls: []
+    - text: The Bundesverband Deutscher Bestatter/ADELTA Funeral Industry Report 2026 (Bestattungsreport 2026),
+        based on a September-December 2024 survey of 245 German funeral businesses (Bestattungsunternehmen),
+        found over 40% frequently cited the general economic climate, rising costs, changing client expectations,
+        staff shortages and competition from established companies; its challenge chart gives 46% for tackling
+        ongoing staff shortages (Personalmangel).
+      urls:
+      - https://www.bestatter.de/fileadmin/bestatter/Presse/Bestattungsreport_2026/BDBxADELTA_Bestattungsreport_EN_online.pdf
       flags:
-      - no-operator-complaint
+      - paraphrase
+      - vendor-seeded
     buyer:
       role: manager
       text: "The Geschäftsführer (managing director) of the Bestattungsunternehmen: in a Rapid Data customer profile, GE·BE·IN Geschäftsführer Herwig Gründel describes PowerOrdo as the firm's main artery for order processing and accounting over 20+ years, i.e. a management-level system decision (Forum BEFA / Rapid Data)."

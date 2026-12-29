@@ -437,11 +437,18 @@ regions:
       label: unknown
     incumbent_software: "Insert BMS and tegos enwis) are German Entsorgungssoftware (waste-management software) for container and tour planning (generic); no grease-trap-specific product was evidenced in Germany"
     pain_signals:
-    - text: No German operator complaint specific to grease trap pumping and hood cleaning was found in
-        free public search; other regions' pain was not reused
-      urls: []
+    - text: On 13 October 2025, grease-separator service operator REMONDIS Industrie Service said some restaurants
+        and hotels try to save cleaning costs by having grease separators (Fettabscheider) cleaned as rarely
+        as possible, but longer intervals can substantially increase cleaning effort; deferred emptying can
+        cause odours, pest infestation, aggressive acids and heavy deposits from the thick, hard fat layer,
+        up to breakdown, with costly emergency disposal and cleaning of blocked lines. It also said parked
+        vehicles blocking the gullies over buried separators on disposal day can delay work and make it unnecessarily
+        expensive, and that its special vehicles run from 4 a.m. because emptying usually produces unpleasant
+        odours.
+      urls:
+      - https://www.remondis-industrie-service.de/blog/7-fehler-vermeiden-reinigung-wartung-fettabscheider/
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: unknown
       text: "unknown: no Germany source naming the software buyer was found in the sources checked"

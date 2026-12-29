@@ -423,11 +423,21 @@ regions:
       label: unknown
     incumbent_software: "Renttix (German portable-accommodation/mobile-toilet rental and service-round software), MCS Rental Software (DE/AT/CH rental software used by German sanitary-rental firms such as Sani Mobil) and VARIOSUITE (German Rohr-/Kanaltechnik software with Miettoiletten/Mobilhygiene module) serve portable-restroom rental/service in Germany."
     pain_signals:
-    - text: No German operator complaint specific to portable restroom and portable sink rental and service
-        was found in free public search; other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent/customer-side (municipal provision of mobile/public toilets, not rental operators speaking
+        for themselves; portable sinks not covered): the Mainz city administration, in its 2025 statement
+        on motion 0102/2025, said known mobile toilet units (mobile Toilettenanlagen) often lacked vandal-proof
+        fittings, raised considerable concerns about self-contained Dixi toilets'' stability, lighting, heat
+        sensitivity and odour nuisance (Geruchsbelästigung), noted suitable units were more expensive, and
+        saw potential risks in operation and liability for damage (Haftung bei Schäden); separately, the Berlin
+        Senate press release of 24 June 2025 cited Wall GmbH''s assessment of about 20,000 faults a year across
+        Berlin''s public toilets, more than 90% caused by vandalism (Vandalismus).'
+      urls:
+      - https://bi.mainz.de/vo0050.php?__kvonr=36270&voselect=4812
+      - https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2025/pressemitteilung.1573214.php
       flags:
+      - paraphrase
       - no-operator-complaint
+      - customer-side
     buyer:
       role: manager
       text: "Management of the Toilettenvermietung operator: Adco (Toi Toi/Dixi) management in Germany opted to streamline toilet record-keeping and its managers developed the Toi-Track RFID/software application, investing across 12 German subsidiaries (RFID Journal)."

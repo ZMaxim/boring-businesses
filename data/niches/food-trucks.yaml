@@ -412,11 +412,17 @@ regions:
       label: estimate
     incumbent_software: "Generic German hospitality POS used by mobile caterers, e.g. gastronovi and orderbird (generic, not food-truck-specific)."
     pain_signals:
-    - text: No German operator complaint specific to food trucks was found in free public search; other
-        regions' pain was not reused
-      urls: []
+    - text: A 21 November 2026 summary of Fabian Hengmith's spring 2026 anonymous online survey of 142 German
+        food-truck operators (Food-Truck-Betreiber) found 58% reported under €40,000 annual profit and only
+        2% saw no economic challenges; the largest challenges were goods costs and risen purchase prices (Wareneinsatz
+        und Einkaufspreise) at 37% of mentions, staff costs (Personalkosten) and pitch fees (Standgebühren)
+        at 16% each, seasonality at 13% and bureaucracy (Bürokratie) at 9%. The summary states the voluntary
+        survey is not statistically representative.
+      urls:
+      - https://food-festivals.com/blog/food-truck-branchenumfrage-2026/
       flags:
-      - no-operator-complaint
+      - paraphrase
+      - vendor-seeded
     buyer:
       role: unknown
       text: "unknown: no Germany source naming the software buyer was found in the sources checked"

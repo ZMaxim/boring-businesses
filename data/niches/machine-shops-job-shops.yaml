@@ -425,10 +425,17 @@ regions:
       (Lohnfertiger) for order management from pre- to post-costing; broader generic ERP platforms for small
       German manufacturers are also used, labelled generic here.
     pain_signals:
-    - text: No German operator complaint specific to machine shops / job shops was found in free public
-        search; other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent category: German mechanical and plant engineering (Maschinen- und Anlagenbau), not job
+        shops specifically. In a VDMA survey of 800 member companies presented on 7 December 2026, firms named
+        bureaucracy, labour costs, energy costs and high corporate taxes as the main barriers to investing
+        in Germany; only about 20% were investing in additional domestic capacity versus a 30% long-term average,
+        while about 65% planned to increase investment outside Europe in 2027. VDMA president Bertram Kawlath
+        said cost-driven investment abroad had accelerated since 2025 and that EU reporting, documentation
+        and due-diligence duties bind up skilled staff and capital.'
+      urls:
+      - https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: manager

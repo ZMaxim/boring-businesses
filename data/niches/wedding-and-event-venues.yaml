@@ -429,11 +429,17 @@ regions:
     incumbent_software: 'eventbrain (German software for Eventlocations: enquiries, offers, occupancy calendar)
       plus generic hotel/banqueting systems for venue-hotels'
     pain_signals:
-    - flags:
+    - text: 'Adjacent-category evidence only (German hotels and restaurants, Gastgewerbe, which include many
+        wedding/event venues, not venues specifically): on 2 September 2025, DEHOGA reported its August 2025
+        survey of 3,941 hospitality firms in which almost 40% feared making losses in 2025 and 72.1% said
+        they had been unable to make necessary investments in recent years, with top worries rising personnel
+        costs (85.4%), food and drink costs (85.2%), energy costs (76.6%) and bureaucracy burden (Bürokratiebelastung,
+        76.0%).'
+      urls:
+      - https://www.dehoga-mv.de/artikel/dehoga-umfrage-umsatzeinbusse-und-kostensteigerungen
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to wedding and event venues was found in free public search;
-        other regions' pain was not reused
-      urls: []
     buyer:
       role: manager
       text: "The Geschäftsführung of the German Eventlocation decides on venue software (eventbrain for Gutshof/Weingut/Eventscheune weddings; testimonial from Geschäftsführung, Schlachthof München)."

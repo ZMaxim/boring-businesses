@@ -437,10 +437,16 @@ regions:
       object/round-based tools (Objektbetreuung, winter service, defect tickets); generic HERO/ToolTime
       for mixed trades firms. MyHammer/CHECK24 are lead platforms, not back-office software.'
     pain_signals:
-    - text: No German operator complaint specific to handyman services was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent category: broader skilled trades (Handwerk) in Upper Bavaria, not handyman firms alone.
+        In the Handwerkskammer für München und Oberbayern ''Handwerkstrends 2027'' special survey published
+        23 December 2026, 63% of trades firms complained of too many political and administrative requirements
+        (Bürokratie), ahead of taxes/levies at 49% and energy costs and material prices at 47% each; for half
+        of respondents the skilled-worker shortage (Fachkräftemangel) was existential or massively inhibited
+        development, and 52% said skilled workers and journeymen (Fachkräfte und Gesellen) were most lacking.'
+      urls:
+      - https://www.hwk-bayern.de/artikel/peteranderl-buerokratie-ist-der-dauerbrenner-auf-der-hitliste-der-betrieblichen-belastungen-74,0,15173.html
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: business-owner

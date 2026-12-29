@@ -418,10 +418,17 @@ regions:
       label: unknown
     incumbent_software: "Generic German workshop/booking software used for oil-change services (generic, not mobile-oil-change-specific): autronis, TerminJet, Reserved Now and Anolla serve Kfz-Werkstätten in Germany with oil-change appointment types."
     pain_signals:
-    - text: No German operator complaint specific to mobile oil changes was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent category: motor-vehicle workshops and dealers (Kfz-Gewerbe/Kfz-Werkstätten); no German
+        mobile-oil-change operator source was found. Reporting the ZDK association''s annual press conference
+        on 3 March 2025, autohaus.de said 53% of surveyed businesses rated their economic situation worse
+        than the previous year and 57% expected a further decline in 2025, the number of workshops fell 0.4%
+        in 2024 to 36,030, and a persistent skilled-worker shortage (Fachkräftemangel) could endanger service
+        growth. ZDK vice-president Detlef Peter Grün also cited a shortage of business successors, with young
+        master craftspeople deterred by bureaucratic hurdles and hesitant bank lending.'
+      urls:
+      - https://www.autohaus.de/nachrichten/autohandel/kfz-gewerbe-mobilitaetswende-in-gefahr-3624402
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown

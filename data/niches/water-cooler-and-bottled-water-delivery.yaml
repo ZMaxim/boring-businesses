@@ -417,10 +417,17 @@ regions:
       label: unknown
     incumbent_software: "AQUALEX MyAQUALEX is a customer platform for installations, maintenance and orders (platform); no operator software for independent German water-delivery firms was evidenced"
     pain_signals:
-    - text: No German operator complaint specific to water cooler and bottled water delivery was found in
-        free public search; other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent-category evidence only (German mineral-water bottlers and beverage wholesalers, Mineralbrunnen/Getränkefachgroßhandel,
+        not water-cooler delivery specifically): on 13 August 2026, dpa reported a Verband Deutscher Mineralbrunnen
+        (VDM) spokesperson describing a persistent logistics bottleneck (Logistik-Engpass) since late June,
+        as heat-driven demand rose but customers did not return bottles and crates (Flaschen und Kästen) any
+        faster, while the Bundesverband des Deutschen Getränkefachgroßhandels (BV GFGH) said the biggest challenge
+        was logistically handling the increased turnover and getting empties (Leergut) back into circulation
+        quickly.'
+      urls:
+      - https://logistik-heute.de/news/getraenkelogistik-mineralwasser-abfueller-spueren-wegen-hitze-logistik-engpass-278687.html
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown

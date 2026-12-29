@@ -432,10 +432,19 @@ regions:
       billing, while generic booking platforms such as Treatwell (platform) and EasyWeek handle online appointments
       for wellness massage studios (Massagestudios).
     pain_signals:
-    - text: No German operator complaint specific to massage and bodywork practitioners was found in free
-        public search; other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent category: physiotherapy practices (Physiotherapie), which in Germany also cover state-recognised
+        masseurs. Responding to the Barmer Heilmittelreport 2024, the VPT association (VPT-Verband für Physiotherapie)
+        said uneconomic insurer prices (unwirtschaftliche Preise) worsen the skilled-worker shortage: its
+        survey found 80% of practices missing one to three therapists, average vacancy time was 265 days,
+        and appointments were often only available four to eight weeks after prescription. VPT federal chair
+        Manuela Pintarelli-Rauschenbach and deputy federal managing director Steffen Gabriel argued further
+        price rises were essential because practices must pay good salaries to retain staff, while short treatment
+        times and bureaucracy eat therapy time.'
+      urls:
+      - https://www.vpt.de/aktuelles/news-ansicht/unwirtschaftliche-preise-verstaerken-den-fachkraeftemangel-1/
       flags:
+      - paraphrase
+      - old
       - no-operator-complaint
     buyer:
       role: owner-operator

@@ -443,11 +443,16 @@ regions:
       Smoobu, FewoManager and fewo.cloud, plus Beds24, Lodgify and Guesty (generic/international); Airbnb
       and Booking.com are platforms.
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No German operator complaint specific to short-term rental managers was found in free public
-        search; other regions' pain was not reused
-      urls: []
+    - text: In a late-2026 position page (referencing a Bundesrat subsidiarity objection of 16 October 2026),
+        the Deutscher Ferienhausverband (German Holiday Home Association), quoting its office head Michelle
+        Schwefel, rejected the EU Affordable Housing Act proposal in its current form, warning it threatened
+        new bureaucratic burdens (bürokratische Belastungen), legal uncertainty (Rechtsunsicherheit) and far-reaching
+        interventions in the business of companies and private hosts, including possible extensive restrictions
+        or outright bans on short-term letting (Kurzzeitvermietung) in tight housing markets.
+      urls:
+      - https://www.deutscher-ferienhausverband.de/politik/affordable-housing-act/
+      flags:
+      - paraphrase
     buyer:
       role: owner-operator
       text: "The independent Ferienwohnungs host/manager: Berlin-based Smoobu is vacation-rental management software for independent hosts, priced per property, i.e. the host-operator buys it (Smoobu)."

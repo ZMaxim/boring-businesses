@@ -432,11 +432,16 @@ regions:
     incumbent_software: Bp Event (Bankettprofi), Univents, CaterSmart, MouseClick and Ktering (German Catering/banqueting
       software for offers, kitchen and invoicing)
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No German operator complaint specific to caterers was found in free public search; other regions'
-        pain was not reused
-      urls: []
+    - text: On 25 September 2025, DEHOGA reported its caterers' (Caterer im DEHOGA) member meeting demanding
+        better framework conditions; chair Jörg Rutschke said hybrid working models are changing demand, client
+        and guest expectations are rising, and at the same time costs are increasing in all areas, with the
+        branch prioritising a permanent 7% VAT rate on food from 1 January 2026, a weekly rather than daily
+        maximum working time, and rejecting new burdens such as extending animal-husbandry labelling to the
+        whole out-of-home market and packaging taxes.
+      urls:
+      - https://www.dehoga.de/fileadmin/user_upload/PM_25_18_DEHOGA-Caterer_bestaetigen_Vorstand_und_bekraeftigen_Kernforderungen.pdf
+      flags:
+      - paraphrase
     buyer:
       role: business-owner
       text: "The Inhaber/Geschäftsführer of the Cateringunternehmen: BANKETTprofi's Bp Event references are dominated by Geschäftsführer testimonials and Inhaber Marcus Beran, who credits Bp Event with winning business in the first client meeting (BANKETTprofi)."

@@ -431,11 +431,18 @@ regions:
       rental software (booking calendar, contracts, invoicing, DATEV/Lexware interfaces); generic ERP/accounting
       also used by dealer-rental firms.
     pain_signals:
-    - text: No German operator complaint specific to equipment rental shops was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: 'On 9 March 2026, the Bundesverband der Baumaschinen-, Baugeräte- und Industriemaschinen-Firmen
+        (bbi), representing dealers and renters (Händler und Vermieter) of construction machinery, industrial
+        trucks and access platforms, said massively rising cost burdens plus high investment demands from
+        economic transformation were especially noticeable: high energy prices, rising personnel costs, increasing
+        toll and logistics costs, CO2 levies and growing financing costs put companies under considerable
+        pressure, while intense competition and resulting falling margins worsen the economic situation, and
+        fleet electrification, climate-friendly technology and digital processes require substantial funds
+        and long-term planning certainty.'
+      urls:
+      - https://www.bbi-online.org/component/phocadownload/category/5-presse.html?download=1830:bbi-presseinformation-kostenbelastung-und-transformationsdruck-pdf
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: business-owner
       text: "The Vermieter/Betriebsinhaber of the Geräteverleih: Rentsoft's Baugerätevermietung page addresses the rental business directly ('für Ihren Geräteverleih', from few devices to multi-station Mietpark), and German reviewers include a Geschäftsführer of a 2-10-person firm (Rentsoft)."

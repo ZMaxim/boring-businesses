@@ -424,10 +424,16 @@ regions:
       label: unknown
     incumbent_software: "DiWa (Digitales Wartungsprotokoll für Kleinkläranlagen) is evidenced in Germany for digital maintenance protocols and remote monitoring of small treatment plants"
     pain_signals:
-    - text: No German operator complaint specific to septic pumping and septic service was found in free
-        public search; other regions' pain was not reused
-      urls: []
+    - text: In a fee calculation dated 17 November 2025, the municipality of Havixbeck (Gemeinde Havixbeck)
+        recorded that its contractor for hauling sludge from small treatment plants (Kleinkläranlagen) and
+        wastewater from sealed pits (abflusslose Gruben) had announced a price increase because of generally
+        risen personnel and transport costs (gestiegene Kosten für Personal und Transport), feeding into 2026
+        charges of EUR 102.63 call-out per plant plus EUR 26.66 per cubic metre of sludge; this is a municipal
+        record, not an operator complaint.
+      urls:
+      - https://www.ris-havixbeck.de/bi/getfile.php?id=99030&type=do
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: business-owner
