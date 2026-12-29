@@ -140,10 +140,14 @@ regions:
     incumbent_software: Jane App, Fresha, Vagaro, Aesthetic Record
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian med-spa operator complaint found on free public pages searched; sources found
-        were legal/vendor guides on controlled acts, deposits and privacy, not operator complaints
-      urls: []
+      - paraphrase
+      - vendor-seeded
+      text: Fasken's September 2026 bulletin warned Ontario nurse-led aesthetic clinics that eliminating medical
+        directives for patient-specific physician/NP orders would force many clinics to substantially restructure
+        operations and hit the economics of high-volume nurse-led practice through added prescriber assessment,
+        staffing and scheduling (paraphrased).
+      urls:
+      - https://www.fasken.com/en/knowledge/2026/09/more-than-skin-deep-ontario-considers-a-makeover-of-cosmetic-injection-rules
     buyer:
       role: business-owner
       text: "Med-spa/clinic owner in Canada: Canadian salon/clinic software guidance positions North Vancouver-built Jane for medispas and wellness clinics needing charting and insurance billing, priced per practitioner; buyer inferred as clinic business."

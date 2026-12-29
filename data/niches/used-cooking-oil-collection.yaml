@@ -147,9 +147,14 @@ regions:
     incumbent_software: ''
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian used-cooking-oil collector operator complaint found on free public pages searched
-      urls: []
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: an investigator case account published August 4, 2026 says a Greater Toronto Area
+        food-waste refiner/collector was losing thousands of litres of used cooking oil a month, with drivers
+        finding restaurant tanks drained dry, losses threatening the bottom line, and roughly 2,000 theft
+        incidents logged before surveillance identified unauthorized pumping from contracted accounts.'
+      urls:
+      - https://trewanalytics.ca/turning-the-tide-on-cooking-oil-theft
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

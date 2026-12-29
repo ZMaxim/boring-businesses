@@ -144,9 +144,17 @@ regions:
       US/Canada/Caribbean), Point of Rental, TapGoods
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian party/event rental operator complaint found in public search.
-      urls: []
+      - paraphrase
+      text: 'Paraphrase: Michelle Nicol of Element Event Solutions in Toronto wrote in Canadian Rental Service''s
+        2026 event-operations piece that finding skilled staff and maintaining safety standards is challenging,
+        with staffing shortages, training costs and increasingly complex events as real concerns as clients
+        expect rental crews to set up, operate and troubleshoot on site; the Canadian Rental Association''s
+        executive director likewise said in its 2025 outlook that labour — finding and keeping talented people
+        — remained an ongoing challenge for members, alongside economic uncertainty, tariffs, taxes and interest
+        rates.'
+      urls:
+      - https://www.canadianrentalservice.com/eventology-people-and-protocols/
+      - https://www.canadianrentalservice.com/2025-outlook-for-canadas-rental-industry/
     buyer:
       role: business-owner
       text: "Event/party rental business owner in Canada: Goodshuffle Pro states it supports companies located in the United States and Canada and sells inventory/quote/payment software to rental and event businesses."

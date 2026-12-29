@@ -144,11 +144,13 @@ regions:
     incumbent_software: "EndPoint Routebook, EndPoint Garment Check"
     pain_signals:
     - flags:
-      - no-operator-complaint
-      - customer-side
-      text: No verified Canadian operator complaint found; complaint pages found were customer-side and
-        largely non-Canadian on the opened profile, so not used as Canadian operator pain
-      urls: []
+      - paraphrase
+      text: 'Paraphrase: K-Bro Linen Inc., described as Canada''s largest owner-operator of laundry and linen
+        processing facilities, said in its March 20, 2025 results release that it had worked for years while
+        managing inflation, volatile energy prices and labour market disruptions before restoring margins
+        to 2019 levels.'
+      urls:
+      - https://www.newswire.ca/news-releases/k-bro-reports-record-q4-and-full-year-results-and-positive-outlook-802717263.html
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

@@ -150,9 +150,14 @@ regions:
     incumbent_software: "Jobber, Housecall Pro (general field-service platforms serving Canada)"
     pain_signals:
     - flags:
-      - no-operator-complaint
-      text: No Canadian chimney-sweep operator complaint was found in free public search
-      urls: []
+      - paraphrase
+      - customer-side
+      text: The Hearth, Patio & Barbecue Association of Canada warned on 2026-09-01 that every fall Canadian
+        fireplace retailers and service technicians face a surge in demand as homeowners prepare for heating
+        season, appointments fill quickly, and repairs or parts can take longer than expected, urging summer
+        booking of WETT-certified chimney inspection and sweeping before the first cold snap.
+      urls:
+      - https://hpbacanada.org/beat-the-rush-schedule-your-fireplace-service-now/
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"

@@ -145,12 +145,14 @@ regions:
     incumbent_software: ''
     pain_signals:
     - flags:
-      - no-operator-complaint
       - paraphrase
-      text: No Canadian operator complaint specific to export crating/industrial packing was found on
-        free public pages searched; evidence found was mainly operator marketing around ISPM-15 compliance
+      text: 'Paraphrase (Canadian Food Inspection Agency notice to industry): wood packaging including crates
+        exported from Canada to ISPM 15 countries must be debarked, heat-treated to at least 56°C for 30 continuous
+        minutes through the core and stamped by a facility registered under CFIA''s Heat Treated Wood Products
+        Certification Program, with non-compliance risking refusal, return to Canada, destruction, destination
+        financial penalties, or CFIA administrative penalties or prosecution.'
       urls:
-      - https://www.canadianpallets.com/list-of-certified-facilities/
+      - https://inspection.canada.ca/en/plant-health/attention-exporters-requirements-wood-packaging-material-outbound-shipments-canada
     buyer:
       role: unknown
       text: "unknown: no Canada source naming the software buyer was found in the sources checked"
