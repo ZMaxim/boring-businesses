@@ -439,11 +439,18 @@ regions:
       joint-renewal (Fugenerneuerung) series; generic Handwerkersoftware such as HERO also targets tilers.
       No restoration-only incumbent was evidenced.
     pain_signals:
-    - flags:
+    - text: 'Adjacent-category evidence only (German tile-laying firms, Fliesenlegerbetriebe, not tile-and-grout
+        restoration specifically): a 16 December 2026 PresseBox release by Provimedia GmbH, citing Zentralverband
+        des Deutschen Handwerks (ZDH) statistics, reported the trade lost 1,678 firms in the first half of
+        2026 to 47,174 (only 397 new registrations against 2,075 deletions) and 3,459 firms in 2025, with
+        apprentices (Lehrlinge) down 7.9% in 2025 to 2,220, after the master-craftsman requirement (Meisterpflicht)
+        returned in 2020.'
+      urls:
+      - https://www.imittelstand.de/themen/presse.html?boxid=1319896
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to tile and grout restoration was found in free public
-        search; other regions' pain was not reused
-      urls: []
+      - vendor-seeded
     buyer:
       role: business-owner
       text: "The owner of the German Fliesenleger Betrieb decides on trades software (Craftboxx Fliesenleger software incl. recurring Fugenerneuerung, aimed at Betriebe from 10 employees)."

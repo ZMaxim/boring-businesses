@@ -427,11 +427,18 @@ regions:
     incumbent_software: Labelwin and MOSER are established SHK branch software (generic to SHK, not filtration-specific)
       for customer service, maintenance and invoicing.
     pain_signals:
-    - flags:
+    - text: 'Adjacent-category evidence only (manufacturers and service providers for drinking-water installations,
+        Trinkwasserinstallation, rather than whole-home filtration dealers specifically): in a joint association
+        letter dated 10 June 2026, figawa e.V., VDMA Armaturen and ZVEI warned the new EU drinking-water hygiene
+        rules for materials in contact with drinking water, binding from 31 December 2026, were in key areas
+        practically unimplementable, creating uncertainty over product approvals (Produktzulassungen), certification
+        problems for new products, availability problems for certified products from 2027, investment uncertainty
+        and burdens on mid-sized firms.'
+      urls:
+      - https://www.lobbyregister.bundestag.de/media/5b/46/758017/Stellungnahme-Gutachten-SG2606110010.pdf
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to water treatment and whole-home filtration dealers was
-        found in free public search; other regions' pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "The SHK-Geschäftsführer/Inhaber of the German sanitary/heating firm decides on branch software; generic SHK evidence, no filtration-specific buyer source (Labelwin for SHK-Betriebe; Inhaber/Geschäftsführer quoted)."

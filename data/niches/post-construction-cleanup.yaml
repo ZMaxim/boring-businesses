@@ -448,11 +448,21 @@ regions:
       invoicing, not specific to Bauendreinigung); generic Handwerkersoftware such as HERO is also marketed
       to cleaning firms.
     pain_signals:
-    - flags:
+    - text: 'Adjacent (building-cleaning trade (Gebäudereiniger-Handwerk) generally, not post-construction/final
+        cleaning (Bauendreinigung) alone): the Bundesinnungsverband des Gebäudereiniger-Handwerks (BIV) reported
+        in its magazine Blickpunkt No. 02/2024 that rising staff shortages (Personalmangel) meant 45.3% of
+        surveyed companies very often or often had to forgo taking on new customer orders; in its spring-2025
+        business survey press release dated 6 May 2025, based on almost 300 member companies, BIV federal
+        guild master Thomas Dietrich said personnel costs averaged 85% of costs (Personalkostenquote), sector
+        minimum wages were then 14.25 euros for unskilled staff and 17.65 euros for skilled staff and would
+        rise to 15 and 18.40 euros in 2026, and only 24.3% of firms expected a positive business year.'
+      urls:
+      - https://www.die-gebaeudedienstleister.de/wp-content/uploads/2024/07/Blickpunkt_2-2024.pdf
+      - https://www.die-gebaeudedienstleister.de/wp-content/uploads/2025/05/250506_Fruehjahrs-Konjunkturumfrage_2025.pdf
+      flags:
+      - paraphrase
+      - old
       - no-operator-complaint
-      text: No German operator complaint specific to post-construction cleanup was found in free public
-        search; other regions' pain was not reused
-      urls: []
     buyer:
       role: manager
       text: "The Geschäftsführer of the Gebäudereinigungsbetrieb (generic cleaning, not Bauendreinigung-specific): PlanD's German cleaning software carries a Geschäftsführer Benjamin Volk testimonial on replanning staff and orders (PlanD)."

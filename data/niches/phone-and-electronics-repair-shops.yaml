@@ -423,11 +423,20 @@ regions:
     incumbent_software: RepairCMS and TekPair (German-language repair-shop software for Handyreparatur tickets,
       IMEI, parts and invoicing); generic repair-workshop software, not phone-only
     pain_signals:
-    - flags:
+    - text: 'Adjacent (specialist electrical/electronics retailers and independent workshops (freie Werkstätten)
+        covering product groups including smartphones and tablets, not phone-repair shops alone): in a press
+        release dated 20 October 2025, IFH KÖLN, reporting a summer-2025 study commissioned by Handelsverband
+        Technik (BVT) and specialist insurer Wertgarantie, said 84% of surveyed specialist retailers found
+        recruiting suitable skilled staff (Fachpersonal) very or rather difficult, 85% saw qualified repair
+        technicians as decisive for expected rising repair demand, 80% feared a further tightening of already
+        scarce staff and time resources, and BVT chairman Frank Schipper called for training support, removal
+        of bureaucratic hurdles (bürokratische Hürden) and an economic perspective for repair businesses.'
+      urls:
+      - https://www.bvt-ev.de/Downloads/PM/2025/2025-10-20_BVT-PM_Analyse-Reparatur-Arbeitsmarkt.pdf
+      flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
-      text: No German operator complaint specific to phone and electronics repair shops was found in free
-        public search; other regions' pain was not reused
-      urls: []
     buyer:
       role: owner-operator
       text: "The repair-shop owner-operator: RepairCMS (Frankfurt-hosted, German e-invoice/Lexware) prices its Starter plan for 'You work on your own, check devices in and write your invoices yourself', including smartphone repair (RepairCMS)."

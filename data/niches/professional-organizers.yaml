@@ -421,11 +421,15 @@ regions:
       label: unknown
     incumbent_software: "Generic German coach/booking software (generic, not organizer-specific): meetergo, Orbnet, Bookicorn and EasyWeek serve coaches/consultants incl. Ordnungscoaches in Germany with booking, CRM and invoicing; no organizer-specific product was evidenced."
     pain_signals:
-    - text: No German operator complaint specific to professional organizers was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: 'On 28 August 2025, a German professional organizer (Ordnungscoach) writing on findeeinenweg.de
+        described the downsides of the job: clients projecting frustration onto her, hour-long enquiry calls
+        ending in price objections despite published prices, short-notice cancellations and unpaid invoices
+        causing lost income (Verdienstausfall) with no sick pay, and newly certified entrants undercutting
+        prices while still exempt from VAT (Mehrwertsteuer).'
+      urls:
+      - https://www.findeeinenweg.de/2025/08/28/die-schattenseiten-als-ordnungscoach-warum-mein-job-mehr-ist-als-aufräumen/
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: owner-operator
       text: "The Ordnungscoach/organizer herself: OWNAMIC (hosted in Frankfurt, GDPR) partner model for professional organisers has the coach buy Premium licences for clients or earn commission, so the solo organizer pays/decides (OWNAMIC)."

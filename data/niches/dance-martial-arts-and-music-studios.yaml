@@ -436,11 +436,16 @@ regions:
     incumbent_software: Eversports Manager (platform) for dance and martial-arts studio booking/memberships
       in Germany; music schools use separate administration software
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No German operator complaint specific to dance, martial-arts and music studios was found in
-        free public search; other regions' pain was not reused
-      urls: []
+    - text: 'Music-school segment only (no dance or martial-arts evidence in this source): a 20 January 2026
+        presentation for the Landkreis Oder-Spree music school ''Jutta Schlegel'' (Musikschule) on implementing
+        the Federal Social Court Herrenberg ruling (Herrenberg-Urteil) put the additional annual personnel
+        cost (finanzieller Mehraufwand) of converting freelance teachers (Honorarkräfte) to permanent employment
+        at EUR 630,000 per year, with no teaching by freelance teachers planned from school year 2026/2027
+        and a waiver of about 10% of music-school teaching in the conversion shown.'
+      urls:
+      - https://web.landkreis-oder-spree.de/bi/getfile.asp?id=47606&type=do
+      flags:
+      - paraphrase
     buyer:
       role: owner-operator
       text: "The Studioinhaber/in (studio owner): Eversports Manager is used by Studiobesitzer from Kampfsport und Tanz, and German reviewers include an Inhaber in Deutschland, pointing to the owner-operator of the dance/martial-arts studio (Capterra)."

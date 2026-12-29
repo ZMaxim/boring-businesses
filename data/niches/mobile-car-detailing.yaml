@@ -412,10 +412,18 @@ regions:
       mobile operators: BetriebOS, Kagenda and Kfz Booking Studio, with Butlerapp also listed for vehicle
       detailers (Kfz-Aufbereiter)'
     pain_signals:
-    - text: No German operator complaint specific to mobile car detailing was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: 'No German operator or association complaint was found; this is a vendor start-up guide. Salonetto''s
+        guide to founding a vehicle-detailing business (Fahrzeugaufbereitung), updated 30 November 2026, says
+        water decides schedule and cost: wash water containing oil, surfactants and dirt must not enter soil
+        or storm drains, a paved wash bay needs a light-liquid separator (Leichtflüssigkeitsabscheider) and
+        drainage-authority approval, car washing on unpaved ground and streets is banned in most municipalities,
+        and mobile operators therefore use wastewater-free steam or waterless products and must clear each
+        municipality''s rules; Sunday and public-holiday working is also restricted in several states.'
+      urls:
+      - https://salonetto.com/de/ratgeber/fahrzeugaufbereitung-gruenden
       flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
     buyer:
       role: owner-operator

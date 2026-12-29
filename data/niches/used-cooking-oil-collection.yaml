@@ -429,11 +429,16 @@ regions:
       label: unknown
     incumbent_software: "German Entsorgungssoftware such as Insert BMS and tegos enwis) supports container exchange and tour planning for waste collectors (generic); no UCO-specific operator product was evidenced"
     pain_signals:
-    - text: No German operator complaint specific to used cooking oil collection was found in free public
-        search; other regions' pain was not reused
-      urls: []
+    - text: 'On 3 December 2025, dpa-AFX reported the Bundesverband der Deutschen Entsorgungswirtschaft (BDE)
+        complaining of organised theft of used cooking fat (Altspeisefett) from restaurant yards: member firms
+        had seen a massive rise since 2022 with over 7,000 cases reported nationwide in 2023 alone, millions
+        in damage, almost all proceedings dropped as supposed trivial offences (Bagatelldelikte), and one
+        Palatinate operator reporting two to three proven thefts per day on his routes and about EUR 40,000
+        lost that year.'
+      urls:
+      - https://www.ariva.de/news/entsorgungsbranche-beklagt-altfett-diebstahl-aus-restaurants-11837344
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: manager
       text: "The Geschäftsführer of the German Entsorgungsunternehmen decides on waste-management software; no UCO-specific buyer source found, generic evidence only (Insert BMS testimonials quote Geschäftsführer of German waste firms)."

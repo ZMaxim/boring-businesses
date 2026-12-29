@@ -455,11 +455,17 @@ regions:
       for recurring checks, defects and audit-proof records); broader facility/CAFM tools also serve building
       operators.
     pain_signals:
-    - text: No German operator complaint specific to fire protection inspection (NFPA) was found in free
-        public search; other regions' pain was not reused
-      urls: []
+    - text: In September 2025 reporting on the TÜV-Verband Baurechtsreport 2025, TÜV experts' legally required
+        2024 inspections covered 70,447 building-technology systems in special buildings (Sonderbauten); 26.9%
+        had major defects (wesentliche Mängel) on repeat inspection and only 29.1% were defect-free. TÜV-Verband
+        managing director Dr Joachim Bühler attributed many major defects to incomplete documentation and
+        failures in operation, while the report summary cited skilled-worker shortages (Fachkräftemangel),
+        generational change and increasingly networked systems requiring specialist know-how for fire-protection
+        inspection (Brandschutzprüfung).
+      urls:
+      - https://www.feuertrutz-katalog.com/tuev-baurechtsreport-2025-maengel-bei-der-sicherheitsstromversorgung-nehmen-zu-08092025
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: manager
       text: "The Betreiber's technical management / Brandschutzbeauftragte: KEVOX targets Betreiber großer Liegenschaften and addresses its clinic whitepaper to technische Leitungen, Brandschutzbeauftragte und Fachkräfte für Arbeitssicherheit, i.e. facility/fire-safety management rather than an owner-operator (KEVOX)."

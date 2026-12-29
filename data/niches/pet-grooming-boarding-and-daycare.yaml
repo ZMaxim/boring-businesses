@@ -447,11 +447,19 @@ regions:
       booking system) and RosaVet/Son Espace Pension pages for boarding/daycare reservations, kennel plans
       and invoicing; no dominant Germany-specific incumbent was evidenced
     pain_signals:
-    - text: No German operator complaint specific to pet grooming, boarding and daycare was found in free
-        public search; other regions' pain was not reused
-      urls: []
+    - text: 'Boarding only, no grooming/daycare operator voice found: Barnim Aktuell, reporting the Landkreis
+        Barnim veterinary office (Veterinäramt) on 21 August 2025, said pet boarding establishments (Tierpensionen)
+        may only operate with an official permit under section 11 of the Animal Welfare Act (Erlaubnis nach
+        § 11 Tierschutzgesetz), that permits are normally issued with conditions including a cap on dogs taken
+        at one time according to available staff and space, that operating without a permit can draw a fine
+        of up to 25,000 euros, and that in Barnim 29 permitted establishments were active while places were
+        often booked out many months in advance.'
+      urls:
+      - https://barnim-aktuell.de/wohin-mit-dem-hund-im-urlaub/
       flags:
+      - paraphrase
       - no-operator-complaint
+      - customer-side
     buyer:
       role: owner-operator
       text: "The Pensionsinhaber/in (boarding owner): RosaVet's German Tierpension/Hundetagesstätte page frames its FAQ as 'Fragen, die Pensionsinhaber zuerst stellen' and prices per Standort for Hundesalons, Tierpensionen and Hundetagesstätten (RosaVet)."

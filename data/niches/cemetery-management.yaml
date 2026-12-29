@@ -433,10 +433,16 @@ regions:
       GIS/administration modules, generic) for grave registers, Nutzungsrechte, Ruhefristen and Gebührenbescheide
       in Germany
     pain_signals:
-    - text: No German operator complaint specific to cemetery management was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: In a Berlin Senate answer dated 12 March 2025 (Senatsverwaltung für Mobilität, Verkehr, Klimaschutz
+        und Umwelt, not an operator/association complaint), the Senate said the shift to cremations and urn
+        burials (Urnengrabstätten) needing less space than earth burials, or outside Berlin cemeteries, reduces
+        fee income (Gebühreneinnahmen) while increasing the share of general green space to maintain, raising
+        care and upkeep costs, so many cemetery operators (Friedhofsträger) find it increasingly difficult
+        to run cemeteries on a cost-covering basis (kostendeckend).
+      urls:
+      - https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21725.pdf
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: institution

@@ -424,11 +424,17 @@ regions:
     incumbent_software: Vending telemetry/payment platforms used in Germany include Nayax (NayaxVend/MoMa),
       Televend telemetry and IVM Micrologistics; cashless payment is bundled with telemetry.
     pain_signals:
-    - text: No German operator complaint specific to vending machine operators / vending routes was found
-        in free public search; other regions' pain was not reused
-      urls: []
+    - text: At the Bundesverband der Deutschen Vending-Automatenwirtschaft (BDV) members' meeting on 20 November
+        2026, reported 23 November 2026, BDV chair Dennis Reinhardt said rising energy, personnel and logistics
+        costs, growing bureaucracy (Bürokratie) and new documentation and packaging rules (Dokumentations-
+        und Verpackungsvorschriften) were making business harder especially for small and mid-sized vending
+        operators (Automaten-Dienstleister); the BDV market study also found over three-quarters of machines
+        sit in factories and offices, with 45% of respondents expecting shrinking placement opportunities
+        at production sites.
+      urls:
+      - https://www.automatenmarkt.de/nachrichten/artikel/bdv-vending-branche-zwischen-wachstumschancen-und-veranderungsdruck
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: business-owner
       text: "The Automatenbetreiber (vending operator/owner) decides and pays for telemetry/payment software (NayaxVend management suite lets Betreiber delegate machine control; German-language operator offer)."

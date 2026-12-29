@@ -428,11 +428,15 @@ regions:
     incumbent_software: Matusch E.P.O.S. dispatch (Dispo) software for German Abschlepp- und Bergungsunternehmen;
       otherwise generic field-service/dispatch tools
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No German operator complaint specific to towing and recovery was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: In its 2026 price and structure survey (Preis- und Strukturumfrage 2026, data collected January-March
+        2026 from 861 firms), the Verband der Bergungs- und Abschleppunternehmen e.V. (VBA) said the persistent
+        skilled-labour shortage (Fachkräftemangel) remained a central burden visibly pushing up personnel
+        costs, while the stepwise expansion of truck tolls (Mautpflicht) and volatile fuel prices kept operating
+        costs at an elevated level.
+      urls:
+      - https://www.vba-ev.de:443/media/nywfobvx/vba_pus2026.pdf
+      flags:
+      - paraphrase
     buyer:
       role: business-owner
       text: "The owner of the German Abschlepp- und Bergungsunternehmen decides on dispatch software (Matusch E.P.O.S. developed with towing firms Bissinger Karlsruhe and TruckService Bruchsal)."

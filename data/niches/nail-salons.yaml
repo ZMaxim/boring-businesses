@@ -419,11 +419,17 @@ regions:
     incumbent_software: Shore for Kosmetikstudios/Nagelstudios, Planity (platform), Der Kosmetiker app for
       nail/lash/cosmetic studios, Salonized, Fresha (platform) and Booksy (platform) in Germany
     pain_signals:
-    - text: No German operator complaint specific to nail salons was found in free public search; other
-        regions' pain was not reused
-      urls: []
+    - text: In August 2025, after the federal cabinet approved a draft law against undeclared work (Schwarzarbeit)
+        that classed barbershops and nail studios (Nagelstudios) as hotspots and added hairdressing and cosmetics
+        to the catalogue of affected sectors, the Verband Nagel Designer Deutschland criticised, via its managing
+        director to the RND news network, that the entire industry was being placed under general suspicion
+        (Generalverdacht). New duties for nail and cosmetics studios were to include staff carrying ID, recording
+        working time under the Minimum Wage Act, and immediate notification of new employees before they start
+        work.
+      urls:
+      - https://plietsch-steuerberatung.de/2025/08/regierung-verstaerkt-kampf-gegen-schwarzarbeit/
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: owner-operator
       text: "The Nagelstudio owner-operator: Shore's German Kosmetik-/Nagelstudio page addresses the studio owner directly ('dein Betrieb', 'dein Unternehmen') for booking, customer records and till software made in Germany (Shore)."

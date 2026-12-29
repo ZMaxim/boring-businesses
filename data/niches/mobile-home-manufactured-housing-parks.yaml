@@ -431,11 +431,19 @@ regions:
       label: unknown
     incumbent_software: "No standalone German mobile-home-park software found; campsite PMS such as Camping.care, CompuSoft, Grondia and CruiseCamp PRO handle Mobilheime, Dauercamper and long-term pitches within Campingplatz software."
     pain_signals:
-    - flags:
+    - text: 'Adjacent category: long-term camping with caravans or mobile homes on campsites (Dauercamping),
+        the closest German equivalent. Guidance from the BVCD camping association (price data as of July 2025)
+        says operators face a planning-law grey zone because sites are zoned for tourism and recreation rather
+        than permanent living, possible breaches of state campsite ordinances (Campingplatzverordnung) that
+        can bring conditions or partial closure, infrastructure such as sanitary facilities and power, water
+        and sewer lines not designed for year-round intensive use, higher maintenance and administration for
+        long-term contracts and individual billing, and reduced flexibility to rotate pitches to short-stay
+        guests in high season.'
+      urls:
+      - https://www.bvcd.org/campingthemen/dauercamping/
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to mobile home / manufactured housing parks was found
-        in free public search; other regions' pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "The Campingplatz/Ferienpark Betreiber (operator-owner), as no standalone German mobile-home-park software exists and Mobilheime sit in campsite PMS: German campsite-software coverage states Betreiber von Campingplätzen und Ferienparks buy these systems, not campers (European Purpose DE)."

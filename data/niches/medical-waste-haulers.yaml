@@ -421,11 +421,16 @@ regions:
       label: unknown
     incumbent_software: "German Entsorgungssoftware such as Insert BMS and tegos enwis) supports waste documentation including electronic proof procedures (generic); no medical-waste-specific operator product was evidenced"
     pain_signals:
-    - text: No German operator complaint specific to medical waste haulers was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: In a customer letter dated 31 March 2025, Rhein-Neckar waste operator AVR GewerbeService GmbH
+        said the skilled-worker shortage hit it especially among professional drivers (Berufskraftfahrer),
+        with an estimated 60,000-80,000 trained drivers missing nationally, while the CO2 surcharge under
+        the BEHG and truck tolls (LKW-Maut) had risen again. From 1 May 2025 it raised recovery costs for
+        clinic-specific waste including nappies and hygiene waste (klinikspezifische Abfälle) by EUR 10 per
+        tonne and logistics charges for clinic-waste containers (Klinikabfälle) by EUR 2 per emptying.
+      urls:
+      - https://avr-gewerbeservice.de/downloads/entsorgung/20250331 Logistik u Verwertung.pdf
       flags:
-      - no-operator-complaint
+      - paraphrase
     buyer:
       role: manager
       text: "Management of the Entsorgungsunternehmen (generic waste, no medical-waste-specific source): tegos enwis reference Bausch GmbH has Geschäftsführer Armin Bausch explaining the decision for the enwis branch solution and its Entsorgungsnachweise documentation (tegos)."

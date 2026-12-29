@@ -430,11 +430,19 @@ regions:
       label: unknown
     incumbent_software: "PoolHealth (German-language pool service app), Klusaro (German pool-maintenance software page), Pool Service Hub (German language option), Shifton Field Service (German pool-service page) and PoolDial (Germany pool-service offering) serve pool service routes in Germany/Europe."
     pain_signals:
-    - flags:
+    - text: 'Adjacent (private-pool builders, dealers and manufacturers in the pool/wellness industry (Schwimmbad-
+        und Wellnessbranche), not recurring pool-service routes alone): Jürgen Koenig, president of the bsw,
+        the Bundesverband der Schwimmbad- und Wellnessbranche in Deutschland, told poolbiz.eu in an interview
+        published 15 September 2026 that planning had become much harder, the market less predictable and
+        more fragmented, competition had intensified with several providers approached at once and every detail
+        questioned and negotiated, DIN standards were a challenge for many companies, and the skilled-worker
+        shortage (Fachkräftemangel) remained a structural problem with qualified personnel still in short
+        supply despite fluctuations in project numbers.'
+      urls:
+      - https://poolbiz.eu/de/bsw-interview-mit-jurgen-konig-poolbranche/
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to pool service routes was found in free public search;
-        other regions' pain was not reused
-      urls: []
     buyer:
       role: owner-operator
       text: "The Inhaber of the small Poolpflegebetrieb: Klusaro's German pool-maintenance software page is built for solo operators/small teams and says Inhaber oder Bürobenutzer keep control while technicians are assigned (Klusaro)."

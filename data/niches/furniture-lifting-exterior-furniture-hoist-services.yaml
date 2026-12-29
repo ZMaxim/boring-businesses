@@ -60,10 +60,17 @@ regions:
       label: unknown
     incumbent_software: "Generic German moving/rental software handling Möbellift jobs (generic, not hoist-specific): ProTakip (Umzugssoftware with Möbellift surcharges), Xlado (German removals dispatch software) and Booqable (rental software with German offering) serve such operators in Germany."
     pain_signals:
-    - text: No German operator complaint specific to furniture-lifting/exterior furniture hoist services
-        was found in free public search; other regions' pain was not reused
-      urls: []
+    - text: 'Adjacent category: furniture-removal and logistics operators (Möbelspedition), not exterior furniture-hoist
+        firms alone. In its written submission for an 11 March 2026 North Rhine-Westphalia transport-committee
+        hearing, VVWL NRW, representing about 1,700 member firms including furniture-removal firms, said more
+        professional drivers retire than enter, citing IRU research that around 45% of professional drivers
+        in Germany are over 55; it also said separating driving licence and basic qualification (Grundqualifikation)
+        creates duplicate structures and successive multi-week processing times, worsening driver shortages
+        (Fahrermangel).'
+      urls:
+      - https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMST18-3476.pdf
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown

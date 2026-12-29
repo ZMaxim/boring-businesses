@@ -434,11 +434,16 @@ regions:
     incumbent_software: German marina/harbour software (Hafenverwaltung) such as ITN Marina Management for
       berths, seasonal contracts, crane and winter storage; other marina tools are generic/international.
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No German operator complaint specific to marinas and boat storage was found in free public search;
-        other regions' pain was not reused
-      urls: []
+    - text: For Berlin and Brandenburg only, a water-tourism study (Wassertourismus) published on 16 January
+        2025, based on a winter-2024 survey of providers including commercial marinas and sports-boat harbours
+        (gewerbliche Marinas/Sportboothäfen), found a severe undersupply of permanent and guest berths (Dauer-
+        und Gastliegeplätze) so many harbours cannot meet rising demand, alongside a massive labour shortage,
+        heavy bureaucracy and complicated permitting procedures. The study was a joint project of the Berlin-Brandenburg
+        chambers of industry and commerce, ADAC, the Bundesverband Wassersportwirtschaft e.V. and others.
+      urls:
+      - https://www.ihk.de/cottbus/wirtschaftsregion/branchen/tourismus/wassertourismus/wirtschaftliche-effekte-des-wassertourismus-berlin-brandenburg2-6597752
+      flags:
+      - paraphrase
     buyer:
       role: association-board
       text: "For German club harbours, the Wassersportverein (sailing/boating club) board: ITN Marina Management's Vereinspaket is made for Wassersportvereine, Segelclubs und Vereinshäfen in Deutschland, bundling member, fee and berth administration, so the club organisation buys it (ITN Marina Management via openPR)."

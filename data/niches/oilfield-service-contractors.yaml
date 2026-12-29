@@ -437,11 +437,18 @@ regions:
       label: unknown
     incumbent_software: "BOHRSICHER (drilling/well-service planning, made/hosted in Germany), Salesforce oilfield services software (German offering) and RigER (oilfield rental/operations, listed on GetApp Deutschland) serve oilfield service contractors in Germany/Europe."
     pain_signals:
-    - flags:
+    - text: 'Adjacent (oil and gas producers, underground-storage operators and service companies in that
+        industry, not oilfield-service contractors alone): in its statement dated 15 August 2025, the Bundesverband
+        Erdgas, Erdöl und Geoenergie e.V. (BVEG) said even a one-to-one transposition of the revised EU Industrial
+        Emissions Directive would bring considerable extra financial expense and additional bureaucracy (Bürokratie),
+        and that the German draft went beyond that at affected companies'' expense; it also warned that demand
+        for experts/auditors for environmental management systems (Umweltmanagementsystem) was already very
+        high and the market could not supply that capacity, or not to the required extent.'
+      urls:
+      - https://bundestagszusammenfasser.de/wp-content/uploads/stellungnahmen/953/ied_2_entwurf_stn_bveg_bf.pdf
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No German operator complaint specific to oilfield service contractors was found in free public
-        search; other regions' pain was not reused
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Germany source naming the software buyer was found in the sources checked"
