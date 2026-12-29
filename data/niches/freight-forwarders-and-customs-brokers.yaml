@@ -238,13 +238,10 @@ regions:
         label: unlabeled
   BR:
     operators:
-      count: null
-      text: 'unknown: no Brazil count limited to international freight forwarders/NVOCCs and customs brokers
-        (agentes de carga / despachantes aduaneiros) was found. Proxy only, not this niche''s count: SINDICOMIS
-        Nacional (Aug 2024) said about 16,000 foreign-trade firms (empresas de comércio exterior) including
-        dispatch commissioners, freight forwarders, cargo intermediaries, logistics and freight firms'
-      source_url: https://sindicomis.com.br/wp-content/uploads/2024/09/Edicao-330.pdf
-      label: unknown
+      count: 9867
+      text: "9,867 formal enterprises in Brazil in 2024 in CNAE class 52.50-8 (activities related to organising cargo transport), per IBGE CEMPRE 2024 (SIDRA table 9418, variable 2585); scope covers freight forwarding/cargo agency (except maritime), customs-broker activities, dispatch commission agents and multimodal transport operators whose main declared activity is in this class, excludes maritime agency (CNAE 52.32-0, where NVOCC-type ocean intermediaries may register), individual micro-entrepreneurs (MEI) and firms declaring another main activity."
+      source_url: https://sidra.ibge.gov.br/tabela/9418
+      label: verified
     incumbent_software: "Logcomex LogDespachante for customs brokers (despachantes aduaneiros), integrated with Portal Único Siscomex for DUIMP, CE Mercante and licences; Portal Único Siscomex itself is the mandatory government system"
     pain_signals:
     - text: Brazilian customs brokers consulted by a vendor described the DUIMP filing as a bottleneck,

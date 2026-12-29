@@ -228,13 +228,10 @@ regions:
         label: unknown
   BR:
     operators:
-      count: null
-      text: 'unknown: no credible Brazil count of driving schools (autoescolas/centros de formação de condutores,
-        CFCs) was found in free public sources; CFCs are accredited state by state by Detrans under CONTRAN/SENATRAN
-        rules, and a recent rule change also allows autonomous instructors outside CFCs, so accredited-centre
-        counts would miss those instructors'
-      source_url: null
-      label: unknown
+      count: 15757
+      text: "15,757 driver-training centres (CFCs, centros de formacao de condutores / autoescolas) in operation in Brazil in 2025, per Feneauto (Federacao Nacional das Autoescolas e Centros de Formacao de Condutores) as reported by Motor Show on 24 August 2025; scope is accredited CFCs nationwide before the 2025/2026 reform ending mandatory driving-school attendance, excluding autonomous instructors authorised under the new model."
+      source_url: https://motorshow.com.br/desmonte-das-autoescolas
+      label: unlabeled
     incumbent_software: iCFC, CFC Produtivo, SysCFC, e-Condutor, CFCWEB and Techvision ERP for autoescolas/CFCs,
       plus AgendaInstrutor for autonomous instructors, evidenced in Portuguese for Brazilian driver training.
     pain_signals:
