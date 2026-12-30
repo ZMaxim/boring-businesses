@@ -340,17 +340,13 @@ regions:
       separating honorarios, mano de obra y materiales (fees, labour and materials). Generic (labelled generic):
       Emplag technical-services software was verified on its opened page but is not turn/flooring-specific.'
     pain_signals:
-    - text: No Argentine operator complaint specific to multifamily unit-turn flooring was found in the
-        sources opened; the closest local evidence is a Córdoba remodeler noting that departamento (apartment)
-        work cost and scheduling are driven by consorcio (building association) rules on horarios de obra,
-        ascensor y retiro de escombros (work hours, lift use and rubble removal) and by old cañerías y tablero
-        (pipes and electrical board) needing replacement.
+    - text: "Paraphrase: CEDU data cited by its president Damián Tabakman put the rise in Argentine private-construction costs at 12% in dollars between October and January; Tabakman and Manuel Valdés of builder CRIBA told El Economista, reported 2026-04-10, that labour is the fastest-rising dollar cost so slower work gets more expensive, some third-party construction has slowed with purchases and contracting paused, and developers cannot pass costs into stagnant sale prices. No Argentine unit-turn flooring contractor voice was found; this is the customer/buyer side (developers/builders) and adjacent scope is new multifamily/private construction, not unit-turn flooring specifically."
       urls:
-      - https://alco-arq.com/inicio/remodelacion-de-departamentos-en-cordoba/
+      - https://eleconomista.com.ar/economia/con-costos-alza-precios-estancados-rentabilidad-construccion-privada-cae-niveles-minimos-n94015
       flags:
-      - no-operator-complaint
       - paraphrase
-      - vendor-seeded
+      - customer-side
+      - no-operator-complaint
     buyer:
       role: business-owner
       text: "For Argentine contractor firms generally (no unit-turn/flooring-specific source found), LG Industrias builds contractor systems around 'el dueño', who sees all jobs, amounts to collect and cash, above jefe de obra and administración (LG Industrias)."

@@ -331,10 +331,11 @@ regions:
       label: unknown
     incumbent_software: "Generic Argentine ventilation/extraction service software (generic, not dryer-vent-specific): Mantenelo (ventilación y extracción cleaning/inspection reports)"
     pain_signals:
-    - text: No Argentine operator complaint specific to Dryer vent cleaning was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase: El Cuartel, an Argentine fire-service publication, wrote on 2026-12-21 about 24-hour hotel laundries with industrial gas dryers that lint in the drum, filter and extraction duct is a leading fire cause, that long, bent extraction ducts often accumulate lint for months with nobody cleaning them, and that saturated filters cut airflow while the burner keeps heating; it urges checking the duct's material, inspection covers and last-cleaning date. No Argentine dryer-vent-cleaning operator or association complaint was found; scope is adjacent commercial/hotel laundry dryers, addressed to firefighters doing preplans, as adjacent fire-service guidance, not a vent-cleaning trade voice."
+      urls:
+      - https://elcuartel.ar/lavanderias-hoteleras-con-secarropas-a-gas-24-horas-que-encontramos-y-como-operar/
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown

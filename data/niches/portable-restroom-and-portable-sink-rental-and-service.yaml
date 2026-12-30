@@ -333,11 +333,12 @@ regions:
       page) and Vectus (baños químicos management, found in search, operating in Uruguay) were evidenced;
       generic rental/route tools are labelled generic.'
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Argentine operator complaint specific to portable restroom & portable sink rental and service
-        was found in free public search; US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase: Diario Resumen reported on 2023-11-21 that the owner of a Villa Rosa (Pilar) firm that manufactures, sells and rents portable chemical toilets reported to police that supposed businessmen using false data and documents had rented 95 portable toilets and three mobile offices on 6-7 November, allegedly for a land subdivision, then offered them for resale on social media; police recovered 85 toilets and two offices from sites in Greater Buenos Aires and Río Negro. The pain is rental-fleet theft/fraud through fake customers."
+      urls:
+      - https://diarioresumen.com.ar/amp/falsos-empresarios-robaron-banos-quimicos-y-los-vendieron-por-redes-sociales/
+      flags:
+      - paraphrase
+      - old
     buyer:
       role: business-owner
       text: "The portable-restroom rental/service company owner decides: TrackBin's Argentine-priced sanitarios portátiles software (ARS monthly plan) covers company drivers, routes, contracts and invoices (TrackBin)."

@@ -347,11 +347,13 @@ regions:
       sus rubros, verificada en su página abierta (generic technical-services platform, labelled as such)
       https://emplag.com/
     pain_signals:
-    - flags:
+    - text: "Paraphrase: Mario Quiroga, presented as a tile setter (colocador/azulejista) from La Matanza with 30 years in the trade, says on the KLARIA bathroom-cleaner sales page (accessed 2026-12-29, undated) that half the times he is called to re-grout (repastinar), the grout is actually sound but dirty inside, and re-grouting a shower costs around ARS 200,000, so customers often seek an expensive restoration they may not need. This is a vendor-seeded testimonial selling a cleaning product, not an independent tile-and-grout restoration operator complaint; scope is bathroom grout/silicone restoration."
+      urls:
+      - https://k-laria.lat.ar/limpieza-hogar
+      flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
-      text: No Argentine operator complaint specific to Tile & grout restoration was found in free public
-        search; US/Canada pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "For Argentine technical-service/construction firms generally (no tile-and-grout-specific source found), Emplag's platform lists construcción among its rubros and targets empresas with técnicos, inventory and AFIP invoicing (Emplag)."

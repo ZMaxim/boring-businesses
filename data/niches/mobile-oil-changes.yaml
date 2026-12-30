@@ -330,10 +330,11 @@ regions:
       not specific to mobile service — with appointments, work orders, next-service reminders by time and
       mileage and ARCA electronic invoicing https://onecar.com.ar/
     pain_signals:
-    - text: No Argentine operator complaint specific to Mobile oil changes was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "In August 2026 Guillermo Urretavizcaya, owner of Lubricentro Spinetto in Santa Rosa, said YPF motor-oil prices had risen about 4% recently after a 6-7% rise roughly six weeks earlier with no clear supplier explanation despite fluctuating crude prices, while customers leaned on card promotions and the shop's 15% cash discount. Scope caveat: adjacent category — a fixed lubricentro, not a mobile oil-change operator; evidence is the video's audio only."
+      urls:
+      - https://www.instagram.com/reel/Dbq8tgHgkLo/
       flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: owner-operator

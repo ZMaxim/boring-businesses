@@ -335,11 +335,12 @@ regions:
       FASTaller — talleres de reparación genérico, incluye electrodomésticos (generic repair workshops,
       including appliances) https://www.reparando.com.ar/index.php'
     pain_signals:
-    - text: No Argentine operator complaint specific to Appliance repair was found in free public search;
-        US/Canada pain was not reused
-      urls: []
+    - text: "Paraphrase: Rosario appliance-repair operators interviewed by La Capital in a report dated 2024-01-29 said scarce imported spare parts are the hardest part of the job: Andrés Volmaro (ACV Lavarropas) said fast repairs are difficult without parts access and a part can cost as much as a new machine, Pablo Messiez (Service Fisherton) had a fridge waiting over a month for a motor he could not obtain, and Messiez also said he quit being an official brand service because payment could take up to six months amid inflation. Scope is white-goods and mixed appliance service in Rosario."
+      urls:
+      - https://www.lacapital.com.ar/negocios/service-tecnico-tiempos-crisis-el-negocio-arreglar-vez-cambiar-n10114940.html
       flags:
-      - no-operator-complaint
+      - paraphrase
+      - old
     buyer:
       role: owner-operator
       text: "The workshop owner decides: TallerOS markets repair-shop software explicitly for electrodomésticos (appliances) workshops in Argentina (peso billing via Mercado Pago) with team roles dueño/técnico/viewer, i.e. the owner holds the top role (TallerOS)."

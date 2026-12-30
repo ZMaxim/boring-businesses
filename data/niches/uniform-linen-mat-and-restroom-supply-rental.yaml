@@ -331,11 +331,13 @@ regions:
       solutions for lavanderías found in search were evidenced; no uniform-rental-specific Argentine system
       was verified, so route/contract tools are generic (labelled generic).'
     pain_signals:
-    - flags:
+    - text: "Paraphrase (adjacent scope: industrial/hospital laundry and workwear, not mat/restroom-supply rental): in a complaint ratified in 2021 and dismissed by Argentina's competition authority in August 2024, the Confederación General Económica and Edgardo Monza of SETEX, a workwear/uniform maker, alleged that industrial laundries linked to the Federación de Cámaras de Lavaderos de Ropa (FEDELARA), which signs the CCT 526/08 laundry agreement, concentrated hospital-laundry tenders, shaped tender specifications (including a 1,200 m2 licensed-plant requirement that knocked SETEX out despite operating capacity), raised rivals' wage costs and bid at predatory prices, while operating costs such as wholesale gas and industrial equipment are dollarised; the authority found no competition problem and archived the case."
+      urls:
+      - https://cndc.produccion.gob.ar/sites/default/files/cndcfiles/cond1748.pdf
+      flags:
+      - paraphrase
+      - old
       - no-operator-complaint
-      text: No Argentine operator complaint specific to uniform, linen, mat & restroom-supply rental was
-        found in free public search; US/Canada pain was not reused
-      urls: []
     buyer:
       role: business-owner
       text: "The laundry business owner decides: LavaSoft (Rosario, Argentina) pitches lavanderías/tintorerías to 'controlá tu negocio' with pedidos, caja, ARCA facturación and a 'Contratar' monthly abono by order volume (LavaSoft/Vitrum)."

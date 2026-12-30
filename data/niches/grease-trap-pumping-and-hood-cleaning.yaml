@@ -346,11 +346,13 @@ regions:
       page; the evidenced incumbent system is the official CABA AGC ELCCA/installations portals for QR registration
       and digital cleaning certificates, plus generic field-service scheduling/invoicing (labelled generic).
     pain_signals:
-    - flags:
+    - text: "Paraphrase (adjacent scope: hood/duct cleaning certification in CABA; grease-trap pumping itself was not covered): Buenos Aires' Agencia Gubernamental de Control (AGC) announced in November 2025 its digital certificate system for cleaning hoods, ducts and related extraction, making the certificate mandatory for every establishment with smoke/gas/vapour extraction, with cleaning every two, three, four or six months depending on the kitchen's extinguishing system; the merchant must register each installation, choose an AGC-registered ELCCA cleaning company, display the QR code visibly and keep the installation accessible for inspection, because grease build-up is a fire risk. No hood-cleaning operator or association complaint was quoted."
+      urls:
+      - https://buenosaires.gob.ar/gcaba_historico/noticias/agc-implementa-un-sistema-para-la-obtencion-del-certificado-de-limpieza-de
+      flags:
+      - paraphrase
+      - customer-side
       - no-operator-complaint
-      text: No Argentine operator complaint specific to grease trap pumping & hood cleaning was found in
-        free public search; US/Canada pain was not reused
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Argentina source naming the software buyer was found in the sources checked"

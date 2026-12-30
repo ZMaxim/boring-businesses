@@ -324,10 +324,17 @@ regions:
       (dadores de carga), logistics operators and carriers — trips, documentation, rates, tracking and billing
       — with no product specific to small freight agencies (agencias de fletes chicas) evidenced https://avancargo.com/
     pain_signals:
-    - text: No Argentine operator complaint specific to Freight brokers (small) was found in free public
-        search; US/Canada pain was not reused
-      urls: []
+    - text: "In September 2026 AAACI (Asociación Argentina de Agentes de Carga Internacional) president Germán Raña told Congress that Argentine international freight agents cannot pay overseas freight before cargo arrival while goods can be paid on shipment, so foreign agents demanding payment at origin and shippers offering cost-and-freight terms cut local SME agents out in favour of multinationals with foreign accounts and credit; the report also cited fewer operations, courier migration and cost pressure at sector level. Scope: Argentine international freight forwarders/agents, an adjacent category to the provincial freight and cargo agencies that are the closest local form of this niche."
+      urls:
+      - https://aaaci.org.ar/fletes-internacionales-la-traba-cambiaria-que-deja-en-desventaja-a-los-operadores-locales/
       flags:
+      - paraphrase
+      - no-operator-complaint
+    - text: "In November 2026 AAACI representative Germán Raña told a national meeting of customs brokers and transport agents in Mar del Plata that operators struggled to obtain container-pickup appointments, faced complications with dangerous cargo and rising forwarder costs, and needed depots to give more predictable times and slots; the article said this would help plan land transport and unit utilisation. Scope: international freight forwarders/agents, an adjacent category to this niche."
+      urls:
+      - https://aaaci.org.ar/advierten-sobre-dificultades-logisticas-que-afectan-la-planificacion-del-comercio-exterior/
+      flags:
+      - paraphrase
       - no-operator-complaint
     buyer:
       role: unknown
