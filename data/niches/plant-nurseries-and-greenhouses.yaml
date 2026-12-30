@@ -506,11 +506,18 @@ regions:
       label: unknown
     incumbent_software: "みどりクラウド, Arsproutクラウド, エアロビート, ハウスナビ・アドバンス, プロファインダークラウド"
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; adjacent (greenhouse/facility-horticulture growers of flowers such as chrysanthemums
+        and tomatoes, not plant nurseries specifically): JA Aichi Minami submitted an emergency request to Tahara City on 15
+        December 2026, reported 16 December 2026, seeking support against fuel, electricity, fertiliser and materials prices
+        staying high, saying reduced government heavy-oil subsidies just as the main heating season began had sharply raised
+        growers'' costs and raised fears of loss-making production and being unable to continue; it put heavy oil at an annual
+        average of ¥110.66/litre last year, ¥139.5/litre currently and a forecast ¥145/litre after the new year, versus the
+        ¥60s-¥80s/litre range, tax-inclusive, in the early Reiwa years.'
+      urls:
+      - https://source.tonichi.net/news/1y2jx2sshl0it808/
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No operator complaint specific to Japanese plant nurseries/greenhouses was found in the sources
-        searched.
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

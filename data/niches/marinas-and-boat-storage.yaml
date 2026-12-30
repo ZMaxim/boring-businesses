@@ -530,12 +530,18 @@ regions:
     incumbent_software: Marine Compass shared-master system (マリンコンパス, moored-boat departure/arrival and
       position management for marinas and mooring facilities)
     pain_signals:
-    - text: MLIT reports marina-type facility capacity shrinking as facilities close while abandoned/unpermitted
-        boats remain, with a mismatch between where boat owners live and where spare mooring capacity exists.
+    - text: 'No operator complaint found; paraphrase (regulator voice, no marina-operator complaint found): Japan''s Ministry
+        of Land, Infrastructure, Transport and Tourism (MLIT), comparing FY2014 with FY2022, reports marina-type facility capacity
+        fell from about 60,000 to 58,000 boats as private-marina capacity shrank, even though about 21,000 berths were spare
+        nationally, because owners want mooring near home and some regions lack capacity, creating a supply-demand mismatch.
+        In MLIT''s FY2021 survey of a public pool of 19 water-area managers, 47% cited difficulty recovering abandoned-boat
+        removal/disposal costs, 42% insufficient removal funds and 42% owners refusing to take removed boats back (multiple-response
+        percentages).'
       urls:
-      - https://www.mlit.go.jp/kowan/content/001733433.pdf
+      - https://www.mlit.go.jp/kowan/content/001628058.pdf
       flags:
       - paraphrase
+      - old
       - no-operator-complaint
     buyer:
       role: business-owner

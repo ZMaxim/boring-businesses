@@ -520,14 +520,17 @@ regions:
       label: unlabeled
     incumbent_software: "Shifton Field Service"
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      - old
-      text: No Japanese operator complaint specific to towing firms was found in the sources checked; the
-        official classification paper discusses statistical categorisation and disaster-response role rather
-        than operator pain.
+    - text: 'In an undated interview on recruitment site 24ROAD, live in December 2026 and referencing October 2026, the president
+        of Japanese road-service/towing firm Torque Co. said labour shortage is serious at his company and across the industry,
+        blaming low public recognition: by his gut feel only about 1 in 10 applicants deliberately set out to do towing work,
+        and past leavers most often cited endless overtime from 24-hour/365-day cover, with a 19:00 finish slipping to 21:00-22:00
+        or past midnight in peak periods if late calls were accepted — a past problem he says has since been mitigated; he also
+        cited population decline shrinking the applicant pool.'
       urls:
-      - https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kijun_13/siryou_2c.pdf
+      - https://24road.jp/roadservice-future/torque/
+      flags:
+      - paraphrase
+      - vendor-seeded
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

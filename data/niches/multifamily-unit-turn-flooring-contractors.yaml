@@ -530,12 +530,21 @@ regions:
     incumbent_software: Generic Japanese construction and renovation management software such as ANDPAD
       and ダンドリワーク; property-management systems on the landlord side.
     pain_signals:
-    - text: No operator complaint found; Japanese restoration-work listings show firms marketing bundled
-        wallpaper, cushion-floor (クッションフロア), fittings and vacant-unit cleaning to tenants, landlords and
-        management companies, indicating the work is sold as a bundle rather than flooring alone.
+    - text: 'No operator complaint found; adjacent category: Japanese apartment restoration/interior contractors handling flooring
+        as part of unit turns, not flooring-only firms. Paraphrase: Tama-based interior firm TRUSTEQ, in an undated post, says
+        move-out peaks concentrate at month-end and fiscal year-end, each property manager imposes different specifications
+        and unit prices, and payment terms beyond 60 days leave subcontractors fronting materials and fuel so cash stays tight
+        across multiple jobs; it also warns that unclear wear-versus-tenant-damage lines for wallpaper and flooring replacement
+        trigger three-way disputes. Restoration operator Ratio Bisou''s analysis published 14 December 2026 of its 6,514 jobs
+        from September 2025 to August 2026 found 84.0% were post-move-out restoration, 29.2% fell in March-May 2026, and April''s
+        701 jobs were 59.7% above November 2025''s 439. Caveat: Ratio Bisou''s denominators are its restoration jobs overall,
+        not flooring-specific jobs.'
       urls:
-      - https://repair.pc-k.co.jp/kabegami-kurosu-osaka/
+      - https://trusteq.tokyo/blog/75628
+      - https://ratio-b.co.jp/move-out-inspection-peak-season/
       flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
     buyer:
       role: business-owner

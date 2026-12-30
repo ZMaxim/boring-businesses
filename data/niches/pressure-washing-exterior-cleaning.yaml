@@ -528,11 +528,18 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; adjacent-category evidence only (Japanese building-maintenance firms, in which exterior/pressure
+        washing sits, not pressure-washing specialists specifically): in the Japan Building Maintenance Association''s 56th
+        survey, run 24 October-5 December 2025 with 1,060 responses from 2,809 member offices and published 8 April 2026, 88.5%
+        cited difficulty recruiting site workers as a business worry (top for the 13th straight year since FY2013), followed
+        by difficulty rejuvenating the site workforce (74.1%) and rising wages squeezing management (67.5%); difficulty securing
+        specialist technicians rose to 47.1%. Caveat: percentages pool the responding member offices/respondents, with no pressure-washing-specialist
+        split.'
+      urls:
+      - https://www.j-bma.or.jp/data/115554
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No Japanese operator complaint specific to pressure-washing firms was found in free public search;
-        other regions' pain was not reused.
-      urls: []
     buyer:
       role: owner-operator
       text: "The exterior-cleaning owner-operator decides: Senkyaku markets its field-service app to Japanese cleaning businesses for scheduling, estimates and invoicing and confirms sole proprietors (個人事業主) can use it, so the small operator is the buyer (Senkyaku)."

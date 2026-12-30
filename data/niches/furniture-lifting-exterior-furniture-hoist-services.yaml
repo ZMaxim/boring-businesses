@@ -675,11 +675,18 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; paraphrase: the Japan Trucking Association''s survey published 31 March 2025 (2,973
+        trucking operators responding 21 November 2024-15 January 2025) found 62.3% short of drivers; among the 1,852 operators
+        reporting a shortage, 31.4% had reduced the work they accept and 36.3% had increased outsourcing to partner firms (multiple-response).
+        Adjacent caveat: exterior furniture hoisting in Japan is an add-on service of moving and trucking firms rather than
+        a standalone counted trade, so this measures the parent operators'' staffing burden, not hoist-only firms. The survey
+        covers trucking operators only, with no hoist-specific split.'
+      urls:
+      - https://jta.or.jp/wp-content/uploads/2025/03/chosa20250331kekka.pdf
+      - https://www.trucknews.biz/article/r040434/
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No operator complaint specific to Japanese furniture-hoist services was found in the sources
-        searched.
-      urls: []
     buyer:
       role: owner-operator
       text: "The small operator/store owner decides and pays: a Japanese marketplace listing by a named store manager/operator offers furniture moving with paid hoisting options, implying the operator uses and pays for the platform."

@@ -514,12 +514,17 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - text: No operator complaint found; a municipal water-supply guideline requires inspection of booster
-        pumps and reduced-pressure backflow preventers at least once a year with a report to the utility,
-        showing the compliance-driven, utility-by-utility nature of the work.
+    - text: 'No operator complaint found; Shibetsu City''s April 2025 water-supply works guideline requires periodic inspection
+        of the direct booster unit including its reduced-pressure backflow preventer at least once within every year, puts management
+        responsibility on the installer, recommends a maintenance contract with a technically specialist manufacturer or similar
+        firm, and warns that neither the city nor its designated contractors can handle an outage from a booster-unit breakdown,
+        so the building manager is informed that they should contact the manufacturer. Caveat: this covers Shibetsu''s direct-booster
+        units only, not backflow testing generally.'
       urls:
-      - https://www.city.niigata.lg.jp/kurashi/jyogesuido/suido/jigyousha/kakusyuyoshiki/k-sekoshishin2024091.files/011_2026.pdf
+      - https://www.city.shibetsu.lg.jp/material/files/group/48/kyuusuisouti202504.pdf
       flags:
+      - paraphrase
+      - customer-side
       - no-operator-complaint
     buyer:
       role: unknown

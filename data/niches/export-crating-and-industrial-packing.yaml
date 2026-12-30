@@ -515,11 +515,17 @@ regions:
       label: unknown
     incumbent_software: "Giho"
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; adjacent voice, not a crating operator: packaging-lumber supplier Orvis Corporation
+        said in its half-year report filed 12 June 2026 (period 1 November 2025 to 30 April 2026) that export-packing movements
+        stayed generally weak amid US trade policy and prolonged stagnation in China, the packing market slumped more than expected,
+        its log consumption fell about 5% year on year (also reflecting the move to a two-day weekend), and maritime transport
+        costs surged; wood-segment sales were ¥3.722 billion (99.2% of the prior year) with operating profit ¥113 million (64.2%).
+        Caveat: the wood segment is broader than export packing alone, so its sales/profit are not a crating-only measure.'
+      urls:
+      - https://orvis.co.jp/wp/wp-content/uploads/2026/06/S100YATS.pdf
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No operator complaint specific to Japanese export-crating/industrial-packing firms was found
-        in the sources searched.
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

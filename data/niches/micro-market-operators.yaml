@@ -515,12 +515,16 @@ regions:
       label: unknown
     incumbent_software: "TOUCH TO GO（TTG-SENSE MICRO）, WelcomID無人店舗, 無人店舗JP, スマートストア, むじんLOCK"
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Japanese operator complaint specific to micro-market operators was found in the sources checked;
-        company releases describe site expansion rather than operator pain.
+    - text: 'No operator complaint found; adjacent category: a large chain retailer''s checkout-free workplace store, not an
+        independent micro-market operator. Paraphrase: Nikkei reported on 25 February 2026 that Aeon subsidiary Daiei had temporarily
+        withdrawn from unattended supermarkets at the end of January 2026, closing the checkout-free store inside NTT Data''s
+        head office in Koto Ward, Tokyo, because heavy system investment and poor convenience made profitability difficult;
+        Nikkei said unattended-store rollout across Japanese retail had stalled for those reasons.'
       urls:
-      - https://www.atpress.ne.jp:443/news/6099458/print
+      - https://www.nikkei.com/nkd/company/article/?ng=DGKKZO94612710U6A220C2TB1000&scode=8267
+      flags:
+      - paraphrase
+      - no-operator-complaint
     buyer:
       role: franchise-hq
       text: "The franchisor's system dominates in Japan: Seven-Eleven Japan's compact in-office/factory stores run on its app-based entry and payment system, with a franchisee who has a franchise contract with Seven-Eleven Japan operating the store under contract to the host site (ITmedia)."

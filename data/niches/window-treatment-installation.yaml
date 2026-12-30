@@ -530,11 +530,19 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; adjacent-category evidence only (a Japanese curtain-shop sales worker coordinating
+        installers, not a standalone window-treatment installer specifically): on 10 October 2024, YUZ, who sells curtains,
+        blinds and roller screens, wrote that ordering and arranging measurement/installation chase them alongside selling,
+        that missed specification and post-order condition checks (part colours, operating method/direction, mounting height,
+        impossible options) draw manufacturer queries and can miss delivery dates, and that scheduling in-house or subcontracted
+        craftspeople is hard with dual-income and elderly households, multi-person high work, changing window counts on the
+        measurement day and removal/disposal time, all squeezed into gaps in the selling day to avoid overtime.'
+      urls:
+      - https://note.com/yuzu_ginger/n/ne12623047448
+      flags:
+      - paraphrase
+      - old
       - no-operator-complaint
-      text: No Japanese operator complaint specific to window-treatment installers was found in free public
-        search; other regions' pain was not reused.
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"
