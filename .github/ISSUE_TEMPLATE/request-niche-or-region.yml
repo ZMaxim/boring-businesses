@@ -1,0 +1,46 @@
+name: Request a niche or region
+description: Suggest a business type or a country/region the catalog doesn't cover yet.
+title: "[request] "
+labels: ["request", "niche-or-region"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you requesting?
+      options:
+        - A new niche (business type)
+        - A new region (country)
+        - An existing niche in a region where it's missing
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The niche or region, e.g. "commercial laundry services" or "Poland".
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong in the catalog?
+      description: >-
+        What makes it a "boring business" — who operates it, who pays,
+        is the revenue recurring? One or two sentences is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you already know of
+      description: >-
+        Optional, but requests with sources move fastest. Every number in
+        the catalog needs a source supporting that exact figure — trade
+        associations, registers, statistics offices and regulator pages
+        are ideal.
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd be willing to help research this

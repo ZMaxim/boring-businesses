@@ -1,0 +1,41 @@
+name: Data correction
+description: A wrong figure, a dead source, or a label that overstates its evidence.
+title: "[correction] "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: >-
+        Niche, region and field — e.g. "marinas-and-boat-storage, DE,
+        operators" — or paste the file path / site link.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - The figure is wrong
+        - The source link is dead
+        - The source doesn't support the figure or label
+        - The figure is out of date
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details
+      description: What does the catalog say, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Correct source
+      description: >-
+        A link supporting the corrected figure. Every number in the
+        catalog needs a source for that exact figure; without one the
+        field becomes "unknown" rather than a guess.

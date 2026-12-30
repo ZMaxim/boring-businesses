@@ -1,0 +1,41 @@
+name: Request a data field
+description: A question about these businesses that the catalog can't answer yet.
+title: "[field request] "
+labels: ["request", "data-field"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What question do you want the catalog to answer?
+      description: >-
+        Phrase it as a question, e.g. "How long until the first customer?"
+        or "What licences does an operator need?"
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: What decision would it help you make?
+      description: >-
+        How would you use the answer — filtering niches, comparing
+        regions, estimating startup cost?
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - All niches, all regions
+        - Specific niches or regions (name them below)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where could this data come from?
+      description: >-
+        Optional. Every number in the catalog needs a source supporting
+        that exact figure, so ideas for primary sources (registers,
+        regulators, associations) help a lot.
