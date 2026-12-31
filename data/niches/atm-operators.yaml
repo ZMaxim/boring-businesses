@@ -58,20 +58,6 @@ regions:
       billing_note: Custom quote
       note: No vendor pricing page found; aggregators report custom ATM program quotes, no standard published
         price. This is processing/managed services, not a conventional software subscription.
-    - product: Prineta
-      plan: Basic standalone ATM purchase (processing included free)
-      price: 2000
-      price_high: 2800
-      currency: USD
-      period: one-time
-      unit: per ATM
-      source_url: https://prineta.com/atms/get-an-atm-installed/atm-purchase/
-      label: verified
-      checked: '2027-01-01'
-      billing_note: Hardware purchase; free transaction processing, no processing contract/monthly minimums;
-        prices updated monthly, quote for accurate price
-      note: 'NOT a software subscription: vendor-published ATM hardware price; upgraded machines up to $7,000.
-        Operator keeps 100% surcharge.'
     - product: Switch Commerce
       plan: ATM processing / terminal management
       price: null

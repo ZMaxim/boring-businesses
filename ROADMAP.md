@@ -10,9 +10,9 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - **Incumbent software pricing, Canada.** What operators actually pay for
   the software they already use — product, plan, price, currency, billing
   period and source, per niche and region. The pricing schema is done and
-  US pricing is in: 114 niches gained structured pricing in the US pass
-  (107 with at least one priced entry, 360 entries in total — 165
-  verified, 83 unlabeled, 112 quote-only recorded as unknown), on top of
+  US pricing is in: 113 niches gained structured pricing in the US pass
+  (105 with at least one priced entry, 357 entries in total — 163
+  verified, 83 unlabeled, 111 quote-only recorded as unknown), on top of
   the 3 niches migrated with the schema. Quote-only ("contact sales")
   pricing is recorded as such, never guessed. Canada is next, then
   Brazil, Argentina, Germany and Japan.
