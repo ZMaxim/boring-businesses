@@ -44,6 +44,52 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/pet-grooming-boarding/1735/
       label: unlabeled
     incumbent_software: "Gingr, PetExec, MoeGo"
+    incumbent_pricing:
+    - product: Gingr
+      plan: Spa to Stay (Enterprise custom)
+      price: 100
+      price_high: 209
+      currency: USD
+      period: month
+      unit: per facility/account
+      source_url: https://bestpetcaresoftware.com/compare/gingr-vs-petexec
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Annual billing: Spa $100, Play $142, Stay $154 with Integrated Payments ($179 without);
+        monthly billing $109/$169/$179 ($209 Stay without Integrated Payments)'
+      note: Vendor pricing page confirms plans start at $100/month with annual subscription, pricing depending
+        on plan, billing frequency and Integrated Payments, Enterprise custom; the full tier ladder above
+        is from December 2026 third-party reads of the vendor pricing page, so the entry is unlabeled.
+    - product: PetExec
+      plan: No current published plans (part of Gingr family)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://bestpetcaresoftware.com/compare/gingr-vs-petexec
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No current vendor base price published; new inquiries steered to Gingr
+      note: PetExec is now part of the Gingr/Togetherwork family and its pricing page is reportedly no longer
+        online. Capterra/third parties report Basic from $105/month and archived November 2024 vendor pricing
+        of $105/$125/$155 plus $200 onboarding, with an Unlimited Texting add-on reported at $19.99/month;
+        these are not current vendor-published prices and are not recorded.
+    - product: MoeGo
+      plan: Mobile grooming Basic to salon Ultimate (Enterprise custom)
+      price: 49
+      price_high: 239
+      currency: USD
+      period: month
+      unit: per van (mobile grooming) / per location (grooming salon)
+      source_url: https://www.moego.pet/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Mobile: Basic $49, Growth $99/van, Ultimate $159/van; Salon: Basic $79, Growth $149/location,
+        Ultimate $239/location'
+      note: 'Vendor pricing views differ by business type: mobile grooming $49-$159/van/month and grooming
+        salon $79-$239/location/month, Enterprise custom. Boarding/daycare/training views reportedly show
+        no plan prices (quote-only).'
     pain_signals:
     - text: Owners report Gingr checkout/reporting bugs, weak support and grooming-scheduling pain
       urls:

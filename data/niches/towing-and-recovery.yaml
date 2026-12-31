@@ -39,6 +39,49 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/automobile-towing/1206/
       label: unlabeled
     incumbent_software: "Towbook, Traxero, VortechPro"
+    incumbent_pricing:
+    - product: Towbook
+      plan: Basic (up to 250 calls/mo)
+      price: 109
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (up to 250 calls/mo)
+      source_url: https://tow.pro/blog/towbook-cost-and-cancel
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed monthly, no contract/setup fee; overage $149 per 1,000 calls; extra company/location
+        $109/mo
+      note: 'Aggregator-sourced citing vendor pricing page (towbook.com/pricing): Basic $109/mo (250 calls),
+        Professional $209 (500), Ultimate+ $319 (1,000), Enterprise $429 (1,500). Plan prices not in retrieved
+        vendor page text, so unlabeled.'
+    - product: Traxero
+      plan: Dispatch Anywhere / TOPS (paid platforms)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://goodlisticle.com/blog/towing-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by fleet size/features; TraxeroGo free for owner-operators
+      note: 'Now Autura (formerly TRAXERO): TraxeroGo free dispatch for owner-operators (motor-club work,
+        processing fees apply); paid Dispatch Anywhere/TOPS custom-quoted. Older aggregator $175/mo Dispatch
+        Anywhere figure not used.'
+    - product: VortechPro
+      plan: Flat plan (5 drivers included)
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (5 drivers included)
+      source_url: https://vortechpro.com/towing-software/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, no contract; +$20/mo per additional driver; 30-day trial
+      note: 'Vendor towing page pricing section: $99/mo includes 5 drivers/techs, all features, no call limits;
+        lacks impound/motor-club/police tools per comparisons.'
     pain_signals:
     - text: Owners report Towbook crashes, vanishing impound vehicles and error messages; others are happy
         with it

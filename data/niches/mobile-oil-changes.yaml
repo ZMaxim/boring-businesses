@@ -47,6 +47,20 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/oil-change-services/1696/
       label: unknown
     incumbent_software: Mobile Service Sync
+    incumbent_pricing:
+    - product: Mobile Service Sync
+      plan: Core to Pro
+      price: 49
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.mobileservicesync.com/ai-info
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no contract; 20% off annual prepay; extra user $29/mo
+      note: Core $49/mo (1 user, 20 jobs/mo), Growth $175/mo (2 users, unlimited jobs), Pro $299/mo (5 users).
+        Card processing 2.9%+$0.30, ACH $0.20/transaction.
     pain_signals:
     - flags:
       - paraphrase

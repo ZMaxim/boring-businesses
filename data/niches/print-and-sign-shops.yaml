@@ -41,6 +41,47 @@ regions:
       source_url: https://data.census.gov/profile/323111_-_Commercial_Printing_%28except_Screen_and_Books%29?codeset=naics%7E323111&g=010XX00US
       label: unlabeled
     incumbent_software: "PACE, PrintSmith Vision, My Print Shop MIS"
+    incumbent_pricing:
+    - product: PACE
+      plan: ePS Pace (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.softforja.com/blog/best-erp-software-for-printing-industry/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by modules/users/implementation
+      note: Now ePS Pace (Print ePS/CAI). Vendor publishes no price; Dec 2026 comparisons confirm quote-only.
+        A third-party $999/user/mo listing is unconfirmed by vendor and not recorded.
+    - product: PrintSmith Vision
+      plan: Quote-based
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.softforja.com/blog/best-erp-software-for-printing-industry/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; modular, subscription or perpetual licence reported
+      note: Vendor publishes no price; Dec 2026 comparisons confirm quote-only, add-ons priced separately.
+        Circulating per-user estimates are not vendor list pricing.
+    - product: My Print Shop MIS
+      plan: Not identified / not yet sold
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.myprintshopai.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No purchasable price found
+      note: No established US product of this exact name found. Closest match, My Print Shop AI, shows only
+        planned launch pricing ($39.99/mo per shop) with enrollment/billing not active, so no price recorded;
+        identity needs confirmation.
     pain_signals:
     - text: Owners call estimating software costly, complex and poorly suited to mixed services
       urls:

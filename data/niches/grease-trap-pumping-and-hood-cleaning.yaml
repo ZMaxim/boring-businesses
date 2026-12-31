@@ -46,6 +46,62 @@ regions:
       source_url: https://greasetraplocator.com/
       label: estimate
     incumbent_software: "Grease trap: ServiceCore, RouteHouse, Tank Track. Hood cleaning: ServiceTrade, HoodOps, MyHoodClean"
+    incumbent_pricing:
+    - product: ServiceCore
+      plan: Grow / Pro (plans start at)
+      price: 200
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (priced by trucks on road)
+      source_url: https://servicecore.com/lp-septic-software/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly subscription, annual contract; one-time implementation fee
+      note: 'Vendor page: plans start at $200/month, exact price by business size/features on demo; Grow and
+        Pro priced per truck on the road, no published top.'
+    - product: RouteHouse
+      plan: Solo to Pro
+      price: 99
+      price_high: 249
+      currency: USD
+      period: month
+      unit: per truck
+      source_url: https://www.routehouse.app/compare/hydro-excavation-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually ($119-$299 month-to-month); $299 one-time setup on monthly plans; unlimited
+        users
+      note: 'Solo $99, Growth $149, Pro $249 per truck/month billed annually; month-to-month $119/$179/$299
+        (grease-trap page: routehouse.app/compare/grease-trap-software). Second trade included free. Demoted
+        to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing page.'
+    - product: ServiceTrade
+      plan: Select / Premium / Enterprise (starting at)
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per technician
+      source_url: https://servicetrade.com/resources/compare/buildops-competitors/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per tech; office users free; suites quoted by team size
+      note: 'Vendor comparison page states starts at $79/tech/month; vendor pricing page (servicetrade.com/pricing)
+        gives no figure and quotes by technician count and suite, so no published top. Demoted to unlabeled:
+        source is a vendor comparison/blog page, not the vendor''s own pricing page.'
+    - product: HoodOps
+      plan: Starter (up to 50 locations) to Scale (up to 300)
+      price: 99
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per account, unlimited users
+      source_url: https://www.gethoodops.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no setup fee; 50% off first year if paid in full by 2027-01-31 (promo
+        excluded)
+      note: Starter $99 (50 locations), Growth $199 (125), Scale $399 (300); >300 locations talk to sales.
     pain_signals:
     - flags:
       - paraphrase

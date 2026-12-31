@@ -43,6 +43,62 @@ regions:
       source_url: https://naicscodes.org/code/812220-cemeteries-and-crematories/
       label: unlabeled
     incumbent_software: "PlotBox, CemSites, CIMS, Pontem"
+    incumbent_pricing:
+    - product: PlotBox
+      plan: Essential / Pro / Enterprise (US)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/702569/423820457414190-pricing-document-2026-05-21-1514.pdf
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: US quote-only
+      note: No US list price found. A UK G-Cloud public-sector rate card exists (GBP 50-150/user/mo + VAT
+        by tier, bolt-ons GBP 1,200-3,000/yr, minimum implementation GBP 4,500 + VAT) but is not US pricing
+        and is not used as the price.
+    - product: CemSites
+      plan: Cemetery platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aeolists.com/blog/best-cemetery-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Implementation fee + monthly fee by quote, sized by cemetery/modules
+      note: Aggregators report no published starting price; public municipal contract figures are contract-specific,
+        not vendor list pricing.
+    - product: CIMS
+      plan: CIMS Core to CIMS Professional (starting prices)
+      price: 1300
+      price_high: 6500
+      currency: USD
+      period: one-time
+      unit: per cemetery
+      source_url: https://www.cimscemeterysoftware.com/products/cims-core/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus annual maintenance $300/yr (Core) to $1,000/yr (Professional); final pricing by cemetery
+        size/records/tier, proposal required
+      note: Core starts $1,300 + $300/yr maintenance; Plus starts $3,500 + $500/yr (https://www.cimscemeterysoftware.com/products/cims-plus/);
+        Professional starts $6,500 + $1,000/yr (https://www.cimscemeterysoftware.com/products/cims-professional/).
+        Not a simple monthly subscription.
+    - product: Pontem
+      plan: Cemetery software
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aeolists.com/blog/best-cemetery-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pricing on request; maintenance subscription required for support
+      note: No published price list found; a $100/mo starting claim in one roundup could not be confirmed
+        and is not used.
     pain_signals:
     - text: 'City clerk on CemSites, Capterra (Feb 2024, about 2.8 years old, 1 star): "We attempted to
         transition to CemSites for a year and finally gave up. The ultimate product that they provided

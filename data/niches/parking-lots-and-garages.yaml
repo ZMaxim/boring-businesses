@@ -37,6 +37,51 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/parking-lots-garages/1739/
       label: unlabeled
     incumbent_software: "Lotably, Parkulo, Parking Breeze"
+    incumbent_pricing:
+    - product: Lotably
+      plan: Starter (Free tier below; Custom quote above)
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, up to 25 lots
+      source_url: https://www.lotably.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month; plus 5% of online payments, daily parking capped at $0.25/session
+      note: 'Vendor pricing: Free $0/month up to 2 lots plus 12% of online payments (daily parking capped
+        at $0.35/session); Starter $99/month up to 25 lots plus 5% (cap $0.25/session); Custom quote for over
+        25 lots, so no published top price. A conditional $39/month applies for each Starter lot over 2 if
+        Stripe cannot accept charges or after notice about more-than-occasional outside payments. USD for
+        US accounts; same numeric amounts in CAD for Canadian accounts.'
+    - product: Parkulo
+      plan: Unlimited (free to lot owners)
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, unlimited lots/sessions
+      source_url: https://www.parkulo.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No setup/hardware fee and 0% of parking rate; revenue from driver/tenant/citation fees
+      note: 'Vendor pricing: Unlimited is $0/month for lot owners with unlimited lots/sessions, so there is
+        no paid owner subscription to record as a top price. Parkulo earns $0.75 per driver payment, $5/month
+        added to monthly permits and 10% of paid citations; card processing is passed to the driver.'
+    - product: Parking Breeze
+      plan: Starter / Professional / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.parkingbreeze.com/terms
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly or annual SaaS tiers per vendor terms; amounts not published
+      note: Vendor terms mention Starter, Professional and Enterprise tiers billed monthly or annually but
+        no amounts were found; the about page says to start a first lot free without a published paid ladder.
+        Fee-engine figures in a vendor case study are configurable examples, not list pricing.
     pain_signals:
     - text: Operators cite unreliable payment apps, rigid booking rules and vendor lock-in
       urls:

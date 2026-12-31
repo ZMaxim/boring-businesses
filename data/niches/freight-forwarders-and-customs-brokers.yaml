@@ -46,6 +46,59 @@ regions:
       source_url: https://naicscodes.org/code/488510-freight-transportation-arrangement/
       label: unlabeled
     incumbent_software: "CargoWise, Magaya, Descartes; customs entry: NetCHB, CBCC, EZ ABI"
+    incumbent_pricing:
+    - product: CargoWise
+      plan: Forwarding Value Pack
+      price: 2.63
+      price_high: 19.95
+      currency: USD
+      period: per-job
+      unit: per shipment
+      source_url: https://www.cargowise.com/cargowise-value-pack/cargowise-value-pack-pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Per-transaction list price (USD)
+      note: 'Per shipment: gateway/transit LCL/LTL/air $2.63 to import FCL/FTL $19.95 (export $8.35-$12.75).
+        Customs Value Pack $3.28-$9.95 per formal procedure is a different unit; optional/minimum fees extra.'
+    - product: Magaya
+      plan: Digital Freight Platform (Supply Chain / Customs Compliance)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.magaya.com/faq/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request
+      note: 'Vendor FAQ: pricing tailored by modules and number of users; contact for quote. No published
+        figure.'
+    - product: Descartes
+      plan: Forwarder TMS / Customs & Compliance (US)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.descartes.com/solutions/broker-and-forwarder-enterprise-systems/forwarder-tms/descartes-vs-cargowise
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request
+      note: No US published price; modular/value-based pricing by operational requirements. EU e-Customs page
+        lists base from EUR 200/month, not used as a US price.
+    - product: NetCHB
+      plan: Descartes NetCHB (CBP ABI software)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.netchb.com
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request
+      note: Vendor site publishes no price; comparison sources describe it as quote-from-vendor. No figure
+        used.
     pain_signals:
     - text: 'Forwarder in r/freightforwarding (May 2025): "Avoid Magaya at all costs, unless you are a
         larger company. They have repeatedly pulled the rug out on empty promises and features." In r/freightforwarding

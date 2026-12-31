@@ -44,6 +44,34 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/couriers-local-delivery-services/1950/
       label: unlabeled
     incumbent_software: "Pigee, Mile1"
+    incumbent_pricing:
+    - product: Pigee
+      plan: Courier software (unverified)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No price verified
+      note: Web search for Pigee pricing failed in this run and was not repeated per tool guidance; no vendor
+        price verified, so nulls rather than an invented figure.
+    - product: Mile1
+      plan: Courier SaaS (quote/unpublished)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.crunchbase.com/organization/mile1-technologies-incorporated
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published subscription price found
+      note: Mile1 is SaaS courier management (dispatch/tracking/portal/invoicing/driver app) per Crunchbase;
+        no vendor subscription price found. Not Mile/milenow.com, whose $49+ Dispatcher pricing is a different
+        product.
     pain_signals:
     - text: Owners say route planners are expensive, especially per-driver pricing
       urls:

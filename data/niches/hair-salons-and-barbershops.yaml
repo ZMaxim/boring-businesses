@@ -41,6 +41,47 @@ regions:
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E812112&g=010XX00US
       label: unlabeled
     incumbent_software: "Vagaro, Square Appointments, GlossGenius"
+    incumbent_pricing:
+    - product: Vagaro
+      plan: Standard (1 calendar included)
+      price: 30
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.vagaro.com/pro/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; $23.99/mo promotional rate for first 6 months excluded; +$10/mo per additional
+        calendar up to 7
+      note: 'Vendor US pricing page: Standard regularly $30/mo; Free-with-processing and Multi-Location custom
+        options excluded from the recorded price.'
+    - product: Square Appointments
+      plan: Plus to Premium (Free tier excluded)
+      price: 49
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/us/en/appointments
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing fees extra
+      note: 'US pricing: Free $0 excluded, Plus $49, Premium $149 per location/mo; custom pricing over $250k/yr
+        processing.'
+    - product: GlossGenius
+      plan: Standard to Platinum
+      price: 24
+      price_high: 148
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://glossgenius.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual billing (monthly billing: Standard $28, Gold $56, Platinum $168); extra locations
+        extra'
+      note: 'Annual-billing equivalents: Standard $24, Gold $48, Platinum $148/mo; processing fees extra.'
     pain_signals:
     - text: Owners say Vagaro's useful features are paid add-ons and new booking fees hurt promotions
       urls:

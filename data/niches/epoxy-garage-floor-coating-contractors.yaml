@@ -44,6 +44,81 @@ regions:
       source_url: https://epoxymatch.com/reports/epoxy-contractors-by-state-2026/
       label: estimate
     incumbent_software: "Jobber, DripJobs, QuoteIQ; coating-specific CoatingOS, Poxy, Coating Business Manager"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: DripJobs
+      plan: Pro to Advanced (1 admin user; Growth custom)
+      price: 97
+      price_high: 147
+      currency: USD
+      period: month
+      unit: account
+      source_url: https://dripjobs.com/epoxy-business-crm
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month.
+      note: Vendor page states Pro $97 and Advanced $147/month.
+    - product: QuoteIQ
+      plan: Essentials (1 user) to Max (20 users)
+      price: 29.99
+      price_high: 699.99
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://myquoteiq.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly billing
+      note: Vendor pricing page lists Essentials to Max plans from $29.99 to $699.99/mo.
+    - product: CoatingOS
+      plan: Single plan, unlimited users, website included
+      price: 278
+      price_high: null
+      currency: USD
+      period: month
+      unit: company
+      source_url: https://www.coatingos.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; texts/calls prepaid credits.
+      note: Vendor homepage.
+    - product: Poxy
+      plan: Starter to Pro (Enterprise from $1,650/mo)
+      price: 169
+      price_high: 799
+      currency: USD
+      period: month
+      unit: company
+      source_url: https://www.trypoxy.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; annual = 11x monthly, onboarding waived on annual.
+      note: 'Vendor site: Starter $169, Growth $349, Pro $799/mo.'
+    - product: Coating Business Manager
+      plan: Starter (2 logins) to Full (10 logins)
+      price: 278
+      price_high: 999
+      currency: USD
+      period: month
+      unit: company
+      source_url: https://coatingbusinessmanager.com/blog/best-crm-for-floor-coating-contractors
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; $200 setup on monthly billing, waived yearly.
+      note: 'Vendor''s own page states its Starter/Full prices. Demoted to unlabeled: source is a vendor comparison/blog
+        page, not the vendor''s own pricing page.'
     pain_signals:
     - text: 'Paraphrase (vendor page): a polyaspartic floor coating company owner who built CoatingOS
         says the generic CRMs his company used did not understand multi-day jobs, material math or crew

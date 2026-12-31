@@ -37,6 +37,49 @@ regions:
       source_url: https://naicscodes.org/code/321920-wood-container-and-pallet-manufacturing/
       label: unlabeled
     incumbent_software: "PalletRight (ScrapRight team), PalletFlow (UK), Pallet Insights (Helioz)"
+    incumbent_pricing:
+    - product: PalletRight
+      plan: Demo-led (no published plans found)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://palletenterprise.com/palletright-brings-purpose-built-software-to-the-pallet-recycling-yard/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo; no published price found
+      note: Pallet-recycling product launched by the ScrapRight team (reported 2026-08-31); trade coverage
+        directs users to schedule a demo/learn more via ScrapRight.com. ScrapRight plan prices in directories
+        are for ScrapRight, not PalletRight, and were not substituted. Not ProCat's unrelated warehouse PalletRight
+        module.
+    - product: PalletFlow
+      plan: Starter to Professional (Enterprise by agreement)
+      price: 99
+      price_high: 199
+      currency: GBP
+      period: month
+      unit: per organisation
+      source_url: https://www.palletflow.co.uk/terms
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly billing in pounds sterling; no annual billing; vendor states it is not VAT-registered
+        so no VAT is added
+      note: 'Vendor terms: Starter £99/month, Professional £199/month, Enterprise priced by agreement; priced
+        per organisation, not per user, seat, pallet or transaction.'
+    - product: Pallet Insights
+      plan: Modular ERP packages (scoped)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://helioztechnologies.com/blog/607/everything-you-need-to-know-about-pallet-insights-erp-comprehensive-faq-guide-for-pallet-industry-professionals
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by package/modules; no public price found
+      note: Helioz Technologies modular ERP for pallet recycling/manufacturing; packages/modules are scoped
+        per customer and third-party profiles describe quote-based pricing. No published price found.
     pain_signals:
     - flags:
       - paraphrase

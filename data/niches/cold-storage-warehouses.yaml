@@ -45,6 +45,70 @@ regions:
       source_url: https://naicscodes.org/code/493120-refrigerated-warehousing-and-storage/
       label: unlabeled
     incumbent_software: "Extensiv, Datex, Made4net; Korber, Infor"
+    incumbent_pricing:
+    - product: Extensiv
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.extensiv.com/3pl-wms
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 3PL Warehouse Manager priced by clients, warehouses, label/API volume with tailored estimate after
+        demo. Published Integration Manager prices are a different product and excluded.
+    - product: Datex
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://datexcorp.com/platform/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'Footprint WMS: no public price/rate card found; vendor-led evaluation/quote.'
+    - product: Made4net
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://made4net.com/third-party-logistics-3pl/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'SCExpert/3PL WMS: no public price found; book demo / request quote. Vendor notes WMS cost varies
+        widely by features, size and deployment.'
+    - product: Korber
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.koerber.com/en/insights-and-events/warehouse-management
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'Korber (Körber) WMS/K.Motion: no public US price found; enterprise quote via vendor.'
+    - product: Infor
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.infor.com/nordics/solutions/scm/warehouse-management-system
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Vendor states Infor WMS pricing is quote-based by warehouses, users, transaction volume and capabilities,
+        plus implementation/integration/training.
     pain_signals:
     - flags:
       - paraphrase

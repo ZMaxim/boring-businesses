@@ -37,6 +37,48 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/medical-waste-disposal-services/4182/
       label: unlabeled
     incumbent_software: "RouteStar, Smart Service, Routeware"
+    incumbent_pricing:
+    - product: RouteStar
+      plan: Small Teams to Enterprise Teams
+      price: 350
+      price_high: 750
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://softwarefinder.com/sales-tools/routestar-solutions
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; onboarding $650 (Small) / $900 (Medium) / $1,500 (Enterprise); annual prepay
+        discount reported
+      note: Aggregator-sourced; vendor pricing page not retrieved. Small Teams $350/mo, Medium $550, Enterprise
+        $750, plus onboarding.
+    - product: Smart Service
+      plan: Standard Subscription (Cloud or Desktop)
+      price: 129
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.smartservice.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Five-user minimum; save 15% annual billing, 30% on 3-year contract; onboarding quoted
+        separately
+      note: Starts $129/user/mo with five-user minimum, same rate Cloud/Desktop; per-user rate drops as team
+        grows (no published top rate, so price_high null). USD excl. tax/onboarding/data conversion.
+    - product: Routeware
+      plan: Routeware Elements / platform (custom quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://routeware.com/get-pricing-for-routeware/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote by fleet size, services and operational needs
+      note: Vendor pricing page is quote-only; pricing depends on fleet size, services and operational needs.
+        No published dollar price.
     pain_signals:
     - text: 'RouteStar admin review on Capterra (Oct 2018, old): "We consistently have to re-route the
         data base which can be frustrating at times, especially on busy mornings"; a 2018 IT admin says

@@ -7,18 +7,21 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Operator pain signals, remaining regions.** Real, sourced operator
-  complaints (not generic market commentary) for every niche. Canada,
-  Brazil, Germany and Argentina are done; Japan and the US remain.
+- **Incumbent software pricing, Canada.** What operators actually pay for
+  the software they already use — product, plan, price, currency, billing
+  period and source, per niche and region. The pricing schema is done and
+  US pricing is in: 114 niches gained structured pricing in the US pass
+  (107 with at least one priced entry, 360 entries in total — 165
+  verified, 83 unlabeled, 112 quote-only recorded as unknown), on top of
+  the 3 niches migrated with the schema. Quote-only ("contact sales")
+  pricing is recorded as such, never guessed. Canada is next, then
+  Brazil, Argentina, Germany and Japan.
 
 ## Next
 
-- **Incumbent software pricing.** What operators actually pay for the
-  software they already use — product, plan, price, currency, billing
-  period and source, per niche and region. Today only 3 of 716 rows
-  carry a price, so willingness to pay is invisible. Quote-only
-  ("contact sales") pricing is recorded as such, never guessed.
-
+- **Incumbent software pricing for Brazil, Argentina, Germany and
+  Japan.** The same structured pass as the US and Canada, in each
+  region's own currency, never copied or converted from another region.
 - **Buyer verification for Canada, Brazil, Argentina, Germany and Japan.**
   The US pass verified who actually buys in 106 of 118 niches; the other
   regions get the same primary-source check.
@@ -51,11 +54,18 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - **New region: Australia.** After the United Kingdom. Same complete
   package: economics, customer acquisition, distribution channels and
   entry barriers.
+
 ## Done recently
 
+- Operator pain signals for all regions (Canada, Brazil, Germany,
+  Argentina, Japan and the US): real, sourced operator complaints, not
+  generic market commentary.
+- Incumbent software pricing schema, plus US pricing (see Now for the
+  counts).
+- SEO basics for the site: sitemap, robots file and the Search Console
+  verification file.
 - Operator counts for all six regions (how many businesses actually
   exist per niche, from primary registers where they exist).
-- Pain signals for Canada, Brazil, Germany and Argentina.
 - US buyer verification (106/118 verified).
 - Searchable site: <https://zmaxim.github.io/boring-businesses/>
 

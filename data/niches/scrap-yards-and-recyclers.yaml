@@ -39,6 +39,48 @@ regions:
       source_url: https://www.recycledmaterials.org/2021-economic-impact-study-shows-immense-value-of-recycling-industry/
       label: unlabeled
     incumbent_software: "ScrapIT, ScrapRight, ScrapDragon"
+    incumbent_pricing:
+    - product: ScrapIT
+      plan: Basic (lowest tier)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.scrapitsoftware.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; priced by package, locations and add-ons
+      note: Vendor pricing page lists Basic/Lite/Professional without prices, quoted per yard; no per-ticket
+        fees. No reliable current aggregator starting price found.
+    - product: ScrapRight
+      plan: iScrapRight (entry compliance package)
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.softwareworld.co/software/scrapright-reviews/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator starting price; vendor now quote-only
+      note: 'Aggregator-sourced. Listings conflict: several list iScrapRight $49/mo, Software Advice $89,
+        SourceForge text from $99/mo; full ScrapRight tiers reported $598-$698/mo. Vendor site now redirects
+        toward ReSpark after acquisition and quotes per location/modules with no per-user/per-ticket fees.'
+    - product: ScrapDragon
+      plan: Starting plan (name not published)
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://sourceforge.net/software/product/Scrap-Dragon/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator starting price; vendor quote-based
+      note: Aggregator-sourced; directories consistently list $99/mo starting price. Vendor pricing is by
+        quote and a competitor comparison claims typical deployments $1,000+/mo, so $99 is an entry figure
+        only.
     pain_signals:
     - text: Yard owners report ScrapRight support issues and camera failures
       urls:

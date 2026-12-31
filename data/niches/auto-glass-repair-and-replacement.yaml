@@ -46,6 +46,74 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/auto-windshield-repair-services/5629/
       label: unlabeled
     incumbent_software: GlasPacLX, eDirectGlass, Omega EDI, GlassBiller, Mitchell Cloud Glass
+    incumbent_pricing:
+    - product: GlasPacLX
+      plan: Auto to Complete
+      price: 70
+      price_high: 85
+      currency: USD
+      period: month
+      unit: per license (one user per license)
+      source_url: https://www.gtsservices.com/pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly subscription, no annual contract; onboarding $599/license
+      note: Auto $70/mo from vendor page (image alt text); Residential $75 and Complete $85/mo from aggregators,
+        hence unlabeled. Mobile $45/additional technician, setup $75/tech; Online Hosting $50/mo per user
+        (vendor).
+    - product: eDirectGlass
+      plan: Pay-Per-Invoice
+      price: 5
+      price_high: null
+      currency: USD
+      period: per-job
+      unit: per invoice
+      source_url: https://www.edirectglass.com/edirectglass_total_shop_management.asp
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Usage-based entry plan
+      note: 'Subscription tiers differ in unit: Essential $89.95/user/mo, Premium $119.95/user/mo (vendor);
+        aggregators also report Premium Plus $149.95/user/mo, EDI $0.50/invoice, LYNX $2.25/assignment.'
+    - product: Omega EDI
+      plan: Repair Only to Enterprise
+      price: 9.95
+      price_high: 39.95
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.aeolists.com/blog/best-auto-glass-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus per-EDI/dispatch usage fees
+      note: Aggregator-sourced; no vendor pricing page found. Repair Only $9.95/user/mo (up to 10 users, +$2.00/accepted
+        EDI), Standard $29.95 (+$1.00/EDI, $2.50/dispatch, $1.00/VIN, $69.95 NAGS license, $0.05/text), Enterprise
+        $39.95 (10-user minimum, lower usage fees, NAGS $59.95).
+    - product: GlassBiller
+      plan: Full platform
+      price: 199
+      price_high: null
+      currency: USD
+      period: month
+      unit: per NAGS user
+      source_url: https://glassbiller.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $19/mo per other non-NAGS user; sales reps/technicians free; $0 EDI fees; first full month
+        free
+      note: Shop Starter is $0/mo with unlimited cash jobs but $20 billing per insurance job (payout fees
+        apply); $199 is lowest full-platform subscription. VIN search $1/search; texting add-on $49/mo.
+    - product: Mitchell Cloud Glass
+      plan: Cloud Glass (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://autosavo.com/blog/best-invoicing-software-for-auto-glass-shops/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote, demo-led
+      note: No published price found; aggregators report custom/quote-only pricing.
     pain_signals:
     - text: 'Paraphrase: a competing vendor''s comparison says shops rarely leave Omega EDI over billing
         failure but over metered costs (per user, per accepted EDI, per dispatch, per VIN lookup, per

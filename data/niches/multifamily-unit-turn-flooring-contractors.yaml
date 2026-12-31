@@ -38,6 +38,47 @@ regions:
       source_url: https://naicscodes.org/code/238330-flooring-contractors/
       label: unknown
     incumbent_software: "Comp-U-Floor (multi-family module), QFloors (multi-family dealers), Turn One; VendoPlanner"
+    incumbent_pricing:
+    - product: Comp-U-Floor
+      plan: ERP / dealer system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://comp-u-floor.com/uncovering-hidden-fees-what-to-know-about-flooring-estimating-software-pricing-plans/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/quote; no published price
+      note: Vendor publishes no software price; sold via demo/quote by features, users and customization.
+        Aggregator estimates ($50/user/mo etc.) are modeled, not vendor-published, so not used.
+    - product: QFloors
+      plan: QFloors core (per user)
+      price: 89
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.qfloors.com/faq/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly payment or prepay first year; one-time setup $1,500, waived on annual prepay
+      note: Starts $89/user/mo depending on users/features; setup fee applies, may be waived for annual subscriptions.
+        Add-ons priced separately; Roomvo bundles are separate packages, not core price.
+    - product: Turn One
+      plan: Standard (all features)
+      price: 150
+      price_high: null
+      currency: USD
+      period: month
+      unit: per office seat
+      source_url: https://getturnone.com/terms/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Two-office-seat minimum ($300/mo) once billing starts; installer/field seats free; seat
+        charge capped at 20 office seats per open branch
+      note: 'Vendor terms: standard price $150/office seat/mo USD before tax, 2-seat minimum, cap $3,000/open
+        branch/mo at standard rate. Free setup with one office seat, no time limit.'
     pain_signals:
     - flags:
       - paraphrase

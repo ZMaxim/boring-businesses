@@ -37,6 +37,45 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/window-washing/6458/
       label: unlabeled
     incumbent_software: "Jobber, Housecall Pro, The Customer Factor"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: The Customer Factor
+      plan: Single flat plan, unlimited users
+      price: 44.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, unlimited employees/sub-users
+      source_url: https://thecustomerfactor.com/faq
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; annual billing also offered
+      note: 'Vendor FAQ: single flat plan $44.95/mo with unlimited users.'
     pain_signals:
     - text: 'Owner review of The Customer Factor (May 2025, 1 star): "Not user friendly. My employees
         were not able to log their hours like I thought they would. Easier to use on a computer but I

@@ -37,6 +37,74 @@ regions:
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E811192
       label: estimate
     incumbent_software: "WashCentral, Rinsed, FlexWash; Everwash, DRB"
+    incumbent_pricing:
+    - product: WashCentral (Micrologic)
+      plan: Per-location platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per location
+      source_url: https://www.gappsy.com/tools/washcentral/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/quote; enterprise/franchise custom
+      note: Aggregators report per-location rate not published; no vendor pricing page found.
+    - product: Rinsed
+      plan: Support Agent to Salespath (last published)
+      price: 449
+      price_high: 900
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.gappsy.com/tools/rinsed/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing equivalents; monthly $499-$999; implementation $499-$599
+      note: 'Aggregator-sourced last-published prices (checked 2026-11-10 by aggregator): Support Agent $449,
+        Car Wash CRM $765 (+4% recurring commission on Rinsed checkouts), Salespath $900/mo/location billed
+        yearly. Vendor pricing page no longer listed prices as checked 2026-12-19, so treat as last-published,
+        not current vendor list.'
+    - product: FlexWash
+      plan: Car wash platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.softwareindex.co/tool/flexwash
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/sales quote
+      note: Aggregators report no published plan pricing and no free tier. Consumer wash membership prices
+        in search results are not operator software pricing.
+    - product: Everwash
+      plan: Membership platform (operator)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.alwtny.com/2026/12/best-software-car-washes-detailing.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Revenue-share; percentage negotiated, not published
+      note: Aggregators report no monthly software fee, free setup, percentage of membership revenue; exact
+        percentage not published (operator forums report roughly 10% of dues + ~$4/new member + card fees,
+        unverified). Consumer membership prices are not operator pricing.
+    - product: DRB Patheon
+      plan: Patheon (Tunnel Base Package + add-ons/hardware)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.softwareindex.co/tool/patheon
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/quote; hardware/services bundled
+      note: Aggregators report DRB does not publish Patheon prices; reported operator figures (~$500/mo/site)
+        are not vendor list prices.
     pain_signals:
     - text: Owners report ~10% membership fees plus card fees, contract lock-in and card-reader downtime
       urls:

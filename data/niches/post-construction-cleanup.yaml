@@ -47,6 +47,32 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/janitorial-services/1496/
       label: unknown
     incumbent_software: Jobber, Workiz
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Workiz
+      plan: Standard / Pro / Ultimate
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.workiz.com/pricing-plans/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; pricing quoted on request/demo
+      note: Vendor pricing page lists Standard/Pro/Ultimate without prices; quote-only, so no price recorded.
     pain_signals:
     - text: 'Paraphrase: the cleaner is last in line - building schedules slip and dates given weeks ahead
         move, punch-list trades return and re-dirty finished rooms, and selling one clean when the builder

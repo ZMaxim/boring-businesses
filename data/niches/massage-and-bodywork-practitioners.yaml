@@ -39,6 +39,34 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/massage-services/6028/
       label: unlabeled
     incumbent_software: "MassageBook, Mangomint"
+    incumbent_pricing:
+    - product: MassageBook
+      plan: Launch to Clinic (standard pricing)
+      price: 29
+      price_high: 99
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://pro.massagebook.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; cancel anytime
+      note: 'Standard rates: Launch $29, Practice $59, Clinic $99/mo (pricing page defaults to AMTA 25%-off
+        view: $21.75/$44.25/$74.25; ABMP 10% off). Launch limits 3 service items and charges 30% on directory
+        new-client referrals; Clinic unlimited staff. Processing 2.6%+$0.15 extra.'
+    - product: Mangomint
+      plan: Single plan (all core features)
+      price: 120
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.mangomint.com/learn/price-changes-2026/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus $10/mo per user; month-to-month, no long-term contract
+      note: 'Simplified pricing from 2026-08-01: $120/mo per location + $10/mo per user. Add-ons: Phone $70/mo
+        per line, Marketing from $30/mo, Payroll $50/mo + $8/worker.'
     pain_signals:
     - text: Therapists say MassageBook charges new-client fees even for their own referrals
       urls:

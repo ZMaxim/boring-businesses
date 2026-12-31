@@ -42,6 +42,47 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/limousine-town-car-services/5622/
       label: unlabeled
     incumbent_software: "Limo Anywhere, LimoFlow, Ridez"
+    incumbent_pricing:
+    - product: Limo Anywhere
+      plan: Core to Black
+      price: 99
+      price_high: 549
+      currency: USD
+      period: month
+      unit: per account plus per-trip fee
+      source_url: https://growyourlimo.com/limo-anywhere-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus $0.25/trip Core, $0.20 Plus/Black within caps; upfront $299/$599/$899
+      note: 'Aggregator reading vendor pricing page Dec 2026: Core $99, Plus $249, Black $549/mo base plus
+        per-trip fees and upfront fees.'
+    - product: LimoFlow
+      plan: Starter to Enterprise
+      price: 75
+      price_high: 349
+      currency: USD
+      period: month
+      unit: per account, unlimited users/drivers/vehicles
+      source_url: https://www.limoflow.com/blog/how-much-does-professional-limo-software-cost-a-2026-pricing-guide/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; annual saves 10%; setup $79-$299 by plan; Enterprise from $349
+      note: 'Vendor guide/pricing: Starter $75, Essential $99.99, Growth $149, PRO $219, Enterprise from $349/mo,
+        booking/inquiry allowances 120-750/mo. Demoted to unlabeled: source is a vendor comparison/blog page,
+        not the vendor''s own pricing page.'
+    - product: Ridez
+      plan: Flat plans (from)
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://cc.la/uptime/ridez.io
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Flat plans, no per-trip fees (vendor meta description via aggregator)
+      note: 'Only source found is an aggregator reproducing vendor site meta description: ''Flat plans from
+        $99 a month, no per-trip fees.'' No plan tiers/top price found.'
     pain_signals:
     - text: Limo Anywhere users report an outdated interface, unresolved bugs and dispatch errors
       urls:

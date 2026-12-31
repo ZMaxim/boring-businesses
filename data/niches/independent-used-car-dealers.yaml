@@ -40,6 +40,45 @@ regions:
       source_url: https://www.useflai.com/blog/how-many-car-dealerships-in-the-us
       label: unlabeled
     incumbent_software: "DealerCenter, Frazer, DealersCloud"
+    incumbent_pricing:
+    - product: DealerCenter
+      plan: DMS module
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per store, unlimited users
+      source_url: https://www.dealervlo.com/blog/dealercenter-pricing-explained
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; other modules priced separately
+      note: 'Aggregator reading vendor pricing page Oct/Dec 2026: DMS $99/mo; BHPH $50, accounting/CRM Plus/website
+        $99, CRM Pro $199/mo are separate modules, not tiers, so price_high null.'
+    - product: Frazer
+      plan: Desktop to Hosted
+      price: 129
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per dealership
+      source_url: https://info.frazer.com/frazer-pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Desktop $129/mo, $387/quarter or $1,299/year plus tax; Hosted from $199/mo; no setup costs
+      note: Vendor pricing page lists Desktop $129/mo and Hosted starting at $199/mo.
+    - product: DealersCloud
+      plan: Core DMS (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership
+      source_url: https://www.dealerscloud.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote per dealership, monthly, unlimited users, no long-term contract
+      note: Vendor pricing page publishes no price list; quote depends on inventory size, listing sites and
+        options, confirmed on a call.
     pain_signals:
     - text: DealerCenter called expensive, slow and clunky (older 2017 thread); Frazer cheaper but with
         recent complaints

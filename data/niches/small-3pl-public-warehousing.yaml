@@ -44,6 +44,63 @@ regions:
       source_url: https://naicscodes.org/code/493110-general-warehousing-and-storage/
       label: unlabeled
     incumbent_software: "Extensiv, ShipHero, Datex; Logiwa, Deposco"
+    incumbent_pricing:
+    - product: Extensiv
+      plan: 3PL Warehouse Manager Basic (starting price)
+      price: 599
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.edutrion.com/blog/best-fulfillment-center-software-for-third-party-logistics
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator starting price; vendor quote-only by warehouses/users/order volume/modules
+      note: Aggregator-sourced (Capterra/G2-derived $599/mo; one guide adds $50/client/mo). Conflicting historical
+        figures $250-$550/mo exist for other products/periods. Vendor example reported $3,000-$6,000/mo at
+        10,000 orders/mo.
+    - product: ShipHero
+      plan: Core (starting price)
+      price: 15000
+      price_high: null
+      currency: USD
+      period: year
+      unit: per account
+      source_url: https://www.shiphero.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 12-month minimum, invoiced monthly; onboarding typically from ~$5,000 one-time; extra
+        shipments/wholesale orders per unit
+      note: 'Vendor pricing page (read Dec 2026): Core starts $15,000/yr incl. DTC shipment allotment (reports
+        conflict 15,000 vs 25,000), 10 store connections, unlimited users/SKUs/warehouses/3PL clients; Growth/Enterprise
+        custom. Vendor calls figures guidance, not a quote.'
+    - product: Datex
+      plan: FootPrint WMS (starting estimate)
+      price: 500
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.itqlick.com/datex-footprint-wms/pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator estimate; vendor quote-only, implementation separate (reported $10,000-$50,000)
+      note: 'Aggregator-sourced estimate: from $500/user/mo, range $500-$2,000/user/mo; other guides estimate
+        $2,500-$8,000/mo total. Vendor publishes no pricing (monthly subscription incl. licensing/hosting/support,
+        quoted by users/complexity/sites), so this may not be a sellable single-user plan.'
+    - product: Logiwa
+      plan: Platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.cysoro.com/blog/best-order-fulfillment-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote by fulfillment/order volume and complexity; unlimited users, no per-seat fees
+      note: Vendor publishes no prices. Aggregator estimates conflict widely (~$200-$1,995/mo, incl. invented-looking
+        plan tables) and are not used as price.
     pain_signals:
     - text: '3PL worker in r/Warehousing (Sep 2025, vendor-heavy thread): "I work at a 3PL in Pennsylvania.
         In an AGM and I fuckin hate extensve. There is so much useless information on the Home Screen."'

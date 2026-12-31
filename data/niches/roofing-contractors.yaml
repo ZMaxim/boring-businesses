@@ -41,6 +41,34 @@ regions:
       source_url: https://data.census.gov/profile/238160_-_Roofing_contractors?codeset=naics%7E238160
       label: unlabeled
     incumbent_software: "AccuLynx, JobNimbus"
+    incumbent_pricing:
+    - product: AccuLynx
+      plan: Pro (lowest current plan)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://roofingsoftwareguide.com/guides/acculynx-pricing/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote per user by team size/features
+      note: Vendor publishes no pricing; Dec 2026 guide reports the $250/mo Essential entry plan was dropped
+        Aug 2026, leaving Pro/Elite by custom quote. Stale $250 figures not recorded.
+    - product: JobNimbus
+      plan: Essentials (up to 3 users)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://wf.jobnimbus.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Personalized quote by plan/users/add-ons; monthly or annual agreements
+      note: Vendor pricing page explicitly does not list prices and directs to a personalized quote. A vendor
+        comparison page stating Essentials starts $299/mo annually conflicts with the pricing page and is
+        not recorded.
     pain_signals:
     - text: Owners call AccuLynx dated, expensive and hard to export from
       urls:

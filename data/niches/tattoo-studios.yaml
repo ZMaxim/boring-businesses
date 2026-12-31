@@ -37,6 +37,47 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/tattoo-artists/4404/
       label: unlabeled
     incumbent_software: "DaySmart Body Art, Keep The Fees, Vagaro"
+    incumbent_pricing:
+    - product: DaySmart Body Art
+      plan: Basic (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 user)
+      source_url: https://www.daysmart.com/bodyart/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; 14-day free trial
+      note: 'Vendor pricing page: Basic $29/mo (1 user), Deluxe $69 (3 users, +$9/additional), Deluxe Growth
+        $149, Premium $199 (6 users), Premium Growth contact.'
+    - product: Keep The Fees
+      plan: Individual (solo/private studio)
+      price: 69.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per studio (solo artist)
+      source_url: https://keepthefees.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed monthly; 30-day trial, cancel with 30 days' notice; payroll optional
+      note: 'Vendor homepage pricing section: Individual $69.99/mo, Mid-sized (3-6 artists) $99.99, Large
+        studio (7+) $129.99; zero-fee/dual pricing included.'
+    - product: Vagaro
+      plan: Standard (1 calendar included)
+      price: 30
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.vagaro.com/pro/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; $23.99/mo promotional rate for first 6 months excluded; +$10/mo per additional
+        calendar up to 7
+      note: 'Vendor US pricing page: Standard regularly $30/mo; Free-with-processing and Multi-Location custom
+        options excluded from the recorded price.'
     pain_signals:
     - text: Owners cite DaySmart crashes, double charges, inaccessible waivers and poor support
       urls:

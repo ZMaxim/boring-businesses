@@ -42,6 +42,46 @@ regions:
       source_url: https://locationlists.com/data/martial-arts-school-list
       label: unlabeled
     incumbent_software: "Jackrabbit, Mindbody, Catomni"
+    incumbent_pricing:
+    - product: Jackrabbit
+      plan: Jackrabbit Class to Enterprise+Plus
+      price: 49
+      price_high: 331
+      currency: USD
+      period: month
+      unit: account, tiered by student count
+      source_url: https://www.jackrabbitclass.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting prices per month; setup/app-store fees extra on some plans
+      note: 'Vendor pricing: Class from $49, Plus from $93, Enterprise $245, Enterprise+Plus $331/mo, tiered
+        by student count.'
+    - product: Mindbody
+      plan: Starter (starting at)
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.mindbodyonline.com/business/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price per month
+      note: Only published US price; Accelerate and Ultimate are quote-based, so no published top. Processing
+        and marketplace fees extra.
+    - product: Catomni
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://catomni.com/legal/billing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Early-access/waitlist product; vendor draft billing terms state plan names/prices/currency/billing
+        cycles not yet stated/to be confirmed. No published price.
     pain_signals:
     - text: Owners say Jackrabbit is unintuitive for families, with complex billing
       urls:

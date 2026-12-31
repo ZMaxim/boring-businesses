@@ -36,6 +36,53 @@ regions:
       source_url: https://www.census.gov/data/datasets/2023/econ/cbp/2023-cbp.html
       label: unlabeled
     incumbent_software: "RevolutionEHR, Eyefinity, Eye Cloud Pro"
+    incumbent_pricing:
+    - product: RevolutionEHR
+      plan: Exam-only/optical-only to Premium
+      price: 319
+      price_high: 830
+      currency: USD
+      period: month
+      unit: not stated on vendor pricing page; fee depends on number of doctors
+      source_url: https://pilotpractice.com/blog/revolutionehr-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly subscription; one-time setup and database conversion fees apply, amounts unpublished;
+        no long-term contract reported
+      note: 'Third-party read of the vendor pricing page, December 2026: exam-only/optical-only locations
+        from $319/month, Core $455, Advanced from $660, Premium from $830. Vendor homepage confirms pricing
+        is based on number of doctors with one-time service/database conversion fees but shows no dollar prices
+        in fetched text.'
+    - product: Eyefinity
+      plan: Eyefinity Encompass Essential to Enhanced (Enterprise varies)
+      price: 340
+      price_high: 758
+      currency: USD
+      period: month
+      unit: per location, one doctor
+      source_url: https://www.eyefinity.com/pricing.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting prices for first year of a one-year contract; EncompassPay required
+      note: 'Vendor pricing page: Encompass Essential starting $340/month, Enhanced starting $758/month, Enterprise
+        pricing varies. Prices apply to one location/one doctor in the first year of a one-year contract and
+        require EncompassPay (reported 2.7% + $0.10/transaction); per-doctor onboarding fee and AMA royalty
+        per account are excluded/unpublished.'
+    - product: Eye Cloud Pro
+      plan: Plans starting price (Doctor/Retail/Pro quoted in demo)
+      price: 259
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://eyecloudpro.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price; one-time setup fee $1,000/location
+      note: 'Vendor pricing page: plans starting at $259/month per location with a $1,000/location one-time
+        setup fee; Eye Cloud Doctor, Retail and Pro plan prices are available during a demo. Aggregator-reported
+        Retail $299 and Pro $379 figures are not published on the vendor page and are not recorded as the
+        top price.'
     pain_signals:
     - text: Owners complain of excess clicks and slow support, especially Eyefinity
       urls:

@@ -36,6 +36,35 @@ regions:
       source_url: https://ebusiness.avma.org/files/productdownloads/002_AVMA_SotPReport25_NoPasswordPRO.pdf
       label: unlabeled
     incumbent_software: "Cornerstone, ezyVet"
+    incumbent_pricing:
+    - product: Cornerstone
+      plan: Cornerstone (server-based, quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://software.idexx.com/products
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote / order-form pricing; no published price
+      note: IDEXX lists Cornerstone as server-based software with demo/learn-more flow and no published price.
+        Aggregators cite conflicting figures (e.g. $399/mo, $549/mo starting), not used as current vendor
+        price.
+    - product: ezyVet
+      plan: ezyVet (all features, starting price)
+      price: 260.5
+      price_high: null
+      currency: USD
+      period: month
+      unit: per practice (starting)
+      source_url: https://www.ezyvet.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; initial 1-year term, auto-renews yearly; implementation/data conversion extra
+      note: 'Vendor pricing page: ''Get started for as little as $260.50 per month''; additional/enterprise
+        pricing on request, so no published top price. Some vendor landing pages state packages starting at
+        $199; main pricing page figure used.'
     pain_signals:
     - text: Owners cite rigid workflows and hard data export in Cornerstone
       urls:

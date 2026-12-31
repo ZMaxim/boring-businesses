@@ -41,6 +41,46 @@ regions:
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics%7E238220
       label: unlabeled
     incumbent_software: "ServiceTitan, Housecall Pro, Jobber"
+    incumbent_pricing:
+    - product: ServiceTitan
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.servicetitan.com/blog/hvac-management-app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; contact vendor/sales for pricing
+      note: Vendor does not publish pricing publicly; customized by company size, users and products after
+        sales consultation, so no price recorded.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
     pain_signals:
     - text: Owners call ServiceTitan expensive, complex and poorly supported
       urls:

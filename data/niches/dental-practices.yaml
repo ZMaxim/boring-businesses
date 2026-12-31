@@ -39,6 +39,59 @@ regions:
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics~621210
       label: verified
     incumbent_software: "Dentrix, Open Dental, Eaglesoft"
+    incumbent_pricing:
+    - product: Dentrix
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.henryschein.com/us-en/Dental/practice-management-software/about-practice-management-software.aspx
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Core Dentrix price not published; contact vendor. Connected Care support is an annual plan with
+        monthly fee, amount not published in sources checked.
+    - product: Ascend by Dentrix
+      plan: Ascend Starter (Ascend by Dentrix)
+      price: 199
+      price_high: null
+      currency: USD
+      period: month
+      unit: practice (<500 patients/year)
+      source_url: https://www.henryscheinone.com/about-us/press-release/ascend-by-dentrix-launches-ascend-starter
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: per month for first year
+      note: Vendor press release, not pricing page, so unlabeled. Distinct cloud Ascend product/package for
+        new practices, not core Dentrix list price.
+    - product: Open Dental
+      plan: Software License and Support (US)
+      price: 199
+      price_high: null
+      currency: USD
+      period: month
+      unit: location/office, up to 3 providers
+      source_url: https://www.opendental.com/site/fees.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Per month, initial 12-month contract; reduced rate after 12 consecutive months
+      note: Self-hosted; $199/mo initially, reduced to $149/mo month-to-month after 12 consecutive months;
+        covers all computers per location up to 3 providers, extra providers/cloud fees additional.
+    - product: Eaglesoft
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.pattersondental.com/cp/software/dental-practice-management-software/eaglesoft
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'Vendor FAQ: Service Club plans include license at no extra cost; for pricing talk to Patterson
+        Software Sales Representative. No dollar price published.'
     pain_signals:
     - text: Dentrix Ascend criticised for cost and disruptive updates; Open Dental liked
       urls:

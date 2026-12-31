@@ -32,6 +32,34 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/water-delivery-services/6571/
       label: unlabeled
     incumbent_software: "Advantage Route, RouteStar"
+    incumbent_pricing:
+    - product: Advantage Route
+      plan: Advantage / Route Manager / ServQuest (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://advantageroute.com/arp-plus
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request; licensing by users/modules
+      note: Vendor product pages list tiers (e.g. Essentials+/Pro+) without prices; aggregators consistently
+        report pricing on request / not provided by vendor.
+    - product: RouteStar
+      plan: Small Teams to Enterprise Teams
+      price: 350
+      price_high: 750
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://softwarefinder.com/sales-tools/routestar-solutions
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; onboarding $650 (Small) / $900 (Medium) / $1,500 (Enterprise); annual prepay
+        discount reported
+      note: Aggregator-sourced; vendor pricing page not retrieved. Small Teams $350/mo, Medium $550, Enterprise
+        $750, plus onboarding.
     pain_signals:
     - text: 'Paraphrase: search summary of Advantage Route reviews reports complaints of slow or clunky
         software, limited automation and costly support; reviews read on the Capterra page were mostly

@@ -40,6 +40,60 @@ regions:
       source_url: https://naicscodes.org/code/238320-painting-and-wall-covering-contractors/
       label: unlabeled
     incumbent_software: "PaintScout, Jobber, Housecall Pro; CompanyCam"
+    incumbent_pricing:
+    - product: PaintScout
+      plan: Sales (Core Platform)
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.paintscout.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing in USD; $119/mo billed monthly; team seats $20/user/mo; Operations add-on
+        $79/mo annual
+      note: 'Vendor pricing page: Sales core $99/mo billed annually ($119 monthly); Operations add-on $79/mo
+        annual ($99 monthly).'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: CompanyCam
+      plan: Core (1 user, 2-user limit)
+      price: 63
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 user included)
+      source_url: https://companycam.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; $79/mo billed monthly; additional users $29/mo annual ($34 monthly)
+      note: 'Vendor pricing page/help: Core $63/mo billed annually ($79 monthly), Crew $119 annual, Scale
+        $249 annual, Enterprise custom.'
     pain_signals:
     - text: 'Solo painting business owner on r/tradepainters (about May 2026): "I''ve tried Paintscout,
         CompanyCam, Sherwin''s Bid calculator and just using my own spreadsheets." and "Paying hundreds

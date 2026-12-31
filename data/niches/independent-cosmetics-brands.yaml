@@ -41,6 +41,20 @@ regions:
       source_url: https://www.fda.gov/cosmetics/registration-listing-cosmetic-product-facilities-and-products
       label: unlabeled
     incumbent_software: "Chemdex (safety assessment)"
+    incumbent_pricing:
+    - product: Chemdex
+      plan: Essential
+      price: 41.67
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.chemdex.ai/plans
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed yearly; 7-day free trial, no credit card; paid plan required after trial
+      note: Brand and Professional $125/user/mo billed yearly ($150 monthly per page FAQ), Studio $208.33/user/mo
+        billed yearly ($250 monthly), Enterprise custom.
     pain_signals:
     - flags:
       - paraphrase

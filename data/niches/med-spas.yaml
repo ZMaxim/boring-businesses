@@ -40,6 +40,46 @@ regions:
       source_url: https://www.americanmedspa.org/news/amspas-2026-medical-spa-state-of-the-industry-report-is-live/
       label: unlabeled
     incumbent_software: "Zenoti, Mangomint, PatientNow"
+    incumbent_pricing:
+    - product: Zenoti
+      plan: Growth / Hypergrowth / Enterprise (custom)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.zenoti.com/medspa-software-lp
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote based on locations and providers
+      note: Vendor lists custom pricing only, based on locations/providers and voice/data consumption; no
+        published dollar price.
+    - product: Mangomint
+      plan: Single plan (all core features)
+      price: 120
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.mangomint.com/learn/price-changes-2026/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus $10/mo per user; month-to-month, no long-term contract
+      note: 'Simplified pricing from 2026-08-01: $120/mo per location + $10/mo per user. Add-ons: Phone $70/mo
+        per line, Marketing from $30/mo, Payroll $50/mo + $8/worker.'
+    - product: PatientNow
+      plan: Standard / Amplify / Catalyst AI
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.patientnow.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pricing tailored to practice; quote in demo
+      note: All three plan cards read 'Pricing tailored to your practice'; quote built on size, locations,
+        plan and add-ons. No published dollar price.
     pain_signals:
     - text: Owners call Zenoti slow to support and click-heavy
       urls:

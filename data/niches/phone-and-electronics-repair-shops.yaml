@@ -42,6 +42,53 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/cell-phone-repair/5802/
       label: unlabeled
     incumbent_software: "RepairDesk, RepairShopr, RepairQ"
+    incumbent_pricing:
+    - product: RepairDesk
+      plan: Essential to Growth (Advanced custom)
+      price: 79
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per store (Essential 5 users; Growth 8 users)
+      source_url: https://openrepairpos.com/blog/repairdesk-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Annual billing: Essential $79, Growth $119 per store/month; quarterly billing reported
+        $99/$149'
+      note: December 2026 third-party read of vendor pricing; a vendor blog comparison confirms Essential
+        $79/store/month and Growth $119/store/month on annual billing but not the quarterly figures, so the
+        full range is unlabeled. Advanced is custom quote.
+    - product: RepairShopr
+      plan: Starter to Big Chain
+      price: 74.99
+      price_high: 189.99
+      currency: USD
+      period: month
+      unit: per account/location (Starter 1 user/location; higher plans 10 users, Big Chain 2+ locations)
+      source_url: https://openrepairpos.com/blog/repairshopr-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Annual billing: Starter $74.99, Repair Shop $164.99, Big Chain $174.99; monthly billing
+        $89.99/$179.99/$189.99'
+      note: Third-party read of the vendor pricing page dated 2026-12-11; Starter is limited to 75 tickets/invoices
+        monthly, higher plans unlimited tickets. Older $59.99/$129.99/$139.99 annual figures appear stale
+        after a price rise. No vendor pricing URL was returned in search, so unlabeled.
+    - product: RepairQ
+      plan: Starter to Professional
+      price: 20
+      price_high: 180
+      currency: USD
+      period: month
+      unit: per location (Starter 1 user; Essential 5 users; Advanced/Professional 10 users)
+      source_url: https://openrepairpos.com/blog/repairq-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Starter $20, Essential $90, Advanced $150, Professional $180 per location/month; optional
+        onboarding $299 or $399
+      note: 'Aggregator-reported ladder: Starter $20/month with 75 tickets/month after an initial unlimited
+        period, Essential $90, Advanced $150, Professional $180 per location/month. Starter add-ons (inventory/custom
+        forms/Qsite) reported at $15/month each and extra users/ticket blocks at $5/month. No vendor pricing
+        page URL was returned, so unlabeled.'
     pain_signals:
     - text: 'Repair shop poster on r/iPhoneTechs, "RepairDesk Sucks" (about Oct 2024, roughly two years
         old): "From their so called integrations to their outdated help center to the awful layout and

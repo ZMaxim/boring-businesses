@@ -41,6 +41,46 @@ regions:
       source_url: https://www.healthandfitness.org/the-u-s-health-and-fitness-industry-is-a-22-4-billion-economic-powerhouse/
       label: unlabeled
     incumbent_software: "Mindbody, Gymdesk, PushPress"
+    incumbent_pricing:
+    - product: Mindbody
+      plan: Starter (starting at)
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.mindbodyonline.com/business/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price per month
+      note: Only published US price; Accelerate and Ultimate are quote-based, so no published top. Processing
+        and marketplace fees extra.
+    - product: Gymdesk
+      plan: Micro Gym (up to 50 members) to Large Gym (151-250)
+      price: 75
+      price_high: 200
+      currency: USD
+      period: month
+      unit: per account, by active members
+      source_url: https://gymdesk.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly with Gymdesk Payments; own processor $100-$240
+      note: 'With Gymdesk Payments: $75/$100/$150/$200 by member band to 250; own processor adds $25-$40;
+        251+ contact us. Extra location $50/mo with Gymdesk Payments.'
+    - product: PushPress
+      plan: Pro to Max
+      price: 159
+      price_high: 229
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.pushpress.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing extra
+      note: Free $0 plan excluded as lowest paid; Pro $159, Max $229 per location, unlimited members/staff;
+        add-ons (Grow $329, branded app $97, Train $79) extra.
     pain_signals:
     - text: Owners say Mindbody raised prices, billing fails and support is poor
       urls:

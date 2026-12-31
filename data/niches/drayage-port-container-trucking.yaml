@@ -47,6 +47,72 @@ regions:
       source_url: https://carriervettingreport.com/cargo/intermodal/
       label: estimate
     incumbent_software: "PortPro, CargoWise (Trinium), tmsez; Profit Tools, Compcare (legacy)"
+    incumbent_pricing:
+    - product: PortPro
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://portpro.io/faq
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Core PortPro TMS price not published; demo/quote by fleet/modules. Published $299-$699/mo figures
+        found are for Embedded Email Inbox + AI add-on promo, not core TMS, so excluded.
+    - product: CargoWise/Trinium
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://cargowise.com/landside/solutions/containers-by-road/drayage-tms
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Trinium TMS (CargoWise Landside) routes to request demo; no list price published. Aggregator starting-price
+        mentions excluded as thin/conflicting.
+    - product: tmsez
+      plan: Standard
+      price: 15
+      price_high: null
+      currency: USD
+      period: month
+      unit: truck/driver
+      source_url: https://www.getapp.ca/software/2344/tms-on-demand
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: per month, $75/month minimum, no contract/setup fee reported
+      note: Aggregator/secondary sources consistently report $15/truck/mo; vendor pricing page not located
+        in search, so unlabeled. EDI add-on extra; confirm truck vs driver unit.
+    - product: Profit Tools
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://doublefast.ai/resources/guides/profit-tools-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'CargoWise Landside Profit Tools TMS: no dollar figure on vendor product page (request demo) and
+        aggregator lists contact vendor; quote-only. Source is secondary summary of vendor page check.'
+    - product: Compcare
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://akta.pro/company-profiles/000cq4m/compcare-services
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: 'Compcare TMS (CargoWise Landside): pricing not publicly disclosed, sales consultation/demo. Source
+        is secondary profile.'
     pain_signals:
     - text: 'In r/drayage "What TMS system is everyone using?" (Nov 2025): "Port Pro - nice dispatch system,
         but falls down and doesn''t live up to the marketing and hype everywhere else"; another operator

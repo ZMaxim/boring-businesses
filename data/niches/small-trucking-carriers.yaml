@@ -42,6 +42,47 @@ regions:
       source_url: https://s4l.io/research/truck-driver-shortage-statistics
       label: unlabeled
     incumbent_software: "TruckingOffice, AscendTMS, Tailwind"
+    incumbent_pricing:
+    - product: TruckingOffice
+      plan: Basic Owner/Operator (1-2 trucks)
+      price: 25
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1-2 trucks)
+      source_url: https://www.truckingoffice.com/tms/transportation-management-system-pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no contract; 30-day free trial
+      note: 'Vendor pricing page: Basic $25/mo (1-2 trucks), $55 (3-7), $90 (8+); Pro $35/$75/$130; Broker
+        $45/mo.'
+    - product: AscendTMS
+      plan: Basic
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.fleetsift.com/reviews/ascendtms
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed monthly, no contract/setup fees; 30-day trial
+      note: 'Aggregator-sourced quoting vendor pricing page (checked Dec 2026): Basic $69, Premium $119, Pro
+        $149 per user/mo; no charge for drivers/trucks/loads. Vendor pricing page itself not retrieved, so
+        unlabeled.'
+    - product: Tailwind
+      plan: Pro
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.getapp.com/transportation-logistics-software/a/tailwind-tms/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; free trial, no upfront fees reported
+      note: 'Aggregator-sourced: Tailwind TMS Pro $99/user/mo, Enterprise $149, Unlimited $199 (now part of
+        CargoWise). Vendor pricing page not retrieved, so unlabeled.'
     pain_signals:
     - text: AscendTMS has slow multi-screen load entry and weak accounting; Tailwind users report slowness
         and poor support

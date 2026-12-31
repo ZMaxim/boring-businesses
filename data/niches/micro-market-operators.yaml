@@ -43,6 +43,61 @@ regions:
       source_url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
       label: unlabeled
     incumbent_software: "365 Retail Markets, Cantaloupe, Nayax; Moneta Market"
+    incumbent_pricing:
+    - product: 365 Retail Markets
+      plan: Micro market kiosk software subscription (reseller-listed)
+      price: 75
+      price_high: 175
+      currency: USD
+      period: month
+      unit: per kiosk/location
+      source_url: https://evending.com/products/365-retail-markets-mm6-micro-market-kiosk?pr_prod_strat=e5_desc&pr_rec_id=cc6a9c044&pr_rec_pid=10205910434113&pr_ref_pid=10205911515457&pr_request_id=cb22ddc4-9486-4b79-bff1-9ff3e956c313-1796294015&pr_seq=uniform
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 7.5% of monthly sales, $75 minimum / $175 maximum (reseller-listed)
+      note: Reseller (eVending) listing only; 365 does not publish micro-market fees on its own site. Subscription
+        7.5% of monthly sales capped $75-$175, card processing 5.95%/transaction, connectivity $10/mo; kiosk
+        hardware extra. 365 acquired Cantaloupe in 2026.
+    - product: Cantaloupe
+      plan: 'Cantaloupe One kits: Card Reader/VMS Starter to Smart Store 600 Single'
+      price: 19.95
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per kit/device
+      source_url: https://www.cantaloupe.com/pricing/cantaloupe-one/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Bundled hardware+software subscription, 36-month contract, $0 upfront (shipping only)
+      note: 'Starting-at prices: Engage/G11 card reader kits and Card Reader+VMS Starter (Seed Cashless+)
+        $19.95/mo; Smart Store 600 Single kit $399/mo; Card Reader+VMS Enterprise (Seed Pro, incl. micro markets)
+        custom price. Cantaloupe owns device during term; month-to-month after month 37.'
+    - product: Nayax
+      plan: Cashless, Operations & Inventory
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per device
+      source_url: https://www.vendingplaybook.com/nayax-vending
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per device; hardware, activation and processing extra
+      note: 'Third-party report of Nayax US shop pricing: $9.99/mo per device. Not verified on a vendor pricing
+        page.'
+    - product: Moneta Market
+      plan: Kiosk / inventory software
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.monetamarket.com/index/privacy
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published pricing found; contact vendor
+      note: No published pricing found on vendor site or aggregators; vendor offers micro-market kiosk/inventory
+        software for unattended retail. Quote-only assumed, not confirmed as a stated quote model.
     pain_signals:
     - text: 'Micro market operator on r/365RetailExperience (about 2025): "I''ve found the billing and
         invoice system with 365/ADM pretty lackluster. Payments aren''t always straightforward, and reconciling

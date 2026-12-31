@@ -37,6 +37,50 @@ regions:
       source_url: https://ncpa.org/newsroom/news-releases/2026/10/04/ncpa-releases-2026-digest-report
       label: unlabeled
     incumbent_software: "PioneerRx, Datascan, Liberty"
+    incumbent_pricing:
+    - product: PioneerRx
+      plan: Pharmacy software (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.pioneerrx.com/pharmacy-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo-based; vendor directs to personalized price via demo
+      note: Aggregator reports conflict (~$500/mo small pharmacy vs Capterra $595-$1,999/mo; onboarding $3,000-$10,000).
+        Competitor Datascan table (Jan 2025) lists Pioneer core $380/mo plus $109/mo mandatory server maintenance;
+        not vendor-published.
+    - product: Datascan
+      plan: Pharmacy Software + Drug Databases + Surescripts DB
+      price: 283
+      price_high: null
+      currency: USD
+      period: month
+      unit: per pharmacy
+      source_url: https://datascanpharmacy.com/pharmacy-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Vendor comparison table prices as of January 2025; POS +$109/mo, switching 7c/claim, e-prescribing
+        13c extra
+      note: 'Vendor table average monthly cost $392 (core+POS, plus switching/e-prescribing); page text also
+        says $332 average and homepage ~$375 average with startup as low as $2,500. Core $283 is lowest vendor-published
+        component, dated Jan 2025. Demoted to unlabeled: source is a vendor comparison/blog page, not the
+        vendor''s own pricing page.'
+    - product: Liberty
+      plan: PharmacyOne (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://libertysoftware.com/enhancing-patient-communication/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; vendor terms reference quote/quote cover letter, no published prices
+      note: Aggregator reports conflict (~$350-$850+/mo by modules). Competitor Datascan table (Jan 2025)
+        lists Liberty $395/mo average; not vendor-published.
     pain_signals:
     - text: Owners cite crashes, inventory errors and near-absent support
       urls:

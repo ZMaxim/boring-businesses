@@ -37,6 +37,47 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/swimming-pool-cleaning-services/4832/
       label: unlabeled
     incumbent_software: "Skimmer, Tadpole, Paythepoolman"
+    incumbent_pricing:
+    - product: Skimmer
+      plan: Getting Started
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (minimum; $1 per serviced location)
+      source_url: https://www.getskimmer.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; first month flat $49, then per serviced location with $49 floor
+      note: 'Vendor pricing page FAQ: $1 or $2 per serviced location/month by package (Getting Started $1,
+        Scaling Up $2); vendor help confirms $49/mo Getting Started floor when no locations serviced.'
+    - product: Tadpole
+      plan: Up to 20 pools
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (up to 20 active pools)
+      source_url: https://tadpolepool.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, no contract or setup fee; 30-day free trial
+      note: 'Vendor pricing: $29/mo up to 20 pools, $50 for 21-50, $90 for 51-100, $0.90/pool over 100; one
+        plan, every feature/tech.'
+    - product: Paythepoolman
+      plan: Base + 1 technician
+      price: 65
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 technician)
+      source_url: https://www.paythepoolman.com/best-pool-service-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly, no contract/activation fee; $50 base + $15/tech, add-ons and card processing
+        extra
+      note: 'Vendor comparison page (hence unlabeled): $65/mo base + one technician, every extra tech $15;
+        vendor homepage states same $50 + $15/tech formula.'
     pain_signals:
     - text: Skimmer users must assign stops then hand-optimise routes; thread was seeded by a competing
         vendor

@@ -37,6 +37,44 @@ regions:
       source_url: https://homeinspectormarketing.co/home-inspection-industry-statistics/
       label: estimate
     incumbent_software: "Spectora, HomeGauge, Palmtech"
+    incumbent_pricing:
+    - product: Spectora
+      plan: Standard (first inspector)
+      price: 109
+      price_high: null
+      currency: USD
+      period: month
+      unit: per inspector (first)
+      source_url: https://www.spectora.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $109/mo or $1,090/yr; additional inspectors $99/mo or $999/yr
+      note: Spectora Advanced add-on $4/inspection. Expired promotional prices excluded.
+    - product: HomeGauge
+      plan: Subscription (after 30-day free trial)
+      price: 89
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.homegauge.com/one/trial/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly after 30-day free trial; no published annual or additional-inspector price found
+      note: Vendor page structured data shows 89 USD; Dec 2026 sources citing vendor pricing page report $89/mo.
+        Optional HomeGauge Protect $11-$22/inspection is separate.
+    - product: Palmtech
+      plan: All features included
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.palmtech.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $50/user/mo billed monthly or $500/user/yr billed annually
+      note: Free trial with 5 published inspections reported.
     pain_signals:
     - text: Spectora users report bugs, laggy mobile and client-facing ads
       urls:

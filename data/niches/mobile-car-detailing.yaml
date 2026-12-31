@@ -42,6 +42,59 @@ regions:
       source_url: https://mobiledetailingcost.com/articles/is-mobile-detailing-oversaturated
       label: unknown
     incumbent_software: "Urable, Jobber, Square Appointments; Acuity, Fieldd"
+    incumbent_pricing:
+    - product: Urable
+      plan: Express to Enterprise
+      price: 70
+      price_high: 220
+      currency: USD
+      period: month
+      unit: per account, unlimited users
+      source_url: https://intercom.help/urable/en/articles/10069762-urable-subscription-plans
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Monthly billing; annual: Express $840, Pro $1,320, Enterprise $2,200/yr'
+      note: Express $70, Pro $120, Enterprise $220/mo (annual equivalents $70/$110/$183/mo). Online booking
+        from Pro. Add-ons e.g. two-way texting/voice $35/mo on Express/Pro, 3D Visualizer $150/mo.
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Square Appointments
+      plan: Plus to Premium (Free tier excluded)
+      price: 49
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/us/en/appointments
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing fees extra
+      note: 'US pricing: Free $0 excluded, Plus $49, Premium $149 per location/mo; custom pricing over $250k/yr
+        processing.'
+    - product: Fieldd
+      plan: Start (10 users) to Pro (30 users)
+      price: 199
+      price_high: 999
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://fieldd.co/llm-info
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no contracts; annual billing 3 months free
+      note: 'Vendor-stated Dec 2026 plans: Start $199/mo (10 users), Scale $299/mo (30 users), Pro $999/mo
+        (30 users). fielddPAY card-not-present 2.9%.'
     pain_signals:
     - text: 'Detailing business on Google Play, reviewing the Urable app (Nov 2026): "Way to many updates
         and everytime after and update I have trouble logging in and have to reset my password."'

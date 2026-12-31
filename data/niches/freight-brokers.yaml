@@ -36,6 +36,47 @@ regions:
       source_url: https://ai.fmcsa.dot.gov/RegistrationStatistics
       label: unlabeled
     incumbent_software: "Rose Rocket, Turvo, Revenova"
+    incumbent_pricing:
+    - product: Rose Rocket
+      plan: Full Service Platform (starting at)
+      price: 2080
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://marketing.roserocket.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting monthly price; Enterprise custom
+      note: 'Vendor pricing page: Full Service Platform starting at $2,080/month, unlimited users; Enterprise
+        custom pricing, so no published top.'
+    - product: Turvo
+      plan: Turvo TMS (starting at)
+      price: 5000
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://turvo.com/articles/best-tms-for-freight-brokers/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Starting monthly price; Enterprise on request
+      note: 'Vendor page lists TMS starting at $5,000/month and Enterprise available upon request; no published
+        top. Demoted to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing
+        page.'
+    - product: Revenova
+      plan: Revenova TMS / Launchpad
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://revenova.com/about/faqs/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request
+      note: No published price found on vendor site; demo/quote route. Vendor FAQ gives generic TMS market
+        ranges, not Revenova's own price, so not used.
     pain_signals:
     - text: Small brokers call TMS tools complex, buggy and slow to add features; Rose Rocket criticised
         for per-record pricing

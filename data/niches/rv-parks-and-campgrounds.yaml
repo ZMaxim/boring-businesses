@@ -42,6 +42,49 @@ regions:
       source_url: https://www.rvia.org/system/files/media/file/RVIA%20Campground%20Industry%20Market%20Analysis.pdf
       label: unlabeled
     incumbent_software: "Campspot, RoverPass, Bonfire"
+    incumbent_pricing:
+    - product: Campspot
+      plan: Growth (guest-paid booking fee)
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: per online/offline reservation (park-paid)
+      source_url: https://www.cysoro.com/blog/best-rv-park-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: No park subscription/setup fee reported; 3% online booking fee paid by guest; marketplace
+        commission reported 10%
+      note: 'Aggregator read of vendor pricing (Nov 2026): $0 per reservation for the park plus 3% guest-paid
+        online booking fee. Fetched vendor pricing page gives no amounts; older/other-contract $2-$3 per-booking
+        figures conflict, and final fees sit in the order form.'
+    - product: RoverPass
+      plan: Small parks
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per park (monthly minimum)
+      source_url: https://software.roverpass.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $3.50/reservation credited toward $99/mo minimum (greater of the two); park or camper
+        can pay fee
+      note: 'Vendor pricing page: small parks $99/mo minimum with $3.50/reservation counting toward it; medium
+        parks $3.50/reservation, monthly fee waived; large custom from $1.50/reservation.'
+    - product: Bonfire
+      plan: Standard
+      price: 150
+      price_high: null
+      currency: USD
+      period: month
+      unit: per park/account
+      source_url: https://www.getapp.com/hospitality-travel-software/a/bonfire-1/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly subscription; Plus reported $3,500 one-time
+      note: 'Aggregator listing (GetApp, updated Dec 2026): Standard $150/mo. Another Dec 2026 comparison
+        reports $2,000/yr core ($3,000 with POS), so figure is unconfirmed; no vendor pricing page found.'
     pain_signals:
     - text: Owners report Bonfire dropping guest data, weak mobile, and lock-out after processor changes
       urls:

@@ -42,6 +42,52 @@ regions:
       source_url: https://aspe.hhs.gov/sites/default/files/documents/70599722d07e3af8c73864069de2b67f/Head%20Start%20and%20State%20Licensing_Final.pdf
       label: unlabeled
     incumbent_software: "Brightwheel, Procare, Playground"
+    incumbent_pricing:
+    - product: Brightwheel
+      plan: Premium / paid plans (free Basic for very small programs)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per child (quote-based)
+      source_url: https://www.wplegible.com/blog/best-child-care-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Customized quote by enrollment/capacity/locations; pricing page is a request-pricing form
+      note: Vendor does not publish paid pricing. Free plan reported for 1 staff member / fewer than 20 students.
+        Operator-reported paid figures conflict (base ~$15-$30 + $2-$3/child/mo vs totals ~$100/mo small program,
+        $150-$400+/mo full centre) and are not used as prices. Payment processing reported ~2.9% + $0.30/transaction,
+        separate.
+    - product: Procare
+      plan: Home (family child care); centre platform quote-based
+      price: 25
+      price_high: null
+      currency: USD
+      period: month
+      unit: per program (Home plan)
+      source_url: https://www.wplegible.com/blog/best-child-care-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Home plan published price; centre/multi-site pricing by quote, modules separate
+      note: 'Aggregator-sourced: Home $25/mo is the only published figure; centre pricing quote-based with
+        operator reports from ~$60-$150+/mo floor (conflicting, not used). No per-child charges/setup fees/contracts
+        reported; Tuition Express processing rates come on the quote. Note: Procare acquired Playground in
+        September 2026 (reported).'
+    - product: Playground
+      plan: Flat per-student plan
+      price: 2
+      price_high: null
+      currency: USD
+      period: month
+      unit: per student
+      source_url: https://www.edutrion.com/blog/best-childcare-software-for-flexible-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Flat rate, no contract, no setup fee reported; payroll add-on from $40/mo + $10/employee/mo;
+        processing ~2.9% + $0.30/transaction
+      note: 'Aggregator-sourced (checked Dec 2026): $2.00/student/mo flat. Vendor pricing page reportedly
+        now routes to a demo funnel after Procare''s September 2026 acquisition of Playground, so confirm
+        rate in writing.'
     pain_signals:
     - text: Owners report Procare outages and billing/support issues; Brightwheel pushy sales and painful
         migration

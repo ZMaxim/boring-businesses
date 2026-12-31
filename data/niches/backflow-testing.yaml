@@ -45,6 +45,61 @@ regions:
       source_url: https://backflownear.com/
       label: estimate
     incumbent_software: "Syncta, BSI Online (utility filing portal), Inspect Point, Clevra"
+    incumbent_pricing:
+    - product: Syncta
+      plan: Per Test (minimum) to Unlimited (annual)
+      price: 25
+      price_high: 549
+      currency: USD
+      period: month
+      unit: 'per account (structures differ: per-test / per-tester / unlimited)'
+      source_url: https://help.syncta.com/en/articles/379405-general-billing-information
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Per Test: $25/mo minimum, first 5 tests free, then $4.95/test; Unlimited $549/mo billed
+        annually ($649 monthly)'
+      note: 'Mixed sourcing, hence unlabeled: vendor help confirms Per Tester $99/tester/mo billed annually
+        ($125 monthly), Unlimited $549/$649, and $4.95/test above five free; $25 Per Test minimum from aggregators.
+        Plans: https://help.syncta.com/en/articles/2842141-syncta-s-plans'
+    - product: BSI Online
+      plan: Purveyor portal / tester filing
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://getprobatus.com/backflow-purveyors/portals/bsi-online
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No standard vendor list price; filing fee set by purveyor/water system
+      note: Tester filing fees vary by water system (reported examples $12.95-$35.95/report); public-contract
+        purveyor packages reported $495-$1,995/yr plus per-report fees, but these are contract-specific, not
+        a vendor list price.
+    - product: Inspect Point
+      plan: Silver / Gold / Platinum
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.inspectpoint.com/resources/articles/how-inspect-point-pricing-works
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote by plan, technicians, trades
+      note: Vendor explicitly does not publish a price list. Starts at 3 technicians (1-2 with 400+ inspections/year);
+        enterprise/custom for 15+ technicians/multi-branch.
+    - product: Clevra
+      plan: Pro (up to 5 seats) to Business (up to 15 seats)
+      price: 39
+      price_high: 79
+      currency: USD
+      period: month
+      unit: per company (flat, seat caps by plan)
+      source_url: https://clevra.ai/industries/backflow-testing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing equivalents; monthly $49 Pro / $99 Business; no per-user or setup fees
+      note: 'Free tier $0 (1 seat); Custom unlimited seats priced on request. Vendor pricing page: https://clevra.ai/pricing'
     pain_signals:
     - text: 'Owner/tester on Syncta, Capterra (Jan 2023, old, 1 star): "Syncta has lost data, botched
         1000''s of test dates, has crashed for days at a time, is clumsy and at times very slow." Owner

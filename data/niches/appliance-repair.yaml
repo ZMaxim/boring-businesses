@@ -39,6 +39,46 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/appliance-repair/1710/
       label: unlabeled
     incumbent_software: "Workiz, ServiceWorks, Rossware"
+    incumbent_pricing:
+    - product: Workiz
+      plan: Standard / Pro / Ultimate
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.workiz.com/pricing-plans/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; pricing quoted on request/demo
+      note: Vendor pricing page lists Standard/Pro/Ultimate without prices; quote-only, so no price recorded.
+    - product: ServiceWorks
+      plan: Core platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://service.works/pricing.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/snapshot-based; required onboarding plan
+      note: Vendor says pricing is built around operation/team/warranty/dispatch/parts/office workload; no
+        single published generic price. Separate API tiers ($150-$4,500) are not core software pricing.
+    - product: Rossware ServiceDesk
+      plan: ServiceDesk core (non-legacy)
+      price: 199
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.rossware.com/pricing-schedule-2026
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly subscription; add-ons extra
+      note: 'Add-ons: SD-Mobile $32/user/mo, DispatchLinks $29/mo/integration, SD-RevenueBuilder $49/mo, SD-Dealer
+        $49/mo, SmartParts $35/mo, AHSU $10/mo, Legacy Support $89/mo. Server hosting tiers $299-$1,499/mo
+        are separate from core software price.'
     pain_signals:
     - text: Owners call ServiceWorks expensive and hard to onboard; Rossware costly and hard to learn
       urls:
