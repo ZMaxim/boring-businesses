@@ -39,14 +39,22 @@ regions:
       label: unknown
     incumbent_software: "Comp-U-Floor (multi-family module), QFloors (multi-family dealers), Turn One; VendoPlanner"
     pain_signals:
-    - text: 'No multifamily-specific complaint found. General flooring businesses: flooring business in
-        r/Flooring (Apr 2026) on QFloors: "it was the worst decision we ever made for our company." and
-        on onboarding "Getting an email response from them was absolutely impossible"'
-      urls:
-      - https://www.reddit.com/r/Flooring/comments/1srtuag/qfloors_software/
-      flags:
-      - vendor-seeded
+    - flags:
+      - paraphrase
       - no-operator-complaint
+      text: 'Paraphrase (FloorDaily/Floor Focus Multifamily Report, May 2025, FEI Group and Houston
+        multifamily new-construction flooring subcontractor TCC Multifamily Interiors — adjacent to
+        unit-turn flooring, not a turn contractor): the article states, unattributed, that on the
+        remodel-turn side LVT has been a negative for flooring contractors because multifamily developers
+        are no longer turning the flooring between each tenant and damage often needs only
+        lift-and-replacement of a few planks rather than a full rip-out; FEI''s Graham Howerton said high
+        rents and rates keep people from moving out of apartments, the article adds that fewer relays
+        negatively impact flooring contractors who focus on such work, and FEI also said there is not enough
+        labor to do the work currently available. The article''s adjacent new-construction illustration was
+        hypothetical: a contractor contracted at $1 per square foot for LVT whose material rises to $1.25
+        per square foot before installation months later, cutting margins.'
+      urls:
+      - https://www.floordaily.com/floorfocus/multifamily-report-2025-the-multifamily-market-has-settled-back-to-a-less-aggressive-pace/
     buyer:
       role: business-owner
       text: "The flooring contractor decides: Comp-U-Floor's multifamily module is for flooring contractors/service providers handling apartment flooring replacement; property managers are portal order submitters, not the software buyer."

@@ -46,14 +46,22 @@ regions:
       label: unlabeled
     incumbent_software: "Extensiv, Datex, Made4net; Korber, Infor"
     pain_signals:
-    - text: 'Paraphrase (industry explainer, not operator voice): very small cold stores still use spreadsheets
-        or basic software but struggle with lot traceability, billing accuracy and customer reporting.
-        No operator complaint found'
-      urls:
-      - https://www.howindustrieswork.com/cold-chain/relationships/cold-chain-software-regional-cold-storage-operators
-      flags:
+    - flags:
       - paraphrase
-      - no-operator-complaint
+      text: 'Paraphrase: the Global Cold Chain Alliance (GCCA), the cold-chain industry association whose
+        members include refrigerated-warehouse operators, wrote on 14 October 2025 that the EPA''s 2024
+        Technology Transition Rule classified industrial-scale cold storage alongside domestic refrigerators
+        with a refrigerant cap of either 150 or 300 GWP depending on system gas volume, while other
+        industrial refrigeration processes got a more workable 700 GWP limit and longer compliance period, a
+        regulatory double standard it said limits cold-store design-build options and disadvantages
+        operators; GCCA also said members face poorly informed local officials resisting permits for
+        natural-refrigerant facilities. Its commissioned Cold Chain Index dated 27 March 2025 used FY2022
+        North American refrigerated-warehouse cost shares of labor 40%, rent/lease 39% and electric power
+        9%, and modelled Q4 2024 versus Q4 2023 expense growth from official/proxy series at 4.69% overall,
+        rent up 5.55%, labor up 4.59% and electricity up 2.30% nationwide.'
+      urls:
+      - https://www.sdcexec.com/home/article/22950681/global-cold-chain-alliance-gcca-design-with-the-right-refrigerant-for-the-job
+      - https://www.gcca.org/wp-content/uploads/2025/03/Cold-Chain-Index-Q4.2024.pdf
     buyer:
       role: manager
       text: 'A Royal 4 Systems case study shows the general manager vetting and choosing warehouse software: Jim Warren, General Manager of Claxton Cold Storage in Claxton, Georgia, was instrumental in vetting available systems and the eventual choice of the WISE WMS 3PL system.'

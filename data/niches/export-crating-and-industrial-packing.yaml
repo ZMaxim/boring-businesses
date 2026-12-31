@@ -43,13 +43,15 @@ regions:
       label: unlabeled
     incumbent_software: "Crate Pro, Easy Crate Software"
     pain_signals:
-    - text: No operator complaint or workaround found; only crate design and costing software vendor pages
-      urls:
-      - https://cratepro.com/
-      flags:
+    - flags:
       - paraphrase
-      - vendor-seeded
-      - no-operator-complaint
+      text: 'Paraphrase (third-person profile): Ed Pinson, founder and CEO of CWF Crating & Logistics LLC, a
+        South Carolina crating company that assists businesses in shipping products internationally,
+        identified tariffs imposed on other countries as a significant challenge in a profile published 16
+        October 2026, noting they have slowed international shipping; the profile gave no quantified impact
+        on CWF.'
+      urls:
+      - https://scbiz.com/south-carolina-500/manufacturing/ed-pinson-2/?page=2
     buyer:
       role: business-owner
       text: "The crating company owner buys crate-design software; Pallet Enterprise reports Ron Johnson purchased CW Products, searched for crate-design software and implemented Crate Pro at the company."

@@ -47,16 +47,19 @@ regions:
       label: estimate
     incumbent_software: "Grease trap: ServiceCore, RouteHouse, Tank Track. Hood cleaning: ServiceTrade, HoodOps, MyHoodClean"
     pain_signals:
-    - text: 'Grease trap pumping company on r/Airtable (2023, old thread): "We currently schedule by manually
-        creating routes for technicians on a spreadsheet. The routes are scheduled through an access database";
-        customer records split across three Access databases and QuickBooks Desktop, and "our systems
-        are stuck in the 90''s".'
-      urls:
-      - https://www.reddit.com/r/Airtable/comments/1cdog9v/airtable_to_replace_access_database_for_scheduling/
-      flags:
-      - old
+    - flags:
+      - paraphrase
       - vendor-seeded
       - no-operator-complaint
+      text: 'Paraphrase, vendor/franchisor-seeded, hood-cleaning side only: Kitchen Guard''s own blog wrote
+        on 16 September 2026 that before 2018 its annual technician turnover ran between 300 and 600
+        percent, cycling a location''s entire crew three to six times in a bad year, before a 2018 training
+        and compensation rebuild brought turnover to 12 percent within a year. Caveat: Kitchen Guard is now
+        a franchisor, so this is franchisor marketing rather than a current location operator complaint; it
+        covers the hood/exhaust-cleaning half of the niche, not grease-trap pumping, and the turnover pain
+        itself is pre-2018 and described as resolved.'
+      urls:
+      - https://kitchenguard.com/blog/kitchen-guard-technician-training-ikeca-feature/
     buyer:
       role: business-owner
       text: 'The business owner decides: ServiceCore''s Grease Busters story quotes the operator saying ''Top reasons that I chose ServiceCore for my business, Grease Busters'' and describing hesitation ''like any business owner'' before choosing it as staff and customer volume scaled.'

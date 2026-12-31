@@ -44,14 +44,19 @@ regions:
       label: unlabeled
     incumbent_software: "Spira ORP, FieldCap, Enverus"
     pain_signals:
-    - text: No clear owner complaint found; Spira ORP reviews on Capterra (10 reviews, 4.6) are mostly
-        positive
-      urls:
-      - https://www.capterra.com/p/144491/Spira-Field-Intelligence/
-      flags:
+    - flags:
       - paraphrase
-      - no-operator-complaint
-      - mostly-positive
+      text: 'Paraphrase (Dallas Fed Energy Survey, second quarter 2025, released 2025-07-02, responses
+        collected 2025-06-18 to 2025-06-26 from 45 oilfield services firms in the Eleventh District — Texas,
+        northern Louisiana and southern New Mexico): oilfield services firms reported input costs rising
+        slightly faster, with the input cost index increasing from 30.9 to 40.0, while the operating margin
+        index fell from -21.5 to -33.4, indicating margins compressed at a faster rate, the
+        prices-received-for-services index turned negative, falling from 7.1 to -17.7, and the equipment
+        utilization index was relatively unchanged at -4.6; these are diffusion indices (share reporting an
+        increase minus share reporting a decrease versus the prior quarter), not percentage changes in
+        costs, margins or prices.'
+      urls:
+      - https://www.dallasfed.org/research/surveys/des/2025/2502
     buyer:
       role: business-owner
       text: 'Axon Software''s Diamond Tank Rental case study from Odessa, Texas says a manager researched Axon, but the company''s owner prompted revisiting it and going with the software before purchase.'
