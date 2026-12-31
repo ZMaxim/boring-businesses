@@ -365,7 +365,10 @@ def check_pricing(path, pricing, where):
             day = None
         if day is None:
             err(path, f"{ew}.checked must be a YYYY-MM-DD date")
-        elif day > datetime.date.today():
+        elif day > (datetime.datetime.now(datetime.timezone.utc)
+                    + datetime.timedelta(hours=14)).date():
+            # UTC+14 is the furthest-ahead timezone, so this is the latest
+            # calendar date anywhere; a local date must not fail UTC CI.
             err(path, f"{ew}.checked is in the future")
         if e.get("label") == "unknown":
             if price is not None:
