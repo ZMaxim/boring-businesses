@@ -41,6 +41,47 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/cooking-oil-recycling/5810/
       label: unlabeled
     incumbent_software: "Route Simplified (Reiter), GreasePro USA, DynoRoute"
+    incumbent_pricing:
+    - product: Route Simplified
+      plan: Local (up to 500 accounts)
+      price: 100
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account base + $1 per UCO account (up to 500 accounts)
+      source_url: https://dynoroute.com/used-cooking-oil-software/blog/best-used-cooking-oil-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus per-account fee; one-month trial; cancel on 30 days' written notice
+      note: 'Comparison-sourced citing vendor pages: Local $100/mo + $1/account (up to 500), Metro $350 +
+        $0.50 (up to 2,000), Regional $850 + $0.25; sub-100-client starter package by enquiry. Vendor site
+        now also brands product Gantry Ops (formerly Route Simplified).'
+    - product: GreasePro USA
+      plan: Flat plan (all features)
+      price: 399
+      price_high: null
+      currency: USD
+      period: month
+      unit: per company (flat; no per-truck/driver/stop fees)
+      source_url: https://greaseprousa.com/alternatives/route4me-alternative
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly flat; 60-day free trial
+      note: 'Vendor comparison page (so unlabeled): $399/mo flat, every feature included, no per-truck/per-driver/per-stop
+        add-ons.'
+    - product: DynoRoute
+      plan: Per-truck plan (quoted)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per truck (quote-based)
+      source_url: https://dynoroute.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only on founder call; month-to-month
+      note: 'Vendor pricing page explicitly publishes no price: priced per trucks/usage, month-to-month, quoted
+        on 30-minute call; older review-site prices warned as possibly outdated.'
     pain_signals:
     - flags:
       - paraphrase

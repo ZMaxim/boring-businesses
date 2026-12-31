@@ -40,6 +40,50 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/property-management/1356/
       label: unlabeled
     incumbent_software: Buildium, AppFolio, TenantCloud
+    incumbent_pricing:
+    - product: Buildium
+      plan: Essential (1-20 units)
+      price: 58.5
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1-20 units)
+      source_url: https://www.buildium.com/blog/best-rent-collection-app/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual prepaid equivalent ($702/yr); $65/mo billed monthly; payment fees extra
+      note: 'Vendor/Dec 2026 pricing: Essential $65/mo for 1-20 units ($84 for 21-40), Growth from $202, Premium
+        from $420/mo; annual prepay reflects 10% discount. Incoming EFT $2.35/payment on Essential, cards
+        2.99%. Demoted to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing
+        page.'
+    - product: AppFolio
+      plan: Core (starting rate)
+      price: 1.49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per unit
+      source_url: https://www.appfolio.com/pricing-form
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 50-unit minimum and unpublished minimum spend; quote required
+      note: 'Vendor pricing: Core from $1.49/unit/mo, Plus $3.20, Max $5.00. At list rate 50 units = $74.50/mo
+        before the unpublished minimum spend (historically reported ~$280-$298/mo floor), so small landlords
+        cannot buy at $1.49 total.'
+    - product: TenantCloud
+      plan: Essentials (1-10 units)
+      price: 12.42
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1-10 units)
+      source_url: https://www.tenantcloud.com/review/tenantcloud-vs-doorloop
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing equivalent ($149/yr); free plan exists
+      note: 'Current vendor pricing after TurboTenant acquisition: Essentials $149/yr (1-10 units), $199 (11-30),
+        $299 (31-60), $349 (61+); Pro $199/yr for 1-10 units. Older Starter/Growth/Pro lease-cap pricing superseded.
+        Demoted to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing page.'
     pain_signals:
     - text: Buildium/AppFolio called overpriced and complex for small portfolios; free tiers (Innago,
         Avail) already exist

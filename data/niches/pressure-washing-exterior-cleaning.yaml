@@ -41,6 +41,47 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/pressure-washing-services/6538/
       label: unlabeled
     incumbent_software: "Jobber, Housecall Pro, Markate"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: Markate
+      plan: Owner Operator
+      price: 45.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (solo operator)
+      source_url: https://www.markate.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing ($551.40/yr); $49.95/mo billed monthly; employees $5/mo each plus base;
+        add-ons extra
+      note: 'Vendor pricing page: Owner Operator $45.95/mo billed yearly or $49.95 monthly; Team adds $5/employee/mo.
+        Older $39.95 starting figure superseded.'
     pain_signals:
     - text: Pressure washer of 4 years on r/pressurewashing (Sep 2025) runs on phone contacts, "Estimates
         in a random spreadsheet I made in 2021", a paper calendar and QuickBooks, and says generic CRMs

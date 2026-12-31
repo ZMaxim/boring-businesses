@@ -39,6 +39,47 @@ regions:
       source_url: https://naicscodes.org/code/562111-solid-waste-collection/
       label: unlabeled
     incumbent_software: "Trash Flow, CurbWaste, Docket"
+    incumbent_pricing:
+    - product: Trash Flow
+      plan: Base with Billing and Advanced Billing to +Container Tracking and Routing
+      price: 3050
+      price_high: 4150
+      currency: USD
+      period: one-time
+      unit: per system/module bundle
+      source_url: https://www.trashflow.com/advanced-billing.php
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Priced by module; SaaS pricing also available, amount not published on page; page does
+        not state a period, recorded as one-time module pricing
+      note: 'Vendor page: Base+Billing+Advanced Billing $3,050, +Routing $3,600, +Container Tracking and Routing
+        $4,150; page does not state period. Aggregators report a cheaper TrashFlowLite from $900 one-time,
+        not on this vendor page.'
+    - product: CurbWaste
+      plan: Platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per driver
+      source_url: https://dumpdeck.com/curbwaste-dumpster-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; per driver/month plus % of payments and initiation fee reported
+      note: Vendor does not publish price. Waste Dive (Oct 2025, via aggregators) reported ~$250-$300/driver/mo
+        for small haulers plus initiation fee; not used as a published price.
+    - product: Docket
+      plan: Grow / Pro / Pro Plus
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per truck
+      source_url: https://haulerpad.com/compare/docket
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo; one-year agreement; card processing extra
+      note: Per-truck subscription price not published; quote-only, so no price recorded.
     pain_signals:
     - text: 'Mostly happy users: Trash Flow averages 5.0 on Capterra; one dispatcher (Mar 2018, old) asks
         that "routes automatically upload each day, instead of having to manually upload"'

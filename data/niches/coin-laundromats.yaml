@@ -38,6 +38,73 @@ regions:
       source_url: https://laundryassociation.org/for-investors/industry-overview/
       label: unlabeled
     incumbent_software: "Cents, CleanCloud, Curbside; card systems LaundryCard, Fascard"
+    incumbent_pricing:
+    - product: Cents
+      plan: Starter to Ultimate
+      price: 89
+      price_high: 399
+      currency: USD
+      period: month
+      unit: store/account
+      source_url: https://www.trycents.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: monthly
+      note: 'Vendor pricing: Starter $89, Growth $249, Ultimate $399/mo per store/account; hardware/implementation
+        extra.'
+    - product: CleanCloud
+      plan: Lite to Grow+ (500-10,000 orders/mo)
+      price: 89
+      price_high: 335
+      currency: USD
+      period: month
+      unit: per store
+      source_url: https://www.capterra.com/p/133390/CleanCloud/pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing Lite $89/mo ($99 monthly), Pro $109 ($129), Grow $169 ($189); Grow+ $335/mo
+        with 12-month minimum
+      note: Aggregator-sourced plan prices; vendor pricing page confirms plan structure/order caps but prices
+        were not extracted from the vendor page, so unlabeled.
+    - product: Curbside Laundries
+      plan: unknown (starting price)
+      price: 260
+      price_high: null
+      currency: USD
+      period: month
+      unit: account
+      source_url: https://www.getapp.ca/software/2056871/curbside-laundries
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: monthly subscription plus one-time setup fee
+      note: Aggregator starting price only; vendor FAQ says custom quote by package (in-store wash-and-fold,
+        pickup/delivery, website) plus setup fee. Other aggregators list $149/mo, so treat as uncertain.
+    - product: LaundryCard
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.laundrycard.com/tag/laundromat-business/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Vendor directs buyers to contact for free quote / authorized distributor quotation; system/hardware
+        pricing not published as a subscription rate card.
+    - product: Fascard
+      plan: Standard Laundromat hosting (base)
+      price: 20
+      price_high: null
+      currency: USD
+      period: month
+      unit: location (up to 25 card readers + 1 SatLink Hub)
+      source_url: https://cardconceptsinc.atlassian.net/wiki/spaces/CCIDOC/pages/2853142538/FasCard+Hosting+Rates+for+Laundromats
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: monthly hosting; standard rates from Jan 15, 2027 billing cycle
+      note: 'Vendor documentation, not a public pricing page, so unlabeled. Hosting only: readers/hardware,
+        add-ons and installation extra/quote-based; additional readers $0.25/mo each.'
     pain_signals:
     - text: Owners cite Bluetooth connectivity failures and a poor drop-off workflow in Cents; card-reader
         escrow and chargeback problems

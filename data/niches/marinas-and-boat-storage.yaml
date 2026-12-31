@@ -41,6 +41,34 @@ regions:
       source_url: https://data.census.gov/table/CBP2023.CB2300CBP?codeset=naics~713930
       label: verified
     incumbent_software: "Dockwa, DockMaster"
+    incumbent_pricing:
+    - product: Dockwa
+      plan: Transient to Point of Sale modules
+      price: 169
+      price_high: 249
+      currency: USD
+      period: month
+      unit: per module
+      source_url: https://toolradar.com/tools/dockwa
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing, excl. tax; modules bought separately; Leads free
+      note: 'Aggregator reading vendor pricing Dec 2026: Transient $169, Captains & Contracts $180, Spaces/Storage
+        $180, Fuel $199, Point of Sale $249/mo. Add-ons Integrations $84, Dry Stack $99, Insights $139/mo
+        excluded from core range; Telescope quoted.'
+    - product: DockMaster
+      plan: Marina ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user/feature (directory claim)
+      source_url: https://www.cysoro.com/blog/best-marina-software-for-fuel-sales-tracking/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by marina size/modules
+      note: Vendor does not publish price in sources checked; directories list $165/mo per user/feature, which
+        conflicts with quote-based reporting, so not used as a published price.
     pain_signals:
     - text: Operators call legacy DockMaster clunky, behind on features, and buggy after updates
       urls:

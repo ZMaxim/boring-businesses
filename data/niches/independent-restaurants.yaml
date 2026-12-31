@@ -40,6 +40,48 @@ regions:
       source_url: https://www.nrn.com/independent-restaurants/the-independent-restaurant-sector-shrunk-by-2-3-in-2025
       label: unlabeled
     incumbent_software: "Toast, 7shifts, MarginOps"
+    incumbent_pricing:
+    - product: Toast
+      plan: Point of Sale (lowest paid; Starter Kit $0)
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://pos.toasttab.com/blog/on-the-line/toast-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly software subscription; processing/hardware extra; Build Your Own custom
+      note: 'Vendor US pricing guide: Starter Kit from $0/mo pay-as-you-go processing, Point of Sale from
+        $69/mo, Build Your Own custom, so no published top tier. Demoted to unlabeled: source is a vendor
+        comparison/blog page, not the vendor''s own pricing page.'
+    - product: 7shifts
+      plan: Essentials to Premium
+      price: 39.99
+      price_high: 134.99
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.7shifts.com/blog/best-restaurant-scheduling-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly billing $44.99-$149.99; new-customer pricing
+      note: 'Vendor page: Comp free, Essentials $39.99, Pro $79.99, Premium $134.99/mo billed annually. Payroll/tip
+        add-ons extra. Demoted to unlabeled: source is a vendor comparison/blog page, not the vendor''s own
+        pricing page.'
+    - product: MarginOps
+      plan: All-inclusive plan (reported)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://tools.launchllama.co/products/margin-ops
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No vendor pricing page found
+      note: Aggregator page conflicts with itself ($129/mo in About, $39/mo in Pricing/FAQ, $35 annual) and
+        no vendor pricing page was found, so no price used.
     pain_signals:
     - text: Owners report Toast raising processing rates and charging early-termination fees
       urls:

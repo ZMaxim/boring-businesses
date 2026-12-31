@@ -36,6 +36,45 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/food-trucks/4322/
       label: unlabeled
     incumbent_software: "Square, Clover, TruckPortal"
+    incumbent_pricing:
+    - product: Square
+      plan: Square Plus to Square Premium
+      price: 49
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/us/en/point-of-sale/software/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing fees extra
+      note: Free plan $0/mo per location excluded as lowest paid; Plus $49, Premium $149; Pro custom for >$250k/yr
+        processing.
+    - product: Clover
+      plan: Essentials to Restaurant Growth
+      price: 29.95
+      price_high: 89.95
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://merchantservices.clover.com/partner/nbt/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; hardware and processing extra
+      note: Starter $0/mo excluded; Essentials $29.95, Retail/Services Growth $84.95, Restaurant Growth $89.95
+        on Clover merchant-services partner page.
+    - product: TruckPortal
+      plan: One Plan (every feature)
+      price: 100
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.truckportal.io/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $100/month or $1,000/year; no contract/setup fee
+      note: Single plan; online ordering card fees 3% + $0.30 per transaction extra.
     pain_signals:
     - text: Owners report Square outages and Clover's weak restaurant features
       urls:

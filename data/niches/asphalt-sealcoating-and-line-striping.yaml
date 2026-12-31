@@ -43,6 +43,58 @@ regions:
       source_url: https://revenuebase.ai/companies/seal-coating-contractors/united-states
       label: estimate
     incumbent_software: "Jobber, QuoteIQ, GoPave, SaaSphalt"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: QuoteIQ
+      plan: Essentials (1 user) to Max (20 users)
+      price: 29.99
+      price_high: 699.99
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://myquoteiq.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly billing
+      note: Vendor pricing page lists Essentials to Max plans from $29.99 to $699.99/mo.
+    - product: GoPave
+      plan: Single plan, unlimited users
+      price: 333
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per account, unlimited users
+      source_url: https://gopavecrm.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $333/mo billed annually ($3,990/yr, setup included) to $399/mo monthly (+$500 one-time
+        setup)
+      note: One plan, no per-seat pricing per vendor.
+    - product: SaaSphalt
+      plan: Full user
+      price: 70
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.routehouse.app/compare/sealcoating-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Cancel anytime; 30-day trial reported
+      note: Aggregator-sourced; no vendor pricing page with this price found. Mobile crew-leader version reported
+        $10/user/mo (not full plan, not used as lowest).
     pain_signals:
     - text: 'Sealcoating and line striping owner on r/WhichCRM (May 2026): "I need to present all three
         options to my clients in ONE PDF"; says the current tool cannot build multiple package options

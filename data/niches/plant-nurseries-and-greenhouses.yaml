@@ -41,6 +41,35 @@ regions:
       source_url: https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Census_of_Horticulture_Specialties/HORTIC.txt
       label: unlabeled
     incumbent_software: "Silver Fern, Agriware 365"
+    incumbent_pricing:
+    - product: Silver Fern
+      plan: Work Suite Grow / Scale / Pro / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://silverfern.com/pricing/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Annual pricing by modules and seasonal/multi-site volume; implementation separate on quote
+      note: Vendor pricing page lists Grow, Scale, Pro and Enterprise plans with annual pricing by modules
+        and seasonal/multi-site volume (Enterprise program pricing) and unlimited users/locations reported,
+        but no dollar prices; implementation is a separate line item on the quote.
+    - product: Agriware 365
+      plan: Quote-based (users/modules/company size/implementation)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://ageyetech.com/compare/greenhouse-indoor-farm-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Sales quote; no public vendor price found
+      note: Mprise Agriware horticulture ERP on Microsoft Dynamics 365 Business Central; pricing by users,
+        modules, company size and implementation with no public vendor price found. Aggregator estimates such
+        as around $150/month are explicitly benchmark-based and are not recorded as list price.
     pain_signals:
     - text: Small nurseries build spreadsheets because inventory tools are inadequate
       urls:

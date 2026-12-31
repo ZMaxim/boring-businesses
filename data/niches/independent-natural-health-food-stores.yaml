@@ -40,6 +40,45 @@ regions:
       source_url: https://www.wholefoodsmagazine.com/articles/17901-retail-insights-2026-retail-universe-for-us-premium-natural-organic-foods-supplements-and-personal-care
       label: unlabeled
     incumbent_software: "Markt POS, Vori, Keystroke"
+    incumbent_pricing:
+    - product: Markt POS
+      plan: Starter
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per store, one register included
+      source_url: https://www.marktpos.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; Growth/Premium masked/custom-quoted; hardware and card processing separate
+      note: Homepage showed $69/mo struck through beside $49/mo; possible promo/renewal ambiguity.
+    - product: Vori
+      plan: POS platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.vori.com/staging/why-vori-switching
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; vendor prices by lanes and modules needed
+      note: No vendor list price. Competitor/aggregator reports conflict (~$99-$499/lane/mo, incl. $299 Standard
+        / $499 Pro list claims); not recorded.
+    - product: Keystroke
+      plan: Express POS
+      price: 495
+      price_high: null
+      currency: USD
+      period: one-time
+      unit: per license, starting
+      source_url: https://softwarefinder.com/retail/keystroke-pos-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: One-time license starting price reported by aggregators; maintenance/support may be separate
+      note: Current vendor pricing not verified; vendor flyer (rev. 1/17) lists Express maintenance $295+/yr
+        or $29.50+/mo plus per-workstation charges, too dated to record as current.
     pain_signals:
     - text: Owners cite complex inventory and slow POS (older thread)
       urls:

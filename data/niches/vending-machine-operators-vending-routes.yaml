@@ -45,6 +45,59 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/vending-machine-operators/1113/
       label: unlabeled
     incumbent_software: "VendSoft, Nayax, Cantaloupe; PARlevel"
+    incumbent_pricing:
+    - product: VendSoft
+      plan: Essentials (5 machines included)
+      price: 19
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (5 machines included; +$1.50/extra machine)
+      source_url: https://www.vendsoft.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, adjusts by active machines; 14-day trial; reader/telemetry fees separate
+      note: 'Vendor pricing page: Essentials $19/mo (5 machines), Pro $49 (30), Business $199 (120); extra
+        machines $1.50 ($1.25 on Business).'
+    - product: Nayax
+      plan: Cashless, Operations & Inventory
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per device
+      source_url: https://www.vendingplaybook.com/nayax-vending
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per device; hardware, activation and processing extra
+      note: 'Third-party report of Nayax US shop pricing: $9.99/mo per device. Not verified on a vendor pricing
+        page.'
+    - product: Cantaloupe
+      plan: Seed Cashless+ via Cantaloupe One starter kit
+      price: 19.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per machine/device (rented reader included)
+      source_url: https://www.cantaloupe.com/pricing/cantaloupe-one/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From $19.95/mo on 36-month term; processing ~5.95% reported; Seed Pro custom
+      note: 'Vendor pricing: Cantaloupe One starter kit from $19.95/mo on a 36-month term incl. rented reader
+        and Seed Cashless+; Seed Pro custom, so no published top for vending.'
+    - product: PARlevel
+      plan: Parlevel VMS (365 VMS)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.vendingplaybook.com/vending-management-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; no published pricing page; reader/processing separate
+      note: Vendor (365 Retail Markets) publishes no VMS price; request-information/sales route only. One
+        aggregator $8-$18/machine estimate is unverified and not used.
     pain_signals:
     - text: 'Vending operator on r/vending (Jul 2024): Nayax is "lacking in so many other areas. For instance,
         there is no warehouse inventory management component, so we are continuing to do all of that work

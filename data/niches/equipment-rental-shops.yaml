@@ -36,6 +36,45 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/tool-equipment-rental/1376/
       label: unlabeled
     incumbent_software: "Booqable, EZRentOut, VQ Rental"
+    incumbent_pricing:
+    - product: Booqable
+      plan: Start to Scale
+      price: 29
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://booqable.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual billing: Start $29, Grow $69, Scale $149 per month; monthly billing $35/$87/$187;
+        add-ons extra'
+      note: Vendor pricing core plans billed yearly, with unlimited inventory/orders and no booking commission.
+    - product: EZRentOut
+      plan: Growth to Premium (annual billing; Enterprise custom)
+      price: 399
+      price_high: 499
+      currency: USD
+      period: month
+      unit: account
+      source_url: https://stowops.com/compare/rental-software-pricing-compared
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually; 4/6 users included, extra users $20/mo.
+      note: Aggregator from vendor pricing page; some listings also show an Essential $59 tier not on that
+        read.
+    - product: VQ Rental
+      plan: Plans (vendor comparison range)
+      price: 69
+      price_high: 149
+      currency: USD
+      period: month
+      unit: store
+      source_url: https://www.vqrental.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; no per-user/commission fees claimed.
+      note: 'Vendor homepage comparison table: VQ Rental ($69-$149).'
     pain_signals:
     - text: Rentman reported to have bugs, pricing and export problems; AV/lighting rental owners call
         tools a 'software nightmare'

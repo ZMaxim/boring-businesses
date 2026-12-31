@@ -40,6 +40,47 @@ regions:
       source_url: https://www.independentagent.com/agency-universe-study/
       label: unlabeled
     incumbent_software: "Vertafore AMS360, EZLynx, HawkSoft"
+    incumbent_pricing:
+    - product: Vertafore AMS360
+      plan: AMS360 (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.vertafore.com:443/find-right-ams-for-your-agency
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo-based via account team; no vendor-published price
+      note: Aggregator reports conflict (~$99/user/mo vs $150-$300/user/mo; implementation ~$5,000-$25,000),
+        so no figure recorded.
+    - product: EZLynx
+      plan: Management system / rater (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.ezlynx.com/why-ezlynx/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor states pricing depends on users and exact products/features; no flat rate
+      note: Network members may receive discounts. Aggregator figures conflict widely (~$99-$350/mo for components/bundles).
+    - product: HawkSoft
+      plan: HawkSoft 6
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per concurrent user
+      source_url: https://www.hawksoft.com/6/different.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly subscription; vendor pricing guide says base fee for first user plus set fee per
+        additional concurrent user (base amount not stated by vendor)
+      note: 'Vendor states $99/user/mo retail price. Aggregators report an additional $100/mo base fee (solo
+        agency ~$199/mo before add-ons); base fee not vendor-verified. Add-ons reported: e-signature $39/license/mo,
+        certificates $49/agency/mo, texting $20/agency/mo, conversion $1,500/database.'
     pain_signals:
     - text: Owners call AMS platforms expensive and clunky with duplicate entry
       urls:

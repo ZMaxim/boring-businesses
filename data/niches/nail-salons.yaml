@@ -37,6 +37,47 @@ regions:
       source_url: https://www.neur.co/data/nail-salons
       label: unlabeled
     incumbent_software: "Square Appointments, Booksy, GlossGenius"
+    incumbent_pricing:
+    - product: Square Appointments
+      plan: Plus to Premium (Free tier excluded)
+      price: 49
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/us/en/appointments
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing fees extra
+      note: 'US pricing: Free $0 excluded, Plus $49, Premium $149 per location/mo; custom pricing over $250k/yr
+        processing.'
+    - product: Booksy
+      plan: Booksy (all features, first user)
+      price: 34.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, first team member included
+      source_url: https://biz.booksy.com/blog/how-much-does-booking-software-cost-per-month
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no contract; plus $20/mo per additional team member
+      note: '$34.99/mo for first user + $20/mo per additional team member, all features included. In-person
+        processing 2.49%+$0.10; optional Boost 30% of new client''s first visit ($10 min/$100 max). Demoted
+        to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing page.'
+    - product: GlossGenius
+      plan: Standard to Platinum
+      price: 24
+      price_high: 148
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://glossgenius.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual billing (monthly billing: Standard $28, Gold $56, Platinum $168); extra locations
+        extra'
+      note: 'Annual-billing equivalents: Standard $24, Gold $48, Platinum $148/mo; processing fees extra.'
     pain_signals:
     - text: Owners say tools suit solo techs, not walk-ins or multi-service salons
       urls:

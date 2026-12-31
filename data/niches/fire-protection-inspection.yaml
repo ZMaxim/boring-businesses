@@ -42,6 +42,31 @@ regions:
       source_url: https://usfireregistry.com/
       label: unlabeled
     incumbent_software: "Inspect Point, KomplyOS"
+    incumbent_pricing:
+    - product: Inspect Point
+      plan: Silver/Gold/Platinum
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: technician
+      source_url: https://www.inspectpoint.com/resources/articles/how-inspect-point-pricing-works
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; scales with technicians/trades, plans start at 3 techs or 400+ inspections/yr.
+      note: 'Vendor article: does not publish a price list.'
+    - product: KomplyOS
+      plan: Starter to Business (annual billing shown; Enterprise custom)
+      price: 209
+      price_high: 1099
+      currency: USD
+      period: month
+      unit: company
+      source_url: https://www.komplyos.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing shown; monthly $249/$699/$1,299. Extra buildings/users extra.
+      note: Vendor pricing page.
     pain_signals:
     - text: Inspect Point mostly praised; gaps are compliance-engine and AHJ integrations
       urls:

@@ -40,6 +40,46 @@ regions:
       source_url: https://data.census.gov/profile/332710_-_Machine_shops?codeset=naics%7E332710
       label: unlabeled
     incumbent_software: "JobBoss2, ProShop ERP, TaktWare"
+    incumbent_pricing:
+    - product: JobBoss2
+      plan: Cloud ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://www.edutrion.com/blog/best-job-shop-management-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only, per user; implementation extra
+      note: ECI does not publish prices. Third-party benchmarks ~$85-$150/user/mo (around $100) and implementation
+        estimates are not vendor prices, so not used.
+    - product: ProShop ERP
+      plan: ERP/MES/QMS (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://productionplanning.ai/blog/proshop-erp-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only, per user, 12-month minimum billed annually reported; implementation extra
+      note: Vendor pricing page shows no dollar amounts, pricing by users and standard/government version.
+        Third-party estimates ($500-$715/mo for 5-10 users, ~$175/user/mo) not used.
+    - product: TaktWare
+      plan: Starter / Professional / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.linkedin.com/posts/taktware_quotes-that-took-days-a-schedule-on-a-whiteboard-activity-7511006662204502016-4RBS
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Flat price for whole shop claimed; amount not found
+      note: Vendor posts claim no per-user pricing/one flat price and 14-day trial, with Starter/Professional/Enterprise
+        plans reported, but no published amount was found in search results.
     pain_signals:
     - text: Owners call ERP/MRP expensive, clunky and forcing workflows to fit the software
       urls:

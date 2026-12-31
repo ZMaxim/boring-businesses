@@ -40,6 +40,49 @@ regions:
       source_url: https://reservety.com/research/rental-business-census-2026/party-rental.html
       label: unlabeled
     incumbent_software: "Goodshuffle Pro, Booqable, Inventro"
+    incumbent_pricing:
+    - product: Goodshuffle Pro
+      plan: Lite to Standard
+      price: 39
+      price_high: 139
+      currency: USD
+      period: month
+      unit: per account (Lite 1 full user; Standard 1 full + 1 limited user)
+      source_url: https://pro.goodshuffle.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Standard $99/month billed yearly or $139/month billed monthly; add-ons extra
+      note: 'Vendor pricing: Lite $39/month with 1 full user; Standard $99/month billed yearly or $139/month
+        billed monthly including 1 full and 1 limited user. Extra full/limited users, dispatch vehicles, website
+        integration, QuickBooks and other add-ons cost extra; price_high is the top published base-plan monthly
+        figure.'
+    - product: Booqable
+      plan: Start to Scale
+      price: 29
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://booqable.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual billing: Start $29, Grow $69, Scale $149 per month; monthly billing $35/$87/$187;
+        add-ons extra'
+      note: Vendor pricing core plans billed yearly, with unlimited inventory/orders and no booking commission.
+    - product: Inventro
+      plan: Core to Pro (Start free; Enterprise custom)
+      price: 24
+      price_high: 59
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://inventro.io/party-rental-software
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Core $24/month billed annually or $29 monthly; Pro $49 annually or $59 monthly
+      note: 'Vendor page: Start free; Core $24/month billed annually ($29 monthly); Pro $49 annually ($59
+        monthly); Enterprise custom. Stripe-related extra fees: Start Stripe rate +1%, Core +0.5%, Pro Stripe
+        rate only.'
     pain_signals:
     - text: Owners say Booqable lacks delivery-fee tools and promo flexibility
       urls:

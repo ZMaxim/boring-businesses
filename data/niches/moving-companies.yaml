@@ -44,6 +44,50 @@ regions:
       source_url: https://sales.co/how-many-moving-companies-are-in-the-us
       label: unlabeled
     incumbent_software: "SmartMoving, Supermove, MoveitPro"
+    incumbent_pricing:
+    - product: SmartMoving
+      plan: Smart Growth / Smart Pro
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.smartmoving.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price; demo/pre-sale pricing
+      note: Vendor pricing page lists Smart Growth (3 office + 3 Crew App users) and Smart Pro pre-sale (10
+        office + 50 Crew App) with no dollar figures. Add-ons priced separately.
+    - product: Supermove
+      plan: Platform (Essentials / Pro / Storage reported)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.supermove.com/press
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pricing request / demo; no published price
+      note: Vendor publishes no pricing page; route is demo/pricing request. Third-party per-crew figures
+        ($176 Essentials / $275 Pro) conflict with other reported tiers and are not vendor-confirmed, so not
+        used.
+    - product: MoveitPro
+      plan: MoveitPro Lite to MoveitPro+ (12-month agreement)
+      price: 200
+      price_high: 449
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.moveitpro.com/mip-compare
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed monthly on 12/24/36-month agreements; 15% off prepaid full term
+      note: 'Lite from $200/mo (1 office user + whole crew). MoveitPro+ $449/mo 12-month, $404 24-month, $365
+        36-month billed monthly (prepaid equivalents $382/$343/$310); 2 office users + 1 branch included,
+        extra office user $70-$80/mo, extra branch $50/mo, Crew Pro App $20/user/mo, MiP Tokens usage-based
+        extra. Demoted to unlabeled: source is a vendor comparison/blog page, not the vendor''s own pricing
+        page.'
     pain_signals:
     - text: SmartMoving called expensive with clunky inventory entry; Supermove criticised for cost and
         weak reporting/payroll

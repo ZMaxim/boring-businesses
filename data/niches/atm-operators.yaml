@@ -44,6 +44,45 @@ regions:
       source_url: https://www.atmmarketplace.com/articles/finding-the-right-exit-strategy-for-independent-atm-deployers/
       label: unlabeled
     incumbent_software: "PAI, Prineta, Switch Commerce; fleet tool CashIn"
+    incumbent_pricing:
+    - product: PAI (Payment Alliance International)
+      plan: ATM managed services / processing program
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://paymentpop.com/merchant-accounts/payment-alliance-international-customer-reviews/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote
+      note: No vendor pricing page found; aggregators report custom ATM program quotes, no standard published
+        price. This is processing/managed services, not a conventional software subscription.
+    - product: Switch Commerce
+      plan: ATM processing / terminal management
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://paymentpop.com/merchant-accounts/switch-commerce-reviews/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom proposal
+      note: No vendor pricing page found; aggregators report quote-based pricing, no public processing rate.
+    - product: CashIn
+      plan: ATM fleet-management platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.cashinsoftware.com/terms
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Fees set in order form / quote / agreed subscription plan
+      note: Vendor terms state fees/billing period/usage limits are in the order form, quote, or subscription
+        plan agreed with vendor; no published price found.
     pain_signals:
     - text: 'Paraphrase (vendor page): CashIn says most operators run their fleet across several processors,
         with several logins, several report formats, and a spreadsheet holding it all together'

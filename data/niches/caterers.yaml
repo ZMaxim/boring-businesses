@@ -37,6 +37,48 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/caterers/1682/
       label: unlabeled
     incumbent_software: "Caterease, Better Cater, CatererIQ"
+    incumbent_pricing:
+    - product: Caterease
+      plan: Express to Professional
+      price: 99
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per account (1 user included)
+      source_url: https://eventtechnews.com/listing/caterease/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually; extra users $28/mo each; one-time launch fee $200/user; modules/integrations
+        $25/mo each billed annually
+      note: 'Aggregator-sourced from vendor pricing page (checked 2026-12-30 by aggregator): Express $99,
+        Standard $149, Professional $199/mo billed annually. A $399 Complete tier mentioned by one aggregator
+        was not corroborated and is excluded.'
+    - product: Better Cater
+      plan: Plus (1 location) to Premium (up to 3 locations)
+      price: 83
+      price_high: 125
+      currency: USD
+      period: month
+      unit: per account (1 user included)
+      source_url: https://www.bettercater.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing equivalents ($996/$1,500 per year); monthly $99/$149; extra users $20/mo
+        annual or $25/mo monthly
+      note: No setup/maintenance fee; 30-day trial.
+    - product: CatererIQ
+      plan: Catering platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.catereriq.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; demo/contact route
+      note: Vendor homepage describes product and demo/account creation with no plan prices in extracted text.
+        Not to be confused with CaterIQ Solutions (cateriq.solutions), a different product.
     pain_signals:
     - text: Caterease reviewed as clunky, slow and weak on mobile
       urls:

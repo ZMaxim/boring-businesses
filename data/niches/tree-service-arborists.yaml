@@ -45,6 +45,61 @@ regions:
       source_url: https://arborcompass.com/tree-care-statistics/
       label: unlabeled
     incumbent_software: "ArboStar, SingleOps, Arborgold; Jobber"
+    incumbent_pricing:
+    - product: ArboStar
+      plan: Starter (1 office license + 1 crew login)
+      price: 149
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 office + 1 crew login)
+      source_url: https://arbostar.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing (billed yearly); $199/mo monthly billing; new-customer pricing
+      note: 'Vendor pricing page (US): Starter $149/mo annual / $199 monthly, Growing $249/$332 (2 office
+        + 3 crew), Enterprise custom; extra office $95, crew login $20 (annual).'
+    - product: SingleOps
+      plan: Essential
+      price: 200
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (base; crew users free)
+      source_url: https://landscapeestimating.com/blog/singleops-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing; $220/mo billed monthly; extra office/sales user $50/mo annual
+      note: 'Aggregator-sourced citing Granum/SingleOps pricing page (read Dec 2026): Essential $200/mo annual
+        ($220 monthly), Plus $350/$385, Premier $500/$550; onboarding fee applies, amount unpublished. Vendor
+        pricing page itself not retrieved, so unlabeled.'
+    - product: Arborgold
+      plan: Starter
+      price: 129
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (users added separately)
+      source_url: https://arborgold.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual contract required; monthly/annual payment options; user licenses extra, prices
+        not shown in retrieved text
+      note: 'Vendor pricing page: Starter $129/mo, Professional $299, Enterprise $499 (annual toggle, save
+        up to $100/mo vs monthly); office/mobile user licenses priced separately.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
     pain_signals:
     - text: 'Tree service administrator on ArboStar, Capterra (Dec 2025, 3 stars): "customer support was
         impatient, hard to understand. the learning curve was so steep we ended up abandoning it after

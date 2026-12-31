@@ -42,6 +42,46 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/landscaping-services/1497/
       label: unlabeled
     incumbent_software: "Jobber, LawnPro, TurfHop"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: LawnPro
+      plan: Startup to Plus
+      price: 29
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per account, included employees vary by plan
+      source_url: https://www.lawnprosoftware.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly billing $39-$249/mo; Solo free
+      note: 'Vendor pricing: Solo $0, Startup $39, Grow $129, Plus $249/mo monthly; annual billing saves 20%
+        ($29/$99/$199).'
+    - product: TurfHop
+      plan: Truck to Headquarters
+      price: 49
+      price_high: 129
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://turfhop.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; annual via vendor includes 2 months free reported; Enterprise custom
+      note: 'Vendor site: Pro plans $49, $79 and $129/mo, free version and 14-day trial. Aggregators name
+        them Truck (2 users), Office (4), Headquarters (10), unlimited employees.'
     pain_signals:
     - text: Owners report Jobber add-on costs, hard routing and hard-to-reach support
       urls:

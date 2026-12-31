@@ -40,6 +40,46 @@ regions:
       source_url: https://www.neur.co/data/cleaning-services
       label: unlabeled
     incumbent_software: "Jobber, ZenMaid, Housecall Pro"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: ZenMaid
+      plan: Starter
+      price: 19
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (owner included)
+      source_url: https://get.zenmaid.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; additional users $4/user/mo on Starter; SMS bundles extra (from $14)
+      note: 'Vendor pricing: Starter $19/mo, Pro $39, Pro Max $49; only owner included in base, other profiles
+        charged per user by plan.'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
     pain_signals:
     - text: Owners say Jobber nickel-and-dimes for reminders and reviews
       urls:

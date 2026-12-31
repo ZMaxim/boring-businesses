@@ -42,6 +42,34 @@ regions:
       source_url: https://americanstaffing.net/research/fact-sheets-analysis-staffing-industry-trends/staffing-industry-statistics/
       label: unlabeled
     incumbent_software: "Bullhorn, StaffFlow"
+    incumbent_pricing:
+    - product: Bullhorn
+      plan: Starter
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.bullhorn.com/small-agency-software/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Excl. sales tax; free implementation on Starter/Core/Pro
+      note: 'Vendor small-agency pricing: Starter $99/user/mo, Core $165/user/mo, Pro/Max custom; billing
+        term/minimum seats not clearly published.'
+    - product: StaffFlow
+      plan: Staffing platform (no published pricing found)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.mystaffflow.com/products
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price; demo/contact route
+      note: 'Identity caveat: many unrelated products use StaffFlow/Staff Flow names (HR/payroll, scheduling,
+        timesheet tools). The staffing-ecosystem product at mystaffflow.com publishes no pricing found; unrelated
+        StaffFlow prices not used.'
     pain_signals:
     - text: Owners call Bullhorn laggy with unreliable integrations
       urls:

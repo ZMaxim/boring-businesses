@@ -42,6 +42,31 @@ regions:
       source_url: https://naicscodes.org/code/488991-packing-and-crating/
       label: unlabeled
     incumbent_software: "Crate Pro, Easy Crate Software"
+    incumbent_pricing:
+    - product: Crate Pro
+      plan: Updates/support after first year (initial perpetual licence/lease by contact)
+      price: 350
+      price_high: null
+      currency: USD
+      period: year
+      unit: package
+      source_url: https://www.cratepro.com/prices.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From $350/year after first year/lease term; initial price not published.
+      note: Vendor prices page publishes only the from-$350/yr continuation figure.
+    - product: Easy Crate Software
+      plan: Easy Crate
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.easycratesoftware.com/features.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No price published; contact vendor.
+      note: Vendor features page lists no price.
     pain_signals:
     - flags:
       - paraphrase

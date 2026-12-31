@@ -39,6 +39,61 @@ regions:
       source_url: https://naicscodes.org/code/812332-industrial-launderers/
       label: unlabeled
     incumbent_software: "RouteManager (Textile Technologies / WorkWave), Raute, LinenTech, RouteStar"
+    incumbent_pricing:
+    - product: RouteManager WorkWave
+      plan: RouteManager / RouteManager360 (starting price)
+      price: 54
+      price_high: null
+      currency: USD
+      period: month
+      unit: per vehicle (4-vehicle minimum)
+      source_url: https://sortlark.com/route-planning-delivery/best-route-planning-software-for-linen-services/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly/quarterly/annual billing; bundles quoted by sales
+      note: 'Aggregator/comparison-sourced citing vendor pricing page: as low as $54/vehicle/mo, minimum 4
+        vehicles (~$216/mo floor); page does not split RouteManager vs RouteManager360 price. Vendor pricing
+        page itself not retrieved, so unlabeled.'
+    - product: Raute
+      plan: Flat plan (up to 25 drivers, 5,000 orders)
+      price: 99.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (up to 25 drivers / 5,000 orders)
+      source_url: https://www.raute.io/solutions/linen/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; 7-day trial; Enterprise by quote above limits
+      note: 'Vendor linen/uniform page pricing section: one plan $99.99/mo for up to 25 drivers and 5,000
+        orders, every feature included, no per-driver fees.'
+    - product: LinenTech
+      plan: Feature-based subscription
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://damianmartinez.com/ai/commercial-laundry-linen/software/linentech/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; custom quote by features/reports; trial reported, no setup fee reported
+      note: Vendor publishes no prices; subscription quoted after specifying features/reports. No reliable
+        published starting price found.
+    - product: RouteStar
+      plan: Small Teams to Enterprise Teams
+      price: 350
+      price_high: 750
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://softwarefinder.com/sales-tools/routestar-solutions
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; onboarding $650 (Small) / $900 (Medium) / $1,500 (Enterprise); annual prepay
+        discount reported
+      note: Aggregator-sourced; vendor pricing page not retrieved. Small Teams $350/mo, Medium $550, Enterprise
+        $750, plus onboarding.
     pain_signals:
     - text: 'Paraphrase: RouteManager reviews on Software Advice cite limited reporting, exports that
         are unclear, and having to contact support to add drivers or territories; reviewers are mostly

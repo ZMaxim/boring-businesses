@@ -41,6 +41,45 @@ regions:
       source_url: https://naicscodes.org/code/611692-automobile-driving-schools/
       label: unlabeled
     incumbent_software: "DaySmart, DrivingSchool.Software, Zutobi"
+    incumbent_pricing:
+    - product: DaySmart
+      plan: DaySmart Appointments (plans starting at)
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: account
+      source_url: https://www.daysmart.com/appointments/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price; higher tiers/Enterprise by contact.
+      note: 'Vendor page: plans starting at $79/month; Gold/Platinum/Enterprise tiers, add-ons contact for
+        pricing.'
+    - product: DrivingSchool.Software
+      plan: Per student account (aggregator listing)
+      price: 2
+      price_high: null
+      currency: USD
+      period: one-time
+      unit: student account
+      source_url: https://www.getapp.ca/software/113693/total-driving-school-management?sort=most_recent
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Usage-based; vendor site publishes no price.
+      note: Aggregator (GetApp) lists from $2/student account one-time; not confirmed on vendor site.
+    - product: Zutobi
+      plan: Single Driving School
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: school
+      source_url: https://zutobi.com/us/driving-schools/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed monthly; covers first 12 students, then one-time fee per new student (amount unpublished);
+        multi-location custom quote.
+      note: Vendor pricing page.
     pain_signals:
     - text: Owners report DaySmart support slow and software dated
       urls:

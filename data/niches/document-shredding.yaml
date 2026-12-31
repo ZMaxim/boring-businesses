@@ -46,6 +46,58 @@ regions:
       source_url: https://www.ibisworld.com/united-states/industry/document-management-services/5044/
       label: unknown
     incumbent_software: EZshred, O'Neil Shred, Q-Shred, Smart Service
+    incumbent_pricing:
+    - product: EZshred
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://ezshred.com/shredding-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: No published price; vendor pages route to schedule demo/call. Modules for shredding, records storage,
+        medical waste, recycling, hard-drive destruction.
+    - product: O'Neil Shred
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://oneilsoftware.com/oneil-shred/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Shredding built into O'Neil Stratus subscription; no published price, schedule demo/meeting.
+    - product: Q-Shred
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://shredmetrics.com/faqs/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: ShredMetrics states no cookie-cutter solutions; talk/quote for implementation and customization.
+        No published subscription price.
+    - product: Smart Service
+      plan: Standard Subscription
+      price: 129
+      price_high: null
+      currency: USD
+      period: month
+      unit: user (5-user minimum)
+      source_url: https://www.smartservice.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: starting per user per month; save 15% annual, 30% on 3-year
+      note: Same rate Cloud/Desktop; per-user rate declines with team size; onboarding/data conversion quoted
+        separately.
     pain_signals:
     - text: 'Paraphrase: trade press reports shredding owners first look to software for routing, because
         inefficient routing inflates labour and fuel costs and route managers spend time choosing which

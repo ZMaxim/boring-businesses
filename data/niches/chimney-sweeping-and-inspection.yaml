@@ -49,6 +49,83 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/fireplace-services/6303/
       label: unlabeled
     incumbent_software: Jobber, Housecall Pro, Service Fusion, Workiz, ServiceTitan, Successware
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: Service Fusion
+      plan: Starter to Pro (unlimited users)
+      price: 220
+      price_high: 552
+      currency: USD
+      period: month
+      unit: per account (unlimited users)
+      source_url: https://pages.servicefusion.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; month-to-month $259/$399/$649
+      note: 'Vendor pricing: Starter $220, Plus $339, Pro $552/mo billed annually, unlimited users.'
+    - product: Workiz
+      plan: Standard / Pro / Ultimate
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.workiz.com/pricing-plans/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; pricing quoted on request/demo
+      note: Vendor pricing page lists Standard/Pro/Ultimate without prices; quote-only, so no price recorded.
+    - product: ServiceTitan
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.servicetitan.com/blog/hvac-management-app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; contact vendor/sales for pricing
+      note: Vendor does not publish pricing publicly; customized by company size, users and products after
+        sales consultation, so no price recorded.
+    - product: Successware
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: http://www.successware.com/about-us/faqs/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Vendor FAQ directs customers to account manager/executive for new platform pricing; no public
+        price found.
     pain_signals:
     - text: 'Paraphrase: fall-rush call capture and annual rebooking are the deciding operational problems;
         general job software does not answer phones in October or fill the June calendar, and missed fall

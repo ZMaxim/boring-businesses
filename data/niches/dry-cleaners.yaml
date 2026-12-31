@@ -36,6 +36,45 @@ regions:
       source_url: https://ncalc.org/join-us
       label: unlabeled
     incumbent_software: "CleanCloud, SPOT, CompassMax"
+    incumbent_pricing:
+    - product: CleanCloud
+      plan: Lite to Grow+ (500-10,000 orders/mo)
+      price: 89
+      price_high: 335
+      currency: USD
+      period: month
+      unit: per store
+      source_url: https://www.capterra.com/p/133390/CleanCloud/pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing Lite $89/mo ($99 monthly), Pro $109 ($129), Grow $169 ($189); Grow+ $335/mo
+        with 12-month minimum
+      note: Aggregator-sourced plan prices; vendor pricing page confirms plan structure/order caps but prices
+        were not extracted from the vendor page, so unlabeled.
+    - product: SPOT
+      plan: Xplor Spot
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://xplor.com/industries/xplor-personal-services/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only.
+      note: Vendor page publishes no price; independent guides call it quote-only.
+    - product: CompassMax
+      plan: CompassMax (powered by Xplor Spot)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://xplorspot.com/compassmax-xplor/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only.
+      note: Vendor page is demo/contact only, no published price; absorbed into Xplor Spot.
     pain_signals:
     - text: Owners cite SPOT's touch-heavy workflow and barcode errors (older thread)
       urls:

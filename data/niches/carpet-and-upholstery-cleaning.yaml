@@ -43,6 +43,58 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/carpet-cleaning/1498/
       label: unlabeled
     incumbent_software: "ServiceMonster, Markate, Housecall Pro; Jobber"
+    incumbent_pricing:
+    - product: ServiceMonster
+      plan: Basic (1 user) to Premier (10 users)
+      price: 79.99
+      price_high: 229.99
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.servicemonster.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly
+      note: 'Vendor pricing: Basic $79.99 to Premier $229.99/mo by included users.'
+    - product: Markate
+      plan: Owner Operator
+      price: 45.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account + per employee
+      source_url: https://www.markate.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $45.95/mo billed yearly ($551.40/yr) or $49.95/mo monthly; +$5/mo per employee
+      note: 'No fixed plan top: total scales with employees and add-ons (commonly ~$10/mo each; API $50/mo
+        reported by aggregators).'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
     pain_signals:
     - text: 'Carpet cleaner on The Cleaning Standard forum, customer for about 20 years (Dec 2025): "It
         very outdated and clunky anyways." Same thread: ServiceMonster "still no online booking", plus

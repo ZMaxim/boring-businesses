@@ -40,6 +40,47 @@ regions:
       source_url: https://foundation.caionline.org/publications/factbook/statistical-review/
       label: unlabeled
     incumbent_software: "PayHOA, TOPS (Enumerate), Vantaca (management firms)"
+    incumbent_pricing:
+    - product: PayHOA
+      plan: 1-25 units
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per association, 1-25 units
+      source_url: https://www.payhoa.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $49/mo billed yearly; $54/mo billed monthly; no setup fee or long-term contract
+      note: Gable AI on by default, free 3 months then +$24.50/mo on this plan; can be turned off. Management-company
+        pricing $0.55/unit/mo, $275/mo minimum.
+    - product: TOPS Enumerate
+      plan: Enumerate Central (minimum reported)
+      price: 500
+      price_high: null
+      currency: USD
+      period: month
+      unit: per management company, minimum
+      source_url: https://www.softforja.com/blog/best-property-management-software-for-hoa-managers/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual contract plus one-time implementation/data-migration fee (amount not published)
+      note: TOPS Software rebranded as Enumerate. Vendor pricing page (goenumerate.com/pricing) confirms annual
+        contract and implementation cost but publishes no dollar amount; $500/mo minimum is consistently reported
+        by Dec 2026 aggregators.
+    - product: Vantaca
+      plan: Core platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.vantaca.com/blog/best-hoa-software-for-small-community-management-companies-in-2026?hs_amp=true
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo-based; priced by portfolio size and configuration
+      note: Vendor publishes no core platform price. HOAi add-on reported at $0.54/door/mo is not the core
+        platform price; aggregator core estimates are broad and conflicting.
     pain_signals:
     - text: PayHOA liked for billing but users report glitches, bank-sync delays and slow support; TOPS
         pricier with support complaints

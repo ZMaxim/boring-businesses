@@ -41,6 +41,48 @@ regions:
       source_url: https://push.data2salesai.com/how-many/horse-boarding-stable-in-united-states
       label: unlabeled
     incumbent_software: "BarnManager, Stable Secretary, OnStride"
+    incumbent_pricing:
+    - product: BarnManager
+      plan: Essentials
+      price: 40
+      price_high: null
+      currency: USD
+      period: month
+      unit: per barn, unlimited horses and users
+      source_url: https://www.furrowstack.com/blog/what-equine-management-software-costs
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $40/mo or $400/yr; 14-day free trial
+      note: Aggregator read vendor pricing page 2026-12-04; vendor page text fetch did not expose prices,
+        so not marked verified. Essentials has no invoicing; Pro $70/mo or $700/yr adds invoicing/QuickBooks,
+        30-day trial.
+    - product: Stable Secretary
+      plan: Go!
+      price: 1.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, up to 3 horses, mobile app only
+      source_url: https://toolradar.com/tools/stable-secretary/pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Starting at $1.99/mo; prices scale by active horse count; 30-day free trial
+      note: 'Aggregator read vendor pricing page (stablesecretary.com/pricing) Dec 2026; not directly verified
+        from vendor text. Other starting prices: Performance $7/mo, Professional $8/mo (adds invoicing), Essentials
+        $12/mo.'
+    - product: OnStride
+      plan: Early Adopter Club
+      price: 299.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per barn, up to 100 horses
+      source_url: https://www.onstrideapp.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $0 setup, no per-seat fees; Enterprise custom for larger/multi-location
+      note: Includes configured system, Steward AI, scoped website maintenance and support; launch website
+        build/local-search setup at no additional charge per vendor.
     pain_signals:
     - text: Users say BarnManager has cumbersome navigation after a redesign
       urls:

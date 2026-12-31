@@ -35,6 +35,47 @@ regions:
       source_url: https://tractiq.com/self-storage-market-data/
       label: unlabeled
     incumbent_software: "Storable (SiteLink, storEDGE), Tenant Inc., OpenUnit"
+    incumbent_pricing:
+    - product: Storable SiteLink/storEDGE
+      plan: Storable Edge (formerly storEDGE) / SiteLink starting price
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per facility
+      source_url: https://www.storable.com/products/edge/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price; configured bundle quoted by facility/features
+      note: Vendor Storable Edge page carries $50.00 USD price; Dec 2026 guides report both SiteLink and Storable
+        Edge starting at $50/mo with final price by quote. Some third-party entry figures run $129-$150/mo.
+    - product: Tenant Inc
+      plan: Hummingbird Operator Growth (300+ units)
+      price: 199
+      price_high: null
+      currency: USD
+      period: month
+      unit: per facility
+      source_url: https://goodlisticle.com/blog/self-storage-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Bundled PMS + website + payments; setup fee unpublished, payment fees extra
+      note: 'Aggregator-sourced (checked Dec 2026): Operator Growth $199/mo per facility at 300+ units, $299/mo
+        under 300 units; Operator Stability $549/mo. No vendor rate card retrieved.'
+    - product: OpenUnit
+      plan: Management software (free tier; no paid software plan)
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.openunit.com/product/management
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No startup/monthly/termination fees; card processing 2.9% + 30c online/automated billing
+      note: Vendor states software is free ($0/mo) and operators pay only card processing (2.9% + 30c online;
+        POS reported 2.65%); larger-volume processing by quote. Recorded as lowest paid because there is no
+        paid software tier for ordinary operators.
     pain_signals:
     - text: Owners say SiteLink prices rise every year while value falls; UX takes 5–6 clicks; one owner
         says prices doubled and processing was mandated after a merger

@@ -49,6 +49,60 @@ regions:
       source_url: https://www.cdc.gov/nchs/fastats/residential-care-communities.htm
       label: unlabeled
     incumbent_software: "ECP, ALIS, Synkwise; Eldermark, PointClickCare"
+    incumbent_pricing:
+    - product: ECP
+      plan: Platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per resident (quote-based)
+      source_url: https://www.serplark.com/blog/assisted-living-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote by community size, resident volume and modules; annual pricing
+      note: Vendor publishes no rate card. Third-party estimates conflict (~$7/resident/mo, $0.23/resident/day,
+        ~$10/unit/mo) and are explicitly unverified, so not used as price.
+    - product: ALIS
+      plan: Basic / starting tier
+      price: 8
+      price_high: 15
+      currency: USD
+      period: month
+      unit: per resident
+      source_url: https://softwarefinder.com/emr-software/alis
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator range by modules; $300/mo single-community minimum; onboarding $650-$3,500
+      note: 'Aggregator-sourced: marketplace listings consistently report $8-$15/resident/mo depending on
+        modules with a $300/mo minimum. Vendor (Medtelligent) quotes per community and publishes no rate card.'
+    - product: Synkwise
+      plan: Starter (starting price)
+      price: 119
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account/location (scales with residents)
+      source_url: https://synkwise.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no long-term contract; fax add-on $20/location/mo
+      note: 'Current vendor pricing page: Starter from $119/mo, Pro from $149/mo, Enterprise custom from 75
+        residents; price varies by residents/locations. Older $89 Starter figure superseded.'
+    - product: PointClickCare
+      plan: Platform (quote-based)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per bed (quote-based)
+      source_url: https://www.enzo.health/resource/pointclickcare-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom quote by beds/census, modules, care setting and implementation; multi-year contracts
+        reported
+      note: Vendor publishes no prices. Third-party estimates conflict widely ($18-$75/bed or unit/mo; $500-$2,000/mo
+        small facilities) and are not used as price.
     pain_signals:
     - text: 'Small board-and-care in r/AssistedLiving (Jun 2021, old): "We chose ECP. It’s had an eMAR
         and eHR. It’s a bit clunky, but the good features make up for it." Caregiver in r/AssistedLiving

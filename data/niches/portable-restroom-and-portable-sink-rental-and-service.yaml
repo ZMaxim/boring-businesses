@@ -43,6 +43,35 @@ regions:
       source_url: https://www.ibisworld.com/united-states/number-of-businesses/portable-toilet-rental/4716/
       label: unlabeled
     incumbent_software: "ServiceCore, The Service Program"
+    incumbent_pricing:
+    - product: ServiceCore
+      plan: Grow / Pro (plans start at)
+      price: 200
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (priced by trucks on road)
+      source_url: https://servicecore.com/lp-septic-software/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly subscription, annual contract; one-time implementation fee
+      note: 'Vendor page: plans start at $200/month, exact price by business size/features on demo; Grow and
+        Pro priced per truck on the road, no published top.'
+    - product: The Service Program
+      plan: One office user
+      price: 99.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 office user)
+      source_url: https://www.cleansavannah.com/post/best-portable-toilet-rental-software-2026
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; $349 one-time onboarding; mobile app $79.95/mo and customer portal $59.95/mo
+        extra
+      note: 'Aggregator read of vendor pricing (Oct 2026), corroborated by several Dec 2026 comparisons: 1
+        office user $99.95, 2 $134.95, 3 $169.95, 5 $219.95, 10 $344.95, onboarding $349-$1,349. Vendor pricing
+        page itself not retrieved, so unlabeled.'
     pain_signals:
     - text: 'Old reviews: office manager (Jan 2021) says ServiceCore''s QuickBooks sync "dumps everything
         into the parent account not the subs which has made our quickbooks a complete mess"; another (Jan

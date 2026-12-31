@@ -39,6 +39,46 @@ regions:
       source_url: https://content.nfda.org/news/statistics
       label: unlabeled
     incumbent_software: "Passare, Halcyon, Parting Pro"
+    incumbent_pricing:
+    - product: Passare
+      plan: Case management platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.passare.com/terms
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote on request
+      note: No published price on vendor site; demo/quote route, subscription terms in vendor terms. Third-party
+        reported ranges conflict, so not used.
+    - product: Halcyon
+      plan: Basic Feature Bundle
+      price: 295
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (flat rate)
+      source_url: https://www.g2.com/products/halcyon/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus one-time activation fee
+      note: Aggregator (G2) listing, pricing provided by vendor per G2; vendor site states activation plus
+        monthly fee, not sold per user, possible small case fee for larger customers, but publishes no figure.
+    - product: Parting Pro
+      plan: Basic
+      price: 469
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.g2.com/products/parting-pro/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; higher tiers/case-volume plans by quote
+      note: Aggregator (G2) listing; vendor site publishes no figure and states subscription is based on expected
+        annual case volume agreed at sale, typically 12-month commitment, billed monthly.
     pain_signals:
     - text: Owners call software fragmented, expensive and poorly supported; Parting Pro criticised for
         fees

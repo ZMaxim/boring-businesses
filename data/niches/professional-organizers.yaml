@@ -43,6 +43,59 @@ regions:
       source_url: https://www.napo.net/page/about_media
       label: estimate
     incumbent_software: "HoneyBook, Dubsado, Acuity Scheduling; organizer-specific Elenore, Portara, SMMware"
+    incumbent_pricing:
+    - product: HoneyBook
+      plan: Starter
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.honeybook.com/lp/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; $36/mo billed monthly; excl. sales tax; payment processing extra
+      note: 'Vendor pricing page: Starter $29/mo billed annually, Essentials $49, Premium $109. Introductory
+        discounts excluded.'
+    - product: Dubsado
+      plan: Starter
+      price: 27.92
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (incl. 3 additional users)
+      source_url: https://www.dubsado.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing $335/yr ($27.92/mo equiv.); $35/mo billed monthly; extra brands/users extra
+      note: 'Vendor pricing page: Starter $335/yr, Premier $525/yr; monthly $35/$55 per vendor plan info.
+        Prices in USD.'
+    - product: Acuity Scheduling
+      plan: Starter (1 calendar)
+      price: 16
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 calendar)
+      source_url: https://www.acuityscheduling.com/compare/acuity-vs-vagaro
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing; excl. taxes
+      note: 'Vendor comparison page (hence unlabeled): plans start $16/mo paid annually, Standard $27/mo annual
+        for 6 calendars. Amounts not present in fetched vendor pricing-page text.'
+    - product: SMMware
+      plan: Up to 3 active users
+      price: 30
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (up to 3 active users)
+      source_url: https://www.itqlick.com/smmware/pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly, no setup fee; 30-day free trial reported
+      note: 'Aggregator read of vendor subscription page (Nov 2026): $30/mo up to 3 active users, $50 up to
+        10, $55 up to 20, $60 up to 30. Capterra/SourceForge list $45/mo starting, so figure is unconfirmed.'
     pain_signals:
     - text: 'Professional organizer and trainer on Your Organizing Business (Jul 2026), on running without
         a CRM: "I mostly automated my business workflow without a CRM" with a website, Mailchimp, Acuity,

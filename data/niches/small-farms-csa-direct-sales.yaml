@@ -42,6 +42,49 @@ regions:
       source_url: https://data.nass.usda.gov/Newsroom/printable/2024/02-13-2024.pdf
       label: unlabeled
     incumbent_software: "JCT, ProvenFarm, Shopify with Appstle"
+    incumbent_pricing:
+    - product: JCT
+      plan: Seedling (lowest tier)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.jct.farm/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pricing coming soon
+      note: Vendor homepage lists Seedling/Grower/Harvest plans, flat monthly rate, no per-transaction cuts,
+        but every plan states pricing coming soon; no price published.
+    - product: ProvenFarm
+      plan: Stand
+      price: 14
+      price_high: null
+      currency: USD
+      period: month
+      unit: per farm/account
+      source_url: https://provenfarm.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly headline price; yearly billing gives two months free
+      note: 'Vendor plans: Free $0, Stand $14, Core $39, Pro $69/mo; terms also list Organic $119 and Compliance+
+        $299/mo.'
+    - product: Shopify+Appstle
+      plan: Shopify Basic (annual) + Appstle Subscriptions Starter (annual)
+      price: 37
+      price_high: null
+      currency: USD
+      period: month
+      unit: per store/account
+      source_url: https://www.usegro.co/blog/appstle-pricing-explained
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Annual-billing equivalent: Shopify Basic $29/mo billed annually + Appstle Starter $96/yr
+        ($8/mo equiv., up to $5,000/mo subscription revenue); card fees extra (from 2.9% + 30c online on Basic)'
+      note: 'Combined stack, aggregator-sourced: Appstle Starter $10/mo monthly or $96/yr, 0% Appstle transaction
+        fee, free to $500/mo subscription revenue. Shopify Basic $29/mo annual / $39 monthly (Dec 2026 reporting);
+        Shopify Starter $5/mo not used as it may not support a full store/Appstle CSA setup. Mixed monthly
+        billing would be $39/mo.'
     pain_signals:
     - text: A 30-family CSA says subscription tools are overpriced and missing features
       urls:

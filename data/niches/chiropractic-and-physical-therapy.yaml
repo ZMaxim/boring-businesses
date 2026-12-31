@@ -42,6 +42,45 @@ regions:
       source_url: https://data.census.gov/table/CBP2022.CB2200CBP?n=62131
       label: unlabeled
     incumbent_software: "WebPT, Emerge, Prompt Health"
+    incumbent_pricing:
+    - product: WebPT
+      plan: Starter / Enhanced / Ultimate (range)
+      price: 79
+      price_high: 249
+      currency: USD
+      period: month
+      unit: provider
+      source_url: https://www.webpt.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: per provider per month; per-visit pricing also offered
+      note: Vendor pricing page gives range only, not per-plan prices; contact sales for plan quote.
+    - product: Emerge
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://emergeehr.com/post/emerge-vs-chirotouch
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Vendor comparison says ask for written quote for locations/users; aggregators list contact-for-pricing,
+        no published price.
+    - product: Prompt Health
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.prompthealth.com/faq
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: quote-only; contact vendor/sales for pricing
+      note: Flat-rate per-provider pricing described but no dollar price published; book demo for tailored
+        pricing.
     pain_signals:
     - text: PT owners report WebPT billing delays, outages and slow support
       urls:

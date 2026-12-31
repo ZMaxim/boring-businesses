@@ -41,6 +41,45 @@ regions:
       source_url: https://www.zerabooks.com/research/accounting-bookkeeping-statistics-2026
       label: unlabeled
     incumbent_software: "Karbon, Canopy, Workkeeping"
+    incumbent_pricing:
+    - product: Karbon
+      plan: Team
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://karbonhq.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; $89/user/mo paid monthly (monthly billing only for teams of 4+)
+      note: 'Current vendor pricing: Team $79/user/mo annual, Business $105 annual / $115 monthly, Enterprise
+        custom. Earlier Dec 2026 $59 Team figure superseded by increase.'
+    - product: Canopy
+      plan: Standard to Premium
+      price: 74
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.getcanopy.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; add-ons extra
+      note: 'Vendor pricing: Standard $74/user/mo annual, Plus $109, Premium $149; add-ons extra.'
+    - product: Workkeeping
+      plan: Whole-firm plan
+      price: 47
+      price_high: null
+      currency: USD
+      period: month
+      unit: per firm/account
+      source_url: https://www.workkeeping.com/en/features
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Flat rate plus VAT/sales tax where applicable; fits ~1-25 people
+      note: 'Vendor English page: $47/mo for the whole firm. Regional vendor page shows EUR 47/mo flat for
+        unlimited users.'
     pain_signals:
     - text: Firms call Karbon powerful but painful to set up
       urls:

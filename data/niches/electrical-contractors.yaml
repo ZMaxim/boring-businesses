@@ -42,6 +42,70 @@ regions:
       source_url: https://optracs.com/research/
       label: unlabeled
     incumbent_software: "ServiceTitan, Jobber, Housecall Pro; estimating Accubid, Bluebeam"
+    incumbent_pricing:
+    - product: ServiceTitan
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.servicetitan.com/blog/hvac-management-app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; contact vendor/sales for pricing
+      note: Vendor does not publish pricing publicly; customized by company size, users and products after
+        sales consultation, so no price recorded.
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo
+      note: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users $449, 15 users $529/mo,
+        annual billing.
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; general pricing used,
+        pricing can vary by industry.
+    - product: Accubid
+      plan: Trimble Accubid (Classic/Anywhere)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: user
+      source_url: https://bidassemblyelectric.com/compare/accubid-vs-bluebeam
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only via Trimble/demo.
+      note: Trimble does not publish Accubid pricing.
+    - product: Bluebeam
+      plan: Revu Basics to Max
+      price: 260
+      price_high: 590
+      currency: USD
+      period: year
+      unit: user
+      source_url: https://helonic.com/blog/bluebeam-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually per user; Max $590 introductory.
+      note: 'Aggregator reading vendor pricing page Dec 2026: Basics $260, Core $330, Complete $440, Max $590.'
     pain_signals:
     - text: 'Electrical contractor on r/electricians (about May 2026): "We tried ServiceTitan, but for
         the cost we were extremely disappointed with the support and the workflow just really did not

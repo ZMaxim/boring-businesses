@@ -45,6 +45,35 @@ regions:
       source_url: https://www.sec.gov/Archives/edgar/data/1925263/000109690622001284/vue_formcdeck.pdf
       label: unlabeled
     incumbent_software: "Tripleseat, Toast Events"
+    incumbent_pricing:
+    - product: Tripleseat
+      plan: Tripleseat (starting price)
+      price: 375
+      price_high: null
+      currency: USD
+      period: month
+      unit: per venue, unlimited users
+      source_url: https://tripleseat.com/packages/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: One-year initial term reported; add-ons priced individually
+      note: 'Vendor: starts at $375 per venue per month, unlimited users/integrations/full feature access,
+        no paywall tiers. Direct Book/Floor Plans/Hotels packages and add-ons priced individually, so no published
+        top price.'
+    - product: Toast Events
+      plan: Toast Catering & Events module
+      price: 100
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location/module
+      source_url: https://support.toasttab.com/en/article/Get-Help-Toast-Catering-and-Events
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Add-on module for Toast POS customers; payment processing fees extra
+      note: 'Vendor support article: current list price for Toast Catering & Events module is $100/month,
+        no catering commission; card-not-present processing fees apply. Requires Toast POS (priced separately);
+        any Pro tier price not published on that page.'
     pain_signals:
     - text: Small venues say Tripleseat is expensive and built for larger venues
       urls:

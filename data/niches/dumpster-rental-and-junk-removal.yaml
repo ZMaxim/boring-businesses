@@ -41,6 +41,43 @@ regions:
       source_url: https://rentechdigital.com/smartscraper/business-report-details/list-of-dumpster-rental-services-in-united-states
       label: estimate
     incumbent_software: "Dumpster Rental Systems, Docket, TrashLab"
+    incumbent_pricing:
+    - product: Dumpster Rental Systems
+      plan: Launch to Premium (by can count)
+      price: 79.99
+      price_high: 279.95
+      currency: USD
+      period: month
+      unit: company
+      source_url: https://www.dumpsterrentalsystems.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; Core $199.95; not per user.
+      note: Vendor pricing page; FAQ gives slightly different plan names/figures ($79.95 Launch, Pro $279.95).
+    - product: Docket
+      plan: Grow / Pro / Pro Plus
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per truck
+      source_url: https://haulerpad.com/compare/docket
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo; one-year agreement; card processing extra
+      note: Per-truck subscription price not published; quote-only, so no price recorded.
+    - product: TrashLab
+      plan: Quote-based
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.portaprosoftware.com/compare/dumpster-rental-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote after demo, built from trucks/lines of business.
+      note: No published price.
     pain_signals:
     - text: Owners warn of hidden per-driver costs and billing problems
       urls:

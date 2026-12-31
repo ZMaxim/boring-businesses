@@ -43,6 +43,48 @@ regions:
       source_url: https://naicscodes.org/code/213112-support-activities-for-oil-and-gas-operations/
       label: unlabeled
     incumbent_software: "Spira ORP, FieldCap, Enverus"
+    incumbent_pricing:
+    - product: Spira ORP
+      plan: Basic
+      price: 250
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.g2.com/products/spira-orp/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator listing only; no vendor pricing page found
+      note: G2 lists Basic at $250/user/month with pricing provided by Spira Field Intelligence, profile updated
+        2026-11-17. No higher tier or vendor rate card found.
+    - product: FieldCap
+      plan: Starting price (proposal-led)
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user (field and head-office users licensed)
+      source_url: https://fieldcap.com/getting-started/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starting price; setup fees TBD; demo/proposal-led implementation
+      note: Vendor getting-started page states a starting price of $50/user/month, licensed by field and head-office
+        users, with setup fees to be determined and standard implementation described as 6-8 weeks. No published
+        top price.
+    - product: Enverus
+      plan: Quote-based subscriptions by product/region/seats
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.designwithfocus.com/blog/best-oil-and-gas-benchmarking-analytics-platform/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Sales-led quote; no published rate card
+      note: No public vendor price found; subscriptions are scoped by product, region and seats after a demo/sales
+        conversation. Aggregator figures (e.g. a Capterra $275/feature/month entry figure and various contract
+        estimates) are not current vendor list pricing and are not recorded.
     pain_signals:
     - flags:
       - paraphrase

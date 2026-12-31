@@ -43,6 +43,46 @@ regions:
       source_url: https://www.aapexshow.com/blog/automotive-aftermarket-economy/
       label: unlabeled
     incumbent_software: "Shopmonkey, Tekmetric, AutoLeap"
+    incumbent_pricing:
+    - product: Shopmonkey
+      plan: Basic
+      price: 215
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop, 3 user licenses included
+      source_url: https://www.shopmonkey.io/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $215/mo billed annually or $239/mo billed monthly; additional users $20/user/mo single
+        location
+      note: Clever $359/$399, Genius $449/$499 (annual/monthly), Multi-Shop custom.
+    - product: Tekmetric
+      plan: Start
+      price: 179
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop, unlimited users and repair orders
+      source_url: https://www.tekmetric.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $179/mo billed annually or $199/mo billed monthly
+      note: 'Grow $309/$349, Scale $409/$439, Enterprise custom. Add-ons: Multi-Shop +$70/mo/shop, Tire Suite
+        +$39/mo/shop, Marketing +$345/mo/shop.'
+    - product: AutoLeap
+      plan: Essentials
+      price: 179
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop, 3 users included
+      source_url: https://autoleap.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $179/mo billed annually or $199/mo billed monthly; one-time setup fee amount not published
+      note: Pro $309/$349 (5 users), Elite $409/$449 (unlimited users), Enterprise custom. US pricing; Canadian
+        pricing differs.
     pain_signals:
     - text: Owners report Shopmonkey 2.0 QuickBooks sync, tax and reporting problems; Tekmetric add-on
         costs

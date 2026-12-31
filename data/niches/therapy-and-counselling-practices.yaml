@@ -41,6 +41,46 @@ regions:
       source_url: https://j-k.com/industry/offices-of-mental-health-practitioners
       label: unlabeled
     incumbent_software: "SimplePractice, TherapyNotes, TheraPlatform"
+    incumbent_pricing:
+    - product: SimplePractice
+      plan: Starter (solo)
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per clinician/account (solo)
+      source_url: https://www.simplepractice.com/pricing/compare-plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed monthly; 50%-off-3-months promotion excluded; claims $0.39/claim extra
+      note: 'Vendor pricing: Starter $49/mo, Essential $79, Plus $99 (additional clinicians from $74). Starter
+        is solo-only with limited reminders/features.'
+    - product: TherapyNotes
+      plan: Solo
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (single user)
+      source_url: https://www.therapynotes.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; 30-day trial; add-ons/claims extra
+      note: 'Vendor pricing/support: Solo $69/mo single user; Group $89 first clinician + $60/additional (from
+        Dec 2026). Storage-only $9/mo is not an active-practice plan, not used.'
+    - product: TheraPlatform
+      plan: Basic (1 provider)
+      price: 39
+      price_high: null
+      currency: USD
+      period: month
+      unit: per provider (single provider; cannot add providers)
+      source_url: https://www.theraplatform.com/blog/2590/simplepractice-alternatives
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly, no setup fee/contract reported; add-ons extra
+      note: 'Comparison-sourced (vendor comparison page, so unlabeled): Basic $39/mo, Pro $69 (+$39/additional
+        provider), Pro Plus $79 (+$49/additional); AI documentation $30/provider/mo extra.'
     pain_signals:
     - text: Therapists say SimplePractice per-claim fees and subscription costs keep rising
       urls:

@@ -53,6 +53,20 @@ regions:
       label: unknown
     incumbent_software: Quoterite (measure-and-quote for blinds companies); spreadsheets and generic CRM
       at small shops; manufacturer ordering portals
+    incumbent_pricing:
+    - product: Quoterite
+      plan: Retail (US, first user)
+      price: 195
+      price_high: null
+      currency: USD
+      period: month
+      unit: per first user; extra user $110/mo
+      source_url: https://quoterite.com/united-states
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no contract; US$550 one-off setup; installers need no login
+      note: 'Vendor US page: US$550 setup, US$195/month for one user, US$110 per extra user per month. No
+        published top (per-user scaling; manufacturing/wholesale/e-commerce plans priced separately).'
     pain_signals:
     - text: 'Paraphrase of vendor-reported owner pain: measurements are double-entered from paper to spreadsheet
         to order to invoice, mount deductions go wrong, quoting happens at night after the home visit

@@ -39,6 +39,53 @@ regions:
       source_url: https://nemtguide.com/guides/how-many-nemt-companies/
       label: unlabeled
     incumbent_software: "Bambi, Duet, RouteGenie"
+    incumbent_pricing:
+    - product: Bambi
+      plan: Single all-feature plan
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per active vehicle
+      source_url: https://www.hibambi.com/bambi-facts
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month; active vehicles counted by busiest day in previous month, unused vans
+        $0; no onboarding/integration setup fee or annual contract
+      note: 'Vendor page: $69/active vehicle/month. Optional Developer Platform/API adds $30/active vehicle/month,
+        capped at $750/month.'
+    - product: Duet
+      plan: Usage-based (no named tiers)
+      price: 1.25
+      price_high: null
+      currency: USD
+      period: per-job
+      unit: per loaded drive hour, capped per active van
+      source_url: https://duetinc.com/about
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Capped at $60 per active van/month; new providers free through 100 one-way trips/month;
+        no setup fee or contract
+      note: Vendor states $1.25 per loaded drive hour capped at $60/active van/month and that most providers
+        pay under $50/active van/month; Voice AI included. Price is a usage rate, not a flat monthly fee,
+        so no price_high is recorded.
+    - product: RouteGenie
+      plan: Growth to Pro (Enterprise custom)
+      price: 50
+      price_high: 750
+      currency: USD
+      period: month
+      unit: per vehicle on Growth; Pro flat including 15 vehicle licenses
+      source_url: https://routegenie.com/blog/nemt-software-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Growth month-to-month with no base setup fee or vehicle minimum; Pro extra vehicles $50/month
+        each
+      note: 'Vendor pricing guide (updated 2026-12-15): Growth $50/vehicle/month; Pro $750/month including
+        15 vehicle licenses, broker integrations/setup, auto-dispatch and white-glove support; Enterprise
+        custom. On Growth, broker integrations, auto-dispatch, communications and passenger apps are separately
+        priced add-ons without published amounts. Demoted to unlabeled: source is a vendor comparison/blog
+        page, not the vendor''s own pricing page.'
     pain_signals:
     - text: Operators say RouteGenie took months to learn; Bambi billing reports force manual re-keying
         and uncollectible claims

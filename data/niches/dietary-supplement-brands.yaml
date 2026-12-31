@@ -41,6 +41,20 @@ regions:
       source_url: https://www.wholefoodsmagazine.com/articles/7830-fda-official-comments-on-new-dietary-supplements-office-at-crn-summit
       label: unlabeled
     incumbent_software: "BatchBuddy"
+    incumbent_pricing:
+    - product: BatchBuddy
+      plan: Formulator to Enterprise
+      price: 149
+      price_high: 1499
+      currency: USD
+      period: month
+      unit: per account, seats/formulations vary by plan
+      source_url: https://batchbuddy.ai/register
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: monthly; annual discount reported by aggregators
+      note: Vendor register/choose-plan page lists Formulator $149, Professional $349, Enterprise $1,499/mo;
+        not a standalone pricing page, so unlabeled.
     pain_signals:
     - flags:
       - paraphrase

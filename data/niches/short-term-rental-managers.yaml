@@ -41,6 +41,50 @@ regions:
       source_url: https://www.hostfully.com/wp-content/uploads/2022/09/Hostfully-2021-VR-Industry-Stats-1.pdf
       label: unlabeled
     incumbent_software: "OwnerRez, Hostaway, Guesty"
+    incumbent_pricing:
+    - product: OwnerRez
+      plan: Base plan (1 property)
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account (1 property; $50/mo minimum)
+      source_url: https://www.ownerrez.com/support/articles/costs-and-fees
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 2027 pricing for accounts created on/after 2027-01-01; premium features extra
+      note: 'Vendor Costs & Fees: minimum $50/mo even with properties disabled; 1st property $50 total, properties
+        2-3 $20 each, 4-9 $10 each, declining thereafter. Existing accounts keep old pricing ($40 for 1 property)
+        until 2027-03-31.'
+    - product: Hostaway
+      plan: Platform (quote-based; small-portfolio reported range)
+      price: 25
+      price_high: 50
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://recal.co/blog/hostaway-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Vendor quote-only; onboarding reported $300-$1,000+ (often ~$500), annual contract typical,
+        payment/booking fees extra
+      note: Aggregator/operator-reported range for small portfolios; broader reports run $15-$50/listing/mo
+        with lower rates at scale and small-portfolio totals ~$125-$175/mo. Vendor publishes no subscription
+        price.
+    - product: Guesty
+      plan: Lite (1-3 listings)
+      price: 9
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 1% per reservation; includes PriceOptimizer; 14-day trial
+      note: 'Current vendor pricing page: Lite $9/listing/mo + 1% per reservation (1-3 listings); Pro (4-199
+        listings) and Enterprise (200+) by quote. Alternative Lite rates ($20 annual / $29 monthly without
+        the bundle) have been reported.'
     pain_signals:
     - text: Hostaway users report steep price increases and billing confusion; OwnerRez users report weak
         accounting and duplicate imports

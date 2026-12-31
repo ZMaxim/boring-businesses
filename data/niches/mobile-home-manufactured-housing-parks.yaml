@@ -42,6 +42,47 @@ regions:
       source_url: https://www.manufacturedhousing.org/wp-content/uploads/2025/09/US-fact-Sheet.pdf
       label: unlabeled
     incumbent_software: "Rent Manager, ManageAmerica, Renter Insight"
+    incumbent_pricing:
+    - product: Rent Manager
+      plan: Rent Manager Online (per-unit licensing)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.rentmanager.com/best-property-management-software-2026-guide/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Contact for quote; per-unit licensing, 200-unit minimum
+      note: 'Vendor states pricing is contact-for-quote. Help docs: per-unit licensing, minimum 200 units,
+        additional licenses in 50-unit blocks, unlimited user accounts; no published per-unit dollar rate.'
+    - product: ManageAmerica
+      plan: Core / Signature / Premier
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.manageamerica.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Tailored pricing per property; contact vendor
+      note: Vendor pricing page lists Core/Signature/Premier with no dollar prices; charged per property,
+        tailored to portfolio size/needs, add-ons extra.
+    - product: Renter Insight
+      plan: Single plan (manufactured housing)
+      price: 49.95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, first 33 lots/homes included
+      source_url: https://www.renterinsight.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, no term agreement; $1.50/mo per additional lot/home
+      note: '$1.50 per lot/home/mo with $49.95 monthly minimum covering first 33 units; unlimited users. Example:
+        120-lot community $180.45/mo. Portfolios over 200 units move to a quote. Screening/payment processing
+        per use extra.'
     pain_signals:
     - text: A 200-pad operator calls Rent Manager's UI slow and 'windows 98'; small parks say it is $75+/user/month
         and run spreadsheets instead

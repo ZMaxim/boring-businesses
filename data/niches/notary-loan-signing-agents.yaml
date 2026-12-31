@@ -37,6 +37,51 @@ regions:
       source_url: https://www.nationalnotary.org/notary-bulletin/blog/2022/08/2022-nna-notary-census-part-2-4-4-million-u-s-notaries-are-adapting-to-serve-the-nation-today
       label: unknown
     incumbent_software: "Snapdocs, SigningOrder, NotaryDash; Rocket Close, EXOS signing apps"
+    incumbent_pricing:
+    - product: Snapdocs
+      plan: Snapdocs RON Notary to Team (Enterprise custom)
+      price: 20
+      price_high: 50
+      currency: USD
+      period: month
+      unit: per user (Notary); per team (Team)
+      source_url: https://www.cysoro.com/blog/best-notary-business-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus per-transaction fees beyond included RONs
+      note: 'Aggregator read of vendor pricing, checked December 2026: RON Notary $20/user/month including
+        1 RON, Team $50/team/month with unlimited users and 3 RONs; additional RON $25/mortgage transaction
+        and $15/non-mortgage, IPEN/eSign $5/transaction. Snapdocs is reported free for notaries on the order
+        network; lender eClosing/eVault/QC pricing is not published, and Notary Connect for signing services
+        is reported from $4,860/year.'
+    - product: SigningOrder
+      plan: Per-order (no named tiers found)
+      price: 3
+      price_high: null
+      currency: USD
+      period: per-job
+      unit: per order
+      source_url: https://notaryboard.io/what-is-notary-order-management-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Month-to-month; no long-term contract reported
+      note: Multiple December 2026 third-party pages report vendor homepage pricing of $3/order, but one December
+        2026 comparison said no pricing was published on the homepage it opened, so treat the rate as unconfirmed
+        by a vendor page.
+    - product: NotaryDash
+      plan: Customized pricing
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.notarydash.com/lender
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/custom pricing; per-order software fee set by NotaryDash
+      note: Vendor page advertises customized pricing. Help docs say the per-order software fee is set by
+        NotaryDash and read-only to the customer; a $5.00 per closed order figure in the docs is explicitly
+        an example, not a published rate.
     pain_signals:
     - text: 'Signing agents report unpaid assignments: 157 of 236 Notary Watch reports tied to SigningOrder,
         Snapdocs or NotaryDash (Mar–Sep 2026) were reported completely unpaid. A Rocket Close app reviewer
