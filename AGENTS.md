@@ -26,7 +26,8 @@ Top-level facts apply to the niche everywhere:
 
 Region-specific facts live under `regions`, keyed by ISO country code or a named region:
 - `operators`: `count` (a plain number when the source gives one figure, otherwise null), `text` (the count with source, year and definition), `source_url`, `label` (verified, estimate, unlabeled, unknown). Counts are not comparable across entries; read `text` rather than sorting on `count`.
-- `incumbent_software`: software operators already use in that region.
+- `incumbent_software`: software operators already use in that region (names/context; prices live in `incumbent_pricing`).
+- `incumbent_pricing`: optional structured list, backfilling region by region; absent/empty = not researched yet. Each entry: product, plan, price/price_high, currency as published, period, unit, source_url, label, checked date. `verified` only from the vendor's own pricing page; aggregators/comparison pages `unlabeled` at best; quote-only is price null + label `unknown` + note + checked date. Never copy/convert across regions or currencies. Index `pricing_filled`/`pricing_unknown` are coverage; `price_min_monthly`+`pricing_currency` are native-currency only and not comparable across currencies.
 - `pain_signals`: operator complaints or workarounds, with `urls` (a list) and `flags` (paraphrase, old, vendor-seeded, customer-side, no-operator-complaint, mostly-positive). Weigh flagged signals lower.
 - `buyer`: who decides on and pays for software used by the operator in this region: `role` (owner-operator, business-owner, manager, franchise-hq, institution, association-board or unknown), `text` with the specifics, `source_url`, and `label` (verified, estimate, unlabeled or unknown). Not the operator's customer.
 - `regulation.level`: light, moderate, heavy or unknown, with a `note`.
@@ -58,4 +59,4 @@ Follow `skills/add-business/SKILL.md`. In short: dedupe against names and aliase
 
 ## Adding a region
 
-**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency) and `customer_acquisition` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics and customer-acquisition blocks are all `unknown`; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.
+**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency), `customer_acquisition` and `incumbent_pricing` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics and customer-acquisition blocks are all `unknown`; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.

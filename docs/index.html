@@ -130,7 +130,8 @@ const CHECKS = [["check_unglamorous","Unglamorous"],["check_needed_not_wanted","
 const FILTERS = [
   ["region","Region"],["boring_verdict","Verdict"],["sector","Sector"],
   ["recurring_revenue","Recurring revenue"],["regulation","Regulation"],
-  ["software_saturation","Software saturation"],["buyer","Buyer"],["skill","Software skill"]
+  ["software_saturation","Software saturation"],["buyer","Buyer"],["skill","Software skill"],
+  ["pricing","Software pricing"]
 ];
 let rows = [];
 const state = { q:"", sort:"name" };
@@ -159,6 +160,7 @@ function buildFilters(){
   el.innerHTML = FILTERS.map(([key,label]) => {
     const values = key === "skill"
       ? [...new Set(rows.flatMap(r => splitList(r.skills)))].sort()
+      : key === "pricing" ? ["has prices","quote-only only","not researched"]
       : [...new Set(rows.map(r => r[key]).filter(Boolean))].sort();
     if (state[key] && !values.includes(state[key])) state[key] = "";
     const opts = ['<option value="">' + label + ': all</option>']
@@ -184,6 +186,11 @@ function matches(r){
   for (const [key] of FILTERS){
     if (!state[key]) continue;
     if (key === "skill"){ if (!splitList(r.skills).includes(state.skill)) return false; }
+    else if (key === "pricing"){
+      const bucket = Number(r.pricing_filled) > 0 ? "has prices"
+        : Number(r.pricing_unknown) > 0 ? "quote-only only" : "not researched";
+      if (bucket !== state.pricing) return false;
+    }
     else if (r[key] !== state[key]) return false;
   }
   return true;

@@ -133,7 +133,8 @@
           }
         },
         "note": { "type": "string", "description": "Optional. Say when software or pain evidence was not recorded for this region." },
-        "incumbent_software": { "type": "string", "description": "Software products operators use in this region, as written, with prices where known. Empty if none was recorded for this region." },
+        "incumbent_software": { "type": "string", "description": "Software products operators use in this region, as written. Prices belong in incumbent_pricing, not here. Empty if none was recorded for this region." },
+        "incumbent_pricing": { "$ref": "#/$defs/incumbent_pricing" },
         "pain_signals": { "$ref": "#/$defs/pain_signals" },
         "buyer": { "$ref": "#/$defs/buyer" },
         "regulation": {
@@ -149,6 +150,31 @@
         "software_saturation": { "enum": ["few", "some", "crowded", "unknown"], "description": "How many established software products serve this niche in this region." },
         "economics": { "$ref": "#/$defs/economics" },
         "customer_acquisition": { "$ref": "#/$defs/customer_acquisition" }
+      }
+    },
+    "incumbent_pricing": {
+      "type": "array",
+      "maxItems": 8,
+      "description": "Structured incumbent software pricing for this region, as published. Optional while regions backfill; absent or empty means not researched yet, different from a quote-only unknown entry. Never copy or convert a price from another region or currency. Entry (lowest paid) plan plus at most one mid plan per product; free plans are price 0.",
+      "items": { "$ref": "#/$defs/pricing_entry" }
+    },
+    "pricing_entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product", "plan", "price", "price_high", "currency", "period", "unit", "source_url", "label", "checked"],
+      "properties": {
+        "product": { "type": "string", "minLength": 1 },
+        "plan": { "type": ["string", "null"], "description": "Plan name as published, or null." },
+        "price": { "type": ["number", "null"], "minimum": 0, "description": "Published price, or null when not published / quote-only." },
+        "price_high": { "type": ["number", "null"], "minimum": 0, "description": "Top of a published range, else null." },
+        "currency": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$", "description": "ISO 4217 currency as published; null only when price is null." },
+        "period": { "enum": ["month", "year", "one-time", "per-job", "unknown"] },
+        "unit": { "type": ["string", "null"], "description": "What the price is per: user, seat, location, route, rooftop, flat." },
+        "billing_note": { "type": "string", "description": "Optional, e.g. billed annually, add-on, minimums." },
+        "note": { "type": "string", "description": "Optional. For unknown entries: quote-based / not published, with basis." },
+        "source_url": { "type": ["string", "null"], "pattern": "^https?://" },
+        "label": { "enum": ["verified", "estimate", "unlabeled", "unknown"], "description": "verified only from the vendor's own pricing page. Aggregators and vendor comparison pages naming rivals are unlabeled at best. estimate only when the source says so. unknown: price not published / quote-only, price null." },
+        "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the price, or its absence, was checked. Mandatory: prices go stale." }
       }
     },
     "customer_acquisition": {

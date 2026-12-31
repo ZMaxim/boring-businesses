@@ -37,7 +37,93 @@ regions:
         repair orders; 90.5% of owners run 1–5 dealerships
       source_url: https://www.nada.org/nada/newsdata/nada-data
       label: unlabeled
-    incumbent_software: "Numa, STELLA Automotive AI, Impel, myKaarma (prices not published); Kimoby Voice ($600/month add-on, kimoby.com/pricing); AutoService AI ($499–$1,299 per rooftop/month, vendor comparison page); Botcadence ($299/month)"
+    incumbent_software: "Numa, STELLA Automotive AI, Impel, myKaarma, Kimoby Voice, AutoService AI, Botcadence"
+    incumbent_pricing:
+    - product: Kimoby Voice
+      plan: Tier 1 add-on
+      price: 600
+      price_high: null
+      currency: USD
+      period: month
+      unit: per dealership
+      source_url: https://www.kimoby.com/pricing
+      label: verified
+      checked: '2026-12-31'
+      billing_note: add-on to Service Lane OS; scales with monthly work orders
+    - product: AutoService AI
+      plan: Up to 750 ROs/month
+      price: 499
+      price_high: null
+      currency: USD
+      period: month
+      unit: per rooftop
+      source_url: https://www.autoservice.ai/pricing/
+      label: verified
+      checked: '2026-12-31'
+    - product: AutoService AI
+      plan: 750-1,500 ROs/month
+      price: 999
+      price_high: null
+      currency: USD
+      period: month
+      unit: per rooftop
+      source_url: https://www.autoservice.ai/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: 1,500+ ROs band higher
+    - product: Botcadence
+      plan: Voice Starter
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 400 minutes included
+      source_url: https://botcadence.com/faq
+      label: verified
+      checked: '2026-12-31'
+    - product: Botcadence
+      plan: Voice Pro
+      price: 299
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1,500 minutes included
+      source_url: https://botcadence.com/faq
+      label: verified
+      checked: '2026-12-31'
+    - product: Numa
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2026-12-31'
+      note: quote-based, no public pricing found (checked 2026-12-31)
+    - product: Impel
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2026-12-31'
+      note: quote-based, no public pricing found (checked 2026-12-31)
+    - product: myKaarma
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2026-12-31'
+      note: quote-based, packages page publishes no price (checked 2026-12-31)
     pain_signals:
     - text: 'Service advisor in r/serviceadvisors "Phones phones phones" (Sep 2024, about two years old):
         "When I was hired here all I could hear was how bad we were with call backs, and it feels like
