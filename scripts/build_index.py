@@ -25,7 +25,8 @@ ACQ_FIELDS = ["discovery_channels", "contract_length", "churn", "payment_terms",
 COLUMNS = ["slug", "name", "aliases", "sector", "region", "operator_count",
            "operator_label", "skills", "buyer", "buyer_label", "regulation", "recurring_revenue",
            "software_saturation", "economics_filled", "seasonality",
-           "customer_acquisition_filled",
+           "customer_acquisition_filled", "pricing_filled",
+           "pricing_unknown", "price_min_monthly", "pricing_currency",
            "boring_verdict", "subreddits"] + [f"check_{c}" for c in CHECKS] + ["file"]
 
 
@@ -38,6 +39,14 @@ def load_niches():
 
 def flatten(d, region, block):
     ops = block["operators"]
+    pricing = block.get("incumbent_pricing") or []
+    priced = [e for e in pricing if e.get("price") is not None]
+    monthly = [e for e in priced if e.get("period") == "month" and e["price"] > 0]  # lowest paid; free plans excluded
+    currencies = {e.get("currency") for e in monthly}
+    # Native currency only, never converted; a minimum across currencies
+    # would be meaningless, so it stays empty when they mix.
+    price_min = min((e["price"] for e in monthly), default="") if len(currencies) == 1 else ""
+    price_cur = next(iter(currencies)) if len(currencies) == 1 else ""
     row = {
         "slug": d["slug"],
         "name": d["name"],
@@ -62,6 +71,11 @@ def flatten(d, region, block):
         "customer_acquisition_filled": sum(
             1 for m in ACQ_FIELDS
             if block["customer_acquisition"][m]["label"] != "unknown"),
+        # Priced entries / quote-only unknown entries. Both 0 = not researched.
+        "pricing_filled": len(priced),
+        "pricing_unknown": sum(1 for e in pricing if e.get("label") == "unknown"),
+        "price_min_monthly": price_min,
+        "pricing_currency": price_cur,
         "boring_verdict": d["boring"]["verdict"],
         "subreddits": "; ".join(s["name"] for s in d.get("subreddits", [])),
         "file": f"data/niches/{d['slug']}.yaml",

@@ -41,7 +41,92 @@ regions:
         no companies holding a market share greater than 5%'
       source_url: https://www.ibisworld.com/united-states/industry/pet-waste-management-services/6583/
       label: unlabeled
-    incumbent_software: "Sweep&Go ($29–$69 per active staff/month on Scoop&Go, $15–$29 on EntreMANURE), Pooper Scoop HQ ($0 free plan, $9.99/month Growth), Scoopilot (from $10/month), Jobber (from $29/month billed annually), Housecall Pro (from $59/month billed annually); also GorillaDesk, Map The Day, Lupa"
+    incumbent_software: "Sweep&Go, Pooper Scoop HQ (formerly Map The Day), Scoopilot, Jobber, Housecall Pro; also GorillaDesk, Lupa"
+    incumbent_pricing:
+    - product: Sweep&Go
+      plan: EntreMANURE
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per active staff member (1-3 staff; falls with headcount)
+      source_url: https://www.sweepandgo.com/pooper-scooper-app/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: plus one-time Standard Plan charge ($79 at 1-3 staff, falls with headcount)
+    - product: Sweep&Go
+      plan: Scoop&Go
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per active staff member (1-3 staff; falls with headcount)
+      source_url: https://www.sweepandgo.com/pooper-scooper-app/pricing/
+      label: verified
+      checked: '2026-12-31'
+    - product: Pooper Scoop HQ
+      plan: Free
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      source_url: https://pooper-scoop.com/pet-waste-removal-software.html
+      label: verified
+      checked: '2026-12-31'
+    - product: Pooper Scoop HQ
+      plan: Growth
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      source_url: https://pooper-scoop.com/pet-waste-removal-software.html
+      label: verified
+      checked: '2026-12-31'
+    - product: Scoopilot
+      plan: Start
+      price: 10
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat, 1 user included
+      source_url: https://scoopilot.com/Pricing
+      label: verified
+      checked: '2026-12-31'
+    - product: Scoopilot
+      plan: Crew
+      price: 59
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat, 3 users included
+      source_url: https://scoopilot.com/Pricing
+      label: verified
+      checked: '2026-12-31'
+      billing_note: extra users priced per user
+    - product: Jobber
+      plan: Core
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: billed annually; month-to-month higher
+    - product: Housecall Pro
+      plan: Basic
+      price: 59
+      price_high: null
+      currency: USD
+      period: month
+      unit: 1 user included
+      source_url: https://www.housecallpro.com/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: annual-billing rate; month-to-month higher
     pain_signals:
     - text: 'Operator on the Scoop Poo Community forum (Apr 2025) lists Sweep & Go cons: "Subscription
         is more expensive compared to similar options on Jobber." "No Two-Way texting." "UI is clunky.

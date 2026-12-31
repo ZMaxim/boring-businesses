@@ -44,7 +44,63 @@ regions:
         since 2018, 88% with fewer than 20 employees
       source_url: https://www.npmapestworld.org/your-business/latest-news/us-pest-control-industry-sustains-steady-growth-with-6-increase-in-2025/
       label: unlabeled
-    incumbent_software: "FieldRoutes (not published; Capterra lists from $350/month), PestPac (quote-based), GorillaDesk ($49/$99/$149 per route per month)"
+    incumbent_software: "FieldRoutes, PestPac, GorillaDesk"
+    incumbent_pricing:
+    - product: GorillaDesk
+      plan: Basic
+      price: 49
+      price_high: null
+      currency: USD
+      period: month
+      unit: first route/schedule
+      source_url: https://gorilladesk.com/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: extra routes priced per route
+    - product: GorillaDesk
+      plan: Pro
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: first route/schedule
+      source_url: https://gorilladesk.com/pricing/
+      label: verified
+      checked: '2026-12-31'
+      billing_note: Growth plan higher; extra routes priced per route
+    - product: FieldRoutes
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: null
+      source_url: https://www.fieldroutes.com/company/pricing
+      label: unknown
+      checked: '2026-12-31'
+      note: quote-based, vendor pricing page publishes no dollar price (checked 2026-12-31)
+    - product: FieldRoutes
+      plan: starting price (aggregator)
+      price: 350
+      price_high: null
+      currency: USD
+      period: month
+      unit: starting price as listed by aggregator
+      source_url: https://www.capterra.com/p/146076/FieldRoutes/pricing/
+      label: unlabeled
+      checked: '2026-12-31'
+      note: aggregator starting monthly price, not vendor-published; unit not stated
+    - product: PestPac
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: year
+      unit: per user, 5-user minimum
+      source_url: https://www.pestpac.com/pricing
+      label: unknown
+      checked: '2026-12-31'
+      note: quote-based, no public pricing (checked 2026-12-31)
     pain_signals:
     - text: Owners report FieldRoutes payment fees, buggy rollouts and support loops
       urls:

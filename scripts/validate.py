@@ -6,6 +6,7 @@ unique slugs, names and aliases, a source link for every number, pain links are 
 boring verdict consistent with the five checks, region keys, and no suitability-rating fields.
 Needs PyYAML and jsonschema.
 """
+import datetime
 import re
 import sys
 from pathlib import Path
@@ -24,7 +25,11 @@ ACQ_FIELDS = ["discovery_channels", "contract_length", "churn", "payment_terms",
               "collection_risk"]
 ECON_METRICS = ["typical_ticket", "purchase_frequency", "gross_margin", "startup_capex",
                 "working_capital", "owner_earnings", "sale_multiple"]
-REGION_OPTIONAL = ["note"]
+REGION_OPTIONAL = ["note", "incumbent_pricing"]
+PRICING_PERIODS = ["month", "year", "one-time", "per-job", "unknown"]
+PRICING_REQUIRED = ["product", "plan", "price", "price_high", "currency", "period",
+                    "unit", "source_url", "label", "checked"]
+PRICING_OPTIONAL = ["billing_note", "note"]
 SECTORS = ["Property & storage", "Auto & transport", "Personal care & beauty",
            "Natural, health products & wellness", "Home & trade services", "Food & hospitality",
            "Health & clinic back office", "Education & childcare", "Agriculture",
@@ -321,6 +326,70 @@ def check_buyer(path, buyer, where):
             err(path, f"{where}.label is not unknown but role is unknown")
 
 
+def check_pricing(path, pricing, where):
+    if not isinstance(pricing, list):
+        err(path, f"{where} must be a list")
+        return
+    if len(pricing) > 12:
+        err(path, f"{where} has {len(pricing)} entries; cap is 12 (entry + one mid plan per product, breadth over depth)")
+    seen = set()
+    for i, e in enumerate(pricing):
+        ew = f"{where}[{i}]"
+        if not keys(path, e, PRICING_REQUIRED, ew, PRICING_OPTIONAL):
+            continue
+        text(path, e.get("product"), f"{ew}.product")
+        for f in ("plan", "unit"):
+            if e.get(f) is not None:
+                text(path, e.get(f), f"{ew}.{f}")
+        for f in PRICING_OPTIONAL:
+            if f in e:
+                text(path, e.get(f), f"{ew}.{f}")
+        one_of(path, e.get("period"), PRICING_PERIODS, f"{ew}.period")
+        one_of(path, e.get("label"), LABELS, f"{ew}.label")
+        url_or_none(path, e.get("source_url"), f"{ew}.source_url")
+        price, high = e.get("price"), e.get("price_high")
+        for f, v in (("price", price), ("price_high", high)):
+            if v is not None and (isinstance(v, bool) or not isinstance(v, (int, float)) or v < 0):
+                err(path, f"{ew}.{f} must be a non-negative number or null")
+        if isinstance(price, (int, float)) and isinstance(high, (int, float)) and high < price:
+            err(path, f"{ew}.price_high is below price")
+        if high is not None and price is None:
+            err(path, f"{ew}.price_high is set but price is null")
+        cur = e.get("currency")
+        if cur is not None and not (isinstance(cur, str) and re.fullmatch(r"[A-Z]{3}", cur)):
+            err(path, f"{ew}.currency must be an ISO 4217 code or null")
+        checked = e.get("checked")
+        try:
+            day = datetime.date.fromisoformat(checked) if isinstance(checked, str) else None
+        except ValueError:
+            day = None
+        if day is None:
+            err(path, f"{ew}.checked must be a YYYY-MM-DD date")
+        elif day > (datetime.datetime.now(datetime.timezone.utc)
+                    + datetime.timedelta(hours=14)).date():
+            # UTC+14 is the furthest-ahead timezone, so this is the latest
+            # calendar date anywhere; a local date must not fail UTC CI.
+            err(path, f"{ew}.checked is in the future")
+        if e.get("label") == "unknown":
+            if price is not None:
+                err(path, f"{ew}.label is unknown but price is set")
+            if not str(e.get("note") or "").strip():
+                err(path, f"{ew}.label is unknown but note does not say quote-based / not published")
+        elif e.get("label") in LABELS:
+            if price is None:
+                err(path, f"{ew}.label is not unknown but price is null")
+            if not e.get("source_url"):
+                err(path, f"{ew} has a price but no source_url")
+            if not cur:
+                err(path, f"{ew} has a price but no currency")
+            if e.get("period") == "unknown":
+                err(path, f"{ew} has a price but period is unknown")
+        key = (str(e.get("product") or "").strip().lower(), str(e.get("plan") or "").strip().lower())
+        if key in seen:
+            err(path, f"{ew} duplicates product/plan {key}")
+        seen.add(key)
+
+
 def check_region(path, region, block):
     where = f"regions.{region}"
     if not keys(path, block, REGION, where, REGION_OPTIONAL):
@@ -330,6 +399,8 @@ def check_region(path, region, block):
     check_pains(path, block.get("pain_signals"), f"{where}.pain_signals")
     if "note" in block:
         text(path, block.get("note"), f"{where}.note", allow_empty=True)
+    if "incumbent_pricing" in block:
+        check_pricing(path, block.get("incumbent_pricing"), f"{where}.incumbent_pricing")
     check_buyer(path, block.get("buyer"), f"{where}.buyer")
     reg = block.get("regulation")
     if keys(path, reg, ["level", "note"], f"{where}.regulation"):
