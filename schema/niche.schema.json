@@ -154,7 +154,7 @@
     },
     "incumbent_pricing": {
       "type": "array",
-      "maxItems": 8,
+      "maxItems": 12,
       "description": "Structured incumbent software pricing for this region, as published. Optional while regions backfill; absent or empty means not researched yet, different from a quote-only unknown entry. Never copy or convert a price from another region or currency. Entry (lowest paid) plan plus at most one mid plan per product; free plans are price 0.",
       "items": { "$ref": "#/$defs/pricing_entry" }
     },

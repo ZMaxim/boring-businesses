@@ -41,7 +41,7 @@ def flatten(d, region, block):
     ops = block["operators"]
     pricing = block.get("incumbent_pricing") or []
     priced = [e for e in pricing if e.get("price") is not None]
-    monthly = [e for e in priced if e.get("period") == "month"]
+    monthly = [e for e in priced if e.get("period") == "month" and e["price"] > 0]  # lowest paid; free plans excluded
     currencies = {e.get("currency") for e in monthly}
     # Native currency only, never converted; a minimum across currencies
     # would be meaningless, so it stays empty when they mix.

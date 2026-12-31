@@ -330,8 +330,8 @@ def check_pricing(path, pricing, where):
     if not isinstance(pricing, list):
         err(path, f"{where} must be a list")
         return
-    if len(pricing) > 8:
-        err(path, f"{where} has {len(pricing)} entries; cap is 8 (entry + one mid plan, ~4 products)")
+    if len(pricing) > 12:
+        err(path, f"{where} has {len(pricing)} entries; cap is 12 (entry + one mid plan per product, breadth over depth)")
     seen = set()
     for i, e in enumerate(pricing):
         ew = f"{where}[{i}]"
