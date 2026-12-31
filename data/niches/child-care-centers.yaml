@@ -190,6 +190,74 @@ regions:
         centre-based child care providers in Canada (children aged 12 and younger, as of April 8, 2024;
         excludes licensed and unlicensed home-based providers)'
     incumbent_software: Lillio (formerly HiMama), Brightwheel, Storypark, Digital Childcare, CentreBloom
+    incumbent_pricing:
+    - product: Lillio (formerly HiMama)
+      plan: Center Management bundle (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per centre
+      source_url: https://www.lillio.com/features
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; Academy/curriculum/parent add-ons priced separately
+      note: Vendor pricing page lists bundles with 'Get a quote' and no centre price; pricing varies by centre
+        needs/size. Older HiMama CAD enrolment ladders in aggregators conflict with current quote-only page
+        and were not used.
+    - product: Brightwheel
+      plan: Premium (quote); Free plan for small programs
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per program
+      source_url: https://mybrightwheel.com/blog/how-much-is-brightwheel-premium
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only monthly; payment service fees and Experience Curriculum extra
+      note: Vendor states Premium pricing is customized by program needs/enrolment rather than a published
+        price list, and warns third-party figures are often inaccurate; reported operator ranges not used.
+    - product: Storypark
+      plan: Family engagement (from); Multi-site custom
+      price: 1.29
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per child
+      source_url: https://ca.storypark.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly per child; multi-site/add-ons by quote
+      note: 'Vendor Canadian pricing page: Family engagement from $1.29/month per child, Multi-site custom
+        quote. Page prints $ with no currency label, so currency left null rather than assumed CAD.'
+    - product: Digital Childcare
+      plan: Starter (free, 0-5 children) to paid plans (from)
+      price: 0
+      price_high: 62
+      currency: CAD
+      period: month
+      unit: per centre, by enrolled children
+      source_url: https://www.capterra.com/p/10017434/Digtal-Childcare/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Free Starter for 0-5 children; paid from 62/month flat rate per aggregator
+      note: 'Aggregator (Capterra, updated Oct 2026): free Starter Plan for home providers (0-5 children),
+        starting price CA$62 flat rate/month; Capterra Canada lists the same 62 as US$, so currency left null.
+        No vendor price list found.'
+    - product: CentreBloom
+      plan: Up to 15 students to 100+ students
+      price: 69
+      price_high: 319
+      currency: CAD
+      period: month
+      unit: per centre, by active student count
+      source_url: https://sekin.in/products/centrebloom/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; annual plans C$621-C$2,871/yr (25% saving); 100+ adds C$2/active child over 100
+      note: 'Aggregator reading vendor pricing Sep 2026: C$69/mo up to 15 students, C$119/30, C$189/60, C$259/100,
+        C$319/100+. Vendor homepage confirms pricing in Canadian dollars from C$69/centre/month.'
     pain_signals:
     - flags:
       - paraphrase

@@ -191,6 +191,21 @@ regions:
         operator count found; not a US-style broker/Medicaid NEMT market'
     incumbent_software: Bambi (NEMT scheduling/dispatch marketed with Canadian provincial guides; vendor-seeded
       evidence)
+    incumbent_pricing:
+    - product: Bambi
+      plan: Single plan (all features)
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: per active vehicle
+      source_url: https://www.hibambi.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month to month; no onboarding/setup/annual contract; billed on busiest single day of previous
+        month, unused vehicles $0; optional Developer Platform $30/active vehicle/mo capped $750
+      note: 'Vendor site: $69 per active vehicle per month, every feature included (structured data 69.00
+        USD). Marketed to Canadian operators with provincial guides; no CAD list found.'
     pain_signals:
     - flags:
       - paraphrase

@@ -181,6 +181,33 @@ regions:
       source_url: https://coolcode.ca/businessbench/records/48532/
       label: unlabeled
     incumbent_software: Limo Anywhere, Moovs (listed for Canada on SourceForge/Capterra Canada)
+    incumbent_pricing:
+    - product: Limo Anywhere
+      plan: Core to Black
+      price: 99
+      price_high: 549
+      currency: USD
+      period: month
+      unit: per account plus per-trip fee
+      source_url: https://growyourlimo.com/limo-anywhere-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus $0.25/trip Core, $0.20 Plus/Black within caps; upfront $299/$599/$899
+      note: 'Aggregator reading vendor pricing page Dec 2026: Core $99, Plus $249, Black $549/mo base plus
+        per-trip and upfront fees. No CAD list price found; USD as published.'
+    - product: Moovs
+      plan: Limo software (unverified)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No price verified in this run
+      note: Named in CA incumbent text via SourceForge/Capterra Canada listing; vendor pricing was not verified
+        before web search rate-limited (429) in this run, so nulls rather than an invented figure. Needs recheck.
     pain_signals:
     - flags:
       - paraphrase

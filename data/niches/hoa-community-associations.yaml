@@ -184,6 +184,68 @@ regions:
       label: estimate
     incumbent_software: MyCoridor, CondoAide, CoAgora, hoa.to (Canada condo/strata platforms evidenced
       on opened/search pages)
+    incumbent_pricing:
+    - product: MyCoridor
+      plan: Basic (up to 100 units) to Plus (up to 1,000 units)
+      price: 35
+      price_high: 120
+      currency: CAD
+      period: month
+      unit: per community, by unit-count tier, flat (no per-unit fee)
+      source_url: https://www.mycoridor.com/solutions/gated-community
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Intro CA$1-2 for first 3 months on Basic/Grow/Advanced, then regular price; annual saves
+        ~17-20%; local taxes may apply; Enterprise (>1,000 units) custom
+      note: 'Vendor pages: Basic $35, Grow $70, Advanced $95, Plus $120/mo after intro; FAQ says Canada uses
+        CAD and flat monthly subscription with no per-unit/per-resident fees. Vendor structured data/blog
+        also show 49-249 USD / from $49, conflicting with plan pages; plan-page figures recorded.'
+    - product: CondoAide
+      plan: Free (<=5 units) to Pro (31+ units); Gestionnaire separate
+      price: 0
+      price_high: 129
+      currency: CAD
+      period: month
+      unit: per syndicate/corporation, by size tier
+      source_url: https://condoaide.ca/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starter $24/$34/$44, Management $39/$59/$79, Pro $69/$99/$129 by size (<=15/16-30/31+
+        units); above 50 units +$1/$1.50/$2 per unit/mo; annual = 10 months; taxes extra; >400 units quote
+      note: 'Vendor pricing page/FAQ: all prices CAD plus GST/QST; Free <=5 units. Aggregators citing Starter
+        CA$39/Management CA$79/Pro CA$129 reflect top size tier only.'
+    - product: CoAgora
+      plan: Essential
+      price: 39
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per building
+      source_url: https://coagora.ca/condo-management-software
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Before tax; no per-user or per-unit fees; 30-day free trial; firms pay base plus fee per
+        active building; Assistant Plus add-on separate
+      note: 'Vendor page: Essential 39 CAD/month per building before tax, prices in Canadian dollars; no other
+        plan price published on page read.'
+    - product: hoa.to
+      plan: Self-managed to Growing (Management company custom)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per unit
+      source_url: https://hoa.to/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Self-managed $0.90/unit/mo, $29/mo minimum; Growing $1.50/unit/mo; 3 months free; illustrative
+        preview pricing, final pricing set at launch
+      note: Vendor pricing page figures as above; Canadian communities use CAD defaults/PAD/EFT but vendor
+        says confirm subscription currency at signup, so currency left null. Preview/illustrative pricing,
+        not final launch pricing. Published figure $0.9-1.5/month with currency unresolved for Canada (Vendor
+        pricing page shows $0.90/$1.50 with no currency code and FAQ says Canadian communities use Canadian-dollar
+        defaults/PAD/EFT but to 'Confirm the subscription currency with the team when you sign up' — subscription
+        ); recorded unknown, figure not used.
     pain_signals:
     - flags:
       - paraphrase

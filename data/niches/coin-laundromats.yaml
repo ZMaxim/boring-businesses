@@ -209,6 +209,25 @@ regions:
       label: verified
     incumbent_software: PayRange app payment (evidenced at a Toronto laundromat); many stores remain coin/card/change-machine
       based
+    incumbent_pricing:
+    - product: PayRange
+      plan: Essentials to Advanced (self-service laundromats)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per machine
+      source_url: https://payrange.com/business-type/self-service-laundromats/pricing-3plans/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 24-month term, 10-machine minimum; $35 one-time activation/machine; Essentials BluKey
+        $49, Growth/Advanced BluKey included, BluKey Connect $299; Canada mobile processing 4.25% + 2c/transaction
+      note: 'Vendor pricing page: Essentials $0.00, Growth $1.49, Advanced $2.49 per machine/month, with Canada
+        processing rate 4.25% + 2c stated separately. Page prints $ with no currency label for plan prices,
+        so currency left null. Published figure $0-2.49/month with currency unresolved for Canada (Vendor
+        page prints $0/$1.49/$2.49 per machine with US 3.95%+2c vs Canada 4.25%+2c processing, but no currency
+        label for plan fees and no statement whether Canadian operators pay same figures in CAD or USD; operator
+        terms); recorded unknown, figure not used.'
     pain_signals:
     - flags:
       - paraphrase

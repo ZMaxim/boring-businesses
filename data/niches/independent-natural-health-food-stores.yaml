@@ -181,6 +181,49 @@ regions:
         and Supplement Stores (NAICS 456191, incl. chains, franchises and online platforms) does not isolate
         independents; proxy not promoted to count'
     incumbent_software: Auto-Star Star-Lite/Star-Plus/Star-Link POS, Shopify, WooCommerce
+    incumbent_pricing:
+    - product: Auto-Star Star-Lite/Star-Plus/Star-Link POS
+      plan: Quote, by lanes/modules
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store, by checkout lanes/modules
+      source_url: https://www.positec.com/posts/best-pos-software-for-pharmacies-in-canada
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; hardware, modules, implementation, support and processing itemised in proposal
+      note: Vendor publishes no full price list (maker pages read 2026-12-13); Star-Lite small stores, Star-Plus
+        growing, Star-Link multi-store, sold by quote.
+    - product: Shopify
+      plan: Basic (billed yearly) to Advanced (billed monthly); Plus from CA$3,400
+      price: 37
+      price_high: 517
+      currency: CAD
+      period: month
+      unit: per store
+      source_url: https://oakemarketing.com/guides/shopify-fees-canada/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Basic CA$37/mo yearly or CA$49 monthly; Grow CA$99/$132; Advanced CA$389/$517; Plus from
+        CA$3,400/mo; Shopify Payments online 2.8%/2.6%/2.4% + 30c by plan
+      note: 'Aggregator checked against Shopify Canadian pricing Dec 2026: plans priced in CAD on shopify.com/ca/pricing
+        as above; tax, apps/themes and processing extra.'
+    - product: WooCommerce
+      plan: Core plugin (free); hosting/extensions separate
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: per store/site
+      source_url: https://aistackguides.com/blog/woocommerce-pricing-2026
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: No platform fee/revenue share; hosting typically $25-$350/mo, paid extensions $29-$299/yr
+        each, WooPayments 2.9% + $0.30 per US card payment; WordPress.com Commerce hosted route $45/mo billed
+        yearly ($70 monthly)
+      note: 'Aggregator reading vendor pricing Dec 2026 (figures USD): WooCommerce plugin free with no monthly
+        subscription; store cost is hosting, extensions and processing bought separately.'
     pain_signals:
     - flags:
       - paraphrase

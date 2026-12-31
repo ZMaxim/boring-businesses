@@ -180,6 +180,21 @@ regions:
       label: unlabeled
     incumbent_software: Jane App (used by a Canada-wide therapy collective for scheduling, charting, telehealth,
       billing and invoicing)
+    incumbent_pricing:
+    - product: Jane App
+      plan: Balance to Thrive
+      price: 59
+      price_high: 99
+      currency: CAD
+      period: month
+      unit: per clinic, includes 1 practitioner
+      source_url: https://jane.app/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; extra full-time practitioner CAD $35 (Practice)/$40 (Thrive), part-time
+        half; Insurance Billing +$20/mo
+      note: 'Vendor Canadian pricing page in CAD: Balance $59 (1 practitioner, 20 appointments/mo), Practice
+        $79, Thrive $99/mo, each including first practitioner.'
     pain_signals:
     - flags:
       - paraphrase

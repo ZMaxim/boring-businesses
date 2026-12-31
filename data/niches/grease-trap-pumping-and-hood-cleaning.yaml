@@ -208,6 +208,36 @@ regions:
     incumbent_software: ServiceCore (states trusted by liquid-waste companies across U.S. and Canada,
       grease-trap scheduling/manifests); Clevra (Canadian GST/HST/PST and CAD handling for grease-trap
       companies)
+    incumbent_pricing:
+    - product: ServiceCore
+      plan: Grow / Pro (starting price)
+      price: 200
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account by trucks/plan/add-ons
+      source_url: https://www.g2.com/products/servicecore/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plans start at $200/mo; billed monthly on annual contract, one-time implementation fee;
+        exact price by demo
+      note: 'Aggregator reading vendor pricing Dec 2026: plans start at $200/month for septic/grease/portable-restroom
+        operators, final price by business size/features. Currency not labelled in the aggregator figure,
+        so currency is null rather than assumed USD.'
+    - product: Clevra
+      plan: Free to Business (Custom quote)
+      price: 0
+      price_high: 79
+      currency: USD
+      period: month
+      unit: per company (Free 1 seat; Pro up to 5; Business up to 15)
+      source_url: https://clevra.ai/industries/grease-trap
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Billed annually: Free $0, Pro $39/mo, Business $79/mo ($49/$99 billed monthly); no per-user/setup
+        fees; AI receptionist add-on $25/mo'
+      note: Vendor grease-trap page lists the tiers; vendor pages state plan prices are in USD while Canadian
+        companies invoice/pay in CAD with GST/HST/PST tax classes. Custom (unlimited seats) is quote-only.
     pain_signals:
     - flags:
       - paraphrase

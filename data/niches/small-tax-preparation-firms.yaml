@@ -186,6 +186,95 @@ regions:
         tax return preparation without accounting/bookkeeping/payroll, CPA offices excluded, all sizes
         — not small firms only)'
     incumbent_software: ProFile, TaxCycle, Taxprep, TurboTax Canada, UFile, H&R Block Canada tax software
+    incumbent_pricing:
+    - product: ProFile
+      plan: 20 T1 Returns (1 licence, 2026)
+      price: 360
+      price_high: null
+      currency: CAD
+      period: year
+      unit: per licence
+      source_url: http://profile.intuit.ca/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$360 for 20 T1 returns; full T1 CA$725, T1/TP1 CA$930, T2/CO-17 CA$1,190, T3 CA$535,
+        FX CA$525, T1&T2 bundle CA$1,915, Federal Suite CA$2,935, Quebec Suite CA$3,392; OnePay per return
+        T1/TP1 CA$62, T2 CA$395
+      note: Canadian 2026 one-licence prices in CAD; lowest licence recorded (full unlimited T1 is CA$725).
+    - product: TaxCycle
+      plan: TaxCycle T1 2026 (1 user)
+      price: 618
+      price_high: null
+      currency: CAD
+      period: year
+      unit: per user, calendar-year licence
+      source_url: https://taxcycle.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$618/yr for 1 user before tax; additional users CA$238 each; Quebec TP1 add-on CA$198
+      note: Canadian list in CAD, licensed per calendar year (2026 release licensed through 2027-12-31). T2
+        CA$1,102 (+CA$248/user), T3 CA$532, slip modules CA$268 each, Tax Basics bundle CA$1,680, Complete
+        Tax Suite CA$2,800, Suite+TaxFolder CA$3,102 (1 user).
+    - product: Taxprep
+      plan: T1 Essentials (from)
+      price: 790
+      price_high: null
+      currency: CAD
+      period: year
+      unit: per package, unlimited returns
+      source_url: https://taxporch.com/compare/professional-tax-software-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: T1 from $790; T2 from $1,409 (Essentials; Advanced $2,255); T1+T2 from $2,073; Federal
+        Suite from $2,984; desktop Taxprep and Pro package quote-only
+      note: 'Aggregator-sourced from Wolters Kluwer''s Canadian eStore (checked 2026-11-23): the store does
+        not print billing period or currency, so CAD/annual is assumed for the Canadian store and flagged,
+        not verified. Vendor store URL not confirmed.'
+    - product: TurboTax Canada
+      plan: Do It Yourself Deluxe (lowest paid; Free for simple returns)
+      price: 21
+      price_high: null
+      currency: CAD
+      period: one-time
+      unit: per return
+      source_url: https://wealthnorth.ca/taxes/tax-software/turbotax-canada-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: CA$21/return Deluxe; Premier CA$40, Self-Employed CA$60, Free $0 for simple returns; before
+        tax; each return charged separately
+      note: Aggregator reading vendor pages 2026-12-27 for the 2026 tax year. Earlier Dec 2026 reads listed
+        Deluxe/Premier/Self-Employed at $30/$50/$70 and a partner-discount page at $16.80/$32/$48, so seasonal/promo
+        pricing moves; latest list recorded. Consumer DIY product, not a professional preparer licence.
+    - product: UFile
+      plan: UFile ONLINE (first family member)
+      price: 21.95
+      price_high: null
+      currency: CAD
+      period: one-time
+      unit: per return (first family member)
+      source_url: https://www.ufile.ca/get-started/compare-ufile-and-turbotax
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$21.95 first family member + tax; spouse CA$16.00, each dependant CA$10.00; free for
+        simple returns, students, first-time filers and family income $20,000 or less
+      note: Vendor Canadian page in CAD (figures read Dec 2026; earlier 2025-season reads were CA$20.95 first
+        member). Premium reported at CA$33.95 single / CA$49.95 family. Consumer product, not a professional
+        preparer licence.
+    - product: H&R Block Canada tax software
+      plan: Deluxe (lowest paid; Free for qualifying returns)
+      price: 20.99
+      price_high: null
+      currency: CAD
+      period: one-time
+      unit: per return
+      source_url: https://www.hrblock.ca/online-tax-software
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$20.99/return Deluxe; Premier CA$39.99, Self Employed CA$59.99, Free $0 for qualifying
+        simple returns
+      note: Vendor Canadian online tax software page. Previous-years page lists higher prices (Deluxe $29.99,
+        Premier $49.99, Self Employed $69.99). Consumer product; in-office/remote Tax Expert preparation is
+        separately priced and not published.
     pain_signals:
     - flags:
       - paraphrase

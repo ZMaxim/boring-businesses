@@ -195,6 +195,96 @@ regions:
         training, and does not separately count daycare, so broader than grooming/boarding/daycare alone.'
     incumbent_software: Groomi and Planimo (Quebec-built, used in Canada), MoeGo, Gingr, DaySmart Pet,
       Pawfinity
+    incumbent_pricing:
+    - product: Groomi
+      plan: Single plan (all features)
+      price: 49.99
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per salon/business, unlimited groomers
+      source_url: https://groomi.ca/en/pricing.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly CA$49.99 or CA$479.99/year; text/email reminders included; taxes extra
+      note: 'Vendor pricing page: Groomi costs CA$49.99/month or CA$479.99/year in Canada, one plan, unlimited
+        clients/pets/groomers, prices in Canadian dollars.'
+    - product: Planimo
+      plan: L'autonome to Le salon (2 groomers)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon by groomer count (1-2 groomers in range)
+      source_url: https://groomi.ca/en/best-dog-grooming-software.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly; L'intermédiaire $59 for 1 groomer with online booking/texts; extra groomer $6/mo
+        after 2
+      note: 'Aggregator (competitor comparison) reading Planimo official pages Nov 19, 2026: $39.50/mo for
+        1 groomer, $59 with online booking, $77 for 2 groomers, then $6 per extra groomer. Currency not stated
+        in source read, so left null despite Québec vendor. Published figure $39.5-77/month with currency
+        unresolved for Canada (Vendor planimo.ca (Quebec, French) lists 39.50$/59.00$/77.00 per month with
+        no currency name anywhere on page or terms found; Groomi comparison explicitly marks its own price
+        CA$49.99 but Planimo only ''$39.50''. Quebec/.c); recorded unknown, figure not used.'
+    - product: MoeGo
+      plan: Salon Basic to Ultimate (Enterprise custom)
+      price: 79
+      price_high: 239
+      currency: USD
+      period: month
+      unit: per location (salon plans)
+      source_url: https://hellojune.io/blog/pet-grooming-software-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; mobile plans $49 Basic / $99 Growth / $159 Ultimate per van; SMS allowances by
+        plan
+      note: 'Aggregator reading vendor pricing Nov 25, 2026 in USD: salon $79 Basic, $149 Growth, $239 Ultimate
+        per location; mobile $49/$99/$159 per van. No CAD list found.'
+    - product: Gingr
+      plan: Spa to Stay (Enterprise custom)
+      price: 109
+      price_high: 179
+      currency: USD
+      period: month
+      unit: per facility/business
+      source_url: https://petcarestack.com/software/gingr/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly (annual Spa $100, Play $142, Stay $154/mo); Stay $179 with integrated payments,
+        $209 without; setup/data import varies
+      note: 'Aggregator reading vendor pricing Oct 31, 2026: Spa $109, Play $169, Stay $179/mo. Currency not
+        stated on page as read by Canadian comparison Dec 2026, so currency left null.'
+    - product: DaySmart Pet
+      plan: Basic to Premium (Premium Growth custom)
+      price: 29
+      price_high: 219
+      currency: USD
+      period: month
+      unit: per business, user caps by plan (1/3/3/6)
+      source_url: https://www.daysmart.com/pet/pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly with DaySmart Payments $29/$69/$149/$199, without $39/$89/$169/$219; extra user
+        $9/mo; daycare/boarding calendars $25/mo each
+      note: 'Aggregator reading vendor pricing Oct 31, 2026: Basic $29 with payments ($39 without) to Premium
+        $199 ($219 without). Currency not stated in source read, so left null; range spans payments/no-payments
+        prices.'
+    - product: Pawfinity
+      plan: Groom & Train to Royal
+      price: 65
+      price_high: 115
+      currency: USD
+      period: month
+      unit: per business, unlimited logins
+      source_url: https://www.petcrm.app/blog/best-dog-grooming-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly (annual $60 Groom & Train / $105 Royal per month); texts billed per message; no
+        setup fee
+      note: 'Aggregator reading vendor pricing Dec 23, 2026 in USD: Groom & Train $65/mo, Royal $115/mo billed
+        monthly ($60/$105 annual). Earlier Oct 2026 reads were $55-$60/$100-$110, indicating a price rise;
+        latest recorded.'
     pain_signals:
     - flags:
       - paraphrase

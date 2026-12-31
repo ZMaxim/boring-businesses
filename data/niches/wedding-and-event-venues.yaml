@@ -174,6 +174,79 @@ regions:
         hotels, restaurants, banquet halls, wineries and estates. Proxy only: WeddingVenuesHQ lists 937
         wedding venues in Canada (directory listings, owners can submit/claim), not a census of operators.'
     incumbent_software: "Venura, Momentus, Skedda, iVvy, ArtifaxEvent"
+    incumbent_pricing:
+    - product: Venura
+      plan: Pro (Free plan available)
+      price: 10.49
+      price_high: null
+      currency: USD
+      period: month
+      unit: per venue/account
+      source_url: https://venura.org/venue-management/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$10.49/mo + sales tax, or US$105.99/yr + sales tax; Free $0 (40 bookings/yr, 1 user);
+        catering add-on +US$5.50/mo; billed via Google Play/App Store
+      note: Vendor pricing page prints USD figures converted from its Indian prices (Pro Rs 1,000/mo + GST,
+        catering add-on Rs 500/mo) at a recent exchange rate and rounded; app store shows exact local price
+        before payment, so the USD figure is approximate, not a CAD list. Enterprise custom for 3+ venues.
+    - product: Momentus
+      plan: Enterprise Core/Pro/Premier; Elite Pro/Premier/Premier Plus (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per venue scope, unlimited users (quote-based)
+      source_url: https://gomomentus.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by venue count, event volume, workflow scope, integrations and onboarding;
+        no seat-count pricing
+      note: Vendor pricing page publishes tiers without prices and states pricing is quote-based. Third-party/vendor-supplied
+        listings around US$999/mo are not a vendor list price and are not recorded.
+    - product: Skedda
+      plan: Plus to Premier (US & Canada)
+      price: 249
+      price_high: 349
+      currency: USD
+      period: month
+      unit: per account by spaces included (Plus 35 spaces, Premier 45; unlimited users/bookings)
+      source_url: https://www.skedda.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$249/mo Plus and US$349/mo Premier, billed annually; Enterprise custom quote
+      note: 'Vendor pricing page, United States & Canada plans in USD: Plus from US$249/mo including 35 spaces,
+        Premier from US$349/mo including 45 spaces, priced per space, billed annually. EMEA/APAC Starter/Plus/Premier
+        list does not apply in Canada.'
+    - product: iVvy
+      plan: Basic
+      price: 250
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account/venue (flat rate as listed)
+      source_url: https://www.aeolists.com/blog/best-venue-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$250/mo as listed; no free plan/trial; confirm quote (another listing shows US$300/mo)
+      note: 'Aggregator Dec 2026: figure rests on a vendor-supplied G2 listing (Basic US$250/mo), not a price
+        on iVvy''s own site; Hotel Tech Report lists US$300/mo base, so figures conflict and the lower vendor-supplied
+        figure is recorded with that flag. No CAD list found.'
+    - product: ArtifaxEvent
+      plan: ArtifaxEvent bundles (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://tekenza.com/blog/best-theatre-venue-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; priced by sector, engaged users, turnover/budget, visitors, sites/spaces and
+        modules; implementation extra
+      note: 'Aggregator reading vendor pages Dec 2026: Artifax publishes no starting price, custom quote only.
+        Directory estimates (around US$296/user/mo, or US$250-450/user/mo benchmarks) are not vendor list
+        prices and are not recorded.'
     pain_signals:
     - flags:
       - paraphrase

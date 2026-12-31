@@ -199,6 +199,36 @@ regions:
         household, institutional and commercial goods; largest AMJ Campbell)'
     incumbent_software: Movegistics CRM (states trusted by movers in USA and Canada), Elromco MoveBoard
       (US and Canada movers)
+    incumbent_pricing:
+    - product: Movegistics CRM
+      plan: Movegistics AI / CRM (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      source_url: https://movegistics.com/compare/movegistics-vs-elromco/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by users/needs; month-to-month or yearly
+      note: Vendor states price is quoted for your company (checked Dec 16, 2026). Directories list $199-$299/mo
+        and a vendor promo page offered Movegistics AI at $199 first month then $399/mo; neither is a standard
+        published list, so no price recorded. Currency not stated.
+    - product: Elromco MoveBoard
+      plan: Professional to Enterprise
+      price: 289
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per company (Professional 3 office users; Enterprise unlimited)
+      source_url: https://www.elromco.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month to month, no setup fee/contract; unlimited crew; extra branch $99/mo (Enterprise),
+        website $99/mo
+      note: 'Vendor pricing page: Professional $289/mo, Enterprise $399/mo. Page states no currency; a Dec
+        30, 2026 aggregator reading vendor pages records the figures as USD, but currency left null as published.
+        Sold to US and Canada movers.'
     pain_signals:
     - flags:
       - paraphrase

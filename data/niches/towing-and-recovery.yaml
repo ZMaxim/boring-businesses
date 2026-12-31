@@ -184,6 +184,49 @@ regions:
         and year was not stated on the opened page'
     incumbent_software: Towbook, TRAXERO/Autura and Ranger SST named for Canadian towing companies by
       a Canadian accounting firm; motor-club dispatch/invoicing integrations are important
+    incumbent_pricing:
+    - product: Towbook
+      plan: Basic (up to 250 calls/mo)
+      price: 109
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account by monthly call volume
+      source_url: https://tow.pro/blog/towbook-cost-and-cancel
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$109/mo Basic (250 calls); Professional US$209 (500), Ultimate+ US$319 (1,000), Enterprise
+        US$429 (1,500); overage US$149 per 1,000 calls; extra company/location/division US$109/mo; monthly,
+        no contract
+      note: Aggregator reading vendor pricing page Dec 2026, USD as listed; no CAD list found. Enterprise+
+        (over 1,500 calls) is quote-only.
+    - product: TRAXERO/Autura
+      plan: Dispatch Anywhere / TOPS (TraxeroGo free)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per fleet/user (quote-based)
+      source_url: https://www.autura.com/towing-and-recovery/towing-management-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only for Dispatch Anywhere and TOPS by fleet size/features; TraxeroGo free for owner-operators,
+        no contract
+      note: Vendor page publishes no price for the full systems (TraxeroGo free tier noted). Older directory
+        ladders for Dispatch Anywhere/TOPS are superseded and not recorded.
+    - product: Ranger SST
+      plan: Tow Management Solution
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per office user/driver/truck (quote-based)
+      source_url: https://www.b2brated.com/software/towing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only, tailored per customer; GPS hardware and integrations extra
+      note: Vendor publishes no plan prices; route in is demo/sales. Third-party per-truck ranges are not
+        recorded.
     pain_signals:
     - flags:
       - paraphrase

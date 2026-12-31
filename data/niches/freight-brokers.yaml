@@ -180,6 +180,65 @@ regions:
         marine agents and customs brokers and is not a pure freight-broker count'
     incumbent_software: TruckerPro for Brokers, LoadnShip TMS, Routelo and Rose Rocket are marketed to
       Canadian freight brokers/brokerages
+    incumbent_pricing:
+    - product: TruckerPro for Brokers
+      plan: Broker Basic / Everything / White Label (gated)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per brokerage, unlimited staff seats (plan-based)
+      source_url: https://www.truckerpro.ca/pricing?for=broker
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Plan prices shown after email check; unlimited staff seats
+      note: Broker plan figures are gated behind an email check. Vendor's published $29 CAD/mo for up to 2
+        trucks is the carrier entry plan, not a broker price, and is not recorded here; directory US$99 starting
+        figures conflict with vendor pages.
+    - product: LoadnShip TMS
+      plan: Per-shipment pricing (amount unpublished)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shipment booked, unlimited users
+      source_url: https://loadnship.ca/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Priced per shipment, invoiced at start of next month; cancelled shipments free; $0 per
+        user
+      note: Vendor states per-shipment pricing with team/customers/carriers at no extra cost, but does not
+        publish the per-shipment amount on its homepage/FAQ.
+    - product: Routelo
+      plan: Pro (Canadian billing)
+      price: 145
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per brokerage, 3 users included
+      source_url: https://routeloai.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Canadian companies billed CAD $145/mo; extra user CAD $36/mo; US list $120/mo monthly,
+        $108/mo on 1-year term; 7-day trial
+      note: 'Vendor pricing section: Pro includes 3 users, read-only members/drivers free; Canadian brokerages
+        billed in CAD at $145/month with GST/HST handled on Canadian loads.'
+    - product: Rose Rocket
+      plan: Full Service Platform (Enterprise custom)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account, unlimited users
+      source_url: https://marketing.roserocket.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Starting at; through sales; Enterprise custom; capacity overages may apply
+      note: 'Vendor pricing page prints $2,080/month with no currency label; currency left null rather than
+        guessed. 90-day white-glove implementation included. Published figure $2080/month with currency unresolved
+        for Canada (Same as drayage entry: vendor $2,080/month unlabelled, terms split Delaware/Ontario entities
+        with no currency clause, Canadian comparisons say currency not named, single competitor USD assertion
+        unconfirmed by vendor. No); recorded unknown, figure not used.'
     pain_signals:
     - flags:
       - paraphrase

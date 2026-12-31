@@ -184,6 +184,88 @@ regions:
       label: unlabeled
     incumbent_software: Protractor, AutoLeap, GEM-CAR, COSTAR PRO, Mitchell 1 Manager SE and MechanicZen
       are compared/marketed for Canadian independent shops
+    incumbent_pricing:
+    - product: Protractor
+      plan: Core to Elite (CAD list)
+      price: 404
+      price_high: 1259
+      currency: CAD
+      period: month
+      unit: per shop
+      source_url: https://www.mechaniczen.com/en/best-auto-repair-shop-software-canada/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Billed annually CAD: Core $404, Performance $602, Prestige $1,079, Elite $1,259/mo; month-to-month
+        CAD $449/$669/$1,199/$1,399; new customers/upgrades only; Advanced Tools add-on $249/mo (no CAD figure)'
+      note: 'Aggregator (vendor-published comparison) reading vendor site 2026-12-15: CAD prices as above;
+        USD list also published.'
+    - product: AutoLeap
+      plan: Essentials to Elite (CAD list)
+      price: 219
+      price_high: 489
+      currency: CAD
+      period: month
+      unit: per shop, users vary by plan
+      source_url: https://slotora.io/auto-detailing-software-canada/compare/autoleap-alternative-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Billed annually CAD: Essentials $219 (3 users), Pro $379 (5), Elite $489 (unlimited);
+        monthly CAD $239/$419/$539; Enterprise custom; one-time setup fee quoted'
+      note: 'Aggregator reading vendor pricing page 2026-12-23: CAD figures as above (USD $179-$409 annual
+        also published).'
+    - product: GEM-CAR
+      plan: Quote (ask for pricing)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop
+      source_url: https://www.mechaniczen.com/en/best-auto-repair-shop-software-canada/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only on current vendor site; installation/data conversion/training quoted
+      note: Vendor site checked 2026-12-15 publishes no price ('ask for pricing'). Aggregators in Oct 2026
+        listed cloud plans $149/$299/$379/mo with currency unstated; not current vendor list, not used.
+    - product: COSTAR PRO
+      plan: Quote
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop
+      source_url: https://www.mechaniczen.com/en/best-auto-repair-shop-software-canada/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; modules/add-ons (e.g. COSTAR Mobile) separate
+      note: No published price on vendor pages checked 2026-12-15; Windows tire/service shop system sold by
+        quote.
+    - product: Mitchell 1 Manager SE
+      plan: TeamWorks bundle (Manager SE + ProDemand); standalone quote
+      price: 348
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop, 1 user in bundle
+      source_url: https://www.mechaniczen.com/en/best-auto-repair-shop-software-usa/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 12-month lease $348/mo for TeamWorks bundle; extra user $15/mo; MessageCenter $39/mo,
+        Accounting Link $69/mo; standalone Manager SE quote-only
+      note: 'Aggregator reading Mitchell 1 store 2026-11-11: no car-only standalone price; bundle figure recorded.
+        Store page currency not stated in source read, so currency null.'
+    - product: MechanicZen
+      plan: Free
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop, unlimited users/vehicles/repair orders
+      source_url: https://www.mechaniczen.com/en/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: One Free plan, $0/mo, no setup fees; no paid plan published
+      note: 'Vendor site: one free plan, no limits stated. Structured data shows 0 USD; recorded currency
+        null as plan is free.'
     pain_signals:
     - flags:
       - paraphrase

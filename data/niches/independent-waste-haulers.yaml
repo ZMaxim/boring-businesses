@@ -183,6 +183,34 @@ regions:
       label: unlabeled
     incumbent_software: E-Trip (Canadian CAD waste/roll-off dispatch); Descartes fleet/routing products
       evidenced in Canadian logistics/waste-adjacent operations
+    incumbent_pricing:
+    - product: E-Trip
+      plan: Core modules (Dispatch, Scheduling, Fleet)
+      price: 250
+      price_high: 750
+      currency: CAD
+      period: month
+      unit: per module, plus per truck/user
+      source_url: https://e-trip.ca/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month, no long-term contract; +$10/truck/mo +$10/user/mo; 10% off annual
+      note: 'Vendor pricing: three modules at $250 CAD/mo each (all three $750), plus $10/mo per truck and
+        $10/mo per user; all prices CAD.'
+    - product: Descartes
+      plan: Fleet/routing products (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle/user by module
+      source_url: https://locus.sh/blogs/descartes-pricing-guide-2026-modules-cost-drivers-tco/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; modules, volumes and integrations set price
+      note: 'Aggregator guide reading vendor pages Nov 2026: Descartes publishes no price list for route planning/fleet/TMS,
+        talk-to-sales only. E-commerce shipping ranges and third-party per-vehicle estimates are different
+        products/estimates, not used.'
     pain_signals:
     - flags:
       - paraphrase

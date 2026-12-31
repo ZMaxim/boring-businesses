@@ -149,6 +149,23 @@ regions:
         the evidenced form is largely platform/tasker work, e.g. IKEA Canada assembly fulfilled through
         Taskrabbit, rather than a separately counted contractor industry'
     incumbent_software: Taskrabbit (IKEA Canada assembly booking platform)
+    incumbent_pricing:
+    - product: Taskrabbit
+      plan: Marketplace (IKEA Canada assembly booking)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per booking/task (marketplace, not a subscription)
+      source_url: https://www.shipturtle.com/blog/how-does-taskrabbit-make-money
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No operator subscription published; clients pay Tasker rate plus service and Trust & Support
+        fees at checkout
+      note: 'Marketplace, not software sold to assemblers: Taskers keep 100% of their rate/tips and pay a
+        reported one-time $25 registration fee in applicable cities; Taskrabbit does not publish one fixed
+        client fee percentage (third parties report ~15% service + 5-15% Trust & Support), so no price is
+        recorded.'
     pain_signals:
     - flags:
       - no-operator-complaint

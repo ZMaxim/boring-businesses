@@ -175,6 +175,68 @@ regions:
         businesses in Hair, Nail & Skin Care Services (NAICS 81211CA), including hair and skin care, not
         nail salons alone'
     incumbent_software: Fresha, Square Appointments, Vagaro, Booksy
+    incumbent_pricing:
+    - product: Fresha
+      plan: Team to Independent (Enterprise custom)
+      price: 19.95
+      price_high: 29.95
+      currency: CAD
+      period: month
+      unit: 'per bookable team member (Independent: 1 person)'
+      source_url: https://komn.ca/blog/fresha-pricing-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; 20% one-time new-client marketplace fee (min CAD $6); card processing
+        2.29%+20c in person, 2.79%+20c online
+      note: 'Aggregator reading vendor Canadian pricing page Dec 27, 2026: Independent CA$29.95/mo for one
+        bookable person, Team CA$19.95/mo per bookable team member, Enterprise custom for 20+ members.'
+    - product: Square Appointments
+      plan: Free to Premium
+      price: 0
+      price_high: 85
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/ca/en/appointments/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing 2.5% in-person credit, 0.75%+7c Interac debit, 2.8%+30c online
+      note: 'Vendor Canadian pricing page: Free $0 for one location, Plus $35, Premium $85/mo per location.
+        Page prints $ with Interac rates on the /ca/en site; recorded CAD (Canadian guides Dec 2026 read the
+        same figures as CAD).'
+    - product: Vagaro
+      plan: Standard (Multi-Location custom)
+      price: 35
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per business, 1 calendar included
+      source_url: https://www.vagaro.com/en-ca/pro/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Monthly; extra calendars extra (vendor page: add up to 7 calendars for $10 each); card
+        processing extra; can drop to $0/mo with enough Vagaro Merchant Services volume'
+      note: 'Vendor Canada pricing page: Standard $35/mo (structured data 35.00 CAD), Multi-Location custom.
+        Canadian guides reading vendor/help pages Oct-Dec 2026 conflict on extra calendars ($15 each capped
+        at $125 total vs $10 each on current pricing page), so no price_high recorded.'
+    - product: Booksy
+      plan: Base plan
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business, 1 staff included
+      source_url: https://www.kootenaymade.ca/blog/online-booking-software-canada-small-business
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly plus tax; extra staff $20/mo each; optional Boost 30% of new client's first visit
+        (cap $100); card processing extra
+      note: 'Aggregator reading vendor pricing Dec 23, 2026: $34.99/mo plus tax and $20/mo per extra team
+        member; page names no currency and former Canadian pricing page forwards to it, so currency left null.
+        Earlier Canadian page read $29.99 in Oct-Nov 2026. Published figure $34.99/month with currency unresolved
+        for Canada (Conflicting: one Canadian guide claims $34.99 in Canadian dollars from Canadian pricing
+        page 2026-12-18, but other Canadian guides say page names no currency and former Canadian page forwards
+        to US page; Booksy US help c); recorded unknown, figure not used.'
     pain_signals:
     - flags:
       - paraphrase

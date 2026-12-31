@@ -190,6 +190,62 @@ regions:
       text: 'unknown: IBISWorld Canada 2026 counts 3,399 Car Wash & Auto Detailing businesses, a broader
         proxy including fixed conveyor/in-bay/self-serve washes and shops, not mobile detailers alone'
     incumbent_software: OrbisX (started in Ottawa detailing/tint shop), Jobber, Urable, Square Appointments
+    incumbent_pricing:
+    - product: OrbisX
+      plan: Standard to All-In
+      price: 100
+      price_high: 150
+      currency: USD
+      period: month
+      unit: per business, unlimited users
+      source_url: https://orbisx.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, taxes extra; no contract/setup fee; texts extra on Standard
+      note: 'Vendor site: Standard $100/mo USD (labelled limited-time offer pricing in Dec 2026 guides), All-In
+        $150/mo. Ottawa-born vendor pricing in USD; no CAD list.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Urable
+      plan: Express to Enterprise
+      price: 97
+      price_high: 306
+      currency: CAD
+      period: month
+      unit: per business, unlimited users
+      source_url: https://www.servicevin.com/blog/urable-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly billing; annual CAD $1,164/$1,837/$3,060; 3D Visualizer add-on extra
+      note: 'Aggregator reading vendor pricing page Nov 15, 2026: Canada tab Express CA$97, Pro CA$167, Enterprise
+        CA$306/mo. US list is $70/$120/$220 USD for the same plans.'
+    - product: Square Appointments
+      plan: Free to Premium
+      price: 0
+      price_high: 85
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/ca/en/appointments/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; processing 2.5% in-person credit, 0.75%+7c Interac debit, 2.8%+30c online
+      note: 'Vendor Canadian pricing page: Free $0 for one location, Plus $35, Premium $85/mo per location.
+        Page prints $ with Interac rates on the /ca/en site; recorded CAD (Canadian guides Dec 2026 read the
+        same figures as CAD).'
     pain_signals:
     - flags:
       - paraphrase

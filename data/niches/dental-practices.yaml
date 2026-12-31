@@ -191,6 +191,76 @@ regions:
       source_url: https://klindeck.com/blogs/news/residents-per-dental-office-canada-by-province
       label: unlabeled
     incumbent_software: ABELDent, ClearDent, Tracker, Dentrix, Open Dental
+    incumbent_pricing:
+    - product: ABELDent
+      plan: Essential to Enterprise Edition (aggregator)
+      price: 200
+      price_high: 400
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://www.abeldent.com/email/oda-asm-2026-prospects/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per location per aggregator; Freemium version free; vendor site publishes no software
+        price
+      note: 'Aggregator Sep 2026: Essential $200, Professional $300, Enterprise $400/mo per location. Vendor
+        publishes no price on its site and Capterra lists starting price CA$400/mo, so figures are aggregator-only
+        and currency left null.'
+    - product: ClearDent
+      plan: Cloud/on-premise/hybrid (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per clinic, by deployment/users/modules
+      source_url: https://www.dododentist.com/en/best-software-for-dental-clinics-canada/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only annual subscription paid monthly or yearly; modules extra
+      note: 'Aggregator Dec 2026 reading vendor pages: ClearDent publishes no price; annual subscription priced
+        by deployment, users, modules and support, with booking/imaging/engagement as separate modules.'
+    - product: Tracker
+      plan: Tracker practice management/imaging (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice, by modules/size
+      source_url: https://www.bluenoseanalytics.com/blog/best-dental-software-canada/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only
+      note: 'Aggregator Dec 2026: The Bridge Network (Toronto) quotes Tracker by modules and practice size;
+        no public Canadian price list published.'
+    - product: Dentrix
+      plan: Dentrix / Dentrix Ascend above Starter (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice/location
+      source_url: https://pocketsquare.io/blog/best-dental-software-for-clinical-notes/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; licence/support/add-ons vary
+      note: 'Aggregator Dec 2026: Dentrix publishes no price (custom pricing; reported ~$500/mo not used).
+        Dentrix Ascend Starter $199/mo year one is a separate cloud product for new builds only.'
+    - product: Open Dental
+      plan: Support subscription, after year 1 to year 1
+      price: 137
+      price_high: 164
+      currency: USD
+      period: month
+      unit: per location, up to 3 providers
+      source_url: https://pocketsquare.io/blog/best-dental-software-for-clinical-notes/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Software itself free/open source; support $199/mo first 12 months then $149/mo; extra
+        provider $20/mo, eServices bundle +$165/mo
+      note: 'Aggregator Dec 2026 reading vendor pricing: $199/mo per location for first 12 months, then $149/mo,
+        covering up to three providers, no per-provider fee within that cap. Source prints $ unlabelled, currency
+        left null. Canada rate USD 137-164/mo per vendor fees page (US rate 149-199 not used).'
     pain_signals:
     - flags:
       - paraphrase

@@ -187,6 +187,77 @@ regions:
       source_url: https://ised-isde.canada.ca/app/ixb/cis/performance/56172
       label: verified
     incumbent_software: Jobber, Housecall Pro, ZenMaid, BookingKoala, Swept (Halifax, commercial janitorial)
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; pricing can vary by
+        industry. No CAD list price found; USD as published.
+    - product: ZenMaid
+      plan: Starter to Pro Max
+      price: 19
+      price_high: 49
+      currency: USD
+      period: month
+      unit: per account, owner included; extra users by plan
+      source_url: https://trucksidestack.com/guides/zenmaid-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Month to month; extra cleaner/office manager $4 (Starter)/$14 (Pro)/$24 (Pro Max) per
+        month; SMS extra
+      note: 'Aggregator reading vendor pricing/help pages Dec 2026, all charges billed in USD: Starter $19
+        (40 appointments/mo), Pro $39, Pro Max $49/mo base. No CAD list found.'
+    - product: BookingKoala
+      plan: Starter to larger Premium tiers
+      price: 27
+      price_high: 597
+      currency: USD
+      period: month
+      unit: per account, provider/storage band
+      source_url: https://smallcrewhq.com/cleaning/bookingkoala-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly billing; no annual price published; office logins free
+      note: 'Aggregator reading vendor pricing page Dec 21, 2026, prices in US dollars: Starter $27 (5 providers),
+        Growing $57 (15), Premium $197/mo (50), larger Premium tiers $237-$597/mo. No CAD list found.'
+    - product: Swept
+      plan: Optimize to Scale (entry location band; Accelerate custom)
+      price: 150
+      price_high: 225
+      currency: USD
+      period: month
+      unit: per location band, up to 15 locations; unlimited employees
+      source_url: https://martechlens.com/crm/best-janitorial-crm-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly billing; annual billing saves 20% ($120/$180 per month equivalent); bands rise
+        to $350/$500 at 50 locations
+      note: 'Aggregator reading vendor pricing Dec 2026, list prices in USD: Optimize $150, Scale $225/mo
+        for up to 15 locations, stepping up by location band; Accelerate (50+) custom. Halifax vendor, but
+        no CAD list found; older $30 Launch plan no longer on vendor plan page and excluded.'
     pain_signals:
     - flags:
       - paraphrase

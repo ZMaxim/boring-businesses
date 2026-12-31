@@ -177,6 +177,48 @@ regions:
       source_url: https://heelsdownmag.com/clubs/ca/
       label: unlabeled
     incumbent_software: StableSecretary, equineGenie, BarnManager
+    incumbent_pricing:
+    - product: StableSecretary
+      plan: Professional (invoicing), by active horses
+      price: 8
+      price_high: 95
+      currency: USD
+      period: month
+      unit: per account, by active-horse tier
+      source_url: https://www.alwtny.com/2026/12/best-software-horse-stables.html
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Professional $8 (<=3 horses)/$15 (<=6)/$30 (<=15)/$60 (<=30)/$95 (unlimited) per month,
+        yearly 10x monthly; Go! from $1.99, Performance from $7, Essentials from $12; card fees extra; 30-day
+        trial
+      note: Aggregator reading vendor pricing 2026-12-31, USD. Earlier Dec 2026 aggregators listed Professional
+        tiers $8/$35/$46.50/$57/$78.50; latest figures recorded, conflict noted.
+    - product: equineGenie
+      plan: STABLE to PRO editions
+      price: 349
+      price_high: 499
+      currency: USD
+      period: one-time
+      unit: per licence
+      source_url: https://www.equinegenie.com/equinegenie2
+      label: verified
+      checked: '2027-01-01'
+      billing_note: One-time purchase, no monthly/annual fees; STABLE $349, TRAINER $399, BREEDER $449, PRO
+        $499; clientGenie add-on $199
+      note: Vendor page lists editions in US dollars as above, support/updates included.
+    - product: BarnManager
+      plan: Essentials to Pro
+      price: 40
+      price_high: 70
+      currency: USD
+      period: month
+      unit: per barn, unlimited horses and users
+      source_url: https://www.furrowstack.com/blog/what-equine-management-software-costs
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Essentials $40/mo or $400/yr (no invoicing); Pro $70/mo or $700/yr (invoicing/QuickBooks);
+        trials 14/30 days
+      note: Aggregator reading vendor pricing pages 2026-12-04; prices USD as shown on vendor page.
     pain_signals:
     - flags:
       - paraphrase

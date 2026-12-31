@@ -193,6 +193,22 @@ regions:
         many unrelated trades; line painting is classified elsewhere, so proxy not promoted to count'
     incumbent_software: Jobber (Canadian general field-service vendor sold to Canadian trades; no asphalt-specific
       Canadian incumbent evidenced)
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
     pain_signals:
     - flags:
       - paraphrase

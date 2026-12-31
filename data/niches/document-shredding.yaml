@@ -212,6 +212,35 @@ regions:
         NAICS/IBISWorld Canada category located, so no proxy promoted'
     incumbent_software: Descartes Route Planner (evidenced for Shred-it fleet, old/vendor-reported); O'Neil
       RSSQL reported by a Winnipeg records/shredding operator
+    incumbent_pricing:
+    - product: Descartes Route Planner
+      plan: Route planning/optimization/dispatch (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per modules/vehicles/stops/integrations
+      source_url: https://locus.sh/blogs/descartes-pricing-guide-2026-modules-cost-drivers-tco/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only subscription; implementation extra
+      note: 'Aggregator 2026: Descartes does not publish a price list for route planning/fleet/TMS products;
+        module pages route to sales, cost depends on modules, volumes and integrations. E-commerce-line price
+        ranges are a different product line and not used.'
+    - product: O'Neil RSSQL
+      plan: RS-SQL legacy / O'Neil Stratus successor (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per record centre, subscription by use
+      source_url: https://oneilsoftware.com/oneil-stratus/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; Stratus subscription with no upfront software cost
+      note: 'Vendor page: RS-SQL is the legacy on-premises product and O''Neil Stratus (with embedded shred
+        management) is its successor, offered on subscription with no upfront software cost and no published
+        price; schedule a meeting for pricing.'
     pain_signals:
     - flags:
       - paraphrase

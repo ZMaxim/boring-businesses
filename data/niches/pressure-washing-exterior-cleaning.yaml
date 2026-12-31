@@ -193,6 +193,48 @@ regions:
         a clean operator count.'
     incumbent_software: Jobber, QuoteIQ, Housecall Pro (compared for Canadian pressure-washing companies;
       Jobber bills Canadians in USD)
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: QuoteIQ
+      plan: Essentials to Max
+      price: 29.99
+      price_high: 699.99
+      currency: USD
+      period: month
+      unit: per account, 1-20 users included by plan
+      source_url: https://www.quoteiqsupport.com/help/articles/quoteiq-kb_fa0f581111fbaee45f30d7146299ca89/whats-included-in-each-quoteiq-plan
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly billing; annual $299.99-$6,999.99/yr; extra user $25/mo; excl. tax
+      note: 'Vendor support page: Essentials $29.99 (1 user), Beginner $99.99 (2), Pro $199.99 (4), Elite
+        $299.99 (10), Max $699.99/mo (20); prices shown in US dollars. No CAD list found.'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; pricing can vary by
+        industry. No CAD list price found; USD as published.
     pain_signals:
     - flags:
       - paraphrase

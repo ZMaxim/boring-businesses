@@ -174,6 +174,61 @@ regions:
         Canada this is split across fire alarm, sprinkler, extinguisher and life-safety inspection trades
         rather than one counted niche.'
     incumbent_software: "Fireventory, Inspect Point, InspectExtinguishers, InspectTrail"
+    incumbent_pricing:
+    - product: Fireventory
+      plan: Plans (figures not in fetched vendor page)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account (plan-based)
+      source_url: https://fireventory.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 14-day free trial, no card; vendor states prices in CAD
+      note: Vendor pricing section says 'Prices in CAD' but plan figures load dynamically ('Loading plans…')
+        and were not in the fetched page or search results; no figure recorded rather than guessed.
+    - product: Inspect Point
+      plan: Silver / Gold / Platinum (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per technician/user (quote-based)
+      source_url: https://www.cysoro.com/blog/best-fire-risk-assessment-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote after demo; annual contract reported
+      note: 'Aggregator checked Dec 2026: quote-based by team size/trades, plans start at three technicians.
+        Third-party reports (~$109-250/user/mo) conflict and are not recorded.'
+    - product: InspectExtinguishers
+      plan: Starter to Service Professional
+      price: 29
+      price_high: 249
+      currency: CAD
+      period: month
+      unit: per account, unlimited technicians
+      source_url: https://www.inspectextinguishers.com/fire-extinguisher-app.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly flat rate; Starter $29, Professional $99, Service Professional $249 CAD/mo; 30-day
+        trial, no setup fee
+      note: Vendor page prices in CAD, flat monthly with unlimited technicians; Service Professional is the
+        tier for fire-safety companies servicing clients' units.
+    - product: InspectTrail
+      plan: Paid plans (price shown before payment)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company (quote/checkout-based)
+      source_url: https://inspecttrail.com/terms/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 30-day free trial, no card; CAD for companies in Canada, USD in US
+      note: 'Vendor terms (updated 2026-12-28) state plan/price/currency are shown before you pay and Canadian
+        companies are priced in CAD, but no published figure was found on vendor or directory pages (G2: pricing
+        not available).'
     pain_signals:
     - flags:
       - paraphrase

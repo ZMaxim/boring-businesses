@@ -154,6 +154,51 @@ regions:
       label: verified
     incumbent_software: MicroSurvey CAD, FieldGenius and STAR*NET (MicroSurvey Software, West Kelowna,
       BC)
+    incumbent_pricing:
+    - product: MicroSurvey CAD
+      plan: Perpetual licence (editions)
+      price: 2945
+      price_high: 11515
+      currency: USD
+      period: one-time
+      unit: per licence
+      source_url: https://flypix.ai/land-survey-software-tools/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: One-time licence incl. 1 year maintenance/support on listed floating licence; renewals
+        extra
+      note: 'Aggregator reading vendor store Dec 23, 2026: MicroSurvey CAD $2,945-$11,515 one-time, no subscription
+        in store. Currency USD per vendor-price review of the $2,945 floating licence; Canadian resellers
+        quote CAD separately.'
+    - product: FieldGenius
+      plan: Perpetual licence (starting at)
+      price: 2945
+      price_high: null
+      currency: CAD
+      period: one-time
+      unit: per licence
+      source_url: https://bench-mark.ca/product/microsurvey-fieldgenius-android/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Perpetual with 1 year maintenance; subscription also sold; final price by data collector
+        pairing, itemized quote
+      note: 'Canadian reseller list: FieldGenius perpetual licence starting at $2,945 CAD. Aggregator reading
+        vendor store reports $870/yr subscription or $2,265 one-time (currency unstated there), so reseller
+        CAD starting price used and labelled unlabeled.'
+    - product: STAR*NET
+      plan: Perpetual licence (editions)
+      price: 2855
+      price_high: 10725
+      currency: USD
+      period: one-time
+      unit: per licence
+      source_url: https://completecadsolutions.com/microsurvey/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: One-time licence; no subscription in vendor store
+      note: 'Aggregator reading vendor store Dec 23, 2026: STAR*NET $2,855-$10,725 one-time. Aggregator snippet
+        states no currency and a US reseller lists sale pricing from $2,569 USD, so currency left null rather
+        than guessed.'
     pain_signals:
     - flags:
       - paraphrase

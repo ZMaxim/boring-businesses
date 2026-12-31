@@ -174,6 +174,62 @@ regions:
         sample, not a home-inspector census'
     incumbent_software: Spectora, ISN, HomeGauge, Expert Check (Canadian-built), Horizon by Carson Dunlop
       (closing Dec 15, 2026 per vendor comparison)
+    incumbent_pricing:
+    - product: Spectora
+      plan: Single plan, first inspector
+      price: 109
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, first inspector
+      source_url: https://habita.expert/en/horizon
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $109/mo or $1,090/yr; extra inspector $99/mo or $999/yr; Advanced add-on $4/published
+        inspection; websites extra
+      note: Aggregator reading vendor pricing/support pages 2026-12-23; Canadian comparison notes vendor pricing
+        page does not state currency, so currency null (subscription agreement reported USD).
+    - product: ISN
+      plan: Per-inspection tiers
+      price: 3.75
+      price_high: 7.25
+      currency: USD
+      period: per-job
+      unit: per completed inspection, by monthly volume
+      source_url: https://www.wplegible.com/blog/best-inspection-scheduling-software-for-multi-inspector-firms/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: First 50/mo $7.25 each, 51-100 $5.50, 101-150 $3.75, >150 contact sales; monthly minimum
+        may apply (amount unpublished); 30-day trial
+      note: Aggregator reading vendor pricing page Dec 2026; vendor page does not state currency per Canadian
+        comparison, so currency null.
+    - product: HomeGauge
+      plan: HomeGauge Software
+      price: 89
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.capterra.com/p/29014/HomeGauge/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $89/mo after 30-day free trial; no annual or extra-inspector price published
+      note: Aggregator reading vendor pricing page Nov/Dec 2026; vendor page does not state currency per Canadian
+        comparison, so currency null.
+    - product: Expert Check
+      plan: One plan, per finalized report
+      price: 4.99
+      price_high: 49.99
+      currency: CAD
+      period: month
+      unit: per finalized report, capped per month
+      source_url: https://www.expertcheck.app/pricing.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free until 2027-01-31, then first 3 reports free, CA$4.99/finalized report, never more
+        than CA$49.99/mo; plus tax; no contract
+      note: 'Vendor pricing page: CAD pricing as above; price recorded is per-report rate with monthly cap
+        as price_high.'
     pain_signals:
     - flags:
       - paraphrase

@@ -199,6 +199,36 @@ regions:
         Canada as certified-tester service under municipal/utility programs'
     incumbent_software: BSI Online and SwiftComply (municipal/utility filing portals evidenced in Ontario;
       not operator job software)
+    incumbent_pricing:
+    - product: BSI Online
+      plan: Purveyor portal / tester filing
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://getprobatus.com/backflow-purveyors/portals/bsi-online
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No standard vendor list price; filing fee set by municipality/purveyor
+      note: 'Municipal/utility filing portal, not operator job software. Ontario examples: $15.95 per annual
+        report submission (Strathroy-Caradoc, Muskoka); Vancouver $20/report. Fees are program-specific, not
+        a vendor list price, so price is null.'
+    - product: SwiftComply
+      plan: Utility backflow program / tester portal
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.swiftcomply.com/faq/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Implementation + annual subscription to utility, or tester-pay per-test model; amount
+        by program
+      note: 'Vendor FAQ: each solution priced separately, typically one-time implementation plus annual subscription;
+        backflow programs may instead pass a small per-test fee to testers. No amount published and no Canadian
+        program fee found; US examples ($10-$15/passing test) are not used as Canadian pricing.'
     pain_signals:
     - flags:
       - paraphrase

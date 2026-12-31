@@ -184,6 +184,77 @@ regions:
         register, with or without reported staff; count field uses 29,100 as the stated lower-bound figure.'
     incumbent_software: Jobber, Housecall Pro, FieldEdge, ServiceFusion, ServiceTitan (evidenced for Canadian
       HVAC/plumbing operators; Jobber is Edmonton-built)
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; pricing can vary by
+        industry. No CAD list price found; USD as published.
+    - product: FieldEdge
+      plan: Select / Premier / Elite (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.tradesoftwarereviews.com/pricing/fieldedge-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; setup/onboarding extra
+      note: Vendor pricing page shows no prices, every plan Request Pricing (aggregator checked Dec 2026).
+        Third-party reported rates (~$100/office user and ~$125/technician/mo, setup $500-$2,000) are not
+        vendor list prices and are not used.
+    - product: ServiceFusion
+      plan: Starter to Pro
+      price: 220
+      price_high: 552
+      currency: USD
+      period: month
+      unit: per company, unlimited users
+      source_url: https://fieldpricecheck.com/software/service-fusion/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Billed annually: Starter $220, Plus $339, Pro $552/mo; month-to-month $259/$399/$649;
+        add-ons extra; excl. tax'
+      note: Aggregator reading vendor pricing page 2026-12-30, USD. Vendor A/B test also rendered lower $192/$298/$489
+        annual figures in Dec 2026; regular-page figures recorded, confirm in writing.
+    - product: ServiceTitan
+      plan: Core / Demand AI / Field AI / MAX (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per technician
+      source_url: https://fieldopsscout.com/pricing/servicetitan
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; per-technician pricing, implementation extra
+      note: Vendor pricing page lists packages with no dollar amounts (aggregator reading vendor page and
+        SEC filings, Dec 2026). Vendor ROI-calculator illustrations $199-$299/managed technician/mo and third-party
+        estimates $245-$500/technician/mo are not a published list price and are not used.
     pain_signals:
     - flags:
       - paraphrase

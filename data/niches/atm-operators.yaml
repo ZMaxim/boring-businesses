@@ -186,6 +186,22 @@ regions:
         Consumer Agency of Canada citing Bank of Canada says approximately 60,000 ATMs in Canada, about
         18,000 bank-owned; machines are not operator firms and one operator can run many machines.'
     incumbent_software: "BlueVerse (Nautilus Hyosung, via VI Banking Canada), Brink's Canada ATM monitoring"
+    incumbent_pricing:
+    - product: BlueVerse (Nautilus Hyosung, via VI Banking Canada)
+      plan: Remote management / fleet software (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per ATM fleet
+      source_url: https://vibanking.ca/blueverse/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only via Canadian reseller/vendor
+      note: Canadian reseller page describes BlueVerse remote ATM monitoring/management with demo/quote routes
+        and no published price. Brink's Canada ATM monitoring, the other named incumbent, is excluded as a
+        managed service (asset ownership, cash-in-transit, maintenance and monitoring bundled), not standalone
+        software.
     pain_signals:
     - flags:
       - paraphrase

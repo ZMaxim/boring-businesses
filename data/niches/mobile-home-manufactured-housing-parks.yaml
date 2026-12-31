@@ -182,6 +182,22 @@ regions:
         Proxy only: Ecotrust Canada (2025) says BC has approximately 900 manufactured home parks and over
         a quarter of Canada''s manufactured homes; BC-only proxy is not promoted into a national count'
     incumbent_software: "DoorLoop, Innago"
+    incumbent_pricing:
+    - product: DoorLoop
+      plan: One to Multiply (invite-only)
+      price: 2.5
+      price_high: 5
+      currency: USD
+      period: month
+      unit: per unit
+      source_url: https://landlordsoftware.ca/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Yearly billing (monthly billing $3.00/$4.80/$6.00 per unit); minimum spend and units apply,
+        minimum not published on pricing page
+      note: 'Aggregator reading vendor pricing Nov 15, 2026: One from $2.50, Connect $4.00, Multiply $5.00
+        per unit/mo billed yearly. Pricing page does not name the currency; Canada page offers rent collection
+        in CAD and USD in separate accounts, so currency left null rather than guessed.'
     pain_signals:
     - flags:
       - paraphrase

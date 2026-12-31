@@ -167,6 +167,65 @@ regions:
         submission); excludes unregulated-province practitioners and non-massage bodyworkers, so an undercount
         for the full slug'
     incumbent_software: Jane, Noterro, Juvonno, Cliniko
+    incumbent_pricing:
+    - product: Jane
+      plan: Balance to Thrive
+      price: 59
+      price_high: 99
+      currency: CAD
+      period: month
+      unit: per clinic, includes 1 practitioner
+      source_url: https://jane.app/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; extra full-time practitioner CAD $35 (Practice)/$40 (Thrive), part-time
+        half; Insurance Billing +$20/mo
+      note: 'Vendor Canadian pricing page in CAD: Balance $59 (1 practitioner, 20 appointments/mo), Practice
+        $79, Thrive $99/mo, each including first practitioner.'
+    - product: Noterro
+      plan: Core to Max
+      price: 33
+      price_high: 77
+      currency: CAD
+      period: month
+      unit: per clinic, includes 1 practitioner
+      source_url: https://www.zdrovia.ca/noterro-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; 15% off annual billing; extra practitioner $13.20 (Core)/$22 (Plus)/$27.50 (Max)
+        per month
+      note: 'Aggregator reading vendor pricing Nov 2026: Core $33, Plus $55, Max $77/mo, each including one
+        practitioner. Vendor page does not label currency; Canadian clinics are billed the same numbers in
+        CAD, clinics elsewhere in USD (multiple Canadian guides, Dec 2026).'
+    - product: Juvonno
+      plan: Launch to Scale
+      price: 55
+      price_high: 129
+      currency: CAD
+      period: month
+      unit: per location, includes 1 licence
+      source_url: https://www.ledgerlogic.ca/blog/jane-app-alternatives-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; annual billing $49/$89/$119 per location; extra concurrent-user licence $34/mo
+        ($39 Scale); HCAI/OHIP/Manitoba Health add-on $99/mo
+      note: 'Aggregator reading vendor pricing Sep-Oct 2026: Launch $55 (one location), Grow $99, Scale $129
+        per location/mo. Price cards show no currency in Canada (some guides read USD); vendor pricing FAQ
+        says Canadian clinics are billed in CAD, so recorded CAD.'
+    - product: Cliniko
+      plan: 1 practitioner to 26-200 practitioners
+      price: 49
+      price_high: 399
+      currency: CAD
+      period: month
+      unit: per practice, practitioner-count band
+      source_url: https://www.ledgerlogic.ca/tools/clinic-management/jane-app-vs-cliniko
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; SMS 15c each extra; every feature included
+      note: 'Aggregator reading vendor pricing Oct 2026: CAD $49/mo for 1 practitioner, $99 for 2-5, $149
+        for 6-8, $199 for 9-12, $299 for 13-25, $399 for 26-200. Vendor shows CAD to Canadian visitors; US
+        list is $45-$395 USD.'
     pain_signals:
     - flags:
       - paraphrase

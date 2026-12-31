@@ -207,6 +207,34 @@ regions:
         freight forwarders, marine shipping agents or customs brokers.
     incumbent_software: Descartes Canadian Customs Brokerage (formerly ITMR4) for Canadian customs brokers/forwarders,
       with CARM, ACI/e-manifest and K84 features; CargoWise also marketed for Canadian forwarders
+    incumbent_pricing:
+    - product: Descartes Canadian Customs Brokerage
+      plan: Enterprise solution (formerly ITMR4, quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by modules/volume (quote-based)
+      source_url: http://www.descartes.com/resources/knowledge-center/descartes-canadian-customs-brokerage
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; on-demand enterprise solution
+      note: Vendor product page publishes no price for the Canadian Customs Brokerage (CARM/ACI/e-manifest)
+        product. Descartes e-Customs EU pricing (from €200/mo) is a different product and is not recorded.
+    - product: CargoWise
+      plan: Forwarding Value Pack
+      price: 2.63
+      price_high: 19.95
+      currency: USD
+      period: per-job
+      unit: per shipment (no seat fees)
+      source_url: https://www.cargowise.com/cargowise-value-pack/cargowise-value-pack-pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Per-shipment list prices USD: gateway/transit $2.63-3.95, export $8.35-12.75, import
+        $13.30-19.95 by FCL/LCL/air; customs included in Forwarding pack'
+      note: Vendor Value Pack pricing page lists USD per-shipment charges and no seat/hosting fees in the
+        pack; premium cloud services and some items billed separately.
     pain_signals:
     - flags:
       - paraphrase

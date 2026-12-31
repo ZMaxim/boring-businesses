@@ -228,6 +228,48 @@ regions:
         269 Canadian establishments with employees; year not stated on opened page, excludes establishments
         without employees'
     incumbent_software: "Scotia Enterprise Manager, NutraSoft WMS, Datex Footprint WMS"
+    incumbent_pricing:
+    - product: Scotia Enterprise Manager
+      plan: Warehouse/3PL module ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business, by modules/stations/users/hosting
+      source_url: https://www.scotiasoftware.com/faq/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after fit call; no public price table
+      note: 'Vendor FAQ: SEM is quoted per business depending on modules, stations/users and hosting, not
+        sold from a price table; cold-store/3PL warehouse module included in scope.'
+    - product: NutraSoft WMS
+      plan: Food Manufacturing ERP to Enterprise (3D warehouse)
+      price: 99
+      price_high: 190
+      currency: CAD
+      period: month
+      unit: per user
+      source_url: https://www.nutrasoft.ca/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; billed yearly CAD $85 (ERP)/$160 (Enterprise) per user/month; custom integrations
+        quoted separately
+      note: 'Vendor pricing page: Food Manufacturing ERP $99 CAD per user/month, Enterprise (incl. 3D warehouse/pick-and-pack,
+        API) $190 CAD per user/month. Nutrition Analysis $69 CAD/mo excluded as it is not the warehouse product.'
+    - product: Datex Footprint WMS
+      plan: Footprint WMS subscription (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per site/users/modules
+      source_url: https://softwareconnect.com/reviews/datex-footprint/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation separate
+      note: 'Aggregator Dec 2026 reading vendor: monthly subscription incl. licensing/hosting/support, priced
+        by user count/complexity/sites; Datex does not publish pricing, contact for quote. Aggregator per-user
+        estimates elsewhere not used.'
     pain_signals:
     - flags:
       - paraphrase

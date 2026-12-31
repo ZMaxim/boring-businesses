@@ -182,6 +182,64 @@ regions:
         and states no business-count information is available at that level; broader proxy not promoted
         to a septic-only count'
     incumbent_software: "Jobber, Housecall Pro, ServiceTitan, Workiz (general field-service platforms serving Canada)"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$29/mo prepaid annually; US$39/mo on 1-year commitment billed monthly; US$49/mo no commitment;
+        extra users US$29/mo each; excl. sales tax
+      note: Vendor Canadian pricing page bills in USD; no CAD price list published. Connect US$99/mo annual
+        (US$139 monthly), Grow US$149 (US$199), 1 user included. Dec 2026 promo (Core US$22 first year) excluded;
+        regular list recorded.
+    - product: Housecall Pro
+      plan: Basic (1 user)
+      price: 59
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.housecallpro.com/pricing/?hcp_industry=landscaping-and-lawn
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$59/mo billed annually; US$79/mo billed monthly; excl. sales tax
+      note: USD pricing; no official CAD price list. Essentials US$149/mo annual (US$189 monthly, 5 users),
+        Max US$299 (US$329, 8 users, +US$35/extra user). 50%-off-3-months promo excluded.
+    - product: ServiceTitan
+      plan: Custom (per managed technician)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per technician (quote-based)
+      source_url: https://alpenglowai.com/blog/servicetitan-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation reported US$5,000-50,000
+      note: No published price list. Vendor ROI calculator models US$199/US$249/US$299 per managed tech/mo
+        under old package names with a not-a-quote disclaimer; third-party estimates US$245-500/tech/mo conflict
+        and are not recorded.
+    - product: Workiz
+      plan: Standard (1-5 users)
+      price: 229
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1-5 users included
+      source_url: https://testedfortrades.com/articles/workiz-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$229/mo billed annually; US$275/mo on monthly payment; extra user US$46/US$55; annual
+        contracts; vendor page itself shows 'Request pricing'
+      note: 'Aggregator-sourced: vendor pricing page is quote-only (Standard/Pro/Ultimate); figure reported
+        from a trial account Nov 2026 (Pro US$270 annual / US$325 monthly). Older US$65/US$169/US$299 tiers
+        superseded. USD; no CAD list.'
     pain_signals:
     - flags:
       - paraphrase

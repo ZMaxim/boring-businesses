@@ -200,6 +200,53 @@ regions:
         machines'
     incumbent_software: VendInventory (Toronto-built route/inventory software, works with Nayax and Cantaloupe
       readers); Nayax Core; Cantaloupe Seed
+    incumbent_pricing:
+    - product: VendInventory
+      plan: Single plan (all features)
+      price: 2
+      price_high: null
+      currency: CAD
+      period: month
+      unit: 'per machine (account room: 5 machines minimum, then +3 at a time)'
+      source_url: https://vendinventory.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$2/machine/mo excl. tax; 14-day free trial, no card; no setup fee, no contract, no per-user
+        charge
+      note: 'Vendor (Toronto) pricing on homepage: $2 CAD per machine a month, charged for machine capacity
+        (5 to begin, then 3 more at a time; e.g. 5 machines CA$10/mo, 20 machines CA$40/mo). Works with Nayax
+        and Cantaloupe readers.'
+    - product: Nayax Core
+      plan: Cashless, Operations & Inventory (with VPOS Touch reader)
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per device
+      source_url: https://www.aeolists.com/blog/best-vending-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$9.99/device/mo plan; reader hardware US$399 (1-4 units), US$314 (5-14), US$289 (15+),
+        activation and processing extra
+      note: Aggregator reading Nayax US shop Dec 2026, USD. Core is not sold standalone; it comes with the
+        reader plan. A Canadian distributor page reports monthly fee around $10-15/device, ~5.95% transaction
+        fees, $30 activation and reader about $499 CDN (2024 article), so Canadian billing may differ from
+        the US shop list; no current CAD list found.
+    - product: Cantaloupe Seed
+      plan: Seed Live to Seed Cashless+ (Seed Pro custom)
+      price: 0
+      price_high: 19.95
+      currency: USD
+      period: month
+      unit: per reader/machine
+      source_url: http://maldives7700-commits.github.io/guides/en-vending-machine-management-cantaloupe-nayax-vendsoft-payrange-2026.html
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Seed Live free with a Cantaloupe reader; Cashless+ from US$19.95/mo bundled with rented
+        reader on 36-month Cantaloupe One term; processing 5.95% extra
+      note: 'Aggregator reading vendor pages Dec 2026, prices in USD: Seed Live free with reader (readers
+        US$329, service US$9.95-US$12.95/mo), Seed Cashless+ from US$19.95/mo in Cantaloupe One starter kit,
+        Seed Pro/Markets custom. No Canadian/CAD list found.'
     pain_signals:
     - flags:
       - paraphrase

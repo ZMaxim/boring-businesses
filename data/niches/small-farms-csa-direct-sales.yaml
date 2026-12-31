@@ -183,6 +183,23 @@ regions:
       source_url: https://www150.statcan.gc.ca/n1/pub/96-325-x/2021001/article/00014-eng.htm
       label: verified
     incumbent_software: Local Line
+    incumbent_pricing:
+    - product: Local Line
+      plan: Core
+      price: 87
+      price_high: null
+      currency: USD
+      period: month
+      unit: per farm/food hub account
+      source_url: https://www.furrowstack.com/blog/what-farm-direct-sales-software-costs
+      label: verified
+      checked: '2027-01-01'
+      billing_note: $87/mo billed annually ($1,044/yr); $109/mo billed monthly (12-month commitment on monthly
+        plans from 2027-01-01); subscriptions/CSA add-on $29/mo on Core
+      note: Canadian (Waterloo/Kitchener) vendor; vendor pages print $ without naming plan currency, so currency
+        left null (aggregators read the list as USD; platform supports CAD sales). Premium $159/mo annual
+        ($199 monthly, subscriptions included), Ultimate $319 ($399); card processing 2.9%+$0.30 Core to 2.5%+$0.30
+        Ultimate, no sales commission.
     pain_signals:
     - flags:
       - paraphrase

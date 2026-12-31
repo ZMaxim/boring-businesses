@@ -201,6 +201,62 @@ regions:
       label: verified
     incumbent_software: CemeteryIQ (Ontario/BAO reporting); CIMS Cemetery Software (Canadian cemeteries);
       Pérennia (designed in Canada, Quebec); CemSites (Canadian servers)
+    incumbent_pricing:
+    - product: CemeteryIQ
+      plan: Essential (1 cemetery, 10,000 lots, 3 users) to Plus (5 cemeteries, 50,000 lots, 8 users)
+      price: 60
+      price_high: 150
+      currency: CAD
+      period: month
+      unit: per account, cemeteries/lots/users vary by plan
+      source_url: https://cemeteryiq.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, no contract, plus HST; extra cemetery $10/mo; digitization/scanning quoted per
+        project
+      note: 'Vendor page: Essential $60 CAD, Standard $100 CAD (3 cemeteries, 25,000 lots, 5 users), Plus
+        $150 CAD/mo. Ontario/BAO reporting built in, hosted in Canada.'
+    - product: CIMS Cemetery Software
+      plan: CIMS Core to CIMS Professional (starting prices)
+      price: 1300
+      price_high: 6500
+      currency: USD
+      period: one-time
+      unit: per cemetery
+      source_url: https://www.cimscemeterysoftware.com/products/cims-core/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus annual maintenance $300/yr (Core) to $1,000/yr (Professional); final pricing by cemetery
+        size/records/tier, proposal required
+      note: 'Vendor pages: Core starts $1,300 + $300/yr maintenance; Plus starts $3,500 + $500/yr (https://www.cimscemeterysoftware.com/products/cims-plus/);
+        Professional starts $6,500 + $1,000/yr (https://www.cimscemeterysoftware.com/products/cims-professional/).
+        USD as published; not a simple monthly subscription.'
+    - product: Pérennia
+      plan: Cemetery/funeral-home platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.perenniasolution.ca/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/quote only; no published price
+      note: Vendor site (designed in Canada, Quebec) offers a free demo/contact route with no plan prices
+        found; aggregators list no starting price.
+    - product: CemSites
+      plan: Cemetery platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aeolists.com/blog/best-cemetery-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Implementation fee + monthly fee by quote, sized by cemetery/modules
+      note: Aggregators report no published starting price; public municipal contract figures (incl. a Clearview,
+        ON contract) are contract-specific, not vendor list pricing, and are not used.
     pain_signals:
     - flags:
       - paraphrase

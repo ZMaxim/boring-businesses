@@ -167,6 +167,47 @@ regions:
         body, paint and interior repair and maintenance, 75% under 10 employees; year/method not stated
         and sole operators without payroll excluded.'
     incumbent_software: Mitchell RepairCenter, Audatex/Qapter (Solera Canada), CCC ONE
+    incumbent_pricing:
+    - product: Mitchell RepairCenter
+      plan: RepairCenter (starting price, aggregator)
+      price: 149
+      price_high: null
+      currency: USD
+      period: month
+      unit: per shop
+      source_url: https://www.wplegible.com/blog/best-auto-body-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly starting price per aggregator; vendor sells by quote by shop/users/modules
+      note: 'Aggregator Dec 2026 (list prices USD): Mitchell RepairCenter lists a $149/mo starting price on
+        Capterra, the only published figure among the big estimating platforms; Mitchell itself publishes
+        no price and quotes by shop size/users/modules.'
+    - product: Audatex/Qapter (Solera Canada)
+      plan: Audatex estimating / Qapter (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop/volume
+      source_url: https://www.serplark.com/blog/best-auto-body-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only
+      note: 'Aggregator Dec 2026: Audatex and Qapter publish no prices; estimating tools are quote-only, priced
+        per shop and volume through Solera sales.'
+    - product: CCC ONE
+      plan: CCC ONE packages (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop/location
+      source_url: https://www.wplegible.com/blog/best-auto-body-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; five packages
+      note: 'Aggregator Dec 2026: CCC ONE publishes no price and sells five packages on quote (custom/yr);
+        reported shop figures not used.'
     pain_signals:
     - flags:
       - paraphrase

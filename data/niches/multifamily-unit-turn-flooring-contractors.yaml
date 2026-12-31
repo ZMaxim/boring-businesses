@@ -193,6 +193,64 @@ regions:
         in Canada in December 2026, all flooring/tile work, not apartment turns.'
     incumbent_software: Cyncly Flooring (RFMS), MeasureSquare, Jobber, Yeeha (evidenced for Canadian flooring
       stores/contractors generally; none evidenced specifically for multifamily turns in Canada)
+    incumbent_pricing:
+    - product: Cyncly Flooring (RFMS)
+      plan: RFMS dealer system (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealer/contractor
+      source_url: https://www.edutrion.com/blog/best-flooring-takeoff-software-for-installers
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; implementation extra
+      note: Full RFMS/Cyncly flooring platform is quote-based with no published price (checked Dec 2026).
+        Cyncly Measure Mobile/Standard is listed by aggregators at $86/mo and Premier $242/mo per seat, but
+        that is the measuring module, not the RFMS system, and is not recorded here.
+    - product: MeasureSquare
+      plan: Retail to Commercial (desktop)
+      price: 54
+      price_high: 197
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://measurefloorplan.com/compare/measuresquare-alternative
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly billing; annual $540 Retail / $1,640 Multi-family / $1,970 Commercial; Mobile
+        and CRM priced separately
+      note: 'Aggregator reading vendor pages Dec 2026, prices in USD: Retail $54, Multi-family $164, Commercial
+        $197/mo per user; Mobile Retail $54, Mobile Multi-family $87/mo; CRM $69-$149/mo separate. No Canadian/CAD
+        list found.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Yeeha
+      plan: Flooring store system (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      source_url: https://yeeha.ca/guides/best-flooring-crm
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/setup by quote; free for 30 days or 3 jobs after setup, no contract
+      note: Vendor (Richmond, BC) publishes no price; site routes to a 30-minute demo and setup, then free
+        trial. Its guide says flooring CRM cost varies and to ask each company for a quote (Dec 2026).
     pain_signals:
     - flags:
       - no-operator-complaint

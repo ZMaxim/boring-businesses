@@ -190,6 +190,38 @@ regions:
         lawyers, with notaries only witnessing/commissioning specific lender documents - some Ontario
         mobile real-estate signing services exist as a small adjunct'
     incumbent_software: "Bookables, Guidly, NotaryPro (Canadian notary booking/platform equivalents)"
+    incumbent_pricing:
+    - product: Bookables
+      plan: Free to Pro
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: 'per business (Free: 200 bookings/mo; Pro: per booking)'
+      source_url: https://bookables.ai/ca/industries/mobile-notary-jp
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Free $0 up to 200 bookings/month, no card; Pro $2 per booking, no monthly fee; provisional
+        price stated on vendor page
+      note: 'Vendor Canadian mobile-notary page: Free $0 (200 bookings/mo), Pro $2 per booking pay-as-you-go.
+        Page states no currency, so currency left null; price_high is the per-booking Pro rate, not a monthly
+        fee. Published figure $0-2/month with currency unresolved for Canada (Vendor Canadian page shows Free
+        $0 / Pro $2 per booking labelled ''Provisional price'' with no currency code anywhere on site search;
+        Canada-specific page alone does not establish CAD. Not resolvable explicitly.); recorded unknown,
+        figure not used.'
+    - product: Guidly
+      plan: Free to Pro (Team per coach)
+      price: 0
+      price_high: 9.99
+      currency: CAD
+      period: month
+      unit: 'per coach/provider (Free: up to 8 appointments/mo)'
+      source_url: https://guidly.ca/pricing.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; annual billing saves 17%; Team $8/mo per coach for 3+; no setup/onboarding fee
+      note: 'Vendor pricing page: Free $0 forever (8 sessions/mo), Pro $9.99/mo per coach, Team $8/mo per
+        coach (3+); all prices in Canadian dollars (CAD). Notary page markets same booking product to notaries/commissioners.'
     pain_signals:
     - flags:
       - no-operator-complaint

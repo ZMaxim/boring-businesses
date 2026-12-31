@@ -194,6 +194,49 @@ regions:
         pressure pumping, cementing and well maintenance, so broader than pure oilfield contractors.'
     incumbent_software: ISNetworld, Avetta, ComplyWorks (contractor prequalification/compliance platforms
       used by Canadian/Alberta energy clients)
+    incumbent_pricing:
+    - product: ISNetworld
+      plan: Contractor subscription (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per contractor company
+      source_url: https://oilfieldsafetytickets.ca/contractor-prequalification/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Annual subscription plus one-time setup fee per country, based on workforce size; amount
+        not published
+      note: 'Aggregator checking vendor pages Dec 25, 2026: ISNetworld publishes fee structure (annual + setup,
+        by workforce) but no amounts. Third-party reported figures (~$875/yr USD small contractor) are not
+        vendor list prices and are not recorded.'
+    - product: Avetta
+      plan: Supplier plans (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per contractor/supplier company
+      source_url: https://oilfieldsafetytickets.ca/contractor-prequalification/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Customised by number of client connections and risk level; amount not published
+      note: 'Aggregator checking vendor pages Dec 25, 2026: Avetta supplier plans (Directory/Standard/Plus/Advanced)
+        are customised and publish no price. Reported ~$249 setup + ~$799/yr figures are third-party, not
+        recorded.'
+    - product: ComplyWorks
+      plan: Contractor compliance (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per contractor company
+      source_url: https://oilfieldsafetytickets.ca/contractor-prequalification/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; now sold via Veriforce Canada, no price published
+      note: 'Aggregator checking vendor pages Dec 25, 2026: ComplyWorks (Veriforce Canada) shows no contractor
+        price. Older reported ranges are not current vendor list prices and are not recorded.'
     pain_signals:
     - flags:
       - paraphrase

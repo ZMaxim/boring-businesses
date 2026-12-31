@@ -165,6 +165,35 @@ regions:
         in 2025 (NAICS 32562CA, includes large firms such as L''Oreal Canada and manufacturers, not independent
         brands that outsource/import); proxy not promoted'
     incumbent_software: "FormulaNorth, Shopify (general commerce platform)"
+    incumbent_pricing:
+    - product: FormulaNorth
+      plan: Free plan; Maker plan price not published
+      price: 0
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per account
+      source_url: https://formulanorth.ca/about
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free plan/tools $0 CAD with no time limit; Maker plan for saved formulas/compliance docs,
+        price not published on pages read
+      note: 'Vendor about page: free plan covers research/tools, Maker plan exists but no price published
+        in sources read; recorded free entry only, Maker cost unknown.'
+    - product: Shopify
+      plan: Basic (billed yearly) to Advanced (billed monthly); Plus from CA$3,400
+      price: 37
+      price_high: 517
+      currency: CAD
+      period: month
+      unit: per store
+      source_url: https://oakemarketing.com/guides/shopify-fees-canada/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Basic CA$37/mo yearly or CA$49 monthly; Grow CA$99/$132; Advanced CA$389/$517; Plus from
+        CA$3,400/mo; Shopify Payments online 2.8%/2.6%/2.4% + 30c by plan
+      note: 'Aggregator checked against Shopify Canadian pricing Dec 2026: plans priced in CAD on shopify.com/ca/pricing
+        as above; tax, apps/themes and processing extra.'
     pain_signals:
     - flags:
       - paraphrase

@@ -187,6 +187,51 @@ regions:
         a micro-market operator count'
     incumbent_software: 365 Retail Markets and Cantaloupe (including Seed/ePort) evidenced in Canadian
       vending/micro-market/unattended retail; Parlevel is in the 365 family
+    incumbent_pricing:
+    - product: 365 Retail Markets
+      plan: Micro-market kiosk software subscription
+      price: 75
+      price_high: 175
+      currency: USD
+      period: month
+      unit: per kiosk/location
+      source_url: https://evending.com/products/365-retail-markets-mm6-micro-market-kiosk?pr_prod_strat=e5_desc&pr_rec_id=48393cdb9&pr_rec_pid=10205910434113&pr_ref_pid=10205911515457&pr_request_id=5b5a17ce-690f-44a0-9991-27c05fcdac81-1797167455&pr_seq=uniform
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 7.5% of monthly sales, $75 minimum / $175 maximum; card processing 5.95% per transaction;
+        connectivity $10/mo extra; kiosk hardware extra
+      note: Aggregator reading reseller (eVending) 365 listings Dec 29, 2026; 365 does not publish micro-market
+        fees on its own site. Figures printed with $ and no currency label, so currency left null. 365 acquired
+        Cantaloupe in May 2026.
+    - product: Cantaloupe
+      plan: Seed Live to Seed Cashless+ (Seed Pro custom)
+      price: 0
+      price_high: 19.95
+      currency: USD
+      period: month
+      unit: per reader/machine
+      source_url: http://maldives7700-commits.github.io/guides/en-vending-machine-management-cantaloupe-nayax-vendsoft-payrange-2026.html
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Seed Live free with a Cantaloupe reader; Cashless+ from $19.95/mo bundled with rented
+        reader on 36-month Cantaloupe One term; processing 5.95% extra
+      note: 'Aggregator reading vendor pages Dec 2026, prices in USD: Seed Live free with reader (readers
+        $329, service $9.95-$12.95/mo), Seed Cashless+ from $19.95/mo in Cantaloupe One starter kit, Seed
+        Pro/Markets custom. No Canadian/CAD list found.'
+    - product: Parlevel
+      plan: 365 VMS (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per route/machine
+      source_url: https://www.vendingplaybook.com/vending-management-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; reader, processing and VMS priced together
+      note: Vendor (365 Retail Markets, Parlevel now sold as 365 VMS) publishes no price for reader, processing
+        or VMS (read Dec 29, 2026). A directory claim of $8-$18/machine/mo conflicts with quote-only positioning
+        and is not recorded.
     pain_signals:
     - flags:
       - no-operator-complaint

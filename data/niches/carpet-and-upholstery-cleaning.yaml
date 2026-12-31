@@ -194,6 +194,36 @@ regions:
         and upholstery cleaning services, year not stated on page; excludes sole operators with no payroll
     incumbent_software: Jobber, ServiceM8 (general cleaning/field-service tools evidenced for Canadian/CAD
       use; ServiceM8 positioned for carpet/specialty cleaning in Canada-focused comparison)
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: ServiceM8
+      plan: Free (30 jobs/mo, 1 user) to Premium Plus (1,500+ jobs/mo, unlimited users)
+      price: 0
+      price_high: 349
+      currency: CAD
+      period: month
+      unit: per account, by jobs per month; paid plans unlimited users
+      source_url: https://www.leadstudio.ca/blog/jobber-alternatives/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; extra jobs above plan 20c each on Premium Plus; card processing extra
+      note: 'Aggregator reading vendor Canadian pricing page 2026-12-26: Free $0 (30 jobs), Starter $29 (50),
+        Growing $79 (150), Premium $149 (500), Premium Plus $349/mo (1,500+), prices in CAD; vendor page fetched
+        without plan prices in extracted text, hence unlabeled. Vendor page: https://www.servicem8.com/ca/pricing'
     pain_signals:
     - flags:
       - paraphrase

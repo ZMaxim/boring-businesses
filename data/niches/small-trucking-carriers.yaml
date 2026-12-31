@@ -187,6 +187,144 @@ regions:
       label: unlabeled
     incumbent_software: Geotab, ISAAC Instruments, Samsara, Motive, Powerfleet/Fleet Complete (BigRoad),
       TruckMate, Rose Rocket, Axon, Tailwind and Loadlink evidenced for Canadian fleets/carriers
+    incumbent_pricing:
+    - product: Geotab
+      plan: GO Core / GO Plan
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle (quote-based, via resellers)
+      source_url: https://kurums.com/geotab-review/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only through authorised resellers (or direct sales); hardware/connectivity/contract
+        bundled in quote
+      note: Geotab publishes no price list. Reseller/aggregator figures (one reseller $17 GO Core / $28 GO
+        Plan per vehicle/mo; bundle estimates $20-40) vary by reseller and are not recorded.
+    - product: ISAAC Instruments
+      plan: In-cab ELD/telematics platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per truck (quote-based)
+      source_url: https://saasrat.com/products/isaac-instruments
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only per-truck subscription bundled with tablet/camera hardware, connectivity and
+        support; multi-year contracts reported
+      note: Canadian vendor publishes no public pricing; cost depends on fleet size, modules and contract
+        length. Third-party estimates are not recorded.
+    - product: Samsara
+      plan: Fleet telematics platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle (quote-based)
+      source_url: https://www.softforja.com/blog/best-eld-devices-for-1-to-10-truck-fleets/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only per vehicle plus hardware; 36-month minimum contract reported (small fleets
+        prepay term)
+      note: Vendor publishes no rate card. Buyer-report figures (~$27-33/vehicle/mo core, more with AI cameras)
+        are not a published list and are not recorded.
+    - product: Motive
+      plan: Starter / Pro / Premium fleet platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle (quote-based)
+      source_url: https://goodlisticle.com/blog/fleet-management-software-for-manufacturing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only per vehicle plus ELD hardware; 12-month minimum reported
+      note: Vendor publishes no list prices. Reported figures (Starter ~$25/vehicle/mo, higher tiers $30-45)
+        are buyer reports, not recorded.
+    - product: Powerfleet/Fleet Complete (BigRoad)
+      plan: BigRoad ELD bundles
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user/vehicle (quote-based)
+      source_url: https://goodlisticle.com/blog/hos-compliance-software-for-small-trucking-fleets
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Current bundles priced by quote/call; no published rate card
+      note: Previously reported BigRoad bundles ($19.99-$47/mo) were removed from the pricing page in Dec
+        2026 reads and renamed bundles are quote-only, so no price recorded.
+    - product: TruckMate
+      plan: Trimble TruckMate TMS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user/module (quote-based)
+      source_url: https://www.truckerpro.ca/truckmate-alternatives
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after consultation; implementation sized to modules/data/integrations
+      note: Trimble publishes no TruckMate price. Third-party annual-cost estimates conflict widely and are
+        not recorded.
+    - product: Rose Rocket
+      plan: Full Service Platform (Enterprise custom)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account, unlimited users
+      source_url: https://marketing.roserocket.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Starting at; through sales; Enterprise custom; capacity overages may apply
+      note: 'Vendor pricing page prints $2,080/month with no currency label; currency left null rather than
+        guessed. 90-day white-glove implementation included. Published figure $2080/month with currency unresolved
+        for Canada (Vendor pricing ''$2,080/month'' with no currency label; multiple reads explicitly flag
+        this: ''pricing page does not say in which currency'', ''page shows only a $ sign and does not name
+        the currency'', ''confirm currency in qu); recorded unknown, figure not used.'
+    - product: Axon
+      plan: Integrated trucking suite (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user (quote-based)
+      source_url: https://bestcarriertms.com/reviews/axon-software.php
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after demo; implementation/training extra
+      note: Vendor publishes no list pricing. Third-party estimates (~$65-200/user/mo, implementation anecdotes)
+        conflict and are not recorded.
+    - product: Tailwind
+      plan: Tailwind TMS Pro
+      price: 99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://tekenza.com/blog/best-carrier-management-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $99/user/mo Pro (up to 25 loads/mo per user); Enterprise $149/user/mo, Unlimited $199/user/mo;
+        no setup fees reported
+      note: Aggregator reading vendor (CargoWise Tailwind TMS) pricing Dec 2026. Reads print $ without naming
+        currency, so currency left null. Per office user, not per truck.
+    - product: Loadlink
+      plan: Load board subscription packages
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account/seat (quote-based)
+      source_url: https://www.rfp.wiki/supply-chain-logistics-transportation/transportation-management-systems/load-board-software/loadlink
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo-led tiered packages; no public self-serve price list found
+      note: Canadian load board sells by sales-led packages. Buyer/aggregator reports conflict widely (roughly
+        CA$69-129/mo to CA$250-1,500+/mo by package/seats) and are not recorded.
     pain_signals:
     - flags:
       - paraphrase

@@ -185,6 +185,93 @@ regions:
         serving food'
     incumbent_software: Square for Restaurants, Toast, Lightspeed Restaurant, TouchBistro, Clover and
       Maitre'D sold to Canadian restaurants, with Quebec WEB-SRM certification constraints for some systems
+    incumbent_pricing:
+    - product: Square for Restaurants
+      plan: Free to Plus (Premium custom)
+      price: 0
+      price_high: 60
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/ca/en/point-of-sale/restaurants/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus $60/mo per location + $40/mo per added POS device; processing 2.5% credit, 0.75%+7c
+        Interac debit
+      note: 'Vendor Canadian pricing page: Free $0/mo, Plus $60/mo, Premium custom (>$250k/yr processing).
+        Page prints $ with Interac rates on the /ca/en site; recorded CAD.'
+    - product: Toast
+      plan: Starter to Essentials (Custom quote)
+      price: 120
+      price_high: 220
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://pos.toasttab.com/ca/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; upfront hardware/implementation and quoted flat-rate processing extra
+      note: Vendor Canadian pricing page prints CA$120/mo Starter (starting at) and CA$220/mo Essentials,
+        Custom by quote; card rate not published in Canada.
+    - product: Lightspeed Restaurant
+      plan: Starter to Premium (Enterprise quote)
+      price: 89
+      price_high: 499
+      currency: CAD
+      period: month
+      unit: per location, 1 register
+      source_url: https://finalpos.com/blog/lightspeed-pricing-in-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; KDS add-on CA$40/screen/mo; processing 2.6%+10c Starter/Essential, custom Premium
+      note: 'Aggregator reading vendor Canadian pricing Dec 2026: Starter CA$89, Essential CA$239, Premium
+        CA$499/mo, Enterprise quote. English/US page lists US$69/189/399 for same plans; CAD figures are the
+        Canadian list.'
+    - product: TouchBistro
+      plan: Point of Sale to Essentials Bundle (Custom quote)
+      price: 69
+      price_high: 119
+      currency: USD
+      period: month
+      unit: per location
+      source_url: https://www.touchbistro.com/blog/touchbistro-vs-clover/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; hardware/processing/add-ons extra on Point of Sale; Essentials adds hardware+integrated
+        payments
+      note: 'Aggregator reading vendor pricing page Dec 2026: Point of Sale from $69/mo, Essentials Bundle
+        from $119/mo, Custom quote. Vendor page states no currency and no separate Canadian list; Canadian
+        guides list CAD, Capterra lists US$69, so currency left null rather than guessed.'
+    - product: Clover
+      plan: Counter Service Restaurant to Restaurant Growth (one dealer)
+      price: 49.95
+      price_high: 89.95
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://paydaddy.ca/clover-pos-canada-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly software via dealer/bank; hardware and processing extra; vendor Canada page is
+        quote-only
+      note: 'Clover publishes no Canadian prices (custom quote; each seller sets its own). Figures are one
+        Fiserv Canada agent''s published list read Dec 30, 2026: Counter Service Restaurant $49.95, Restaurant
+        Growth $89.95/mo CAD before tax; another reseller lists Table Service at $79.95. Not a vendor list
+        price.'
+    - product: Maitre'D
+      plan: Pay As You Go to Pro (Enterprise custom)
+      price: 0
+      price_high: 149.95
+      currency: CAD
+      period: month
+      unit: per location, 1 POS licence on paid tiers
+      source_url: https://maitredpos.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; extra licences $20-$35/mo; hardware/processing separate; Pay As You
+        Go flat-rate processing, paid tiers interchange-plus
+      note: 'Vendor pricing page: ''Prices shown are for Canadian customers, in CAD, before taxes'': Pay As
+        You Go $0, Express $69.95, Core $99.95, Pro $149.95/mo, Enterprise custom.'
     pain_signals:
     - flags:
       - paraphrase

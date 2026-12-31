@@ -204,6 +204,75 @@ regions:
         services, up from 1,320 in June 2021; about half reported staff numbers.'
     incumbent_software: GorillaDesk, FieldRoutes, PestPac by WorkWave, Briostack, Jobber (named in a Canadian
       pest-control software guide; PestPac markets include Canada)
+    incumbent_pricing:
+    - product: GorillaDesk
+      plan: Basic to Growth
+      price: 49
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per first route/schedule
+      source_url: http://maldives7700-commits.github.io/guides/en-pest-control-software-gorilladesk-fieldroutes-pestpac-briostack-2026.html
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly (annual $539/$1,089/$1,639 per route); extra routes extra; unlimited office users;
+        SMS add-on extra
+      note: 'Aggregator reading vendor pricing Dec 2026: Basic $49, Pro $99, Growth $149/mo for first route.
+        US vendor pricing in USD; no CAD list found.'
+    - product: FieldRoutes
+      plan: Growth/Corporate (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company, by active customers
+      source_url: http://maldives7700-commits.github.io/guides/en-pest-control-software-gorilladesk-fieldroutes-pestpac-briostack-2026.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; monthly subscription based on number of active customers
+      note: 'Aggregator Dec 2026: FieldRoutes publishes no price, bill scales on active customers. A reported
+        ~$364/mo for under 500 customers is an operator report, not a list price, and is not recorded.'
+    - product: PestPac by WorkWave
+      plan: Essential to Platinum (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user, 5-user minimum
+      source_url: http://maldives7700-commits.github.io/guides/en-pest-control-software-gorilladesk-fieldroutes-pestpac-briostack-2026.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; priced per user per year on yearly contract, amounts not published
+      note: 'Aggregator Dec 2026: PestPac packages are per user per year with five-user minimum and no published
+        amounts; markets include Canada. Third-party ~$150/user/mo reports are not recorded.'
+    - product: Briostack
+      plan: Modular platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company, by modules/size
+      source_url: http://maldives7700-commits.github.io/guides/en-pest-control-software-gorilladesk-fieldroutes-pestpac-briostack-2026.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote after demo; no public subscription pricing page
+      note: 'Aggregator Dec 2026: Briostack has no published subscription price and sells modules after a
+        demo. Reported from ~$50/mo figures are third-party and not recorded.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
     pain_signals:
     - flags:
       - paraphrase

@@ -184,6 +184,35 @@ regions:
       text: 'Statistics Canada: 6,665 offices of optometrists across Canada in December 2023; offices/business
         locations, not individual optometrists.'
     incumbent_software: Optosys; Visual-Eyes (named as considered alternative in Canadian clinic reviews)
+    incumbent_pricing:
+    - product: Optosys
+      plan: Starting plan (modules extra)
+      price: 189
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per clinic
+      source_url: https://www.guideflow.com/blog/optometry-emr-software
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly from $189; modules à la carte or bundled; implementation/migration/training as
+        professional services
+      note: 'Aggregator reading vendor pricing Dec 2026: Optosys starts at CAD 189/month for Canadian optical
+        clinics; ask about modules, locations, users and implementation. No top published tier found.'
+    - product: Visual-Eyes
+      plan: Modular system (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice/clinic
+      source_url: https://netizenschoice.com/top-10-best-optical-store-software-2026
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by modules; demo request; no vendor list price published
+      note: 'Aggregator Dec 2026: Visual-Eyes does not publish prices, although GetApp/Capterra list a starting
+        figure of USD $99/mo. Directory figure conflicts with quote-only positioning and is not recorded as
+        a list price.'
     pain_signals:
     - flags:
       - paraphrase

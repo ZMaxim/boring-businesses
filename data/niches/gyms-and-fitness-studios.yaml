@@ -183,6 +183,108 @@ regions:
       label: verified
     incumbent_software: Mindbody, ABC Glofox, Zen Planner, Wodify, PushPress, Gymdesk, Memberora and others
       listed for Canadian owners in a 2026 Canada pricing comparison (vendor-published, mostly USD pricing)
+    incumbent_pricing:
+    - product: Mindbody
+      plan: Starter (from); Accelerate/Ultimate/Enterprise quote
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location, unlimited users
+      source_url: https://skejel.com/blog/mindbody-pricing-explained
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per location; higher tiers quote-only; payment processing rate unpublished plus
+        fixed per-transaction fee
+      note: 'Aggregator reading vendor pricing page Dec 2026: Starter starting at $79 USD/month per location
+        in North America (incl. Canada, no CAD list); Accelerate, Ultimate and Enterprise show no price and
+        are quoted by sales.'
+    - product: ABC Glofox
+      plan: Essential to Elite
+      price: 310
+      price_high: 850
+      currency: CAD
+      period: month
+      unit: per studio/location
+      source_url: https://benvo.io/compare/glofox
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus tax; Essential C$310, Boost C$500, Elite C$850; processing and extra SMS
+        on top
+      note: Aggregator reading vendor plan page Nov 2026 in nine currencies lists the CAD column at C$310/C$500/C$850.
+        Other aggregators reading the $ column report $275/$375/$625 (new studios $99/mo first year) without
+        naming currency; the CAD column is recorded for Canada.
+    - product: Zen Planner
+      plan: Studio by active members (Essentials/Ultimate bundles higher)
+      price: 99
+      price_high: 289
+      currency: USD
+      period: month
+      unit: per location by active members (0-45 to 251+)
+      source_url: https://memberora.com/data/gym-software-prices-canada
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month; Studio $99-289 by active-member band, Essentials $198-388, Ultimate $348-538;
+        branded app/card reader $39/mo each
+      note: Vendor pricing-tier page prints $ figures with no currency label, so currency is null; aggregators
+        reading the same page report the figures as USD and note no CAD list.
+    - product: Wodify
+      plan: Essentials to Ultimate (list)
+      price: 199
+      price_high: 499
+      currency: USD
+      period: month
+      unit: per location, unlimited clients/employees
+      source_url: https://memberora.com/data/gym-software-prices-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Month-to-month list: Essentials $199, Accelerate $299, Ultimate $499; branded app $79/mo;
+        card processing as low as 2.7% + 30c reported'
+      note: 'Aggregator read vendor pricing/blog Dec 22 2026: list prices $199/$299/$499 shown as $ with no
+        currency named, so currency is null. Demo/promo rates ($99 Essentials etc.) excluded; regular list
+        recorded.'
+    - product: PushPress
+      plan: Core Free to Core Max
+      price: 0
+      price_high: 229
+      currency: USD
+      period: month
+      unit: per location, unlimited members/staff
+      source_url: https://saascritique.com/reviews/pushpress/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly: Free $0 (cards 4.99% + $0.30), Pro $159 (2.89% + $0.30), Max $229 (2.75% + $0.30);
+        Grow add-on $329/mo, Train from $79, branded app $97'
+      note: Aggregator reading vendor pricing Dec 6 2026 in USD; vendor says contact sales for international
+        pricing, so Canadian billing may differ from this US list.
+    - product: Gymdesk
+      plan: Free to Larger Gym (with Gymdesk Payments)
+      price: 0
+      price_high: 275
+      currency: USD
+      period: month
+      unit: per location by active members (free to 15; paid bands to 400)
+      source_url: https://docs.gymdesk.com/en/help/docs/account-plan
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Month-to-month, no setup/contract: with Gymdesk Payments $75 (≤50) to $275 (251-400);
+        own processor $100-325; extra location $50/$100; >400 quote'
+      note: Vendor docs pricing table states prices per month in USD; free plan supports up to 15 active members.
+        Gymdesk Payments is offered in US and Canada per aggregators; processing rate not published.
+    - product: Memberora
+      plan: Free to Unlimited
+      price: 0
+      price_high: 249
+      currency: CAD
+      period: month
+      unit: per gym by active members (Free ≤50; Studio ≤150; Gym ≤400; Unlimited)
+      source_url: https://memberora.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Monthly CAD plus tax: Free CA$0, Studio CA$79, Gym CA$149, Unlimited CA$249 (annual =
+        10 months); no contract/setup; free-plan cards 3.9% + 30c, paid plans Stripe at cost'
+      note: 'Vendor Canadian pricing page: prices in Canadian dollars, every feature on every plan, month-to-month
+        with free data export.'
     pain_signals:
     - flags:
       - paraphrase
