@@ -58,6 +58,483 @@ regions:
         stolen pounds, with president and chief legal officer Frank V. Balon saying current conditions are
         unsustainable — plaintiff allegations, with no court determination of liability.'
       urls:
+      - https://nara.org/media/nara-press-releases/nara-updates-annual-used-cooking-oil-theft-estimate-to-300-500-million-conservatively-pending-results-of-ongoing-industry-study/
+      - https://www.advfn.com/stock-market/stock-news/99846766/buffalo-biodiesel-inc-files-historic-federal-civi
+    buyer:
+      role: owner-operator
+      text: 'The owner-operator decides: Biobased Diesel''s UCO case study says the founders/owners of an East Coast regional collector, who were working 14-hour days in the business, made the decision to implement Reiter Software''s COST ERP/CRM.'
+      source_url: https://www.biobased-diesel.com/post/erp-software-a-necessity-in-the-uco-collection-business
+      label: verified
+    regulation:
+      level: unknown
+      note: regulated waste pickup, recurring route
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'Restaurant is often paid, not charged: $0.10-$0.75 per gallon rebate to restaurant (Eazy Grease
+          guide); low-volume kitchens may get free pickup only (Polar Environmental, NH/MA)'
+        source_url: https://eazygrease.com/how-do-i-sell-my-restaurants-used-oil-a-complete-guide/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: scheduled route pickup cadence varies by fryer volume/container size; no sourced typical
+          frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: spread between restaurant rebate and yellow-grease resale is commodity-driven; no
+          credible gross-margin % with definition found, resale/rebate proxies not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: $80,000-$150,000 startup capital for real collection operation incl. collection truck $65,000-$120,000
+          and pumping/container systems, excl. real-estate purchase (BeanCount bookkeeping guide, 2026)
+        source_url: https://beancount.io/blog/2026/07/16/used-cooking-oil-collection-business-bookkeeping-guide
+        label: estimate
+      working_capital:
+        text: 'unknown: no sourced cash-buffer/payment-terms figure found; oil inventory awaiting resale is
+          nearest proxy, not promoted'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no niche SDE/owner-earnings range from sale data found; modeled route profits not
+          promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no niche sale multiple from closed-sale data found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: restaurant generation year-round, no sourced seasonal peak/trough found'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'DAR PRO/Darling Ingredients vendor FAQ: customers sign up online in about 10 minutes, provide
+          authorized contact and fryer/volume details, and sign a sole-provider service agreement; Eazy Grease
+          vendor FAQ similarly offers phone/online signup under 10 minutes with free container installation
+          the same week. Opened sources show direct/online signup and sales-team setup, not tenders or lead
+          marketplaces.'
+        source_url: https://www.darlingii.com/darpro/faq
+        label: unlabeled
+      contract_length:
+        text: 'Conflicting operator models: Buffalo Biodiesel FAQ states exclusive purchase/sale agreements
+          run 5 years from signing, while Eazy Grease FAQ states it operates month to month with no long-term
+          contracts; DAR PRO requires a sole-provider service agreement but its FAQ does not state the term.'
+        source_url: https://buffalobiodiesel.com/frequently-asked-questions/
+        label: unlabeled
+      churn:
+        text: 'unknown: no measured US account churn/retention rate with period and basis was found in opened
+          sources; contract models conflict (long exclusive vs month-to-month), so churn cannot be inferred
+          from term length alone.'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Buffalo Biodiesel FAQ: collector pays the restaurant, up to 4 payouts per year, only on customer
+          request by call/email/fax, paid within 30 days of request; Eazy Grease pays volume/quality-based
+          rebates to qualifying restaurants and same-day payment in its bulk program after weighing/testing.'
+        source_url: https://buffalobiodiesel.com/frequently-asked-questions/
+        label: unlabeled
+      collection_risk:
+        text: 'DAR PRO FAQ: used cooking oil has monetary value and is stolen and resold to local processors/biofuel
+          producers, prompting anti-theft container technology and sole-provider agreements to help prosecute
+          grease theft; Buffalo Biodiesel instructs customers to call police and file theft reports. This
+          is inventory/theft loss risk rather than invoice bad debt.'
+        source_url: https://www.darlingii.com/darpro/faq
+        label: unlabeled
+  CA:
+    operators:
+      count: null
+      label: unknown
+      source_url: null
+      text: 'unknown: no Statistics Canada/IBISWorld Canada count isolating used-cooking-oil collectors
+        found; service exists in Canada largely inside rendering/food-by-product firms (e.g. Rothsay/Darling
+        in search results), so no standalone-niche count is claimed'
+    incumbent_software: ''
+    pain_signals:
+    - flags:
+      - paraphrase
+      - vendor-seeded
+      text: 'Paraphrase: an investigator case account published August 4, 2026 says a Greater Toronto Area
+        food-waste refiner/collector was losing thousands of litres of used cooking oil a month, with drivers
+        finding restaurant tanks drained dry, losses threatening the bottom line, and roughly 2,000 theft
+        incidents logged before surveillance identified unauthorized pumping from contracted accounts.'
+      urls:
+      - https://trewanalytics.ca/turning-the-tide-on-cooking-oil-theft
+    buyer:
+      role: unknown
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Provincial/municipal waste, spill, transport and food-premises grease-storage rules apply;
+        e.g. Canmore bylaw requires animal-proof used-cooking-oil enclosures and permits (municipal example,
+        not national)
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: Free used cooking oil collection in Hamilton, Ontario, with payments for qualifying oil volumes
+          and zero pickup fees
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+      purchase_frequency:
+        text: Automatic radar scheduling of container pickups for Hamilton food-service customers
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Sold to restaurants, grocery stores, cafeterias, food trucks and institutional kitchens in Hamilton
+          and Southern Ontario
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+      contract_length:
+        text: Long-term contracts offered for consistency of used oil collection service
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+      churn:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Collector pays the generator for qualifying oil, with detailed payment reports and receipts
+          for every pickup
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+      collection_risk:
+        text: 'Cash flow is reversed versus a fee service: the collector pays for qualifying oil instead of
+          invoicing a pickup fee'
+        source_url: https://beaverbiodiesel.com/used-oil-collection-hamilton-on/
+        label: unlabeled
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil census of coleta de óleo de cozinha usado firms was found; collection is
+        done by specialised coletoras/beneficiadoras, cooperatives of catadores, reverse-logistics programmes
+        and informal collectors. Proxy only, not this niche''s count: ECÓLEO (Associação Brasileira para
+        Sensibilização, Coleta e Reciclagem de Óleo Comestível) had 14 associated companies in 2019, 10
+        in the São Paulo macrometropolis, per a 2019 study of the segment (membership fluctuates and excludes
+        non-associated, cooperative and informal collectors nationwide).'
+      source_url: https://periodicos.uninove.br/riae/article/download/15163/7369
+      label: unknown
+    incumbent_software: No Brazil used-cooking-oil-specific collection system was evidenced; waste-niche
+      systems SISGR, Lottus and meuResíduo (collection routes, MTR/CDF via SINIR/state systems) and generic
+      Field Control/Auvo field tools are the evidenced incumbents, labelled generic to this niche.
+    pain_signals:
+    - text: 'A 2019 study of São Paulo macrometropolis used-cooking-oil collectors/recyclers paraphrased:
+        the studied companies interact little with each other, each forming an isolated cooperation network
+        of small oil suppliers around it, without cluster or local-productive-arrangement characteristics.'
+      urls:
+      - https://periodicos.uninove.br/riae/article/download/15163/7369
+      flags:
+      - paraphrase
+      - old
+    buyer:
+      role: unknown
+      text: "unknown: no Brazil source naming the software buyer was found in the sources checked"
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: Municipal alvará and licenciamento ambiental for collection, storage and beneficiamento, vigilância
+        sanitária/food-premises disposal expectations, Lei 12.305/2010 reverse-logistics and MTR traceability
+        where the oil moves as waste to biodiesel/soap/chemical processors, and state/municipal cooking-oil
+        disposal laws in many cities; cooperative/MEI-scale collection exists but authorised transport and
+        processing are company activities.
+    recurring_revenue: 'yes'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: Used cooking oil from medium-sized Brazilian commerce and condominiums estimated at R$2.50 to
+          R$3.80 per litre
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
+      purchase_frequency:
+        text: Licensed recyclers and biodiesel plants run scheduled collections from commercial generators
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
+      gross_margin:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Buyers are licensed recyclers, biodiesel producers, soap makers and waste management firms running
+          scheduled collections
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
+      contract_length:
+        text: Large commercial generators sign regular supply contracts at per-litre prices
+        source_url: https://m.ptcontext.com/q/quanto-custa-1l-de-oleo-usado/
+        label: estimate
+      churn:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Generator is paid per litre; a Sao Jose dos Campos programme pays R$1.00 per litre via app balance
+          withdrawable by Pix
+        source_url: https://www.sjc.sp.gov.br/noticias/2026/setembro/17/descarte-correto-de-oleo-tem-incentivo-em-sao-jose/
+        label: unlabeled
+      collection_risk:
+        text: Payment flows to the generator after collection and validation, so the collector carries purchase
+          cost rather than receivables
+        source_url: https://www.sjc.sp.gov.br/noticias/2026/setembro/17/descarte-correto-de-oleo-tem-incentivo-em-sao-jose/
+        label: unlabeled
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no national count of Argentine used-cooking-oil (aceite vegetal usado, AVU) collectors
+        was found; collection is done by a few large habilitated collector/processors (e.g. DH-SH, RBA Ambiental,
+        BIOILS, Sodir) with municipal convenios and networks of local recolectores, plus informal circuits,
+        and there is no national AVU law or register. Proxy only, not this niche''s count: San Luis province
+        reported in July 2025 that DH-SH had more than 400 puntos verdes in 11 provinces and more than 130
+        municipal convenios nationally; that is one firm''s network, not the number of collector firms.'
+      source_url: https://ambiente.sanluis.gov.ar/aceite-vegetal-usado-una-oportunidad-para-los-municipios-de-san-luis/
+      label: unknown
+    incumbent_software: No Argentine AVU-collection-specific software was verified on an opened page; evidenced
+      incumbents are manifiesto/traceability paperwork required by municipal convenios and generic route/collection
+      and ARCA invoicing tools (labelled generic).
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: RBA Ambiental's head told Unidiversidad that AVU recycling cannot scale because each jurisdiction
+        decides its own rules with no ordering national legislation, citizen awareness is low, and informal
+        collection circuits adulterate the oil, leaving plant capacity underused (paraphrased from interview).
+      urls:
+      - https://www.unidiversidad.com.ar/entre-la-conciencia-y-la-falta-de-legislacion-el-camino-para-reciclar-el-aceite-vegetal-usado-en-mendoza
+    buyer:
+      role: unknown
+      text: "unknown: no Argentina source naming the software buyer was found in the sources checked"
+      source_url: null
+      label: unknown
+    regulation:
+      level: moderate
+      note: No national AVU-specific law; municipal ordenanzas and convenios require large gastronomic generators
+        to store AVU in provided drums and hand it only to habilitated recolectores with manifiesto, on
+        weekly/quincenal collection, and collectors/processors need provincial/municipal habilitación for
+        transport and industrial processing (biodiesel/export traceability and ISCC-type certification for
+        some). AVU is generally not classified hazardous, but dumping to sewers is prohibited and effluent
+        rules apply.
+    recurring_revenue: 'yes'
+    software_saturation: unknown
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no German count of used-cooking-oil collection operators (Altspeiseöl/Altspeisefett)
+        was found; collection is done by specialist UCO firms, general certified waste firms and municipal
+        schemes, with no register separating restaurant pickup'
+      source_url: null
+      label: unknown
+    incumbent_software: "German Entsorgungssoftware such as Insert BMS and tegos enwis) supports container exchange and tour planning for waste collectors (generic); no UCO-specific operator product was evidenced"
+    pain_signals:
+    - text: 'On 3 December 2025, dpa-AFX reported the Bundesverband der Deutschen Entsorgungswirtschaft (BDE)
+        complaining of organised theft of used cooking fat (Altspeisefett) from restaurant yards: member firms
+        had seen a massive rise since 2022 with over 7,000 cases reported nationwide in 2023 alone, millions
+        in damage, almost all proceedings dropped as supposed trivial offences (Bagatelldelikte), and one
+        Palatinate operator reporting two to three proven thefts per day on his routes and about EUR 40,000
+        lost that year.'
+      urls:
+      - https://www.wallstreet-online.de/nachricht/20236914-entsorgungsbranche-beklagt-altfett-diebstahl-restaurants
+      flags:
+      - paraphrase
+    buyer:
+      role: manager
+      text: "The Geschäftsführer of the German Entsorgungsunternehmen decides on waste-management software; no UCO-specific buyer source found, generic evidence only (Insert BMS testimonials quote Geschäftsführer of German waste firms)."
+      source_url: https://insert-infotech.de/wp-content/uploads/2024/05/BMS-CRM.pdf
+      label: estimate
+    regulation:
+      level: moderate
+      note: Altspeisefett is waste code 20 01 25 under Kreislaufwirtschaftsgesetz/Gewerbeabfallverordnung
+        separation and documentation duties, EfbV certification for collectors, animal-by-products rules
+        for kitchen waste, and RED II/III sustainability proof (including Nabisy) when UCO becomes Biokraftstoff
+        feedstock
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      purchase_frequency:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      contract_length:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      churn:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
+          copied across'
+        source_url: null
+        label: unknown
+  JP:
+    operators:
+      count: null
+      text: 'unknown: used-cooking-oil (廃食用油) collectors are not accurately counted nationally. Proxy only,
+        not this niche''s count: the national federation (全国油脂事業協同組合連合会) told a 2023 MAFF standards meeting
+        that collectors are said to number 200-300 companies, with the exact number not grasped, excluding
+        a precise registry and including firms that also process oil.'
+      source_url: https://www.maff.go.jp/j/jas/kaigi/230210_gijiroku.html
+      label: unknown
+    incumbent_software: "EC-Rider B2B II"
+    pain_signals:
+    - text: Competition for used cooking oil from SAF, biodiesel, feed, chemical and export buyers is intensifying,
+        so collectors must win on price, quality control and stable contracts while household oil remains
+        hard to collect.
+      urls:
       - https://www.kotora.jp/c/225541/
       flags:
       - paraphrase
