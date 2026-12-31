@@ -42,16 +42,23 @@ regions:
       label: unlabeled
     incumbent_software: "Route Simplified (Reiter), GreasePro USA, DynoRoute"
     pain_signals:
-    - text: 'Reiter Software founder, trade article (Jan 2022, old, vendor-authored): UCO collectors were
-        "forcing them to adapt various programs like Excel and Google Maps that aren''t designed for their
-        business to suit their needs"; a case-study collector "was paper-based, using spreadsheets". No
-        independent collector complaint found'
+    - flags:
+      - paraphrase
+      text: 'Paraphrase (North American Renderers Association, 2025-10-24): NARA updated its estimate of annual
+        used cooking oil theft in the United States to $300 million to $500 million, a conservative figure
+        accounting for a theft rate of roughly 11-15% in a U.S. market of approximately 6.5 billion pounds
+        annually, based on anecdotal evidence, member and allied-industry data and law-enforcement reports
+        while a comprehensive study was pending; NARA president and CEO Kent Swisher called for enhanced security
+        measures and law-enforcement collaboration, saying theft impacts businesses financially and diverts
+        resources from legitimate recycling enterprises. Paraphrase (Buffalo Biodiesel Inc., a used-cooking-oil
+        collector/recycler serving approximately 30,000 restaurant locations, press release 2026-12-05 announcing
+        a civil RICO complaint filed 2026-12-01): the company alleged looting across 10,112 restaurant locations
+        and updated five-year losses of $127,890,156 across 211,039,861 stolen pounds, with president and
+        chief legal officer Frank V. Balon saying current conditions are unsustainable — plaintiff allegations,
+        with no court determination of liability.'
       urls:
-      - https://www.biobased-diesel.com/post/erp-software-a-necessity-in-the-uco-collection-business
-      flags:
-      - old
-      - vendor-seeded
-      - no-operator-complaint
+      - https://nara.org/media/nara-press-releases/nara-updates-annual-used-cooking-oil-theft-estimate-to-300-500-million-conservatively-pending-results-of-ongoing-industry-study/
+      - https://www.advfn.com/stock-market/stock-news/99846766/buffalo-biodiesel-inc-files-historic-federal-civi
     buyer:
       role: owner-operator
       text: 'The owner-operator decides: Biobased Diesel''s UCO case study says the founders/owners of an East Coast regional collector, who were working 14-hour days in the business, made the decision to implement Reiter Software''s COST ERP/CRM.'

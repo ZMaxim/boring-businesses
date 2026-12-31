@@ -42,12 +42,20 @@ regions:
       label: unlabeled
     incumbent_software: "BatchBuddy"
     pain_signals:
-    - text: No owner complaint verified; only vendor material on cGMP records
-      urls: []
-      flags:
+    - flags:
       - paraphrase
-      - vendor-seeded
-      - no-operator-complaint
+      text: 'Paraphrase: Ankit Patel, co-founder of US collagen supplement brand Obvi, said in a court declaration
+        reported 30 November 2026 that debt incurred when revenue was roughly twice its present size had progressively
+        consumed the liquidity the business needs to operate, after gross revenue fell from almost $36.5 million
+        in 2024 to $18 million in 2025 and $7.9 million in 2026 through its 18 November Chapter 11 filing;
+        he attributed erosion of its second-largest line, Collagenic Burn weight-management supplements, to
+        GLP-1 adoption since 2023, and said expansion into more than 17,000 retail doors forced shelf prices
+        that limited what Obvi could charge on its own site, squeezing the margins it relied on to fund online
+        customer acquisition. The filing listed about $2.1 million in assets and $4 million in liabilities,
+        roughly $1 million due in early December to secured lender Settle Funding, and staff cut to two full-time
+        employees and two independent contractors.'
+      urls:
+      - https://www.beautyindependent.com/obvi-files-chapter-11-bankruptcy-goal-emerging-stronger-company/
     buyer:
       role: business-owner
       text: 'An aACEsoft case study shows the supplement company founder/CEO deciding to switch ERP software: Daniel Chapman, Founder and CEO of nutritional-supplement manufacturer Redd Remedies, moved the company from NetSuite to aACE 5, in part to avoid another year''s subscription.'

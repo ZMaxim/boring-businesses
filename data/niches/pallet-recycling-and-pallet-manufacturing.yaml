@@ -38,14 +38,24 @@ regions:
       label: unlabeled
     incumbent_software: "PalletRight (ScrapRight team), PalletFlow (UK), Pallet Insights (Helioz)"
     pain_signals:
-    - text: 'Paraphrase (vendor copy): PalletFlow says spreadsheets, dockets and an experienced yard manager
-        carry a pallet business until it outgrows them. No operator complaint found'
-      urls:
-      - https://palletflow.co.uk/
-      flags:
+    - flags:
       - paraphrase
-      - vendor-seeded
-      - no-operator-complaint
+      - old
+      text: 'Paraphrase (National Wooden Pallet & Container Association, PalletCentral September-October 2025,
+        reporting its July 2025 Economic Pulse survey of 61 member organizations and a pulse survey of over
+        70 members worldwide): pallet manufacturers are facing higher prices for raw materials, unknown tariff
+        costs and labor challenges while watching margins shrink, juggling tariffs, inflation and labor shortages.
+        Paraphrase (Pallet Enterprise 2023 Human Resources & Wage survey, published 2024-01-01, collected
+        December 2022-April 2023 from qualified pallet companies, more than 140 participants): the mean beginning
+        laborer wage rose from $9.98 in 2016 to $15.42 in 2022/2023, a 54.51% increase, wages rose 23% to
+        47% versus the 2019/2020 survey depending on job, and while customers were asking for lower prices,
+        pallet manufacturers and recyclers could only go so far with new, higher employee costs regardless
+        of core and lumber prices; Kamps Inc. outgoing CEO Bernie Kamps said labor cost is never going back
+        down.'
+      urls:
+      - http://palletcentral.uberflip.com/i/1538938-september-october-2025/21
+      - http://palletcentral.uberflip.com/i/1538938-september-october-2025/37
+      - https://palletenterprise.com/thinking-ahead-letter-from-chaille-story-of-the-year-survey-reveals-record-wage-spikes-in-the-pallet-sector/
     buyer:
       role: business-owner
       text: 'Pallet Enterprise reports Treen Box & Pallet''s new owners Keith Sheaffer and Mark Freeland gave the go-ahead for Pallet Connect ERP after its COO explored options.'

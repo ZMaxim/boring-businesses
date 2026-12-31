@@ -42,11 +42,19 @@ regions:
       label: unlabeled
     incumbent_software: "Chemdex (safety assessment)"
     pain_signals:
-    - text: No owner complaint found; small firms under $1M average sales are largely exempt from registration
-      urls: []
-      flags:
+    - flags:
       - paraphrase
-      - no-operator-complaint
+      text: 'Paraphrase: independent beauty brand founders told Beauty Independent in a survey published 3
+        March 2026 that tariffs had cost them thousands to millions: Nicol Varona Cancelmo, co-founder of
+        Ocoa Beauty, estimated a direct cost impact exceeding $25,000 on components still sourced from China
+        despite a 2024 supply-chain diversification and move to domestic sourcing for most components; Brown
+        Sugar Babe said tariffs and shipping costs had doubled and in some cases tripled in the last year
+        and it spent approximately $90,000 on tariffs in 2025; Shaz & Kiks, which manufactures domestically,
+        said tariff hikes added $20,000 in costs, mainly from packaging sourced in China, and that absorbing
+        them was only a short-term bridge for a small business; another founder reported $100,000 to $200,000
+        in tariff costs in the last year with cost of goods up approximately 5% to 10% depending on SKU.'
+      urls:
+      - https://www.beautyindependent.com/beauty-founders-tariffs-cost-them-thousands-millions-forcing-permanent-changes/
     buyer:
       role: business-owner
       text: 'Shopify''s Glamlite case study shows founder Gisselle Hernandez of the Los Angeles cosmetics brand personally signing up for and enabling Shopify Managed Markets.'

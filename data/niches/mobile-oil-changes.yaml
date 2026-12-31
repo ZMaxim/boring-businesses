@@ -48,15 +48,16 @@ regions:
       label: unknown
     incumbent_software: Mobile Service Sync
     pain_signals:
-    - text: 'Paraphrase of vendor claims, no operator complaint found: customers forget the next service
-        interval, operators do not know oil and filter stock per van, and fleet managers repeatedly ask
-        which trucks are due.'
-      urls:
-      - https://www.mobileservicesync.com/mobile-oil-change-software
-      flags:
+    - flags:
       - paraphrase
-      - vendor-seeded
-      - no-operator-complaint
+      text: 'Paraphrase (Tyreese Burton, owner-operator of MOMS Mobile Oil Change in the Philadelphia area,
+        2026-09-25): after thirteen years doing mobile oil changes, he said the hardest problem every year
+        was not finding customers, the website, booking, van or equipment, but finding a technician he could
+        trust to send into somebody''s driveway, and that people — not money or demand — are what stand between
+        an operator and a second van; he cited a TechForce Foundation 2026 technician supply-and-demand report,
+        via his summary, for a 58% technician supply gap squeezing growth.'
+      urls:
+      - https://momsoilchange.com/blog/podcast-the-people-problem-a-58-technician-gap-and-the-25000-mile-oil-september-25-2026-2026-09-25
     buyer:
       role: owner-operator
       text: "The owner controls billing: Mobile Service Sync's role settings give the Owner full access including billing and settings, while Admin cannot change billing."
