@@ -510,11 +510,19 @@ regions:
     incumbent_software: くらしのマーケット and ミツモア (marketplaces used to book mobile wash/coating; not operator
       back-office software)
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; paraphrase (vendor/start-up-guide voice, no Japanese mobile-detailing operator complaint
+        found): Money Forward''s mobile car-wash start-up guide, updated 20 December 2026, says the two main failure risks are
+        running out of funds before winning customers, because a shop-less operator may get little passing trade, and weather
+        stopping outdoor work, with sales potentially falling to zero in rain or snow and utilisation dropping sharply in the
+        rainy season, typhoon season and midwinter. It also flags water and drainage as the biggest headache: most sites have
+        no tap, a vehicle tank is typically 100-200 litres and needs somewhere for wastewater to go, while many condominium
+        car parks prohibit washing on the premises.'
+      urls:
+      - https://biz.moneyforward.com/establish/basic/85099/
+      flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
-      text: No operator complaint specific to Japanese mobile car-detailing providers was found in the sources
-        searched.
-      urls: []
     buyer:
       role: owner-operator
       text: "The solo mobile operator decides: Japanese start-up guidance for mobile car-wash/coating describes a no-premises business started by filing as a sole proprietor (個人事業主) and having to win customers oneself, so marketplace/booking tools are bought by that owner-operator."

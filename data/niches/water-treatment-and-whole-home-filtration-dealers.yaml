@@ -523,11 +523,18 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; adjacent-category evidence only (Japanese water-purifier manufacturers, not independent
+        whole-home filtration dealers specifically): on 27 September 2024 LIXIL, endorsing the Japan Water Purifier Association''s
+        25 September 2024 declaration on counterfeit point-of-use purifier cartridges, said increasingly sophisticated counterfeits
+        flooding the market since it first confirmed fakes of its own brand in 2020 had not been stopped despite e-commerce
+        takedowns, customs seizures and action against production sites in China, and it now sells genuine cartridges only through
+        its own online store. Caveat: these are point-of-use cartridges, not whole-home filtration systems.'
+      urls:
+      - https://newsroom.lixil.com/ja/2024092702
+      flags:
+      - paraphrase
+      - old
       - no-operator-complaint
-      text: No Japanese operator complaint specific to water-filtration dealers was found in free public
-        search; other regions' pain was not reused.
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

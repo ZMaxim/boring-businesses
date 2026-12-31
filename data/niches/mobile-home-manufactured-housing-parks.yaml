@@ -529,13 +529,19 @@ regions:
       label: unknown
     incumbent_software: "UnlockOS"
     pain_signals:
-    - text: Whether a trailer house counts as a building under the Building Standards Act depends on size,
-        form and installation, and local authorities judge it differently, so siting a unit long-term carries
-        legal uncertainty.
+    - text: 'No operator complaint found; adjacent category: trailer-house siting in Japan, not mobile-home-park operation,
+        where no residential mobile-home-park operator complaint was found. Paraphrase: At a 28 September 2016 hearing recorded
+        by MLIT, the representative director of the Japan Trailer House Association said tax treatment differed by municipality,
+        with some levying depreciable-asset tax even where fixed-asset and automobile taxes did not apply; Fujinomiya City regulated
+        long-term siting by ordinance after trailer-house second homes proliferated in an urbanisation-control area, and Kanagawa
+        required a roadworthiness-inspected trailer before recognising it as a vehicle-based structure. Oversize units also
+        needed standards-relaxation certification, usually taking about 1.5 months, plus special-vehicle permits, escort vehicles
+        and night-time movement, often at a 25 km/h limit.'
       urls:
-      - https://www.parkhomes.jp/column/knowledge/2610_building/
+      - https://www.mlit.go.jp/common/001183625.pdf
       flags:
       - paraphrase
+      - old
       - no-operator-complaint
     buyer:
       role: unknown

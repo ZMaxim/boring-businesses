@@ -533,12 +533,19 @@ regions:
       label: unknown
     incumbent_software: "DELFI, Petrel（SLB Japan）"
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Japanese operator complaint specific to oilfield service contractors was found in the sources
-        checked; the JAPEX group page lists service subsidiaries without operator pain.
+    - text: 'No operator complaint found; adjacent (Japan''s domestic drilling contractors as a whole, who the source says also
+        carry out oil and natural-gas exploration/development work alongside geothermal, CCS and volcano-observation drilling,
+        not oilfield-service contractors alone): the Japan Geothermal Association''s June 2025 policy request, pooling domestic
+        drilling contractors across sectors, says current drilling activity is already at the limit of what domestic drilling
+        companies can execute, with severe labour shortage and high turnover leaving them struggling to secure drilling technicians
+        despite new/mid-career hiring, retention measures, foreign technicians and adjusting order volumes since the April 2024
+        overtime rules took effect; it also cites ageing rigs, sharply higher imported-rig prices after Japanese rig production
+        ended and the yen weakened, and fewer, ageing rig-maintenance technicians.'
       urls:
-      - https://www.japex.co.jp/en/company/organization/group/
+      - https://www.chinetsukyokai.com/news/76/%E6%94%BF%E7%AD%96%E8%A6%81%E6%9C%9B%20(%E4%BB%A4%E5%92%8C6%E3%83%BB7%E5%B9%B4%E5%BA%A6%E5%90%88%E5%90%8C%E7%89%88).pdf
+      flags:
+      - paraphrase
+      - no-operator-complaint
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

@@ -508,14 +508,19 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - text: No operator complaint found; a Japanese duct-cleaning firm recommends cleaning clothes-dryer
-        ducts every one to three years because lint clogs them easily, while whole-house ventilation ducts
-        need cleaning only at long intervals.
+    - text: 'No operator complaint found; customer/manufacturer evidence, not an operator complaint about its own business:
+        Tokyo duct-cleaning operator Osouji Ganta wrote on 26 November 2025 that Rinnai tells owners cleaning a Kantakun gas
+        dryer''s exhaust duct is outside its service scope, so diagnostic visits often end with being told the duct may be clogged;
+        in one home drying time had risen 1.5-fold by year three and three golf-ball-sized lint clumps came out of the duct.
+        The service-scope point is the manufacturer''s position as reported to owners, and the lint example is from one customer''s
+        home.'
       urls:
-      - https://www.touhoku-winton.com/content3.html
+      - https://curama.jp/700198001/blog/360cddba-4d20-488f-848d-74357b1e3f0e/
       flags:
-      - no-operator-complaint
       - paraphrase
+      - customer-side
+      - vendor-seeded
+      - no-operator-complaint
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

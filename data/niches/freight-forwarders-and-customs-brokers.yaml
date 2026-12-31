@@ -526,12 +526,17 @@ regions:
     incumbent_software: NACCS (Nippon Automated Cargo and Port Consolidated System, the national customs/port
       filing system)
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No operator complaint specific to Japanese freight forwarders/customs brokers was found in the
-        sources searched.
+    - text: 'Paraphrase: Seisaku Okafuji, president of the Japan Customs Brokers Association, told a 2025 government logistics
+        panel that import permits rose more than sixfold from FY2016 to FY2024 while customs-brokerage income was almost unchanged
+        over 20 years; despite rising labour costs, pass-through into brokerage fees had not progressed, leaving especially
+        small and mid-sized brokers in a severe management environment, and a Nagoya customs brokers survey found 77% saying
+        most shippers were not engaging on labour-cost pass-through. The presentation put licensed brokers at 988 and licensed
+        customs specialists at 8,340 in April 2025. Caveat: this is customs brokers only, not freight forwarders generally;
+        the Nagoya survey''s sample and date were not given.'
       urls:
       - https://www.mlit.go.jp/seisakutokatsu/freight/content/001911628.pdf
+      flags:
+      - paraphrase
     buyer:
       role: business-owner
       text: "The forwarder/customs-broker company decides and pays: NACCS access is contracted by domestic Japanese user companies and service providers, so the operator company contracts and pays for access to the national system."

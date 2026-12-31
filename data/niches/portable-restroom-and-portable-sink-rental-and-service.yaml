@@ -523,13 +523,20 @@ regions:
       label: unknown
     incumbent_software: "OPERA Cloud"
     pain_signals:
-    - text: Disaster planning research finds portable-toilet rental stock is concentrated in construction
-        use and limited firms/areas, so securing enough units quickly after a major earthquake is a recognised
-        problem.
+    - text: 'No operator complaint found; Wataru Tanimoto, manager in Hino Kogyo''s sales-planning department (a portable-toilet
+        manufacturer that mainly sells and rents units), told a Japan Toilet Association seminar on 12 January 2023, reported
+        12 July 2023, that transport is the hardest part of portable-toilet supply: he said units typically take at least about
+        three days to reach a disaster area, his company took about one month to deliver nearly 500 units after the Kumamoto
+        earthquake, only about five major manufacturers exist, mainly around Shizuoka, Okayama and the Chubu area, delivery
+        is same-day within 100 km but two days beyond 500 km, long-distance drivers are short, and suitable flatbed trucks had
+        fallen to about 20% of trucks versus about 40% wing-body trucks, with the 2024 driver-hours rules expected to worsen
+        disaster transport. Caveat: this is a manufacturer speaking about disaster supply and national-support arrangements,
+        not routine portable-restroom rental/service operators.'
       urls:
-      - https://www.kensetsu-plaza.com/kiji/post/45299
+      - https://j-toilet.com/2023/07/12/20th/
       flags:
       - paraphrase
+      - old
       - no-operator-complaint
     buyer:
       role: business-owner

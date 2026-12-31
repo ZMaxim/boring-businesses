@@ -536,12 +536,17 @@ regions:
     incumbent_software: ふくろう販売管理システム イベントレンタル版 (Fukuro sales-management system, event-rental edition for
       availability, returns and set items)
     pain_signals:
-    - flags:
-      - no-operator-complaint
-      text: No Japanese operator complaint specific to party/event rental firms was found in the sources
-        checked; census material gives sector size only.
+    - text: No operator complaint found; Sanno Space & Rental Co., Ltd., a general rental operator (pooled across general rental,
+        not party/event rental alone), said in its March 2024 rental-price revision notice, applying progressively from 1 April
+        2024, that raw-material and purchasing-price rises and labour-shortage-driven personnel and transport costs were continuing
+        to hit rental-goods management expenses and logistics costs; it raised prices on all rental goods by about 20% in principle
+        and passed higher delivery/collection and installation/removal work costs through in ancillary charges.
       urls:
-      - https://www.stat.go.jp/data/e-census/2021/kekka/pdf/service_outline.pdf
+      - https://www.sanno-sr.co.jp/kaitei-20240401.pdf
+      flags:
+      - paraphrase
+      - old
+      - no-operator-complaint
     buyer:
       role: business-owner
       text: "The rental-company owner decides: Fukuro's event-rental edition is listed by Japan's SME support agency as a sales/inventory system for rental firms handling event goods, returns and lump-sum billing, priced per adopting business (SMRJ CocoApp listing)."

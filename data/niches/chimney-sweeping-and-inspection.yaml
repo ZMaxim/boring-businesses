@@ -524,14 +524,17 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - text: No operator complaint found; a Japanese wood-stove guide recommends sweeping once a year, notes
-        bookings crowd before winter, and warns that steep or two-storey roofs and tar-like creosote need
-        a professional.
+    - text: Sapporo general-handyman firm Benriya Nanamichi, which offers chimney sweeping among other services, wrote on 29
+        March 2020 that requests concentrate in October-November, waits in the busy season often run one to two months and many
+        households give up on that season's cleaning; it says chimney-sweeping firms are declining to only a handful in the
+        city, with rural areas having none or only firms that have closed, leaving many 'chimney-sweeping refugees'.
       urls:
-      - https://makistove.jp/guide/chimney-sweeping/
+      - https://benriya-rentalservicesapporo.com/2020/03/29/chimney-sweep/
       flags:
-      - no-operator-complaint
       - paraphrase
+      - old
+      - customer-side
+      - no-operator-complaint
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

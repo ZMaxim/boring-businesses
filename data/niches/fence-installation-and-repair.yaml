@@ -545,13 +545,18 @@ regions:
     incumbent_software: Japanese exterior design and estimating software such as O7CAD (エクステリア造園CAD), plus
       generic construction tools such as ANDPAD.
     pain_signals:
-    - text: No operator complaint found; Japanese exterior-work listings show customers comparing per-metre
-        fence prices and bundled block-plus-fence quotes, indicating quote-driven, price-compared demand.
+    - text: 'No operator complaint found; paraphrase: Solar Partners, operator of the Exterior Partners matching service, reported
+        on 29 May 2026 that in its 20-26 May 2026 survey of 208 member exterior-works contractors, 78.4% felt effects from Middle
+        East/oil/logistics cost rises, 63.8% cited higher purchase prices, 41.1% shortages of some materials, 23.3% difficulty
+        passing costs to customers, and 24.5% named fence materials among the most-affected materials (multiple-response percentages).
+        Adjacent caveat: respondents are exterior-works contractors who install fences among other work, not fence-only installers,
+        and the survey was run by their matching-service vendor.'
       urls:
-      - https://www.zehitomo.com/home/reform/exterior/home-exterior-construction?page=14&caseStudyPage=2
+      - https://prtimes.jp/main/html/rd/p/000000056.000046700.html
       flags:
+      - paraphrase
+      - vendor-seeded
       - no-operator-complaint
-      - customer-side
     buyer:
       role: business-owner
       text: "The exterior/fence company owner/management decides and pays: O7CAD exterior/landscaping CAD is sold to Japanese exterior design, construction and sales businesses at a substantial licence price."

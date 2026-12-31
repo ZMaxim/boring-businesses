@@ -513,15 +513,18 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; customer-side only (no Japanese operator complaint found; the US-style standalone
+        route business is not an established counted category in Japan): generalist operator Pegasus Co., Ltd.''s 23 October
+        2026 Instagram advertisement, which describes customer pain rather than an operator complaint, for a Taito Ward-only
+        garden/balcony dog-waste removal and disinfection/deodorisation service markets relief from the physical strain of daily
+        pickup, lingering odour on artificial turf/verandas and putting the job off through busyness, at ¥3,500 for a trial
+        visit, ¥11,000/month for weekly visits or ¥20,000/month for twice-weekly visits, with each visit taking 20-30 minutes.'
+      urls:
+      - https://www.instagram.com/p/De1pjjsk9RE/
+      flags:
       - paraphrase
       - customer-side
       - no-operator-complaint
-      text: 'Demand evidence is customer-side only: local services market relief from the odour, hygiene
-        worry and physical difficulty of cleaning dog waste from gardens and balconies, including subscription
-        plans; no operator complaint source was found.'
-      urls:
-      - https://www.instagram.com/p/De1pjjsk9RE/
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

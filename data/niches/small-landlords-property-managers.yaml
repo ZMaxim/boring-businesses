@@ -521,14 +521,18 @@ regions:
       reporting); Chintai Kakumei (賃貸革命, rental management system); E-Seikatsu rental-management cloud (いい生活
       賃貸管理クラウド)
     pain_signals:
-    - text: MLIT's implementation review shows a large share of registrants are small managers below the
-        mandatory threshold, now carrying formal duties such as qualified managers per office, pre-contract
-        explanations, segregated rent money and periodic owner reporting.
+    - text: 'In an interview published 8 May 2025 on vendor GMO Chintai DX''s media site, the secretary-general of the Japan
+        Property Management Association (Nikkankyo, over 2,600 member companies) said rental-housing management is so little
+        known that few graduates choose it, staff leave for higher-paid industries and do not return, and the issue to watch
+        most closely is falling management fees, from 5% previously to 3%-2% now under free competition (the fee basis was not
+        explicitly stated as rent), which he called considerable damage to the industry; ageing landlords, how to accept elderly
+        tenants and rising vacancies in weak markets compound the pressure. Caveat: this is an association-wide view, which
+        may skew toward larger/fund-backed member firms.'
       urls:
-      - https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001908585.pdf
+      - https://chintaidx.com/media/20250508/
       flags:
       - paraphrase
-      - no-operator-complaint
+      - vendor-seeded
     buyer:
       role: business-owner
       text: "The property-management company, not the landlord, decides: ielove CLOUD is sold to Japanese real-estate/management companies (50,000+ user companies) for leasing, rent collection and owner reporting, so the landlord receives reports while the manager buys the system (ielove GROUP release)."

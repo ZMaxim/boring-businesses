@@ -509,11 +509,18 @@ regions:
       label: unknown
     incumbent_software: ''
     pain_signals:
-    - flags:
+    - text: 'No operator complaint found; paraphrase: Japan''s Ministry of Agriculture, Forestry and Fisheries, publishing on
+        17 March 2026 a survey conducted from late November to late December 2025, found that among 707 food-retail and food-service
+        establishments not stocking domestic organic food (or stocking imports only), 47.7% cited high purchase prices, 30.3%
+        no consumer need, 30.1% inability to obtain it from existing suppliers, 26.0% difficulty segregating organic from general
+        food, and 20.5% inability to buy stably year-round (multiple-response reasons); only 32.9% of the 1,210 responding establishments
+        stocked organic food at all. Adjacent caveat: respondents are general food-retail and food-service establishments, not
+        independent natural/health-food stores specifically.'
+      urls:
+      - https://www.maff.go.jp/j/finding/mind/attach/pdf/index-86.pdf
+      flags:
+      - paraphrase
       - no-operator-complaint
-      text: No Japanese operator complaint specific to independent natural-food stores was found in free
-        public search; other regions' pain was not reused.
-      urls: []
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

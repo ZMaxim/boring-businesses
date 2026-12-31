@@ -531,15 +531,20 @@ regions:
       case management and registration-application software; no loan-signing-agent software exists because
       the occupation does not.'
     pain_signals:
-    - flags:
-      - paraphrase
-      - vendor-seeded
-      - no-operator-complaint
-      text: 'Closest-form pain only: judicial-scrivener offices carry many stalled inheritance-registration
-        cases awaiting family-register documents, heir seals and client replies against statutory deadlines,
-        making deadline and document tracking the operational burden.'
+    - text: 'No operator complaint found; adjacent (judicial scriveners, the closest local form for registration/settlement
+        document work; Japan has no US-style notary loan signing agent occupation, and this is not appointed notaries public):
+        the Japan Federation of Judicial Scriveners Associations'' 2025 white paper reports its October-November 2024 survey
+        (1,790 replies from 23,233 members, a 7.7% response rate), in which 73.3% of the 1,756 scriveners who had taken inheritance/will
+        consultations in the previous five years (1,287 people) said such consultations had increased since 2023, and 94.4%
+        of that group (1,215 of 1,287) attributed the increase to changed public awareness after inheritance registration became
+        mandatory on 1 April 2024. This is a demand signal, not an operator pain/complaint, and the US notary-loan-signing-agent
+        occupation is absent in Japan.'
       urls:
-      - https://bestplanner.co.jp/shiho-shoshi-anken-kanri-tool/
+      - https://www.shiho-shoshi.or.jp/cms/wp-content/uploads/2025/12/8c6d6687d630659ba7116370c0a5980de7cbf12a.pdf
+      flags:
+      - paraphrase
+      - old
+      - no-operator-complaint
     buyer:
       role: unknown
       text: "unknown: no Japan source naming the software buyer was found in the sources checked"

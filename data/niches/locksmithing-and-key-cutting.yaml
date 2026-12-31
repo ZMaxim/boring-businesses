@@ -537,15 +537,20 @@ regions:
     incumbent_software: Demand platforms and chain call-centre dispatch systems; no dominant dedicated locksmith
       software evidenced.
     pain_signals:
-    - text: No operator complaint found; a Japanese call-out locksmith's guide says customers face so many
-        locksmiths they cannot choose, and warns about overcharging and unnecessary work by rogue operators,
-        indicating trust and price-transparency problems in the market.
+    - text: 'Paraphrase: Nishikawa, manager of call-out locksmith Kagi no Nishikawa in Kameyama, Mie, says in his current marketplace
+        listing that locksmith closures have followed one after another in Mie and neighbouring areas, customers increasingly
+        say they do not know whom to trust or fear overcharging, and only 3 locksmith shops in Mie are registered with the Japan
+        Lock Security Cooperative; corroborating the trust problem, the Tokyo Metropolitan Consumer Life Centre reported on
+        28 January 2026 that lock-opening consultations reached 694 in FY2024, 219.6% of the previous year, mostly over bills
+        higher than expected.'
       urls:
-      - https://kagi-lt.jp/recommend/detail/10088/
+      - https://curama.jp/unlock-locker/SER502926136/
+      - https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/kinkyu/20260128.html
       flags:
-      - no-operator-complaint
-      - customer-side
+      - paraphrase
       - vendor-seeded
+      - customer-side
+      - no-operator-complaint
     buyer:
       role: owner-operator
       text: "The locksmith shop owner-operator decides and pays: Japanese key-replacement/lockout shops list on くらしのマーケット, whose sellers pay the booking commission and payment fees, so the shop owner bears the platform cost."
