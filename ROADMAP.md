@@ -63,7 +63,7 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   (38/122 verified), Brazil buyer verification (17/122 verified) and
   Argentina buyer verification (6/122 verified) and Germany buyer
   verification (31/122 verified) and Japan buyer verification
-  (66/122 verified; every promoted source opened and audited, weak
+  (48/122 verified; every promoted source opened and audited, weak
   snippet-based promotes demoted to estimate).
 - Searchable site: <https://zmaxim.github.io/boring-businesses/>
 
