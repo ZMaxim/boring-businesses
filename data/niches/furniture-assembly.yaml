@@ -590,6 +590,34 @@ regions:
       label: unknown
     incumbent_software: Demand platform くらしのマーケット for booking and payment; no dedicated assembly-business
       software evidenced.
+    incumbent_pricing:
+    - product: くらしのマーケット (Kurashi no Market)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://sakakiyama.shop/2026/12/30/kurashi-no-market-tesuuryou/
+      label: unknown
+      checked: '2027-01-01'
+      note: Demand marketplace for booking/payment; marketplace/transaction commission excluded, no dedicated
+        assembly-business software evidenced. Unknown as software pricing.
+    - product: WORKURU (ワークル)
+      plan: Single plan
+      price: 5000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: up to 10 users
+      billing_note: Tax-excluded; ¥500/person/mo from 11th user; initial fee ¥0
+      source_url: https://workuru.app/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Generic field-staff placement/reporting software (not niche-specific). Vendor page read: ¥5,000/mo
+        tax excl. for up to 10 users, ¥500/person/mo from 11th, initial fee ¥0, partner accounts free. Marketplace
+        platform above excluded.'
     pain_signals:
     - text: 'Paraphrase: a Japanese platform-listed assembler advertises taking IKEA disassembly and reassembly
         jobs that moving companies refused, and wall-fixing of tall units, showing demand at moving time

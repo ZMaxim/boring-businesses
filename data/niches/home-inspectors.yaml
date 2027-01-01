@@ -662,6 +662,59 @@ regions:
       label: unknown
     incumbent_software: 'Japanese home-inspection report apps: インスペ (HOUSE REVO), インスペクションマネージャー, Pinspect
       and Smart Home Inspection, built around the existing-home survey method standard (既存住宅状況調査方法基準).'
+    incumbent_pricing:
+    - product: インスペ (HOUSE REVO)
+      plan: Enterprise / management system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      billing_note: Free app excluded; Enterprise/management-system plan by consultation; pricing graphic
+        on vendor site was not text-extractable
+      source_url: https://insupe.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Japanese home-inspection report app.
+    - product: インスペクションマネージャー
+      plan: unknown
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      billing_note: No published paid price found; formerly free iOS app requiring management-system access,
+        removed from App Store 2026-03-14
+      source_url: https://www.appbrain.com/appstore/%E3%82%A4%E3%83%B3%E3%82%9A%E3%82%A7%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC/ios-1405494100
+      label: unknown
+      checked: '2027-01-01'
+      note: Appears removed/discontinued; no current price found.
+    - product: Pinspect
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      billing_note: Enquiry/demo route; no price on vendor page
+      source_url: https://pinspect.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic building/equipment inspection and maintenance AR record app, not specifically Japanese
+        existing-home survey software.
+    - product: Smart Home Inspection (ONETECH)
+      plan: Basic account plan
+      price: 5000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per account
+      billing_note: Tax excluded (¥5,500 tax included); initial fee ¥0; Enterprise is individual quote and
+        excluded from range
+      source_url: https://onetech.jp/product/smart_home_inspection
+      label: verified
+      checked: '2027-01-01'
+      note: Japanese home-inspection report software.
     pain_signals:
     - text: 'Paraphrase: a Japanese inspection-app vendor frames report-writing after returning to the office
         as the main time sink, pitching on-site photo, voice and checklist capture with automatic report

@@ -716,6 +716,85 @@ regions:
       label: verified
     incumbent_software: ブリッジ葬儀, FN Cloud, CEREX, MUSUBYS, 葬儀支援システムCOMP, よりそうクラウド and similar funeral-home
       case, estimate, inventory and follow-up systems
+    incumbent_pricing:
+    - product: ブリッジ葬儀 (Bridge Funeral)
+      plan: 1 user licence
+      price: 3300
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per user
+      billing_note: Tax-included, from ¥3,300/user/mo; details on enquiry
+      source_url: https://www.funeral-system.com/list/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists ¥3,300/user/mo tax incl. from; vendor pricing page not
+        opened, so unlabeled.
+    - product: FN Cloud
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.funeral-system.com/list/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists FN Cloud as enquiry-only (要問合せ); quote-only.
+    - product: CEREX
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.funeral-system.com/list/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists CEREX as enquiry-only (要問合せ); quote-only.
+    - product: MUSUBYS
+      plan: Basic
+      price: 60000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per funeral home (up to 10 cases/mo)
+      billing_note: Tax-excluded; initial from ¥500,000 (under 500 cases/yr); ¥4,000/case from 11th case in
+        month; options quoted separately
+      source_url: https://www.funeral-system.com/list/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists basic ¥60,000/mo tax excl. up to 10 cases plus per-case
+        overage; vendor pricing page not opened, so unlabeled. Per-case overage is usage charge noted, not
+        in range.
+    - product: 葬儀支援システムCOMP
+      plan: Basic
+      price: 12800
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-excluded, from ¥12,800/mo; initial setup from ¥80,000 tax-excluded; add-ons quoted
+        separately
+      source_url: https://www.funeral-system.com/list/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists basic from ¥12,800/mo tax excl.; vendor pricing page not
+        opened, so unlabeled.
+    - product: よりそうクラウド (Yorisou Cloud)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.funeral-system.com/list/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists Yorisou Cloud as enquiry-only (要問合せ); quote-only.
     pain_signals:
     - flags:
       - paraphrase

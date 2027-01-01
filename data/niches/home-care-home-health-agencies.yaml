@@ -676,6 +676,62 @@ regions:
       label: verified
     incumbent_software: ほのぼのNEXT (Honobono NEXT), カイポケ (Kaipoke), 介舟ファミリー (Kaishu Family), Care-wing and
       other Japanese care record/billing systems
+    incumbent_pricing:
+    - product: ほのぼのNEXT
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per office
+      billing_note: Five-year software usage-right model; price by office size/configuration on enquiry
+      source_url: https://www.ndsoft.jp/product/next/about.php
+      label: unknown
+      checked: '2027-01-01'
+      note: Care record/billing system; vendor product page opened with no price.
+    - product: カイポケ (Kaipoke)
+      plan: 訪問介護 (home-visit care)
+      price: 25000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per office/location
+      billing_note: Tax excluded; initial fee ¥0; transmission/support/law-change/renewal/cancellation fees
+        ¥0; fee does not vary by users/PCs
+      source_url: https://ads.kaipoke.biz/home-visit/
+      label: verified
+      checked: '2027-01-01'
+      note: Scoped to home-visit care, the niche-relevant service; other service types are priced differently,
+        so ¥25,000 is not the whole product range.
+    - product: 介舟ファミリー (Kaishu Family)
+      plan: simple pack 1 service to maximum combined configuration
+      price: 5500
+      price_high: 41800
+      currency: JPY
+      period: month
+      unit: per office/contract
+      billing_note: Tax included (price list revised 2026-04-01); initial implementation ¥55,000 with support
+        or ¥22,000 without; no extra charge as users/PCs increase
+      source_url: https://kaisyuf.jp/pamphlet/3_KaisyuKakakuhyo.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Range spans simple one-service pack (¥5,500) through maximum combined care-insurance + disability-welfare
+        + care-management configuration (¥41,800). Demoted verified→unlabeled in pre-PR audit 2027-01-01:
+        source is a vendor pamphlet price-table PDF, not a vendor pricing page; figures unchanged.'
+    - product: Care-wing
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per office
+      billing_note: Monthly ASP/system-use fee on enquiry; first contract three years then monthly renewal;
+        IC tags are a separate initial cost
+      source_url: https://logic-is.co.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: Records system passing actuals to linked billing software; no published price found on vendor
+        homepage.
     pain_signals:
     - flags:
       - paraphrase

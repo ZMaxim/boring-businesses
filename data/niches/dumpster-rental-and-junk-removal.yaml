@@ -693,6 +693,33 @@ regions:
       label: unknown
     incumbent_software: Mr.Dust (waste collection/route and reporting system for general and industrial
       waste operators); DXE Station (industrial-waste order, manifest and invoicing system)
+    incumbent_pricing:
+    - product: Mr.Dust
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price; enquiry-only per comparison source.
+    - product: DXE Station
+      plan: Trial to Standard (collection+disposal mode)
+      price: 11000
+      price_high: 88000
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Trial 11,000, Standard collection mode 55,000, collection+disposal 88,000 JPY/month; tax
+        treatment not stated on source page. Initial setup and options extra; waste-generator functions free.
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator/comparison source opened; vendor homepage carried no pricing table, so unlabeled. JWNET
+        government-system fees excluded.
     pain_signals:
     - text: Consumer consultations over junk-removal services show unlicensed operators advertising cheap
         flat packs then charging large extra fees, undercutting licensed general-waste collectors.

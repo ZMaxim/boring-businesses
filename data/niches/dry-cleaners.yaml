@@ -714,6 +714,70 @@ regions:
       source_url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei03/07.html
       label: verified
     incumbent_software: "あずかりくん, DUKE advance, Cスター, Cleeean, 受付POSシステム"
+    incumbent_pricing:
+    - product: あずかりくん
+      plan: あずかりくん＠ｐｃ (software-only model)
+      price: 6000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per set (式)
+      billing_note: Tax excluded (税別). For Right Cloud users; installation support extra. Dedicated POS hardware
+        model is quote-only and excluded.
+      source_url: https://prtimes.jp/main/html/rd/p/000000006.000096980.html
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor press release (not vendor pricing page), so unlabeled.
+    - product: DUKE advance
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://change-machine.net/cleaning-pos/
+      label: unknown
+      checked: '2027-01-01'
+      note: Dedicated cleaning POS terminal; body price not published, quote-only. Hardware/maintenance estimates
+        in comparison sources excluded.
+    - product: Cスター
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://change-machine.net/cleaning-pos/
+      label: unknown
+      checked: '2027-01-01'
+      note: Dedicated cleaning POS; new-unit price not published, quote-only (used-unit listings excluded).
+    - product: Cleeean
+      plan: null
+      price: 11000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per store
+      billing_note: Tax included. Cleeean service fee 6,600 + Cleeean integration app 4,400 JPY/month per
+        store; Smaregi POS plan charged separately.
+      source_url: https://smaregi.jp/product/appmarket.php
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Figure read on Smaregi app-market configuration example, not Cleeean vendor pricing page, so unlabeled.
+    - product: 受付POSシステム
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic descriptor in catalog text, not an identified named product; no vendor/pricing evidenced.
     pain_signals:
     - flags:
       - paraphrase

@@ -714,6 +714,34 @@ regions:
       label: estimate
     incumbent_software: SHOP STOP (Mellow pitch-matching platform for food trucks), モビマル (Mobimaru pitch/vehicle
       matching)
+    incumbent_pricing:
+    - product: SHOP STOP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.mellow.jp/shopstop
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor page opened: pitch-matching marketplace platform; no software subscription price published.
+        Marketplace/transaction (sales-linked pitch) fees excluded, so unknown.'
+    - product: モビマル (Mobimaru)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://mobimaru.com/lp/owner
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor page opened: pitch-matching marketplace; membership/add-on plan fees are marketplace pitch-access
+        charges, excluded as marketplace/transaction fees, not software subscription. No standalone software
+        price, so unknown.'
     pain_signals:
     - flags:
       - paraphrase

@@ -775,6 +775,60 @@ regions:
       label: verified
     incumbent_software: 'Japanese construction management software (施工管理アプリ): ANDPAD, SPIDERPLUS, ダンドリワーク
       and KANNA, used for schedules, photos, drawings and subcontractor orders.'
+    incumbent_pricing:
+    - product: ANDPAD
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://digi-mado.jp/articles/4b8e8335-cf2f-48a2-ac1a-e8809dbdcfde/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction management software. No published JP price; initial/monthly/option fees by
+        enquiry, 1-year contract per comparison source. Aggregator figures elsewhere conflict and were not
+        used.
+    - product: SPIDERPLUS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://digi-mado.jp/articles/4b8e8335-cf2f-48a2-ac1a-e8809dbdcfde/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction management software. Initial/monthly fees by enquiry; no published JP price.
+    - product: ダンドリワーク
+      plan: Basic plan (starting price)
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per company/contract
+      billing_note: Monthly fee from ¥15,000; initial fee from ¥200,000; tax treatment not stated on opened
+        page; final plan by user count/options and estimate, no published ceiling
+      source_url: https://dandori-work.com/plan/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page ¥15,000/mo from (aggregator ¥19,800 superseded; canonicalised in audit). Generic
+        construction-management software. Tax treatment unstated on vendor page; initial fee ¥200,000+ noted.
+    - product: KANNA
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://digi-mado.jp/articles/4b8e8335-cf2f-48a2-ac1a-e8809dbdcfde/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction management software. JP plans (Light/Basic/Enterprise) quote-only, initial
+        fee 0 per comparison source; USD pricing on overseas KANNA page is not JP pricing and was not used.
     pain_signals:
     - text: 'Paraphrase: Japanese electrical contracting faces a shrinking, ageing construction workforce
         and scarcity of licensed electricians and chief electrical engineers, with overtime caps since 2024
