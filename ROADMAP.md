@@ -7,20 +7,23 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Incumbent software pricing, Brazil.** What operators actually pay for
-  the software they already use — product, plan, price, currency, billing
-  period and source, per niche and region. The pricing schema is done;
-  US pricing is in (113 niches, 357 entries) and Canada pricing is in
-  this pass: 115 niches gained structured pricing (92 with at least one
-  priced entry, 382 entries — 133 verified, 91 unlabeled, 158
-  quote-only recorded as unknown; currencies as published, mostly USD
-  and CAD). Quote-only ("contact sales") pricing is recorded as such,
-  never guessed. Brazil is next, then Argentina, Germany and Japan.
+- **Incumbent software pricing, Argentina.** What operators actually pay
+  for the software they already use — product, plan, price, currency,
+  billing period and source, per niche and region. The pricing schema is
+  done; US pricing is in (113 niches, 357 entries), Canada pricing is in
+  (115 niches, 382 entries), and Brazil pricing is in this pass: 117
+  niches gained structured pricing (64 with at least one priced entry,
+  343 entries — 84 verified from the vendor's own pricing page, 48
+  unlabeled from aggregators/comparisons, 211 quote-only recorded as
+  unknown; currencies as published, mostly BRL, never converted).
+  Quote-only ("contact sales") pricing is recorded as such, never
+  guessed. Argentina is next, then Germany and Japan.
 
 ## Next
 
-- **Incumbent software pricing for Argentina, Germany and Japan.** The same structured pass as the US and Canada, in each
-  region's own currency, never copied or converted from another region.
+- **Incumbent software pricing for Germany and Japan.** The same
+  structured pass as the US, Canada and Brazil, in each region's own
+  currency, never copied or converted from another region.
 - **Buyer verification for Canada, Brazil, Argentina, Germany and Japan.**
   The US pass verified who actually buys in 106 of 118 niches; the other
   regions get the same primary-source check.
@@ -28,8 +31,10 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   Both regions shipped before our rule that a new region must include
   per-niche economics (in local currency) and customer acquisition, so
   those fields are still mostly unknown there.
-- **Add-region skill update.** Document the region-scanning workflow so
-  adding a region is repeatable by contributors, not just by us.
+- **Skills, in one task and one pull request.** Add-region (document the
+  region-scanning workflow so adding a region is repeatable by
+  contributors), beginner profile-interview and market-entry starter
+  skills, gated by the security check below.
 
 ## Later
 
@@ -42,11 +47,9 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   "why is nobody doing this?" becomes answerable from the data.
 - **Security check.** Verify the catalog and its skills never fetch or
   store anything personal from users. This gates the skills below.
-- **Beginner profile-interview skill.** 10–12 core questions (capital,
-  hours, skills, constraints) that produce a profile the user keeps;
-  nothing is uploaded.
-- **Market-entry starter skill.** From a chosen niche + region to a
-  first validation plan, using only catalog data.
+- **Profile-interview and market-entry skills** are part of the combined
+  skills task above (profile stays with the user; market entry reads
+  only catalog data).
 - **New region: United Kingdom (UK / GB).** Full scan of every niche,
   shipping complete — per-niche economics (local currency), customer
   acquisition, distribution channels and entry barriers included.
@@ -59,8 +62,8 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - Operator pain signals for all regions (Canada, Brazil, Germany,
   Argentina, Japan and the US): real, sourced operator complaints, not
   generic market commentary.
-- Incumbent software pricing schema, plus US and Canada pricing (see
-  Now for the counts).
+- Incumbent software pricing schema, plus US, Canada and Brazil pricing
+  (see Now for the counts).
 - SEO basics for the site: sitemap, robots file and the Search Console
   verification file.
 - Operator counts for all six regions (how many businesses actually
