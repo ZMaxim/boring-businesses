@@ -174,6 +174,64 @@ regions:
     incumbent_software: Cadence (Quebec-built route/rental software, live with a Quebec operator); Rivet
       (Toronto-area operator-built, pre-launch/founding operators); ServiceCore and PRO Software Solutions
       (state Canadian customers/market)
+    incumbent_pricing:
+    - product: Cadence
+      plan: Three fleet-size plans
+      price: 199
+      price_high: 599
+      currency: CAD
+      period: month
+      unit: per operator, by fleet size and vehicle count; unlimited users
+      source_url: https://cadence.opsnode.ca/en/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Every module included; no implementation fees
+      note: 'Vendor site (Quebec-built): three published plans CA$199 to CA$599/mo based on fleet size and
+        vehicle count, users unlimited, no implementation fees.'
+    - product: Rivet
+      plan: Founding Operator (starting price, pre-launch)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator, up to 3 trucks; unlimited office users
+      source_url: https://werunrivet.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Starting price; Founding Operator pricing locked in; no deposit to hold seat
+      note: 'Vendor site: plans start at $399/mo for up to 3 trucks with unlimited office users; Toronto-area
+        operator-built, own operation live spring 2027, 12 Founding Operator seats. Page states no currency,
+        so currency left null rather than guessed CAD. Published figure $399/month with currency unresolved
+        for Canada (Vendor werunrivet.com lists ''Starting at $399 a month'' / ''Plans start at $399 a month''
+        with no currency label anywhere on page, despite Toronto-area operator and Ontario OASIS conference
+        mention. Origin/conference is not); recorded unknown, figure not used.'
+    - product: ServiceCore
+      plan: Grow / Pro (starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by trucks/plan/add-ons
+      source_url: https://sortvio.com/blog/best-software-for-septic-job-management/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Plans start at $200/mo; billed monthly on annual contract, one-time implementation fee;
+        exact price by demo
+      note: 'Aggregator figure from $200/month; vendor pricing page publishes no figures or currency (price by trucks/plan on a call), so price unknown.'
+    - product: PRO Software Solutions
+      plan: PRO Enterprise (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user, office and field seats priced differently
+      source_url: https://dynoroute.com/porta-potty-software/blog/best-porta-potty-rental-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based after discovery call; monthly platform fee plus one-time implementation/migration
+      note: 'Aggregator reading vendor pages Nov 27, 2026: no published core price, demo-based (FieldTracer
+        CRM add-on $99/mo separate). Other aggregators print conflicting tier figures ($150/truck, per-user
+        bands) that conflict with quote-only positioning and are not recorded.'
     pain_signals:
     - flags:
       - paraphrase

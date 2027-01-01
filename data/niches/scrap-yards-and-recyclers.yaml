@@ -181,6 +181,48 @@ regions:
       label: unlabeled
     incumbent_software: ScrapIT (Canadian yards since late 1980s, LeadsOnline Canada/Alberta reporting,
       GST/HST/PST); Tonnage (Ontario yard-built, Canada-only); Scraplytics (states live in Canada)
+    incumbent_pricing:
+    - product: ScrapIT
+      plan: Basic / Lite / Professional
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per yard (quote-based)
+      source_url: https://www.scrapitsoftware.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by package, locations and add-ons; no per-ticket fees
+      note: Vendor pricing page lists tiers without prices, quoted per yard. Canadian yards since late 1980s
+        with LeadsOnline Canada/Alberta reporting and GST/HST/PST support.
+    - product: Tonnage
+      plan: Standard (no subscription)
+      price: 0
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per yard
+      source_url: https://tonnage.tech/scrap-yard-software/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$0/mo; no subscription, setup fee or card required; custom features quoted once and
+        paid on delivery
+      note: Ontario yard-built, Canada-only; prices in CAD for Canadian yards (USD shown for US yards).
+    - product: Scraplytics
+      plan: Unlimited
+      price: 100
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, unlimited locations/users/tickets
+      source_url: https://scraplytics.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$100/mo or US$1,000/yr (~US$83/mo billed annually); no setup or per-ticket fees; Enterprise
+        custom
+      note: 'Currency ambiguity: vendor pricing page metadata prices in USD, while its Canada page (https://scraplytics.com/locations/canada)
+        states billing/reporting in CAD. Recorded as published on the pricing page (USD); confirm invoicing
+        currency for a Canadian yard.'
     pain_signals:
     - flags:
       - paraphrase

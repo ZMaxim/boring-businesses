@@ -170,6 +170,59 @@ regions:
       source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/1114
       label: verified
     incumbent_software: Priva, Ridder, Hoogendoorn, Argus Control Systems
+    incumbent_pricing:
+    - product: Priva
+      plan: Climate/process computers and Priva One (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per greenhouse/project
+      source_url: https://growersoftwareguide.com/greenhouse-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by compartments, sensors, hardware and modules; demo on request
+      note: 'Aggregator reading maker pages Dec 10, 2026: Priva publishes no prices for climate computers
+        or software; Crop Performance priced per hectare by contact. Project quote, not a published subscription.'
+    - product: Ridder
+      plan: Hortimax Go/Plus/Pro (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per greenhouse/project
+      source_url: https://growersoftwareguide.com/greenhouse-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Calculation on request; hardware, licences and support quoted per project
+      note: 'Aggregator reading maker pages Dec 10, 2026: Ridder published no Hortimax prices; calculation
+        on request.'
+    - product: Hoogendoorn
+      plan: IIVO (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per greenhouse/project
+      source_url: https://growersoftwareguide.com/greenhouse-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Proposal via specialists/partners; hardware plus software subscription quoted
+      note: 'Aggregator reading maker pages Dec 10, 2026: Hoogendoorn published no IIVO prices; proposals
+        through specialists/partners.'
+    - product: Argus Control Systems
+      plan: Argus Axia (proposal)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per facility/project
+      source_url: https://growersoftwareguide.com/indoor-farming-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Proposal after requirements review; controllers, modules, sensors and installation scoped
+      note: 'Aggregator reading maker pages Dec 10, 2026: Argus (Langley, BC) publishes no price; team reviews
+        requirements and prepares a proposal. TITAN software was subscription-sold, amount not published.'
     pain_signals:
     - flags:
       - paraphrase

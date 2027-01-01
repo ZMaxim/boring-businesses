@@ -181,6 +181,34 @@ regions:
         as of Sep 2023, which excludes other provinces and non-BDE instruction'
     incumbent_software: DriveOS (serving Ontario, BC, Alberta on its site); DigiSparrow Driving School
       CRM marketed for Canadian/Ontario BDE schools
+    incumbent_pricing:
+    - product: DriveOS
+      plan: Starter / Professional / Enterprise (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per school by instructor band (5 / 25 / unlimited)
+      source_url: https://driveos.ca/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; 14-day trial
+      note: Vendor site lists all three plans as 'Contact DriveOS team for quote' serving Ontario/BC/Alberta.
+        A Dec 21 2026 aggregator reported C$2.45/active student/mo bands, which conflicts with current vendor
+        page and is not recorded.
+    - product: DigiSparrow Driving School CRM
+      plan: Early access / founding schools (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per school by size (quote-based)
+      source_url: https://thedigisparrow.com/driving-school-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; early access
+      note: 'Vendor FAQ: onboarding founding schools, plans being set with them; request early access for
+        pricing by school size. No published price.'
     pain_signals:
     - flags:
       - paraphrase

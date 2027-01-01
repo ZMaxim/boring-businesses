@@ -203,6 +203,99 @@ regions:
       label: verified
     incumbent_software: Logiwa, Fishbowl, NetSuite WMS, Manhattan Active WM, SAP EWM, Blue Yonder, Canary7
       (GTA-marketed)
+    incumbent_pricing:
+    - product: Logiwa
+      plan: Custom (by fulfilment volume, unlimited users)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account (quote-based)
+      source_url: https://goodlisticle.com/blog/warehouse-replenishment-software-for-3pl-warehouses
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by fulfilment volume; unlimited users
+      note: No published price list. Third-party entry figures conflict wildly (US$200-1,995/mo) and are not
+        recorded.
+    - product: Fishbowl
+      plan: Fishbowl Inventory Essentials (2 users)
+      price: 229
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 2 users included
+      source_url: https://www.fishbowlinventory.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$229/mo billed annually; Growth US$429 (5 users), Scale US$729 (10 users); mandatory
+        implementation package quoted separately
+      note: USD; no CAD list. Warehouse/3PL depth sits in Advanced Warehouse from US$595/mo (Advanced Manufacturing
+        from US$675/mo), quoted by users and deployment; Essentials has no picking/kits/lots.
+    - product: NetSuite WMS
+      plan: Custom (platform + WMS module + users)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user plus platform/module fees (quote-based)
+      source_url: https://flectic.com/learn/netsuite-pricing-and-renewal
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; Oracle publishes no price list and no CAD list
+      note: Aggregator/partner figures (base platform ~US$999/mo, full users US$129-199/user/mo, WMS module
+        ~US$1,000-2,000/mo; one aggregator lists US$99/user/mo) describe components, not a purchasable WMS
+        price, and are not recorded.
+    - product: Manhattan Active WM
+      plan: Essentials / Enterprise / Enterprise Premier
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per licence (quote-based)
+      source_url: https://www.cysoro.com/blog/best-cloud-warehouse-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only enterprise platform
+      note: No published price list. Aggregator estimate (~US$2,000/licence/year; large-DC platform estimates
+        US$500k-1.5M/yr) not recorded.
+    - product: SAP EWM
+      plan: Basic (bundled with S/4HANA) / Advanced (separate licence)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user (quote-based)
+      source_url: https://www.cysoro.com/blog/best-warehouse-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; Basic bundled with S/4HANA, Advanced separately licensed
+      note: No published price list. Third-party figure (~US$120/user/mo) not recorded.
+    - product: Blue Yonder
+      plan: Custom (enterprise WMS bundles)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account (quote-based)
+      source_url: https://ledgersupply.com/review/blue-yonder/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only enterprise bundles
+      note: No published price list. Third-party estimates (WMS from ~US$100,000/yr; US$20,000-60,000/mo reported)
+        not recorded.
+    - product: Canary7
+      plan: Business Pro (1 warehouse, 5 users) / 3PL Pro (5 users) / 3PL Advanced (10 users) / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user (price on application)
+      source_url: https://canary7.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: All plans price on application; per-user-per-month model; written proposal after a call
+      note: GTA-marketed vendor publishes plan structure without prices. A stale aggregator starting price
+        (GBP 385/mo on Capterra Canada) is not recorded.
     pain_signals:
     - flags:
       - paraphrase

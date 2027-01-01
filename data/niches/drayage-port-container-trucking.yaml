@@ -224,6 +224,92 @@ regions:
         2026/Feb 2026), excluding other ports such as Montreal, Halifax and Prince Rupert and non-TLS
         work.'
     incumbent_software: "DrayMate/LogiNet, Rose Rocket, Xpert Dispatch, UNICOM, UFOS, AXON"
+    incumbent_pricing:
+    - product: DrayMate (LogiNet)
+      plan: Starting price (by active trucks)
+      price: 295
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per account, priced by trucks added
+      source_url: https://draymate.com/license-agreement
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus one-time licence fee; accounting/driver-settlement add-ons extra
+      note: 'Aggregator listing (SourceForge): starts $295/mo; cited vendor licence
+        agreement states all prices are set in Canadian dollars (CAD) for Canadian customers, so CAD is
+        recorded for Canada. No vendor price page found.'
+    - product: Rose Rocket
+      plan: Full Service Platform (Enterprise custom)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account, unlimited users
+      source_url: https://marketing.roserocket.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Starting at; through sales; Enterprise custom; capacity overages may apply
+      note: Vendor pricing page prints $2,080/month with no currency label; currency left null rather than
+        guessed. 90-day white-glove implementation included. Published figure $2080/month with currency unresolved
+        for Canada (Vendor pricing page $2,080/month has no currency label; terms split entity (Delaware corp
+        for US customers, 2490408 Ontario Inc. for Canadian customers) but contain no currency clause. Canadian
+        comparisons explicitly say); recorded unknown, figure not used.
+    - product: Xpert Dispatch
+      plan: Basic (starting price)
+      price: 125
+      price_high: null
+      currency: CAD
+      period: month
+      unit: usage-based (unit not specified)
+      source_url: https://www.g2.com/products/xpert-dispatch-software/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; 30-day trial; vendor site routes pricing to contact form
+      note: G2 structured data lists 125.0 CAD usage-based/month and Capterra listings show CA$125/month
+        for the same figure (Mississauga vendor), so CAD is recorded; verify in quote.
+    - product: UNICOM (ACCEO Transport)
+      plan: TMS/ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account (quote-based)
+      source_url: https://containerintermodal.ca/drayage-software-canada
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; pricing on request
+      note: Canada drayage comparison checked Dec 2026 lists UNICOM price as on request; no published price
+        found.
+    - product: UFOS
+      plan: Starting price (one-time)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account
+      source_url: https://sourceforge.net/software/product/UFOS/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: One-time payment starting price per directories; modules/support extra unknown
+      note: Directory figure $15,000 one-time, currency unlabelled and possibly stale; Canada drayage guide
+        lists UFOS as on request. Confirm current licence model in quote. Published figure $15000/one-time
+        with currency unresolved for Canada (Only directory figure $15,000 one-time (SourceForge), no currency
+        label; vendor (Ontario, Canada) publishes pricing on request per Canada drayage guide. Canadian HQ
+        alone does not establish CAD billing and figure may be ); recorded unknown, figure not used.
+    - product: AXON (Axon Software)
+      plan: Integrated trucking suite (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user (quote-based)
+      source_url: https://bestcarriertms.com/reviews/axon-software.php
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after demo; implementation/training extra
+      note: Vendor publishes no list pricing. Third-party estimates (~$65-200/user/mo, implementation anecdotes)
+        conflict and are not recorded.
     pain_signals:
     - flags:
       - paraphrase

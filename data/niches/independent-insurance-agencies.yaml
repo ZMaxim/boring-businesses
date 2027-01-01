@@ -182,6 +182,91 @@ regions:
       label: unlabeled
     incumbent_software: Applied Epic; Applied TAM; Power Broker; TBW (The Broker's Workstation); Brokercore;
       sigXP (Keal/Vertafore) - all named as systems Canadian brokerages use
+    incumbent_pricing:
+    - product: Applied Epic
+      plan: Quote
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user, by modules/contract
+      source_url: https://www.financialtalkshow.com/blog/best-insurance-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation/migration and add-ons separate, multi-year contracts reported
+      note: 'Canadian BMS guide: major Canadian BMS vendors do not publish prices; cost depends on users,
+        modules and contract term; any quoted figure elsewhere is an estimate and is not used. Aggregator
+        estimates ~$150-$200/user/mo reported Dec 2026 are not vendor list prices, not used.'
+    - product: Applied TAM
+      plan: Legacy maintenance (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per agency/user
+      source_url: https://www.sonant.ai/blog/applied-tam-review
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/maintenance on existing licences; sunset in Canada, migration to Epic/EZLynx promoted
+      note: 'Pricing not publicly disclosed; legacy platform formally sunset in Canada per aggregator. Canadian
+        BMS guide: major Canadian BMS vendors do not publish prices; cost depends on users, modules and contract
+        term; any quoted figure elsewhere is an estimate and is not used.'
+    - product: Power Broker
+      plan: Quote, by users/branches
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per brokerage, by users/branches
+      source_url: https://insurital.com/articles/applied-epic-alternatives-small-canadian-brokerages
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based licensing from single user to multi-branch
+      note: 'Public price not published (checked 2026-12-11); third-party estimates low confidence, not used.
+        Canadian BMS guide: major Canadian BMS vendors do not publish prices; cost depends on users, modules
+        and contract term; any quoted figure elsewhere is an estimate and is not used.'
+    - product: TBW (The Broker's Workstation)
+      plan: Quote
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per brokerage/user
+      source_url: https://www.capterra.com/p/200384/The-Broker-s-Workstation/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Contact vendor for pricing
+      note: 'Aggregator listing: contact vendor, no starting price. Canadian BMS guide: major Canadian BMS
+        vendors do not publish prices; cost depends on users, modules and contract term; any quoted figure
+        elsewhere is an estimate and is not used.'
+    - product: Brokercore
+      plan: Quote
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per brokerage
+      source_url: https://sourceforge.net/software/compare/BROKERCORE-vs-Onyx-Platform-vs-iPipeline/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No price information available; demo/trial route
+      note: 'Aggregator listing: no pricing information available. Canadian BMS guide: major Canadian BMS
+        vendors do not publish prices; cost depends on users, modules and contract term; any quoted figure
+        elsewhere is an estimate and is not used.'
+    - product: sigXP (Keal/Vertafore)
+      plan: Quote
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per brokerage/user
+      source_url: https://insurital.com/articles/applied-epic-alternatives-small-canadian-brokerages
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only via Vertafore Canada
+      note: 'Vertafore Canada (Keal systems) public price not published (checked 2026-12-11). Canadian BMS
+        guide: major Canadian BMS vendors do not publish prices; cost depends on users, modules and contract
+        term; any quoted figure elsewhere is an estimate and is not used.'
     pain_signals:
     - flags:
       - paraphrase

@@ -183,6 +183,34 @@ regions:
         home healthcare/nursing, hospice, therapy, homemaker and companion services; not a Statistics
         Canada count.'
     incumbent_software: AlayaCare; Procura (legacy, being migrated to AlayaCare at ParaMed in Canada)
+    incumbent_pricing:
+    - product: AlayaCare
+      plan: Custom (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per agency, by size/modules/users
+      source_url: https://shiftcare.com/ca/compare/alayacare
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation/configuration/migration/training scoped separately
+      note: Vendor publishes no price; pricing quoted on size, care models, regions and modules (Canadian
+        pages checked 2026-12-24 by comparison). Aggregator listings US$1,000/mo starting / $1,650/mo + $5,000
+        one-time conflict and are not vendor list prices, not used.
+    - product: Procura
+      plan: Legacy, powered by AlayaCare (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per agency
+      source_url: https://shiftcare.com/ca/blog/best-home-care-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only via AlayaCare; legacy product, migration to AlayaCare at some Canadian operators
+      note: Procura sold in Canada as 'Procura powered by AlayaCare', counted with AlayaCare custom pricing;
+        no published price. Aggregator one-time $45,000 listing is stale/unverified and not used.
     pain_signals:
     - flags:
       - paraphrase

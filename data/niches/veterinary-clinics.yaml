@@ -157,6 +157,26 @@ regions:
       text: 'Canadian Veterinary Medical Association (with MNP): 4,328 accredited veterinary practice
         facilities in Canada in 2023-24.'
     incumbent_software: ezyVet (evidenced by Canadian veterinary reviewers on Capterra Canada)
+    incumbent_pricing:
+    - product: ezyVet
+      plan: All features (starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice (starting; unit not stated on pricing page)
+      source_url: https://www.ezyvet.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: From $260.50/mo; initial 1-year term, auto-renews yearly; implementation/data conversion
+        extra
+      note: 'Vendor pricing page: ''Get started for as little as $260.50 per month'', all features, support/hosting/upgrades
+        included, implementation excluded. Page names no currency (Canadian guides Dec 2026 flag currency/GST/HST/QST
+        unstated; some aggregators read it as USD), so currency left null rather than guessed. Additional/enterprise
+        pricing on request. Published figure $260.5/month with currency unresolved for Canada (Vendor pricing
+        page ''Get started for as little as $260.50 per month'' names no currency (verified on vendor page).
+        Canadian guide explicitly: ''From $260.50 a month, currency not stated... names no currency and says
+        nothin); recorded unknown, figure not used.'
     pain_signals:
     - flags:
       - paraphrase

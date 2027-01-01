@@ -188,6 +188,79 @@ regions:
         44,143 tracked listings in Canada; tracked sample only, excludes off-Airbnb/small managers, proxy
         not promoted to count'
     incumbent_software: Guesty, Hostaway, Lodgify, OwnerRez, Smoobu
+    incumbent_pricing:
+    - product: Guesty
+      plan: Lite (1-3 listings), annual
+      price: 20
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From US$20/listing/mo billed yearly; US$29/listing/mo billed monthly; LiteOptimizer bundle
+        US$9/listing/mo + 1% of reservation revenue (limited-time offer)
+      note: USD per listing, excl. tax; no CAD list. Pro (4-199 listings) and Enterprise (200+) are quote-based.
+        One checkout test reportedly showed US$24 annual / US$34 monthly vs the advertised US$20/US$29.
+    - product: Hostaway
+      plan: Custom (by listing band)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per listing (quote-based)
+      source_url: https://hellohosty.com/news-insights/hostaway-pricing-explained/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by portfolio size; onboarding reported ~US$500 (US$300-1,000+); 1% payment
+        fee and 1.8% booking-website fee reported; annual contract default
+      note: No published price list. Reported figures (US$25-50/listing/mo small portfolios, US$15-25 at 50+
+        listings) are third-party estimates and are not recorded.
+    - product: Lodgify
+      plan: Basic (1 property)
+      price: 14
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 property
+      source_url: https://lodgify.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$14/mo billed yearly; US$18/mo billed monthly; US$13/mo bi-yearly; excl. tax; 1% transaction
+        fee on online payments reported
+      note: USD view recorded; page also offers EUR/GBP with amounts set by FX. Starter US$26/yr-billed (US$33
+        monthly, up to 2 properties), Professional US$47 (US$58), Ultimate US$68 (US$85) for 1 property, scaling
+        with property count. Basic has no website builder or payment gateway.
+    - product: OwnerRez
+      plan: Base (1st property; new pricing from 2027-01-01)
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1st property included; minimum US$50/mo
+      source_url: https://www.ownerrez.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 1st property US$50/mo; properties 2-3 US$20 each, 4-9 US$10, 10-19 US$9, 20-49 US$8, 50-99
+        US$7, 100-199 US$6, 200+ US$5; premium features extra (e.g. property management from US$13)
+      note: 'New pricing for accounts created on/after 2027-01-01; prior pricing (US$40 for 1 property) superseded
+        for new accounts, existing accounts keep it until 2027-03-31. Detail: https://www.ownerrez.com/support/articles/costs-and-fees.
+        USD; no CAD list.'
+    - product: Smoobu
+      plan: Professional Flex (1 property)
+      price: 29
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per account, 1 property; each additional property +EUR 12/mo
+      source_url: https://www.smoobu.com/en/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: EUR 29/mo + 0.9% booking fee; Professional Prepaid EUR 35/mo (0% fee; EUR 31.50/mo yearly,
+        EUR 28 two-year); Teams Pro+ EUR 55/mo
+      note: 'All subscriptions billed in EUR; USD/GBP figures on the site are estimates, so EUR recorded as
+        published rather than converted. Support detail: https://support.smoobu.com/hc/en-us/articles/360003170680-How-much-does-Smoobu-cost-Plans-and-pricing-explained'
     pain_signals:
     - flags:
       - paraphrase

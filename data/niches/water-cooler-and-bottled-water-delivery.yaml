@@ -163,6 +163,36 @@ regions:
         delivery dealers; proxy not promoted'
     incumbent_software: Raute (Canada GST/HST/PST and QuickBooks Online Canada support stated on vendor
       page); Route Manager mentioned as a system dealers migrate from
+    incumbent_pricing:
+    - product: Raute
+      plan: Business (one plan, up to 25 drivers / 5,000 orders)
+      price: 99.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account/team (up to 25 drivers, 5,000 orders/mo)
+      source_url: https://www.raute.io/blog/water-delivery-software-canada/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$99.99/mo or US$999.90/yr, billed in US dollars in Canada; 7-day free trial, no card;
+        Enterprise by quote above limits
+      note: 'Vendor Canada page (Dec 2026): same plan as US, billed in USD, with GST/HST/PST line taxes, QuickBooks
+        Online Canada tax codes and CAD card charging via dealer''s own Stripe; screens in English, distances
+        in miles, data on US AWS servers.'
+    - product: Route Manager (Advantage Route)
+      plan: Route Manager 8 / Advantage cloud (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per licence/user/module (quote-based)
+      source_url: https://www.softforja.com/blog/best-route-planning-software-for-water-bottle-delivery/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; upgrade/licensing priced by routes, seats and modules
+      note: 'Aggregator Dec 2026: Advantage Route publishes no prices, licensing quote-based by office seats,
+        driver devices and modules. Named in CA incumbent text as a system dealers migrate from; no published
+        figure recorded.'
     pain_signals:
     - flags:
       - paraphrase

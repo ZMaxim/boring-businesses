@@ -186,6 +186,95 @@ regions:
         small landlords self-managing are not separated, proxy not promoted to count'
     incumbent_software: Yardi Breeze Premier/Voyager, Buildium, DoorLoop, Mi Property Portal, Building
       Stack, SingleKey
+    incumbent_pricing:
+    - product: Yardi Breeze Premier/Voyager
+      plan: Breeze Residential (Premier residential)
+      price: 1
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per unit
+      source_url: https://www.softforja.com/blog/best-property-management-software-canada/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $1/unit/mo with $100/mo minimum on annual agreement; Breeze Premier $1/unit/mo bundled
+        with screening+renters insurance ($2 unbundled) with $400/mo minimum; commercial $2/unit, $200 minimum
+      note: 'Canada terms: pricing in CAD, $1/unit with $100 minimum; Voyager enterprise quote-based. US Premier minimum not used.'
+    - product: Buildium
+      plan: Essential (1-20 units)
+      price: 65
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account by unit band
+      source_url: https://findlandlordsoftware.com/guides/buildium-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$65/mo billed monthly for 1-20 units ($702/yr prepaid annual, 10% saving); $84/mo for
+        21-40 units; Essential not sold above 40 units; excl. tax, onboarding and payment fees
+      note: Aggregator reading vendor pricing page/calculator 2026-12-28. Growth from $202/mo, Premium from
+        $420/mo, rising with unit count. Vendor page does not name currency; recorded USD as read by Canadian
+        comparisons (Mi Property Portal comparison treats Buildium as USD). Incoming EFT $2.35/payment on
+        Essential.
+    - product: DoorLoop
+      plan: One to Multiply (invite-only)
+      price: 2.5
+      price_high: 5
+      currency: USD
+      period: month
+      unit: per unit
+      source_url: https://landlordsoftware.ca/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Yearly billing: One $2.50/unit/mo (minimum $199/mo; $1.50/unit above 100), Connect $4.00
+        (minimum $299/mo), Multiply $5.00 (minimum $399/mo); monthly billing $3.00/$4.80/$6.00 per unit with
+        higher minimums; excl. sales tax'
+      note: 'Third-party page reading vendor pricing: from $2.50 per unit/mo. Currency USD in vendor pricing page structured price data (''Price: 2.50 USD''); visible text prints bare $, no CAD pricing found. Small portfolios pay monthly minimum.'
+    - product: Mi Property Portal
+      plan: Basic (lowest paid; Free to 25 units)
+      price: 24.99
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per account plus per-unit charge
+      source_url: https://www.mipropertyportal.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$24.99/mo + CA$0.99/unit/mo; no long-term contract; online rent collection fees extra
+      note: 'Vendor Canada pricing page in CAD: Free $0 to 25 units, Basic CA$24.99+CA$0.99/unit, Essential
+        CA$69.99+CA$1.39/unit, Premium CA$89+CA$1.89/unit.'
+    - product: Building Stack
+      plan: Core Platform (to 25 spaces; Online Payments free)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by spaces band
+      source_url: https://rentsera.com/blog/cloud-based-property-management-software-canada
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: $25/mo Core to 25 spaces; $125/mo for 26-125 spaces; 1-year contract on all plans; Online
+        Payments $0/mo
+      note: 'Aggregator reading vendor pricing page Nov 2026: Marketing/Communication $65/mo to 25 spaces
+        ($315 at 26-125), Full Stack $99 ($499). Canadian vendor; page does not name currency, so currency
+        left null. Published figure $25/month with currency unresolved for Canada (Canadian vendor pricing
+        page names no currency in English or French per Rentsera read: ''Core $25... Full Stack $99... page
+        names no currency, so confirm that the quote is in Canadian dollars'' / ''Confirm currency on your
+        ); recorded unknown, figure not used.'
+    - product: SingleKey
+      plan: Single bureau tenant screening report
+      price: 29.99
+      price_high: null
+      currency: CAD
+      period: one-time
+      unit: per report
+      source_url: https://www.singlekey.com/en-ca/tenant-report/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$29.99/report, no sign-up or subscription fee; dual bureau report CA$44.99/report; landlord
+        or applicant can pay
+      note: Vendor Canadian page; Canadian guides read the figures as CAD plus tax. Screening/rent-collection
+        toolkit, not a full property-management system; rent collection free for first 3 tenants reported.
     pain_signals:
     - flags:
       - paraphrase

@@ -175,6 +175,63 @@ regions:
       source_url: https://canadianstorageinfo.ca/data/economic-impact/canada/
       label: estimate
     incumbent_software: SiteLink, storEDGE (Storable), QuickBooks/Sage alongside
+    incumbent_pricing:
+    - product: SiteLink
+      plan: SiteLink (starting figure; bundle quoted)
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per facility (starting figure)
+      source_url: https://www.storable.com/products/sitelink
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From US$50/mo list; final bundle quoted per facility, units and features/modules
+      note: Vendor product page lists a US$50/mo starting figure; third-party listings describe it as per-feature
+        pricing, with real entry bundles reported ~US$150+/mo and typical US$150-500/facility. No CAD list;
+        Canada is a supported country.
+    - product: storEDGE (Storable Edge)
+      plan: Storable Edge (starting figure; bundle quoted)
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per facility (starting figure)
+      source_url: https://www.storable.com/products/edge/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From US$50/mo list, billed monthly, support included; final bundle quoted by features
+        and facility size
+      note: 'Formerly storEDGE. Vendor page lists US$50/mo starting figure (Capterra Canada: US$50 per feature/month,
+        Canada supported); third-party entry figures US$129-150+/mo. No CAD list.'
+    - product: QuickBooks Online
+      plan: Lite (1 user)
+      price: 20
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per company file, 1 user
+      source_url: https://quickbooks.intuit.com/ca/pricing/?cid=businesswars
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$20/mo before GST/HST; no accountant access on Lite
+      note: Canadian list in CAD. EasyStart CA$30 (1 user + accountant access), Essentials CA$70 (3 users),
+        Plus CA$110 (5), Advanced CA$220 (25). 90%-off-6-months promo excluded. Announced increases 2027-03-04
+        (EasyStart $32, Essentials $80, Plus $130, Advanced $255; Lite unchanged).
+    - product: Sage
+      plan: Sage Accounting Start (1 user)
+      price: 23
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per company, 1 user
+      source_url: https://www.sage.com/en-ca/size/small-business/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$23/mo plus tax; Standard CA$50 (unlimited users), Plus CA$72
+      note: 'Canadian list in CAD. Sage 50 (named in incumbent string) is pricier: Sage 50 Cloud Pro CA$142.25/mo
+        (1 user, 1-year minimum; CA$1,576/yr), Premium from CA$199.58 (2 users), Quantum from CA$734.92 (5
+        users); Sage 50 Desktop Pro CA$82.67/mo (CA$916/yr). Sage 50 pricing: https://www.sage.com/en-ca/products/sage-50/pricing/'
     pain_signals:
     - flags:
       - paraphrase

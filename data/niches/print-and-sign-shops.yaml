@@ -182,6 +182,21 @@ regions:
         in Canada 5,058 businesses in 2026 (NAICS 32311CA, commercial printing incl. screen/quick printing).'
     incumbent_software: shopVOX listed on Capterra Canada for print/sign shops (Canadian user base not
       verified on opened page)
+    incumbent_pricing:
+    - product: shopVOX
+      plan: Express to PRO
+      price: 109
+      price_high: 249
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://shopvox.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; extra full user $29/mo Express / $49 PRO; PRO onboarding from $499; add-ons extra
+      note: 'Vendor pricing page, all pricing in USD: Express $109/mo + $29/user/mo, PRO $249/mo + $49/user/mo.
+        North American accounts not using shopVOX Pay pay $138/$308/mo per Dec 2026 aggregator reading vendor
+        page; no CAD list found.'
     pain_signals:
     - flags:
       - paraphrase

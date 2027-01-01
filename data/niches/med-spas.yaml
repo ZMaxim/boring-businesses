@@ -178,6 +178,64 @@ regions:
       source_url: https://betterbusinesses.ca/blog/medical-spa-aesthetics-clinic-marketing-canada
       label: estimate
     incumbent_software: Jane App, Fresha, Vagaro, Aesthetic Record
+    incumbent_pricing:
+    - product: Jane App
+      plan: Balance to Thrive
+      price: 59
+      price_high: 99
+      currency: CAD
+      period: month
+      unit: per clinic, includes 1 practitioner
+      source_url: https://jane.app/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; extra full-time practitioner CAD $35 (Practice)/$40 (Thrive), part-time
+        half; Insurance Billing +$20/mo
+      note: 'Vendor Canadian pricing page in CAD: Balance $59 (1 practitioner, 20 appointments/mo), Practice
+        $79, Thrive $99/mo, each including first practitioner.'
+    - product: Fresha
+      plan: Team to Independent (Enterprise custom)
+      price: 19.95
+      price_high: 29.95
+      currency: CAD
+      period: month
+      unit: 'per bookable team member (Independent: 1 person)'
+      source_url: https://komn.ca/blog/fresha-pricing-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; 20% one-time new-client marketplace fee (min CAD $6); card processing
+        2.29%+20c in person, 2.79%+20c online
+      note: 'Aggregator reading vendor Canadian pricing page Dec 27, 2026: Independent CA$29.95/mo for one
+        bookable person, Team CA$19.95/mo per bookable team member, Enterprise custom for 20+ members.'
+    - product: Vagaro
+      plan: Standard (Multi-Location custom)
+      price: 35
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per business, 1 calendar included
+      source_url: https://www.vagaro.com/en-ca/pro/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Monthly; extra calendars extra (vendor page: add up to 7 calendars for $10 each); card
+        processing extra; can drop to $0/mo with enough Vagaro Merchant Services volume'
+      note: 'Vendor Canada pricing page: Standard $35/mo (structured data 35.00 CAD), Multi-Location custom.
+        Canadian guides reading vendor/help pages Oct-Dec 2026 conflict on extra calendars ($15 each capped
+        at $125 total vs $10 each on current pricing page), so no price_high recorded.'
+    - product: Aesthetic Record
+      plan: Essentials to Accelerator (Enterprise quote)
+      price: 15
+      price_high: 19
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.nuwaysmd.com/pro/aesthetic-record-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus $399 one-time startup/onboarding; add-ons (e-prescribing, AI charting, AR
+        Pay) extra
+      note: 'Aggregator reading vendor pricing Dec 11, 2026: Essentials $15, Accelerator $19 per user/mo, Enterprise quoted. Currency USD per vendor terms: fees and charges are in U.S. dollars unless otherwise indicated.'
+
     pain_signals:
     - flags:
       - paraphrase

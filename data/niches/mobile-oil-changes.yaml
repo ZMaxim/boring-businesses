@@ -165,6 +165,64 @@ regions:
         3,630 Oil Change & Other Automotive Maintenance businesses, a broader proxy dominated by fixed
         shops/chains (largest Great Canadian Oil Change), not mobile-only operators'
     incumbent_software: "Jobber, Vetta Automotive, AutoLeap, Shopmonkey"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Vetta Automotive
+      plan: Starter to Pro
+      price: 99
+      price_high: 199
+      currency: CAD
+      period: month
+      unit: per shop, unlimited users
+      source_url: https://auto.vettatech.ca/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month to month plus tax; no setup fee/contract; texts 300/mo Starter, 1,500 Pro, then
+        3c each
+      note: 'Vendor site (Canadian vendor): Starter $99 CAD/mo, Pro $199 CAD/mo, unlimited users, prices plus
+        tax.'
+    - product: AutoLeap
+      plan: Essentials to Elite (Enterprise custom)
+      price: 219
+      price_high: 489
+      currency: CAD
+      period: month
+      unit: per shop, user caps by plan
+      source_url: https://autoleap.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing (monthly billing CAD $239/$419/$539); one-time setup fee quoted, amount
+        not published
+      note: 'Vendor pricing page with USD/CAD switch: Canadian shops CAD $219 Essentials, $379 Pro, $489 Elite/mo
+        billed annually (range $219-$539 depending on plan/billing). US list $179-$409 annual USD.'
+    - product: Shopmonkey
+      plan: Basic to Genius (Multi-Shop custom)
+      price: 215
+      price_high: 449
+      currency: USD
+      period: month
+      unit: per shop, 3-5 users included by plan
+      source_url: https://slotora.io/auto-detailing-software-canada/compare/shopmonkey-alternative-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing (monthly billing $239/$399/$499); extra user $20/mo; $500 one-time data
+        migration fee
+      note: 'Aggregator reading vendor pricing Oct 31, 2026: Basic $215, Clever $359, Genius $449/mo billed annually. Currency USD in vendor pricing page structured data (215.00 to 499.00 USD); visible text prints bare $.'
+
     pain_signals:
     - flags:
       - no-operator-complaint

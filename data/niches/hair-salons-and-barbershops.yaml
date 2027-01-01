@@ -183,6 +183,36 @@ regions:
         alone; proxy not promoted'
     incumbent_software: Square Appointments and Fresha with Canadian pricing/pages compared for Canadian
       salons (2026); other Canada-priced tools were in search results but not verified on opened pages
+    incumbent_pricing:
+    - product: Square Appointments
+      plan: Free to Premium
+      price: 0
+      price_high: 85
+      currency: CAD
+      period: month
+      unit: per location (Free single location)
+      source_url: https://www.northoffice.ca/best-online-booking-software-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly: Free $0, Plus $35, Premium $85 CAD per location; processing 2.5% in-person credit,
+        0.75% + 7c Interac debit, 2.8% + 30c online'
+      note: Aggregator reading Square's Canadian appointments pricing page Sep 2026 lists CAD $0/$35/$85 per
+        location with Interac rates; staff are not charged per person.
+    - product: Fresha
+      plan: Independent / Team (Enterprise custom)
+      price: 19.95
+      price_high: 29.95
+      currency: CAD
+      period: month
+      unit: per bookable team member (Team); Independent is one person
+      source_url: https://komn.ca/blog/fresha-pricing-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly CAD before tax: Independent CA$29.95 for one person, Team CA$19.95 per bookable
+        member; Enterprise (>20) custom; new marketplace client fee 20% of first visit, CA$6 minimum'
+      note: 'Aggregator reading Fresha''s pricing page as shown to Canadian visitors Dec 27 2026: CA$29.95
+        Independent / CA$19.95 per member, plus card processing and marketplace new-client fees. Price range
+        here spans the per-member and solo rates, not a single plan''s tiers.'
     pain_signals:
     - flags:
       - paraphrase

@@ -211,6 +211,20 @@ regions:
       label: unlabeled
     incumbent_software: PointClickCare (reported deployed in 2,600 homes in Canada, extensive in Ontario,
       Alberta and BC)
+    incumbent_pricing:
+    - product: PointClickCare
+      plan: Custom (by beds/census, modules, care setting)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per bed (quote-based)
+      source_url: https://www.enzo.health/resource/pointclickcare-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; no price list or per-bed rate published; multi-year contracts reported
+      note: Reported deployed in 2,600 homes in Canada (extensive in Ontario, Alberta, BC). Third-party estimates
+        conflict (US$35-75/bed/mo; US$18-30/unit/mo; US$500-2,000/mo small facilities) and are not recorded.
     pain_signals:
     - flags:
       - paraphrase

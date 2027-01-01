@@ -181,6 +181,90 @@ regions:
       source_url: https://ised-isde.canada.ca/app/ixb/cis/summary-sommaire/5412
       label: verified
     incumbent_software: QuickBooks Online/Desktop, Xero, Sage (incl. Sage 50), TaxCycle, ProFile, Taxprep
+    incumbent_pricing:
+    - product: QuickBooks Online
+      plan: EasyStart (1 user + accountant access)
+      price: 30
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per company file, 1 user plus accountant
+      source_url: https://quickbooks.intuit.com/ca/pricing/?cid=businesswars
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$30/mo before GST/HST; Lite CA$20 (1 user, no accountant access), Essentials CA$70 (3
+        users), Plus CA$110 (5), Advanced CA$220 (25)
+      note: Canadian list in CAD; EasyStart recorded as the lowest tier usable by a firm (Lite excludes accountant
+        access). QuickBooks Desktop also named in incumbent string. 90%-off-6-months promo excluded. Announced
+        increases 2027-03-04 (EasyStart $32, Essentials $80, Plus $130, Advanced $255; Lite unchanged).
+    - product: Xero
+      plan: Starter
+      price: 25
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per organisation, unlimited users (20 invoices / 5 bills)
+      source_url: https://www.xero.com/ca/pricing-plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$25/mo excl. tax; Standard CA$60, Premium CA$80
+      note: Canadian list in CAD. 90%-off-3-months promo excluded; regular list recorded.
+    - product: Sage
+      plan: Sage Accounting Start (1 user)
+      price: 23
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per company, 1 user
+      source_url: https://www.sage.com/en-ca/size/small-business/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$23/mo plus tax; Standard CA$50 (unlimited users), Plus CA$72
+      note: 'Canadian list in CAD. Sage 50 (named in incumbent string) is pricier: Sage 50 Cloud Pro CA$142.25/mo
+        (1 user, 1-year minimum; CA$1,576/yr), Premium from CA$199.58 (2 users), Quantum from CA$734.92 (5
+        users); Sage 50 Desktop Pro CA$82.67/mo (CA$916/yr). Sage 50 pricing: https://www.sage.com/en-ca/products/sage-50/pricing/'
+    - product: TaxCycle
+      plan: TaxCycle T1 2026 (1 user)
+      price: 618
+      price_high: null
+      currency: CAD
+      period: year
+      unit: per user, calendar-year licence
+      source_url: https://taxcycle.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$618/yr for 1 user before tax; additional users CA$238 each; Quebec TP1 add-on CA$198
+      note: Canadian list in CAD, licensed per calendar year (2026 release licensed through 2027-12-31). T2
+        CA$1,102 (+CA$248/user), T3 CA$532, slip modules CA$268 each, Tax Basics bundle CA$1,680, Complete
+        Tax Suite CA$2,800, Suite+TaxFolder CA$3,102 (1 user).
+    - product: ProFile
+      plan: 20 T1 Returns (1 licence, 2026)
+      price: 360
+      price_high: null
+      currency: CAD
+      period: year
+      unit: per licence
+      source_url: http://profile.intuit.ca/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$360 for 20 T1 returns; full T1 CA$725, T1/TP1 CA$930, T2/CO-17 CA$1,190, T3 CA$535,
+        FX CA$525, T1&T2 bundle CA$1,915, Federal Suite CA$2,935, Quebec Suite CA$3,392; OnePay per return
+        T1/TP1 CA$62, T2 CA$395
+      note: Canadian 2026 one-licence prices in CAD; lowest licence recorded (full unlimited T1 is CA$725).
+    - product: Taxprep (CCH iFirm Taxprep)
+      plan: T1 Essentials (from)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per package, unlimited returns
+      source_url: https://go.wolterskluwer.ca/taxprep-personal-request/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; vendor site routes Taxprep pricing to a request form
+      note: 'Aggregator reading of Wolters Kluwer''s Canadian eStore listed T1 from $790 (T2 from $1,409,
+        T1+T2 from $2,073) with no billing period or currency printed, so CAD/annual cannot be recorded;
+        vendor site says request pricing. Figure not used.'
     pain_signals:
     - flags:
       - paraphrase

@@ -171,6 +171,49 @@ regions:
         under 10 employees; year not stated on opened page and excludes non-employer/club-only sites not
         classified as marinas, so not a census of all docks/boat-storage sites'
     incumbent_software: Dockwa (Canada expansion/CAD support evidenced), DockMaster, Storable Marine
+    incumbent_pricing:
+    - product: Dockwa
+      plan: Transient to Point of Sale modules
+      price: 169
+      price_high: 249
+      currency: USD
+      period: month
+      unit: per module
+      source_url: https://toolradar.com/tools/dockwa
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing, excl. tax; modules bought separately; Leads free
+      note: 'Aggregator reading vendor pricing Dec 2026: Transient $169, Captains & Contracts $180, Spaces/Storage
+        $180, Fuel $199, Point of Sale $249/mo. Add-ons Integrations $84, Dry Stack $99, Insights $139/mo
+        excluded from core range; Telescope quoted. Dockwa processes payments in Canada/CAD for boaters, but
+        module list prices are published in USD; no CAD list found.'
+    - product: DockMaster
+      plan: Marina ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per marina
+      source_url: https://frontagestudios.com/best/marina-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by marina size/modules
+      note: Vendor does not publish price; checked against vendor site Dec 2026, quote per marina. Directories
+        list USD $165/mo per user/feature, which conflicts with quote-only positioning and is not recorded
+        as a list price.
+    - product: Storable Marine
+      plan: Molo (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per marina
+      source_url: https://frontagestudios.com/best/marina-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based by business size; demo request
+      note: Storable Marine prints no price for Molo; pages lead to a demo request (checked Dec 2026). Directory
+        listings report from USD $299/mo for up to 100 spaces, not a vendor list price and not recorded.
     pain_signals:
     - flags:
       - paraphrase

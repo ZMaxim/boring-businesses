@@ -171,6 +171,49 @@ regions:
         businesses in Canada in 2026, which fabricate coverings and distribute to retailers/contract outfitters,
         not installers.'
     incumbent_software: "Jobber, Housecall Pro, ServiceTitan (general field-service platforms serving Canada)"
+    incumbent_pricing:
+    - product: Jobber
+      plan: Core (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$29/mo prepaid annually; US$39/mo on 1-year commitment billed monthly; US$49/mo no commitment;
+        extra users US$29/mo each; excl. sales tax
+      note: Vendor Canadian pricing page bills in USD; no CAD price list published. Connect US$99/mo annual
+        (US$139 monthly), Grow US$149 (US$199), 1 user included. Dec 2026 promo (Core US$22 first year) excluded;
+        regular list recorded.
+    - product: Housecall Pro
+      plan: Basic (1 user)
+      price: 59
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.housecallpro.com/pricing/?hcp_industry=landscaping-and-lawn
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$59/mo billed annually; US$79/mo billed monthly; excl. sales tax
+      note: USD pricing; no official CAD price list. Essentials US$149/mo annual (US$189 monthly, 5 users),
+        Max US$299 (US$329, 8 users, +US$35/extra user). 50%-off-3-months promo excluded.
+    - product: ServiceTitan
+      plan: Custom (per managed technician)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per technician (quote-based)
+      source_url: https://alpenglowai.com/blog/servicetitan-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation reported US$5,000-50,000
+      note: No published price list. Vendor ROI calculator models US$199/US$249/US$299 per managed tech/mo
+        under old package names with a not-a-quote disclaimer; third-party estimates US$245-500/tech/mo conflict
+        and are not recorded.
     pain_signals:
     - flags:
       - no-operator-complaint

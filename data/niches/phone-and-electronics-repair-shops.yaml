@@ -187,6 +187,35 @@ regions:
       label: verified
     incumbent_software: RepairDesk (states customers in Canada), ToolboxPOS (CAD-priced for Canadian phone/repair
       stores)
+    incumbent_pricing:
+    - product: RepairDesk
+      plan: Essential to Growth (Advanced quote)
+      price: 79
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per store, 5-8 users by plan
+      source_url: https://openrepairpos.com/blog/repairdesk-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Essential $79 billed annually / $99 quarterly; Growth $119 annually / $149 quarterly;
+        add-ons extra
+      note: 'Aggregator reading vendor pricing page Dec 15, 2026: Essential $79-$99, Growth $119-$149 per
+        store/mo by billing, Advanced custom quote. Canadian guides read the figures as USD; no CAD list found.'
+    - product: ToolboxPOS
+      plan: Yearly to Monthly
+      price: 50
+      price_high: 60
+      currency: CAD
+      period: month
+      unit: per store, unlimited users
+      source_url: https://toolboxpos.ca/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly $60 CAD billed monthly; yearly $50 CAD/mo billed $600/year; before tax; chains
+        custom
+      note: 'Vendor pricing page: Canadian stores billed in CAD, $60/mo per store monthly or $50/mo on yearly
+        billing; US stores $39.99 USD/mo.'
     pain_signals:
     - flags:
       - paraphrase

@@ -181,6 +181,54 @@ regions:
         includes all waste collection, not just dumpster/junk, so not promoted'
     incumbent_software: E-Trip (CAD-priced roll-off/waste dispatch); Jobber (Canadian field-service software
       listing junk removal); Dumpster Controls (states USA and Canada availability)
+    incumbent_pricing:
+    - product: E-Trip
+      plan: Core modules (Dispatch / Scheduling / Fleet)
+      price: 250
+      price_high: 750
+      currency: CAD
+      period: month
+      unit: per module, plus per truck and per user
+      source_url: https://www.e-trip.ca/industries/waste-management
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$250/mo per module (3 modules CA$750) + CA$10/truck/mo + CA$10/user/mo; month-to-month,
+        no long-term contract
+      note: Vendor waste/roll-off page pricing calculator, all prices CAD. Note vendor FAQ elsewhere says
+        custom quote and one FAQ line says unlimited users, conflicting with calculator per-user charge —
+        confirm in quote.
+    - product: Jobber
+      plan: Core (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$29/mo prepaid annually; US$39/mo on 1-year commitment billed monthly; US$49/mo no commitment;
+        extra users US$29/mo each; excl. sales tax
+      note: Vendor Canadian pricing page bills in USD; no CAD price list published. Connect US$99/mo annual
+        (US$139 monthly), Grow US$149 (US$199), 1 user included. Dec 2026 promo (Core US$22 first year) excluded;
+        regular list recorded.
+    - product: Dumpster Controls
+      plan: Free to Pro Elite
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company, unlimited orders/trucks/users
+      source_url: https://dumpstercontrols.io/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Free plan $0; Pro Elite $169/mo or $99/mo billed yearly ($1,188 upfront); Canada card
+        cost Stripe Canada 2.9%+C$0.30 plus 0.5%+C$2.00/transaction
+      note: 'Vendor pricing page: software free in Canada too, Canada card fees in CAD on own Stripe account.
+        Pro Elite $ figure is not currency-labelled for Canada, so currency null. Published figure $0-169/month
+        with currency unresolved for Canada (Vendor Pricing and Billing terms: ''Prices are in US dollars
+        unless noted; accounts in Canada see CAD prices in the app before they pay'' and Pro Elite terms:
+        ''Accounts in Canada are charged in CAD at the price shown at ch); recorded unknown, figure not used.'
     pain_signals:
     - flags:
       - paraphrase

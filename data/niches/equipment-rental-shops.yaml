@@ -182,6 +182,86 @@ regions:
         a different broader proxy not promoted into count)'
     incumbent_software: Latner Software, Texada Software, Renterra, Wynne Systems, InTempo Software, Point
       of Rental Software (listed for Canadian equipment-rental operators)
+    incumbent_pricing:
+    - product: Latner Software
+      plan: Standard User (starting price)
+      price: 150
+      price_high: null
+      currency: AUD
+      period: month
+      unit: per user
+      source_url: https://www.capterra.com/p/10038439/Latner-Software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per user; free trial
+      note: Capterra lists A$150/user/month (Australian vendor, updated Dec 2026). No CAD/USD list found;
+        recorded as published AUD, not converted.
+    - product: Texada Software
+      plan: Rental/dealer platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by configuration (quote-based)
+      source_url: https://zenrenthub.com/software/equipment/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; implementation/migration/training extra
+      note: Aggregators reading vendor pages Dec 2026 list Texada as custom quote by product configuration;
+        no published price.
+    - product: Renterra
+      plan: Starter (free) to Pro
+      price: 0
+      price_high: 10000
+      currency: USD
+      period: year
+      unit: per location, unlimited users
+      source_url: https://zenrenthub.com/software/construction/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Starter free up to 20 rental items; Core $6,000/yr/location (21-300 items); Pro $10,000/yr/location
+        unlimited inventory
+      note: 'Aggregator checked Dec 15 2026, prices USD unless shown: free Starter, Core $6,000/yr, Pro $10,000/yr
+        per location. No CAD list found.'
+    - product: Wynne Systems (RentalMan)
+      plan: RentalMan ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account, enterprise (quote-based)
+      source_url: https://www.cysoro.com/blog/best-equipment-rental-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; enterprise implementation extra
+      note: Vendor publishes no prices; RentalMan quote-only for large multi-branch fleets (aggregator checked
+        vendor pages Dec 2026).
+    - product: InTempo Software
+      plan: Core / Enterprise (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by locations/fleet/modules (quote-based)
+      source_url: https://www.cysoro.com/blog/best-equipment-rental-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; demo-led
+      note: InTempo does not publish prices; quote based on locations, fleet size and products (aggregator
+        checked Dec 2026).
+    - product: Point of Rental Software
+      plan: Essentials / Elite (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by locations/users/modules (quote-based)
+      source_url: https://www.cysoro.com/blog/best-equipment-rental-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after demo; at least 2 users included per vendor
+      note: Point of Rental publishes no price list; quoted per operation after demo (aggregator checked vendor
+        pages Dec 2026).
     pain_signals:
     - flags:
       - paraphrase

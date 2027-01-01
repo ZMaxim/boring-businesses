@@ -174,6 +174,50 @@ regions:
       label: unlabeled
     incumbent_software: Square for Restaurants, Toast and Clover evidenced for Canadian food trucks/mobile
       food vendors
+    incumbent_pricing:
+    - product: Square for Restaurants
+      plan: Free to Plus (Premium custom)
+      price: 0
+      price_high: 60
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://squareup.com/ca/en/point-of-sale/restaurants/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus $60/mo per location + $40/mo per added POS device; processing 2.5% credit, 0.75%+7c
+        Interac debit
+      note: 'Vendor Canadian pricing page: Free $0/mo, Plus $60/mo, Premium custom (>$250k/yr processing).
+        Page prints $ with Interac rates on the /ca/en site; recorded CAD.'
+    - product: Toast
+      plan: Starter to Essentials (Custom quote)
+      price: 120
+      price_high: 220
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://pos.toasttab.com/ca/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly; upfront hardware/implementation and quoted flat-rate processing extra
+      note: Vendor Canadian pricing page prints CA$120/mo Starter (starting at) and CA$220/mo Essentials,
+        Custom by quote; card rate not published in Canada.
+    - product: Clover
+      plan: Counter Service Restaurant to Restaurant Growth (one dealer)
+      price: 49.95
+      price_high: 89.95
+      currency: CAD
+      period: month
+      unit: per location
+      source_url: https://paydaddy.ca/clover-pos-canada-review/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly software via dealer/bank; hardware and processing extra; vendor Canada page is
+        quote-only
+      note: 'Clover publishes no Canadian prices (custom quote; each seller sets its own). Figures are one
+        Fiserv Canada agent''s published list read Dec 30, 2026: Counter Service Restaurant $49.95, Restaurant
+        Growth $89.95/mo CAD before tax; another reseller lists Table Service at $79.95. Not a vendor list
+        price.'
     pain_signals:
     - flags:
       - paraphrase

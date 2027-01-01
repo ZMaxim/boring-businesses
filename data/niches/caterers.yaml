@@ -181,6 +181,22 @@ regions:
         food for events including on-premise, off-premise and pick-up/drop-off catering'
     incumbent_software: Caterease listed as available in Canada; Tripleseat/Gather and other event/catering
       tools are marketed to caterers, but Canada-specific adoption was not evidenced
+    incumbent_pricing:
+    - product: Caterease
+      plan: Express to Professional
+      price: 99
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per account (1 user included)
+      source_url: https://events.honeycomb.ai/compare/caterease
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed annually; extra users $28/mo each; one-time launch fee $200/user; modules/integrations
+        $25/mo each
+      note: 'Aggregator-sourced from vendor pricing page (checked Dec 2026): Express $99, Standard $149, Professional
+        $199/mo billed annually, USD as published; no CAD list price found. Tripleseat/Gather named in the
+        incumbent string only as marketed to caterers with Canada adoption not evidenced, so excluded.'
     pain_signals:
     - flags:
       - paraphrase

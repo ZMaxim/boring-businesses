@@ -183,6 +183,77 @@ regions:
         census.'
     incumbent_software: LMN, Jobber, Housecall Pro, Service Autopilot, Yardbook (marketed/evidenced for
       Canadian landscaping and lawn-care operators)
+    incumbent_pricing:
+    - product: LMN
+      plan: Starter to Professional (Enterprise quote)
+      price: 297
+      price_high: 648
+      currency: USD
+      period: month
+      unit: per account, licence bundle (Starter 1 office/lead + 5 crew; Pro 3 + 15)
+      source_url: https://tightercrew.com/software/landscaping/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed monthly after one-time onboarding fee (amount not published); extra licences for
+        a fee; vendor page states 'Price in USD', no CAD list
+      note: 'Aggregator reading vendor plans page Nov 2026: Starter $297/mo, Professional $648/mo USD, Enterprise
+        quote from 100 users. One Dec 2026 aggregator reports Professional $598 + $847 implementation, conflicting,
+        so Nov vendor reading kept and flagged.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: Housecall Pro
+      plan: Basic to MAX
+      price: 59
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.housecallpro.com/pricing-revamp/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; monthly $79/$189/$329; MAX extra users $35/mo
+      note: Basic $59 (1 user), Essentials $149 (5), MAX $299/mo (8) billed annually; pricing can vary by
+        industry. No CAD list price found; USD as published.
+    - product: Service Autopilot
+      plan: Startup to Pro Plus (Elite quote)
+      price: 49
+      price_high: 499
+      currency: USD
+      period: month
+      unit: per company
+      source_url: https://fieldpricecheck.com/software/service-autopilot/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual subscription rates plus unpublished sign-up fee
+      note: 'Aggregator reading vendor pricing page Dec 2026: Startup $49 to Pro Plus $499/mo on annual rates,
+        Elite quote. No CAD list price found; USD as published.'
+    - product: Yardbook
+      plan: Starter / Business
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: per account
+      source_url: https://tightercrew.com/software/lawn-care/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Paid-tier price not verified in this run
+      note: Aggregator reports Yardbook Starter is free (Nov 2026), but paid Business-tier price/currency
+        was not verified before web search rate-limited (429) in this run, so nulls rather than an invented
+        figure. Needs recheck.
     pain_signals:
     - flags:
       - paraphrase

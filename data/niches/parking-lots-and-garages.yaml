@@ -184,6 +184,106 @@ regions:
         not facility/space count'
     incumbent_software: PayByPhone, HonkMobile, Hangtag (Impark), Indigo, ZipBy, ParkPlus, EasyPark (evidenced
       in BC/Canada parking use)
+    incumbent_pricing:
+    - product: PayByPhone
+      plan: Parking operator service (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://parkgraph.com/alternatives/paybyphone-alternative
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Contact-form/quote-based owner fee, not published; driver service/notification fees vary
+        by location
+      note: 'Aggregator checking vendor terms Dec 25, 2026: PayByPhone offers service to private lots/cities
+        but does not publish its owner fee; owners start with a contact form. Driver-side service fees (often
+        under $0.50) are not operator software pricing.'
+    - product: HonkMobile
+      plan: HONK parking platform (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://parkgraph.com/alternatives/honk-alternative
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Transaction and card-processing fees set in order form, not published; payouts net of
+        fees
+      note: 'Aggregator checking HONK Canadian terms Dec 25, 2026: HONK does not publish an owner fee; transaction/processing
+        fees are in the order form. PayByPhone completed purchase of HONK Nov 17, 2026.'
+    - product: Hangtag (Impark)
+      plan: Impark parking app/management (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://www.bitsandbonds.ca/post/bc-parking-apps-failure
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published standard owner/management fee; driver convenience fee reported similar to
+        PayByPhone's
+      note: 'Canadian parking-app roundup: Impark uses Hangtag and Hangtag charges drivers a convenience fee;
+        no operator software list price published. Impark management charge is likewise not published (checked
+        Dec 2026), so no price recorded.'
+    - product: Indigo
+      plan: Park Indigo parking operations/app (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://www.bitsandbonds.ca/post/bc-parking-apps-failure
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published operator software price; parking rates set per facility
+      note: Canadian parking-app roundup lists Indigo among BC parking apps/operators expanding into more
+        lots; it is an operator/app, not a published-price SaaS for lot owners, and no list price was found.
+    - product: ZipBy
+      plan: Parking payment app (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://www.bitsandbonds.ca/post/bc-parking-apps-failure
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published operator price found; driver pays posted rate/fees by location
+      note: Canadian parking-app roundup lists ZipBy among BC parking apps chosen by operators; no published
+        operator software fee found, so recorded as unknown rather than estimating driver fees.
+    - product: ParkPlus
+      plan: Calgary ParkPlus/MyParking system (municipal)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per municipal operator
+      source_url: https://parkappshub.com/apps/parkplus-calgary/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No commercial list price; free driver app, pay-per-session rates plus transaction fee
+        set by Calgary Parking Authority
+      note: 'Aggregator review Aug 2026: ParkPlus/MyParking is Calgary Parking Authority''s municipal system,
+        free app with per-session parking and a small transaction fee; coverage is Calgary only and no operator
+        software licence price is published.'
+    - product: EasyPark
+      plan: EasyPark (Vancouver operator) (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/location
+      source_url: https://www.bitsandbonds.ca/post/bc-parking-apps-failure
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published Canadian operator software price; City of Vancouver-owned operator in BC
+        context
+      note: 'Canadian roundup: EasyPark in BC is owned by the City of Vancouver (distinct from European EasyPark
+        Business SaaS pricing in EUR/SEK, not recorded here). No Canadian operator list price published.'
     pain_signals:
     - flags:
       - paraphrase

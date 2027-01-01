@@ -181,6 +181,48 @@ regions:
         — IBISWorld Canada counted 20,861 Physical Therapists businesses in 2026 (NAICS 62134CA, physiotherapy
         only), and multidisciplinary clinics would double-count, so no count is promoted'
     incumbent_software: Jane, Cliniko, ChiroTouch
+    incumbent_pricing:
+    - product: Jane
+      plan: Balance to Thrive
+      price: 59
+      price_high: 99
+      currency: CAD
+      period: month
+      unit: per clinic, includes 1 practitioner
+      source_url: https://jane.app/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly before tax; extra full-time practitioner CAD $35 (Practice)/$40 (Thrive), part-time
+        half; Insurance Billing +$20/mo
+      note: 'Vendor pricing page in CAD: Balance $59 (1 practitioner, 20 appointments/mo), Practice $79, Thrive
+        $99/mo, each including first practitioner.'
+    - product: Cliniko
+      plan: 1 practitioner to 26-200 practitioners
+      price: 49
+      price_high: 399
+      currency: CAD
+      period: month
+      unit: per clinic, by practitioner band
+      source_url: https://www.ledgerlogic.ca/tools/clinic-management/jane-app-vs-cliniko
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; annual billing one month free; SMS 15c each
+      note: 'Aggregator reading vendor pricing Oct-Dec 2026: Cliniko shows Canadian visitors CAD prices by
+        band - $49/mo for 1 practitioner, $99 for 2-5, $149 for 6-8, $199 for 9-12, $299 for 13-25, $399 for
+        26-200, every feature included.'
+    - product: ChiroTouch
+      plan: Launch (new practices) to Scale
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice, flat rate
+      source_url: https://www.g2.com/products/chirotouch/reviews
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly; add-ons (insurance billing, texting) extra; exact price confirmed in quote
+      note: 'Aggregator Dec 2026: vendor pricing page shows Start/Grow/Scale with no dollar amounts (quote-only); Capterra lists $139-$529/mo and vendor advertises Launch from $99/mo, but currency is not labelled in the source, so price unknown.'
+
     pain_signals:
     - flags:
       - paraphrase

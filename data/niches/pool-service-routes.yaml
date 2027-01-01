@@ -187,6 +187,61 @@ regions:
         in Canada in December 2026, including installers/service/retail-adjacent firms, not route operators.'
     incumbent_software: Skimmer, Pool Brain, Jobber, PoolPros (Skimmer markets include Canada; PoolPros
       has a Canadian pool-service page)
+    incumbent_pricing:
+    - product: Skimmer
+      plan: Getting Started to Scaling Up (Enterprise custom)
+      price: 1
+      price_high: 2
+      currency: USD
+      period: month
+      unit: per serviced location, unlimited techs/admins
+      source_url: https://fieldservicelab.com/skimmer-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly minimums $49 (Getting Started) / $98 (Scaling Up), each including 49 locations;
+        add-ons extra
+      note: 'Aggregator reading vendor pricing Dec 9, 2026: Getting Started $1/serviced location/mo from $49, Scaling Up $2 from $98. Currency USD in vendor pricing page structured data (''Price: 49.00 USD''); visible text prints bare $.'
+    - product: Pool Brain
+      plan: All features (single plan)
+      price: 115
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account with 1 field technician, unlimited office users
+      source_url: https://intercom.help/quoteiq/en/articles/17679115-best-crm-for-pool-service-businesses-in-2026
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: $50/mo base plus $65/mo per active field technician; free setup
+      note: 'Aggregator reading vendor pricing Dec 30, 2026: $50/mo base plus $65/mo per active field tech ($115 at 1 tech). Currency USD per vendor terms: payments made in United States dollars.'
+    - product: Jobber
+      plan: Core (1 user) to Plus (15 users)
+      price: 29
+      price_high: 529
+      currency: USD
+      period: month
+      unit: per account, included users vary by plan
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing; USD excl. tax; extra user $29/mo; Canadian accounts billed in USD, no
+        CAD list price
+      note: 'Vendor pricing: Core $29, Connect $99, Grow $149, Plus from $399/mo (5 users), Plus 10 users
+        $449, 15 users $529/mo, annual billing. Canadian pricing page lists USD only (checked Dec 2026 by
+        Canadian guides).'
+    - product: PoolPros
+      plan: Free to Team
+      price: 0
+      price_high: 159
+      currency: USD
+      period: month
+      unit: per account, Team up to 7 technician logins
+      source_url: https://www.poolproscrm.com/pool-service-crm-canada
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free up to 15 customers; Premium $47/mo flat solo; Team $159/mo flat
+      note: 'Vendor Canadian page: free for first 15 customers, $47/mo flat after; vendor small-teams page:
+        Team $159/mo for up to 7 tech logins, unlimited office staff. Vendor UK page labels Premium US$47/mo;
+        no CAD list found, recorded USD.'
     pain_signals:
     - flags:
       - paraphrase

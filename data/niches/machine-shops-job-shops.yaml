@@ -178,6 +178,33 @@ regions:
       text: 'IBISWorld Canada 2026: 3,976 businesses in Machine Shop Services in Canada (NAICS 33271CA),
         including custom and repair machine shops'
     incumbent_software: ProShop ERP, JobBOSS²
+    incumbent_pricing:
+    - product: ProShop ERP
+      plan: ERP/MES/QMS (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: per user
+      source_url: https://productionplanning.ai/blog/proshop-erp-pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only, per user; implementation extra
+      note: Vendor pricing page shows no dollar amounts, pricing by users and standard/government version.
+        Third-party estimates not used.
+    - product: JobBOSS²
+      plan: Cloud ERP (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: per user
+      source_url: https://www.edutrion.com/blog/best-job-shop-management-software
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only, per user; implementation extra
+      note: ECI does not publish JobBOSS² prices. Third-party benchmarks (~$85-$150/user/mo) are not vendor
+        prices, so not used.
     pain_signals:
     - flags:
       - paraphrase

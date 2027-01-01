@@ -222,6 +222,22 @@ regions:
         motor vehicle glass.
     incumbent_software: Auto Glass CRM (marketed for US & Canada multi-shop use; vendor page only, Canadian
       installed base not evidenced)
+    incumbent_pricing:
+    - product: Auto Glass CRM
+      plan: Starter (1 shop, 5 users) to Scale (10 shops, 50 users)
+      price: 79
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per account, shops/users vary by plan
+      source_url: https://www.autoglass-crm.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed monthly; annual billing priced as 10 months for 12; extra seat $5/mo, extra shop
+        $30/mo
+      note: 'Vendor pricing page: Starter $79, Professional $199 (3 shops, 15 users), Scale $399/mo, and
+        "All prices in USD"; US & Canada multi-shop. Not AutoGlassCRM/Everything AutoGlass
+        (autoglasscrm.com), a different product with Canada per-user pricing.'
     pain_signals:
     - flags:
       - paraphrase

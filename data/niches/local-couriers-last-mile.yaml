@@ -170,6 +170,20 @@ regions:
       source_url: https://deploi.ca/ecommerce/data/datasets/canada-courier-warehouse-software-business-counts-2026?size-industry=local-delivery
       label: unlabeled
     incumbent_software: Routific (Vancouver-based route optimization/delivery management serving couriers)
+    incumbent_pricing:
+    - product: Routific
+      plan: Route optimization/delivery management (unverified)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No price verified in this run
+      note: Vancouver-based vendor named in CA incumbent text; pricing/currency was not verified before web
+        search rate-limited (429) in this run, so nulls rather than an invented figure. Needs recheck.
     pain_signals:
     - flags:
       - paraphrase

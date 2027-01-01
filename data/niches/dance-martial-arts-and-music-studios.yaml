@@ -184,6 +184,76 @@ regions:
         art, drama, photography; sole operators excluded, year not stated on page), so it is not promoted
         to count'
     incumbent_software: Jackrabbit Dance, Studio Pro, The Studio Director, Amilia, Mindbody
+    incumbent_pricing:
+    - product: Jackrabbit Dance
+      plan: Standard, 0-100 to 3,001+ students (Plus branded app $93-$331)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per studio, by total student count at month-end
+      source_url: https://listopedia.io/company/jackrabbit-dance/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly by student band incl. inactive students; Plus adds branded app $93-$331/mo + $169
+        one-time setup; Enterprise $245/mo flat
+      note: 'Vendor pricing from $49/mo (Plus $93, Enterprise $245) prints $ with no currency named, and the subscription agreement names no currency; figure not recorded, price unknown.'
+    - product: Studio Pro
+      plan: Essentials to Elite
+      price: 49
+      price_high: 165
+      currency: USD
+      period: month
+      unit: per studio, unlimited students/classes
+      source_url: https://studiostackguide.com/studios/dance/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Flat monthly fee regardless of enrolment; transaction fees extra
+      note: 'Aggregator checking vendor pricing Dec 2026 (prices in USD): Studio Pro (formerly DanceStudio-Pro)
+        Essentials $49, Premier $79, Elite $165/mo, unlimited students and classes on every tier.'
+    - product: The Studio Director
+      plan: With its payments, 0-100 to 4,001-5,000 students (software-only $65-$329)
+      price: 39
+      price_high: 319
+      currency: USD
+      period: month
+      unit: per studio, by student-count band
+      source_url: https://coycoe.com/classes/guides/dance-studio-software-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; lower price requires processing payments through Studio Director (card fees extra),
+        software-only $65-$329/mo
+      note: 'Aggregator reading vendor pricing Nov-Dec 2026: $39/mo (0-100 students) to $319/mo (4,001-5,000)
+        with its payments, $65-$329/mo software-only; USD per dance-software price guides checking vendor
+        pages.'
+    - product: Amilia
+      plan: Standard to Advanced (Custom quote)
+      price: 99
+      price_high: 499
+      currency: CAD
+      period: month
+      unit: per organization, account/facility caps by plan
+      source_url: https://www.amilia.com/legal/master-service-agreement
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly plus 1% service fee per invoice and card processing 2.85%/2.75% + 30c; implementation
+        from $899 (Standard)/$2,999 (Advanced); Custom quote
+      note: 'Aggregator fetching vendor pricing Oct-Dec 2026: Standard $99/mo, Advanced $499/mo, Custom quote-only. Pricing page prints $ unlabelled; vendor terms make currency depend on contracting entity, CAD for the Canadian entity, so CAD recorded for Canada.'
+    - product: Mindbody
+      plan: Starter (from); Accelerate/Ultimate/Enterprise quote
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location, unlimited users
+      source_url: https://skejel.com/blog/mindbody-pricing-explained
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly per location; higher tiers quote-only; payment processing rate unpublished plus
+        fixed per-transaction fee
+      note: 'Aggregator reading vendor pricing page Dec 2026: Starter starting at $79 USD/month per location
+        in North America (incl. Canada, no CAD list); Accelerate, Ultimate and Enterprise show no price and
+        are quoted by sales.'
     pain_signals:
     - flags:
       - paraphrase

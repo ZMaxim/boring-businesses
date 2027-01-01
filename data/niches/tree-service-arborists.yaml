@@ -211,6 +211,64 @@ regions:
         landscaping-services businesses (NAICS 56173CA), including lawn, garden, planting and landscape
         construction, so much broader than tree service'
     incumbent_software: ArboStar, SingleOps, Arborgold, Jobber
+    incumbent_pricing:
+    - product: ArboStar
+      plan: Starter (1 office licence + 1 crew login)
+      price: 149
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, included licences as stated
+      source_url: https://arbostar.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$149/mo billed annually; US$199/mo billed monthly; extra office licence US$95/mo annual
+        (US$127 monthly), extra crew login US$20 (US$27)
+      note: Vendor pricing page in USD, new subscriptions only. Growing US$249/mo annual (US$332 monthly,
+        2 office + 3 crew logins); Enterprise quote/volume discounts. No CAD list found.
+    - product: SingleOps
+      plan: Essential
+      price: 200
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account; crew users free
+      source_url: https://landscapeestimating.com/blog/singleops-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$200/mo billed annually ($2,400/yr); US$220/mo billed monthly; extra office/sales user
+        US$50/mo annual (US$55 monthly)
+      note: 'Aggregator reading vendor (Granum) pricing page 2026-12-29, USD. Plus US$350/mo annual (US$385 monthly), Premier US$500 (US$550); extra office/sales users US$100-125 annual by tier; included office-user count and onboarding fee unpublished.'
+    - product: Arborgold
+      plan: Starter
+      price: 129
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, user licences extra
+      source_url: https://landscapeestimating.com/blog/arborgold-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: US$129/mo on annual payment; US$149/mo on monthly payment; annual contract (12-month minimum)
+        either way; office/mobile user licences priced on request
+      note: Aggregator reading vendor pricing page 2026-12-28, USD. Professional US$299/mo annual (US$343
+        monthly), Enterprise US$499 (US$573). Headline plan price excludes the required user licences, whose
+        price is not published.
+    - product: Jobber
+      plan: Core (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$29/mo prepaid annually; US$39/mo on 1-year commitment billed monthly; US$49/mo no commitment;
+        extra users US$29/mo each; excl. sales tax
+      note: Vendor Canadian pricing page bills in USD; no CAD price list published. Connect US$99/mo annual
+        (US$139 monthly), Grow US$149 (US$199), 1 user included. Dec 2026 promo (Core US$22 first year) excluded;
+        regular list recorded.
     pain_signals:
     - flags:
       - paraphrase

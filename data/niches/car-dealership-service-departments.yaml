@@ -245,6 +245,98 @@ regions:
       label: unlabeled
     incumbent_software: CDK Drive, Reynolds and Reynolds ERA-IGNITE, PBS Systems, Quorum XSellerator,
       SERTI (Quebec), Dealertrack DMS, DealerSocket
+    incumbent_pricing:
+    - product: CDK Drive
+      plan: Core DMS + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://www.serplark.com/blog/best-dealer-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by modules/rooftop
+      note: 'Aggregator (Nov 2026): CDK publishes no list prices. Reported figures (Modern Retail $1,995/rooftop/mo;
+        full stack $15,000-$30,000/mo) are third-party reports, not vendor prices, and are not used.'
+    - product: Reynolds and Reynolds ERA-IGNITE
+      plan: DMS + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://www.serplark.com/blog/best-dealer-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by modules/departments/term
+      note: 'Aggregator (Nov 2026): Reynolds publishes no prices. Reported $3,000-$15,000+/store/mo is third-party,
+        not a vendor list price, and is not used.'
+    - product: PBS Systems
+      plan: DMS (v10 APEX) + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://frontagestudios.com/best/car-dealer-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only
+      note: 'Aggregator checking vendor site Dec 2026: PBS publishes no software price; demo request only.
+        Calgary-based vendor serving Canadian franchise dealers.'
+    - product: Quorum XSellerator
+      plan: Quorum DMS/XSellerator + suite modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://dealersway.com/dms-canada
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; subscription/support plus implementation/training
+      note: 'Canadian buyer''s guide checking vendor site Sep 2026: published pricing: No. Exact rooftop pricing
+        is sales-quoted; a $1/mo aggregator listing is a placeholder and is not used.'
+    - product: SERTI
+      plan: SERTI DMS (Keyloop) + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://statpit.com/best/dealership-computer-systems/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; upfront fees reported by vendor, amount unpublished
+      note: 'Aggregator checked Dec 2026: no list prices on vendor website, demo/sales route. Quebec/Canadian
+        DMS; placeholder $1/mo aggregator listings are not used.'
+    - product: Dealertrack DMS
+      plan: Core DMS + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://www.dealervlo.com/blog/dealertrack-pricing-explained
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by modules; add-ons priced in quote
+      note: 'Aggregator reading vendor DMS pages Oct 2026: no published price or pricing page, demo/quote
+        only. Third-party reported ranges ($2,500-$8,000/mo) are not vendor prices and not used.'
+    - product: DealerSocket
+      plan: CRM/DMS + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership/rooftop
+      source_url: https://frontagestudios.com/best/car-dealer-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; contact sales
+      note: 'Aggregator checking vendor site Dec 2026: no figure published. A Canadian guide''s reported CA$1,500-$4,000/rooftop/mo
+        for a full bundle is third-party, not a vendor list price, and is not used.'
     pain_signals:
     - flags:
       - paraphrase

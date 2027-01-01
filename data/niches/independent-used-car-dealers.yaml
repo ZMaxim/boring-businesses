@@ -181,6 +181,92 @@ regions:
       label: unlabeled
     incumbent_software: ScaleDMS, Dealerpull, AutoBunny, VosDealer, Dealersway and Dealertrack DMS are
       marketed to Canadian independent/used dealers, with Ontario OMVIC forms in some products
+    incumbent_pricing:
+    - product: ScaleDMS
+      plan: Premium Package to Complete Package
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership (Premium up to 5 seats)
+      source_url: https://www.scaledms.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Billed monthly, 3-month initial commitment; no setup/cancellation fees; 60-day free trial
+      note: 'Vendor pricing page: Premium $299/mo, Complete $499/mo. Page states no currency (Canadian vendor,
+        OMVIC forms); stale structured data on vendor site says 299-399 USD, which conflicts, so currency
+        left null rather than guessed. Published figure $299-499/month with currency unresolved for Canada
+        (Vendor pricing page $299/$499 with no currency; vendor is Ontario-only (OMVIC forms, Ottawa) suggesting
+        CAD, but stale structured data on vendor site says 299 to 399 USD (range conflicts with current $499)
+        and terms only); recorded unknown, figure not used.'
+    - product: Dealerpull
+      plan: Small Dealer to Large Dealer
+      price: 99
+      price_high: 189
+      currency: CAD
+      period: month
+      unit: per dealership, user/vehicle/deal caps by tier
+      source_url: https://flectic.com/blog/dealership-crm-canada
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Billed monthly, taxes extra; no startup fee/long-term contract, 30-day cancellation; CRM
+        add-on CAD $19/mo
+      note: 'Aggregator reading vendor Canadian pricing Oct 2026: Small CAD 99 (1-2 users, <50 vehicles/deals),
+        Medium CAD 149 (up to 5 users), Large CAD 189/mo (up to 10 users); add-ons CRM $19, SMS $10, QuickBooks
+        $49/mo CAD.'
+    - product: AutoBunny
+      plan: Dealer Solutions (quote/demo)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per dealership
+      source_url: https://dealersip.com/alternatives/autobunny/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published pricing; free demo route
+      note: 'Aggregator reading vendor site Sep 2026: AutoBunny does not publish pricing; book a free demo.
+        A competitor table''s ''starting at $130/mo'' is unsourced and contradicted by its own text, so not
+        used.'
+    - product: VosDealer
+      plan: Essentials to Pro (Enterprise custom)
+      price: 129
+      price_high: 249
+      currency: CAD
+      period: month
+      unit: per rooftop
+      source_url: https://vosdealer.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Month-to-month or annual (annual = 10 months for 12); CAD plus taxes; no setup fees
+      note: 'Vendor pricing page: Essentials $129/mo, Pro $249/mo per rooftop, Enterprise custom; ''All prices
+        in CAD, per rooftop, plus applicable taxes.'''
+    - product: Dealersway
+      plan: Starter / Growth / Multi-store (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: per location
+      source_url: https://dealersway.com/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly or annual by package; quoted on demo call
+      note: 'Vendor pricing page publishes no prices: per-location pricing depends on locations/package, quoted
+        on demo call.'
+    - product: Dealertrack DMS
+      plan: Core DMS + modules (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: per dealership/rooftop
+      source_url: https://www.dealervlo.com/blog/dealertrack-pricing-explained
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only by modules; add-ons priced in quote
+      note: 'Aggregator reading vendor DMS pages Oct 2026: no published price or pricing page, demo/quote
+        only. Third-party reported ranges ($2,500-$8,000/mo) are not vendor prices and not used.'
     pain_signals:
     - flags:
       - paraphrase

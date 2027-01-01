@@ -185,6 +185,87 @@ regions:
         tools/equipment, with no party-rental count published on the opened page.'
     incumbent_software: Goodshuffle Pro (stated US/Canada), Booqable, Rentman, Alert Rental Software (stated
       US/Canada/Caribbean), Point of Rental, TapGoods
+    incumbent_pricing:
+    - product: Goodshuffle Pro
+      plan: Lite to Standard
+      price: 39
+      price_high: 99
+      currency: USD
+      period: month
+      unit: per account (Lite 1 user; Standard 2 users)
+      source_url: https://www.cysoro.com/blog/best-event-rental-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Lite $39/mo monthly only; Standard $99/mo billed annually ($139 monthly); extra full users
+        $39-$49/mo; website/QuickBooks add-ons extra
+      note: 'Aggregator reading vendor pricing Dec 2026, prices in USD: Lite $39/mo, Standard $99/mo annual
+        ($139 monthly). Stated US/Canada; no CAD list found.'
+    - product: Booqable
+      plan: Start to Scale (Custom from $349)
+      price: 29
+      price_high: 149
+      currency: USD
+      period: month
+      unit: per account, staff accounts by plan
+      source_url: https://booqable.com/uk/pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing (monthly $35/$87/$187); Custom from $349/mo; no booking commission
+      note: 'Aggregator reading vendor pricing Dec 2026: Start $29, Grow $69, Scale $149/mo billed annually. Vendor pricing comparison labels these USD/mo explicitly.'
+    - product: Rentman
+      plan: Rental bundle Standard to Pro (1 power user, platform included)
+      price: 63
+      price_high: 69
+      currency: USD
+      period: month
+      unit: per account incl. 1 power user + $39 platform fee
+      source_url: https://rentalbookingsoftware.com/rentman-pricing/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly; extra power users $24 (Standard)/$30 (Pro) per month; basic users free; Enterprise
+        quoted; EUR list also published (platform €39)
+      note: 'Aggregator reading vendor pricing Nov 17, 2026 in USD: Standard $63/mo and Pro $69/mo for one
+        power user including $39 platform fee. Vendor also lists EUR pricing; no CAD list found.'
+    - product: Alert Rental Software
+      plan: Starter Subscription to Subscription
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account (Starter 1 user/1 location; Subscription up to 4 users)
+      source_url: https://autosavo.com/blog/best-equipment-rental-fleet-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Plus $1,000 setup (Starter); extra user $50/mo, extra location $100/mo; perpetual licences
+        also sold
+      note: 'Vendor lists Starter $200/mo + $1,000 setup and Subscription $500/mo with bare $ and no currency wording found; price unknown.'
+    - product: Point of Rental
+      plan: Essentials / Elite (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by locations/users/modules (quote-based)
+      source_url: https://www.cysoro.com/blog/best-equipment-rental-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only after demo; at least 2 users included per vendor
+      note: Point of Rental publishes no price list; quoted per operation after demo (aggregator checked vendor
+        pages Dec 2026).
+    - product: TapGoods
+      plan: TapGoods PRO Launch to Scale (Enterprise quote)
+      price: 19
+      price_high: 99
+      currency: USD
+      period: month
+      unit: per full user (Scale 3-user minimum)
+      source_url: https://youreventkit.com/tools/tapgoods/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing (monthly $29/$69/$119 per user); one-year minimum after first 30 days;
+        partial users and processing extra
+      note: 'Aggregator reading vendor pricing Sep-Dec 2026: Launch US$19, Grow US$59, Scale US$99 per user/mo
+        billed yearly. CAD amounts on vendor page are estimates only, so USD recorded as published.'
     pain_signals:
     - flags:
       - paraphrase

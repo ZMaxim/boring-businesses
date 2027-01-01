@@ -183,6 +183,21 @@ regions:
       source_url: https://www150.statcan.gc.ca/n1/pub/96-325-x/2021001/article/00014-eng.htm
       label: verified
     incumbent_software: Local Line
+    incumbent_pricing:
+    - product: Local Line
+      plan: Core
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per farm/food hub account
+      source_url: https://www.furrowstack.com/blog/what-farm-direct-sales-software-costs
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: $87/mo billed annually ($1,044/yr); $109/mo billed monthly (12-month commitment on monthly
+        plans from 2027-01-01); subscriptions/CSA add-on $29/mo on Core
+      note: 'Vendor pages print $ without a published CAD amount; policy bills local currency where possible (USD otherwise) and one page says plans billed monthly in USD, so no CAD figure is recorded and price is unknown for Canada.'
+
     pain_signals:
     - flags:
       - paraphrase

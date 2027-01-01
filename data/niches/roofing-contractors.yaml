@@ -178,6 +178,75 @@ regions:
       text: 'IBISWorld Canada 2026: 8,604 roofing-contractor businesses (NAICS 23816CA), including siding,
         sheet-metal, skylight, flashing and roof-treatment work'
     incumbent_software: Roofr, JobNimbus, AccuLynx, Jobber, Housecall Pro
+    incumbent_pricing:
+    - product: Roofr
+      plan: Measure+ (lowest paid; Starter is free)
+      price: 95
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, unlimited users
+      source_url: https://roofr.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$95/mo billed yearly; US$109/mo billed monthly; measurement reports US$13 each on paid
+        plans (US$19 on free Starter), never included
+      note: USD even for Canadian customers. Measure+ 2-hour variant US$145/yr-billed (US$169 monthly); Essentials
+        US$209 (US$249), Scale US$299 (US$349).
+    - product: JobNimbus
+      plan: Essentials (up to 3 users) / Pro / Premium / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account by user band (quote-based)
+      source_url: https://contractortechguide.com/jobnimbus-pricing/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; no published price list
+      note: Vendor sells by quote (Essentials ≤3 users, Pro ≤10, Premium ≤19, Enterprise 20+). Third-party
+        estimates conflict (~US$225 base + US$25-75/user; solo ~US$250-350/mo) and are not recorded.
+    - product: AccuLynx
+      plan: Pro / Elite
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user (quote-based)
+      source_url: https://agencyrundown.com/compare/acculynx-pricing/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-only; monthly licence per user with agreed minimum
+      note: No published price list. Third-party per-user estimates conflict widely (US$55-85 older tiers;
+        US$60-120 Aug 2026) and are not recorded.
+    - product: Jobber
+      plan: Core (1 user)
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.getjobber.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$29/mo prepaid annually; US$39/mo on 1-year commitment billed monthly; US$49/mo no commitment;
+        extra users US$29/mo each; excl. sales tax
+      note: Vendor Canadian pricing page bills in USD; no CAD price list published. Connect US$99/mo annual
+        (US$139 monthly), Grow US$149 (US$199), 1 user included. Dec 2026 promo (Core US$22 first year) excluded;
+        regular list recorded.
+    - product: Housecall Pro
+      plan: Basic (1 user)
+      price: 59
+      price_high: null
+      currency: USD
+      period: month
+      unit: per account, 1 user included
+      source_url: https://www.housecallpro.com/pricing/?hcp_industry=landscaping-and-lawn
+      label: verified
+      checked: '2027-01-01'
+      billing_note: US$59/mo billed annually; US$79/mo billed monthly; excl. sales tax
+      note: USD pricing; no official CAD price list. Essentials US$149/mo annual (US$189 monthly, 5 users),
+        Max US$299 (US$329, 8 users, +US$35/extra user). 50%-off-3-months promo excluded.
     pain_signals:
     - flags:
       - paraphrase

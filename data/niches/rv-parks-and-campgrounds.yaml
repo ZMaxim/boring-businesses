@@ -185,6 +185,37 @@ regions:
         (business locations offering serviced/unserviced sites)'
     incumbent_software: Campspot (Canadian campground platform with CAD/Canadian tax support), Grondia
       (Canada campground/RV-park pages)
+    incumbent_pricing:
+    - product: Campspot
+      plan: Growth (guest-paid booking fee model)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per park / per online reservation (fee rate in order form)
+      source_url: https://software.campspot.com/customers/private-campgrounds/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No operator subscription price published; guest-paid booking fee on online reservations
+        (rate set in order form; one vendor page reports 3%); 10% commission on Campspot.com Marketplace bookings;
+        no setup fee or long-term contract
+      note: 'Canadian campground platform with CAD/Canadian tax support, but no published operator rate to
+        record: the booking-fee rate is order-form/quote-based. A small-parks package is reported at $100/mo
+        with ambiguous currency; not recorded.'
+    - product: Grondia
+      plan: Essentials
+      price: 339
+      price_high: null
+      currency: CAD
+      period: month
+      unit: per property
+      source_url: https://grondia.com/ca/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: CA$339/mo billed yearly + CA$850 one-time setup per property, plus GST/HST; quarterly
+        billing +15%; 12-month minimum; no booking commission
+      note: Vendor Canada pricing page in CAD. Professional CA$879/mo + CA$1,700 setup; Complete CA$2,190/mo
+        + CA$4,200; Enterprise custom.
     pain_signals:
     - flags:
       - paraphrase
