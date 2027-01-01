@@ -14,10 +14,10 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   (115 niches, 382 entries), Brazil pricing is in (117 niches, 343
   entries), Argentina pricing is in (103 niches, 245 entries), Germany
   pricing is in (112 niches, 362 entries), and Japan pricing is in this
-  pass, the last region: 105 niches gained structured pricing (66 with
-  at least one priced entry, 278 entries — 52 verified from the
+  pass, the last region: 105 niches gained structured pricing (64 with
+  at least one priced entry, 278 entries — 48 verified from the
   vendor's own pricing page, 66 unlabeled from
-  aggregators/comparisons, 160 quote-only recorded as unknown;
+  aggregators/comparisons, 164 quote-only recorded as unknown;
   currencies as published, mostly JPY, never converted). Quote-only
   ("contact sales") pricing is recorded as such, never guessed.
 

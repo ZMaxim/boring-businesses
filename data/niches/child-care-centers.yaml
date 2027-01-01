@@ -801,14 +801,15 @@ regions:
       for attendance, records, parent communication and billing
     incumbent_pricing:
     - product: CoDMON (コドモン)
-      plan: Basic (コドモンベーシック) by facility capacity
+      plan: null
       price: 3300
-      price_high: 8800
+      price_high: null
       currency: JPY
       period: month
       unit: per facility
       billing_note: Monthly, tax included; 3,300 for <=30 children, 5,500 for 31-60, 8,800 for 61-100; options
-        extra
+        extra Capacity tiers to ¥8,800 (61-100 children); 101+ adds ¥5,500 per additional 100 children, so
+        no ceiling.
       source_url: https://formosa.ooo/media/2026/12/24/%e3%82%b3%e3%83%89%e3%83%a2%e3%83%b3-%e4%bf%9d%e8%82%b2ict/
       label: unlabeled
       checked: '2027-01-01'
@@ -820,7 +821,7 @@ regions:
       price_high: null
       currency: JPY
       period: month
-      unit: per facility
+      unit: null
       billing_note: Monthly from, tax excluded; nap-check sensors optional
       source_url: https://article.aoibase.jp/articles/hoikuen-ai-agent-case
       label: unlabeled
