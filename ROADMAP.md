@@ -7,9 +7,10 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Buyer verification for Brazil, Argentina, Germany and Japan.**
-  The US pass verified who actually buys in 106 of 118 niches and Canada
-  in 38 of 122; the other regions get the same primary-source check.
+- **Buyer verification for Argentina, Germany and Japan.**
+  The US pass verified who actually buys in 106 of 118 niches, Canada
+  in 38 of 122 and Brazil in 19 of 122; the other regions
+  get the same primary-source check.
 
 ## Next
 
@@ -62,9 +63,10 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   verification file.
 - Operator counts for all six regions (how many businesses actually
   exist per niche, from primary registers where they exist).
-- US buyer verification (106/118 verified) and Canada buyer verification
-  (38/122 verified; every promoted source opened and audited, weak
-  snippet-based promotes demoted to estimate).
+- US buyer verification (106/118 verified), Canada buyer verification
+  (38/122 verified) and Brazil buyer verification (19/122 verified;
+  every promoted source opened and audited, weak snippet-based promotes
+  demoted to estimate).
 - Searchable site: <https://zmaxim.github.io/boring-businesses/>
 
 ## How to request something
