@@ -698,19 +698,19 @@ regions:
     incumbent_pricing:
     - product: Cammax for Linen (キャムマックス For LINEN)
       plan: From
-      price: 20000
+      price: null
       price_high: null
-      currency: JPY
-      period: month
+      currency: null
+      period: unknown
       unit: null
       billing_note: From-price; tax-excluded per aggregator (rendered 'tax-exempt'); initial fee also from
         ¥20,000
       source_url: https://akta.pro/company-profiles/0003v57/cam
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       note: 'Aggregator company profile opened: linen-supply vertical from ¥20,000/month, initial and monthly
         both ¥20,000+. No vendor pricing page surfaced in JP search, so unlabeled; verify tax treatment and
-        current figure with vendor.'
+        current figure with vendor. Price removed in critical audit: sole source AI-generated profile, uncorroborated.'
     pain_signals:
     - text: Linen supply faces severe labour shortage in hot, physical laundry work, severe enough that
         the sector was added to Japan's specified-skilled-worker programme.

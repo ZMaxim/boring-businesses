@@ -721,13 +721,13 @@ regions:
         PDF, not a vendor pricing page; figures unchanged.'
     - product: xarvio FIELD MANAGER
       plan: Per-crop plans (up to 2 ha)
-      price: 6600
-      price_high: 15400
+      price: 13200
+      price_high: null
       currency: JPY
       period: year
       unit: per crop up to 2 ha
-      billing_note: Tax incl. per aggregator; rice/soy/wheat/barley ¥13,200-15,400, other crops ¥6,600-8,800;
-        extra per-ha charges beyond 2 ha
+      billing_note: ¥13,200/year per crop up to 2 ha tax incl. for rice/soy/wheat/barley per cited page (2026-10-29);
+        +¥550-2,200/ha extra. Earlier wider range removed in audit as unsourced/stale.
       source_url: https://noukara.com/tools/products
       label: unlabeled
       checked: '2027-01-01'
@@ -738,7 +738,7 @@ regions:
       price_high: 2980
       currency: JPY
       period: month
-      unit: per organization
+      unit: null
       billing_note: Tax excl.; Standard ¥980 (100 fields), Basic ¥1,980 (200 fields), Pro ¥2,980 (unlimited
         fields)
       source_url: https://smartagri.jp/p/17043/

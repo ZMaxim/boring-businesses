@@ -779,7 +779,7 @@ regions:
       price_high: 25000
       currency: JPY
       period: month
-      unit: per warehouse/account
+      unit: null
       billing_note: Tax excluded; Lite 20000 up to 300 shipments/month, Standard 25000 up to 500 shipments/month;
         initial fee free; excess-shipment usage fees extra
       source_url: https://www.logiless.com/platforms/amazon/
@@ -807,9 +807,9 @@ regions:
       currency: JPY
       period: month
       unit: per account
-      billing_note: Cloud software usage fee; server usage extra at 3000/month per 1,000 shipment-detail lines
-        rounded up; implementation/customisation by estimate; handy-terminal option excluded; tax treatment
-        not stated in extracted table
+      billing_note: 'Cloud software usage fee; server usage extra at 3000/month per 1,000 shipment-detail
+        lines rounded up; implementation/customisation by estimate; handy-terminal option excluded; tax treatment
+        not stated in extracted table Tier boundary: ≤60,000 lines ¥150,000; >60,000-100,000 ¥220,000.'
       source_url: https://www.siscloud.jp/logistics-it-cloud/solution/slims/
       label: verified
       checked: '2027-01-01'

@@ -776,12 +776,13 @@ regions:
     - product: いい生活賃貸管理クラウド
       plan: Plan 500 example (500 units/sections, ~5GB)
       price: 20000
-      price_high: 40000
+      price_high: null
       currency: JPY
       period: month
       unit: per corporation
       billing_note: Tax treatment not stated in source; ¥20,000 dedicated-management type, ¥40,000 incl. rent
-        collection example; initial fee examples ¥300,000-500,000
+        collection example; initial fee examples ¥300,000-500,000 Figures are from-examples (¥20,000~/¥40,000~),
+        not a capped range.
       source_url: https://journal.bizocean.jp/corp07/g02/8060/
       label: unlabeled
       checked: '2027-01-01'
