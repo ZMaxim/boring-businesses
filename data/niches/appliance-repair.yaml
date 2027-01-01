@@ -356,6 +356,21 @@ regions:
       label: unknown
     incumbent_software: Gestbox, a Brazilian technical-assistance management system explicitly offered for
       assistência de eletrodomésticos (ordens de serviço, peças/estoque, histórico por equipamento, financeiro).
+    incumbent_pricing:
+    - product: Gestbox
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://gestbox.com.br/segmentos/assistencia-tecnica
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor segment page for appliance/technical assistance; no public plan prices found in searches
+        (site search for planos/preços returned none). Subscription described as composed of elements / pay
+        for what you use, so pricing appears quote/configured.
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Brazilian technical-assistance software marketing pitches appliance-repair
         firms still running work orders on paper or spreadsheets (ordens de serviço em papel ou planilhas),

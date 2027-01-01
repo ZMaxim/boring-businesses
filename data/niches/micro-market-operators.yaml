@@ -322,6 +322,37 @@ regions:
     incumbent_software: Operator/franchise platforms evidenced in Brazil include market4u's proprietary
       app, access, monitoring and replenishment system and InHouse Market's autonomous-market operation
       (mercado autônomo); these are mainly network platforms rather than neutral software sold to any operator.
+    incumbent_pricing:
+    - product: market4u
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://market4u.com.br/franquias-2026/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Franchise/network platform, not standalone software sold to any operator; franchise investment
+        not priced as software
+      note: Proprietary franchise platform (app, access, monitoring, replenishment). Vendor franchise page
+        quotes initial investment from R$80,000 including franchise fee and first-store implementation; excluded
+        as non-software investment, per incumbent text.
+    - product: InHouse Market
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://inhousemarket.com.br/blog/por-que-escolher-licenciadora-mercados-autonomos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Licensing/network platform, not standalone software; implementation investment and revenue-share
+        licensing not priced as software
+      note: Autonomous-market licensing network. Vendor blog cites implementation investment from about R$40,000
+        (licensing, structure, equipment) and monthly licensing up to 2% of revenue in the Elite programme;
+        excluded as non-software network economics, per incumbent text.
     pain_signals:
     - text: A market4u franchisee complained a corporate-condominium site sold by the franchisor for a lead
         fee plus fit-out costs was presented as billing from R$26000 but did not reach R$10000, making the

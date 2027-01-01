@@ -361,6 +361,40 @@ regions:
       direct-booking site, owner payouts (repasses a proprietários) and cleaning/maintenance operations;
       Hospedin is a Brazilian lodging PMS/channel manager (gestor de canais) used by smaller lodging/short-term
       operators, labelled adjacent lodging software.
+    incumbent_pricing:
+    - product: Stays (Stays.net)
+      plan: Host / Professional / Enterprise (quote)
+      price: 116
+      price_high: 220
+      currency: BRL
+      period: month
+      unit: per account, plus % per reservation (accommodation count drives plan)
+      source_url: https://stays.net/nova-precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Host R$116/month + 3% per reservation (shown 25% OFF); Professional R$220/month + 5%
+        per reservation; Enterprise on consultation; minimum contract 6 months; implementation fee applies
+        (FAQ: plans from R$115 + $875 implementation, currency as published)'
+      note: 'Vendor pricing page opened: Host R$116/mês +3%/reserva, Professional R$220/mês +5%/reserva, Enterprise
+        consulte. FAQ ''a partir de R$115'' differs by R$1 from the Host card and its $875 implementation
+        figure has ambiguous currency — recorded as published, not converted. Older vendor blog plan names/prices
+        superseded by this page and not used.'
+    - product: Hospedin
+      plan: PMS subscription (from)
+      price: 59.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per property, priced by number of UHs (units/rooms)
+      source_url: http://hospedin.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'PMS plans from R$59.90/month; PMS payment models: subscription (card, 1-year loyalty),
+        monthly (boleto/card), annual upfront (-10%); channel manager and booking engine sold separately,
+        monthly + one-time implementation fee, prices not published; 10-day free PMS trial'
+      note: 'Vendor homepage opened: ''planos a partir de R$59,90 por mês, para assinaturas do PMS'', priced
+        by UH count. Adjacent lodging PMS/channel manager in incumbent text; channel-manager/booking-engine
+        amounts unpublished, so entry price is PMS-only. Aggregator tier tables (Jade–Diamante) not recorded.'
     pain_signals:
     - text: A Brazilian short-term-rental manager (gestora de aluguel por temporada) warns that each unit's
         building must be checked before onboarding because condominium rules (convenção e atas do condomínio)

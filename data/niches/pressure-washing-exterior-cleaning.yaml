@@ -330,6 +330,35 @@ regions:
       maintenance segments) and Auvo (Brazilian field-service: scheduling, routes, service orders, contracts)
       could run crews but have no evidenced exterior-cleaning vertical. Sources: https://www.produttivo.com.br/quem-somos/
       ; https://www.editions-dp.com/pt/ranking-software-para-assistencia-tecnica'
+    incumbent_pricing:
+    - product: Produttivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.produttivo.com.br/quem-somos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price varies by functionalities, 15-day free trial
+      note: 'Vendor page opened: paid, price varies with the functionalities the company needs, 15-day free
+        trial; no figure published (competitor comparison 18/12/2026 likewise found no values on plans page).
+        Generic facilities/field-service software, labelled generic in incumbent text (pressure washing crews).'
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; proposal after demo
+      note: 'Vendor page: price depends on product (Auvo Service/OPS), technicians/users and modules; proposal
+        after demo, no figures published. Generic field-service software, labelled generic in incumbent text
+        (pressure washing crews).'
     pain_signals:
     - text: Finding a façade-washing crew fast via WhatsApp usually means informal providers without height-work
         training, equipment or documentation, leaving the contracting company exposed if someone is hurt.

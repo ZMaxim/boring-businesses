@@ -332,6 +332,50 @@ regions:
     incumbent_software: Easy Alert (Brazilian condominium maintenance-deadline platform tracking extinguisher
       recharge/inspection due dates and evidence, per its NBR 12962 guide) plus generic Brazilian field-service
       tools Field Control and Auvo for inspection crews, the latter labelled generic.
+    incumbent_pricing:
+    - product: Easy Alert
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://easyalert.com.br/assinar/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Condominium maintenance-deadline platform (extinguisher recharge/inspection due dates). Vendor
+        plans page prices by number of buildings via an on-page calculator/contact flow with no extractable
+        published figure; portfolios over 20 buildings are quoted by sales. Invisible structured-data range
+        on homepage not used.
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian field-service tool (inspection crews), not niche-specific. Vendor FAQ says price
+        varies by technician count and pushes a demo; aggregator figures conflict (R$295/user/month vs R$525/month
+        for 4 licences via Omie store), so no figure recorded.
+    - product: Auvo
+      plan: Auvo Service/OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian external-team/field-service tool (inspection crews), not niche-specific. Vendor
+        blog says price depends on users/technicians and modules, proposal after demo; hypothetical hourly
+        example on page is not Auvo pricing.
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Easy Alert''s 2026 Brazilian building-maintenance report, cited in
         its NBR 12962 guide, found extinguisher recharge had expired without record in 21.4% of 111 buildings,

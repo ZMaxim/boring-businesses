@@ -351,6 +351,72 @@ regions:
       boleto or card; Proesc and Diário Escola — school management systems stating nursery/creche (berçário)
       coverage; Sloop (Agenda Sloop) — digital agenda replacing the paper agenda in nursery and early-childhood
       classes.
+    incumbent_pricing:
+    - product: Agenda Edu
+      plan: Standard / Premium
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per school (by size)
+      source_url: https://agendaedu.com/planos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based; Premium adhesion = +20% over school's monthly value
+      note: 'Vendor plans page opened: no public price, talk to team. Payment transaction fees are separate
+        and not a software price.'
+    - product: ClassApp
+      plan: Básico / Padrão / Avançado
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per school
+      source_url: https://www.classapp.com.br/planos-e-precos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based ('Fale conosco' on all plans)
+      note: 'Vendor plans page opened: three plans, no values published. Aggregator figure R$245/feature not
+        used (unverified, unclear unit). ClassPay transaction fees excluded as non-software.'
+    - product: Proesc
+      plan: School management modules
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per institution / by size
+      source_url: https://proesc.com/blog/comprar-software-de-gestao-escolar/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based
+      note: No public pricing found on vendor site; Dec 2026 comparisons consistently report 'sob consulta'
+        by size/modules.
+    - product: Diário Escola
+      plan: School management supersystem
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per school / by size and modules
+      source_url: https://diarioescola.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based after demo
+      note: No public pricing page found; vendor site pushes free personalised demo and says confirm prices
+        with team.
+    - product: Sloop (Agenda Sloop)
+      plan: Digital agenda
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per enrolled child (reported)
+      source_url: https://sloop.com.br/artigos/software-gestao-escolar-educacao-infantil/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based
+      note: Vendor article gives only a generic market range (R$5-20+/student/month in Brazil), not Sloop's
+        own price; not used as a price.
     pain_signals:
     - text: 'Paraphrase (vendor guide citing a Linx/Sponte survey of about 4,000 Brazilian private education
         institutions): late tuition (inadimplência) was 20.36% in 2024, and under Law 9.870/1999 schools

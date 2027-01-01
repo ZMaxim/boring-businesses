@@ -331,6 +331,33 @@ regions:
     incumbent_software: Apol Auto (Brazilian system for auto-glass shops/vidraçarias with glass ordering,
       delivery checks and warranty records) and Hiper, a generic Brazilian management ERP marketed to automotive-glass
       companies.
+    incumbent_pricing:
+    - product: Apol Auto
+      plan: Tiered plans (basic yard/quotes to team/finance)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://auto.apoldesign.com.br/blog/vidracaria-oficina-funilaria-eletrica-o-que-muda
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor blog opened: describes tiered plans (''Veja os planos'') and 7-day free trial but publishes
+        no figures; no plan prices found in search.'
+    - product: Hiper
+      plan: Hiper Mini / Hiper Gestão
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://hiper.com.br/blog/sistema-pdv/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Generic ERP marketed to automotive glass. Comparisons report pricing 'sob consulta' via specialist
+        and no price on vendor site; vendor content references a planos page without published values found.
     pain_signals:
     - flags:
       - paraphrase

@@ -371,6 +371,70 @@ regions:
       furniture and pieces, inflatables); Festoque — inflatables, event furniture, decoration and tents;
       LocaFacil and Simplexo ERP — rental management covering party/event equipment with reservations, contracts,
       delivery/return and damage (avaria) control.
+    incumbent_pricing:
+    - product: Youloca
+      plan: Solo to Decoracao Rede
+      price: 49.9
+      price_high: 399.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://youloca.com.br/para-empresas
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free tier R$0; intermediate tiers reported R$89.90/R$149.90/R$279.90; no lock-in/setup;
+        modules from R$19.90/month extra
+      note: Vendor page price range R$49.90-R$399.90; AI credits prepaid extra excluded.
+    - product: Decora App
+      plan: Standard to Gold
+      price: 59.9
+      price_high: 179.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://decora.app.br
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly R$59.90/R$99.90/R$179.90; annual equivalents R$49.90/R$84.90/R$149.90; free tier
+        available
+      note: Expired Black November promo (to 30/11/2026) not used.
+    - product: Festoque
+      plan: quote via WhatsApp
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per rental business
+      source_url: https://www.locafacilsistema.com.br/blog/sistemas-para-locadora-de-equipamentos-comparativo
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Price not informed on site per comparison consulted 08/12/2026
+      note: Three plans, proposal-led; no published price.
+    - product: LocaFacil
+      plan: Start to Plus
+      price: 99.9
+      price_high: 199.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://www.locafacilsistema.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Start R$99.90, Plus R$199.90, Franquia quote-only; 15-day trial; no setup/lock-in; first-month
+        promo from R$59.94 excluded
+      note: NFS-e overage/additional documents extra on some plans.
+    - product: Simplexo ERP
+      plan: quote/demo only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      source_url: https://simplexo.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published plan price found
+      note: Modular generic ERP, specialist/demo-led.
     pain_signals:
     - text: 'Paraphrase: a Brazilian party-equipment rental operator recounts a speaker cabinet cracked
         during a birthday party and the client questioning the charge; without a signed contract, delivery

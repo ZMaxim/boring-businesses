@@ -334,6 +334,35 @@ regions:
     incumbent_software: 'No Brazil grease/hood-specific system was evidenced; generic field-service tools
       labelled generic here: Field Control (marketed in Brazil to desentupidoras for technician location,
       checklists and service orders) and Auvo (Brazilian external-team management).'
+    incumbent_pricing:
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian field-service tool (desentupidoras/field crews), not niche-specific. Vendor
+        FAQ says price varies by technician count and pushes a demo; aggregator figures conflict (R$295/user/month
+        vs R$525/month for 4 licences via Omie store), so no figure recorded.
+    - product: Auvo
+      plan: Auvo Service/OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian external-team/field-service tool (external teams), not niche-specific. Vendor
+        blog says price depends on users/technicians and modules, proposal after demo; hypothetical hourly
+        example on page is not Auvo pricing.
     pain_signals:
     - text: "Paraphrase (AGENERSA inspection report, Rio de Janeiro, inspection 2026-02-23 and report 2026-03-02, relaying the manager of Restaurante Maximus in Copacabana): the restaurant reported complete sewer blockage roughly every 15 days requiring an outsourced unclogging company; its grease trap was undersized versus the roughly 520-litre special grease trap required under NBR 8160 for its meal volume, and the regulator ordered notice to resize and clean it."
       urls:

@@ -302,6 +302,34 @@ regions:
       institutions and Saque e Pague''s ATM/Pix Saque network with retail cash-management tools. Generic
       banking/payment platforms (labelled generic) belong to banks and payment institutions, not small deployers.
       Sources: https://akta.pro/company-profiles/02mbnhg/banco24horas ; https://akta.pro/company-profiles/0023vte/saque-e-pague'
+    incumbent_pricing:
+    - product: Tecban / Banco24Horas
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://akta.pro/company-profiles/02mbnhg/banco24horas
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Proprietary network; no software price published
+      note: Proprietary ATM network, not software sold to independent deployers; no published software price.
+        Source is the profile cited in the BR incumbent text.
+    - product: Saque e Pague
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://akta.pro/company-profiles/0023vte/saque-e-pague
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Transaction/banking fees only; no software price published
+      note: Proprietary ATM/banking network, not deployer software. Profile figures (Aletha R$19.90/R$54.90
+        per month, Depósito Rápido R$3.60-15.50, MultiVarejo 0.60%) are banking/transaction fees, excluded
+        as non-software.
     pain_signals:
     - text: A retail host of a mini Banco24Horas terminal complained that withdrawal settlement credits
         (repasses de saques) were reversed/held, squeezing the store's cash commitments until Tecban regularised

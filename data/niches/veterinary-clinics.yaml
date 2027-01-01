@@ -275,6 +275,92 @@ regions:
     incumbent_software: SimplesVet and Vetus, Brazilian veterinary clinic/hospital management systems (agenda,
       prontuário, vacinas, estoque, financeiro, fiscal modules), with Loopvet, SuriVet, Prontuário Vetsmart
       and Nuvem Vet also evidenced in a December 2026 comparison of seven Brazilian veterinary systems.
+    incumbent_pricing:
+    - product: SimplesVet
+      plan: Clínica e Hospital (3 to unlimited users)
+      price: 359
+      price_high: 1099
+      currency: BRL
+      period: month
+      unit: per clinic (3/5/10/15/25/unlimited users)
+      source_url: https://simples.vet/precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 3 users R$359, 5 R$419, 10 R$479, 15 R$589, 25 R$879, unlimited R$1,099/month; internação
+        module +R$136/month, fiscal module +R$153/month; pet-shop plans (R$157/R$220) excluded as non-clinic
+      note: 'Vendor pricing page opened with full clinic/hospital user tiers. Niche-specific reading: clinic/hospital
+        tiers only (from R$359); the pet-grooming entry includes the R$157 pet-shop plan, so the two entries
+        deliberately differ.'
+    - product: Vetus
+      plan: Essencial / Avançado / Completo
+      price: 229.89
+      price_high: 287.39
+      currency: BRL
+      period: month
+      unit: per clinic, up to 2 users
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-clinica-veterinaria
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Essencial from R$229.89, Avançado R$252.89, Completo R$287.39/month; fiscal package +R$149.90;
+        annual ~20% less per aggregator; 3rd user by proposal
+      note: Aggregator/comparison figure read 22/12/2026 from vendor page; vendor pricing page not opened
+        with figures in this batch, so not verified.
+    - product: Loopvet
+      plan: START / PLUS / PRO / ULTRA
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per clinic by access count
+      source_url: https://www.loopvet.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No readable plan prices found; 15-day free trial, no setup fee; fiscal add-on R$97.90,
+        digital signature R$29.90 (add-ons, not plan price)
+      note: 'Vendor homepage opened: plans by access count (1/3/6/unlimited) but plan values did not render
+        in fetched text; structured price range R$97.90-R$497.90 is ambiguous (low end equals fiscal add-on)
+        and was not recorded.'
+    - product: SuriVet
+      plan: Clinic to Clinic + Hospitalization + Laboratory
+      price: 250
+      price_high: 450
+      currency: BRL
+      period: month
+      unit: per clinic (flat rate)
+      source_url: https://www.g2.com/pt/products/surivet/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Clinic from R$250/month, Clinic+Hospitalization+Laboratory from R$450/month; Pet Shop
+        from R$150 excluded as non-clinic
+      note: Aggregator (G2, prices stated as supplied by SuriVet, Nov 2026); no vendor pricing page with figures
+        found in Portuguese searches, so not verified.
+    - product: Prontuário Vetsmart
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://vetsmart.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Free prontuário entry; no published paid plan price found
+      note: 'Vendor page: ''Experimente o Prontuário Grátis'', free digital record; no paid tier price published
+        in searches (complaint-site figures conflict and were not used). Distinct US VetSmart.ai USD plans
+        excluded.'
+    - product: Nuvem Vet
+      plan: Plano Inicial / Plano + Fiscal (NFCe)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.nuvemvet.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No readable price found; 7 days free, no lock-in; NFSe/internação modules additional
+      note: 'Vendor homepage opened: price section lists plans (unlimited users) but values did not render
+        in fetched text and no figures found in searches.'
     pain_signals:
     - text: 'Paraphrase: a June 2026 CFMV/CRMVs national inspection of 1,127 Brazilian clinics and hospitals
         offering on-duty/emergency care (plantão) found irregularities in 21.9% of establishments and 82

@@ -301,6 +301,88 @@ regions:
       label: unlabeled
     incumbent_software: iCFC, CFC Produtivo, SysCFC, e-Condutor, CFCWEB and Techvision ERP for autoescolas/CFCs,
       plus AgendaInstrutor for autonomous instructors, evidenced in Portuguese for Brazilian driver training.
+    incumbent_pricing:
+    - product: iCFC
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://icfc.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Demo/contact only; no published price found
+      note: Vendor site promotes demo/contact; plan names (Inicial, Financeiro, Agendamento, Completo) appear
+        in older vendor content without prices.
+    - product: CFC Produtivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://meucfcprodutivo.com.br/nfe-produtivo/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published system subscription price found
+      note: Soul Systems product; app access requires a CFC using the system. Free app download is not the
+        CFC system price.
+    - product: SysCFC
+      plan: Autoescola to Grupos
+      price: 150
+      price_high: 600
+      currency: BRL
+      period: month
+      unit: company (1 empresa Autoescola; 3 empresas Grupos), unlimited users
+      source_url: https://syscfc.com.br/planos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly list price; WhatsApp add-on extra (aggregator reports +R$30 with 2 attendants);
+        Grupos+ (unlimited companies) unpriced on vendor page
+      note: 'Vendor pricing page: Autoescola R$150.00/mês, Grupos R$600.00/mês, Grupos+ shown without price.'
+    - product: e-Condutor
+      plan: Plano Mensal
+      price: 209.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: company, unlimited students/users/vehicles
+      source_url: https://econdutorcfc.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No joining fee; 30 days free. Annual option R$1,899.90/year reported by aggregator (cajunoar,
+        read 23/12/2026), not seen on vendor page
+      note: 'Vendor page: Plano Mensal R$209.90/mês, unlimited students/users/vehicles, apps included.'
+    - product: CFCWEB
+      plan: Essencial to VIP (Profissional R$449)
+      price: 279
+      price_high: 849
+      currency: BRL
+      period: month
+      unit: unit/company (Essencial 1 unidade, up to 4 active users; Profissional/VIP unlimited users)
+      source_url: https://cfcweb.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly list price; no setup fee on Essencial/Profissional
+      note: 'Vendor page: Essencial R$279/mês (1 unidade, até 4 usuários), Profissional R$449/mês, VIP R$849/mês.
+        Aggregator claimed unlimited users on Essencial; vendor page governs.'
+    - product: AgendaInstrutor
+      plan: Starter to WhatsApp Pro (Pro R$39.90)
+      price: 29.9
+      price_high: 99.9
+      currency: BRL
+      period: month
+      unit: '1 instructor included; extra instructors charged per head (aggregator: +R$10 Starter up to 3,
+        +R$20 other plans)'
+      source_url: https://www.agendainstrutor.app/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly list price for 1 instructor; 14 days free; free limited plan also exists; WhatsApp
+        message fees extra on WhatsApp Pro
+      note: 'Vendor page: Starter R$29.90/mês, Pro R$39.90/mês, WhatsApp Pro R$99.90/mês, each for 1 instructor.
+        For autonomous instructors/small autoescolas. Techvision ERP (7th named incumbent) omitted under ~6
+        cap: no Brazilian autoescola Techvision vendor/pricing page identified.'
     pain_signals:
     - flags:
       - paraphrase

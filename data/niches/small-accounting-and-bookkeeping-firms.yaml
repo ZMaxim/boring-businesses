@@ -355,6 +355,92 @@ regions:
     incumbent_software: 'Crowded Brazil-specific escritório contábil ERPs: Domínio (Thomson Reuters), Alterdata,
       Contmatic, Makro, Calima and Fortes, plus fiscal automation such as Jettax; generic ERP alone is insufficient
       for obrigações acessórias.'
+    incumbent_pricing:
+    - product: Domínio (Thomson Reuters)
+      plan: One / Pro / Max
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://cajunoar.com.br/blog/quanto-custa-o-dominio-sistemas
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price
+      note: 'Comparison read 26/12/2026 (aggregator/blog): Domínio One/Pro/Max have no price on site or in
+        catalogues; quote via form (state/city/user count). No aggregator figure exists to record, so unknown/null.'
+    - product: Alterdata
+      plan: Pack Community (free) / paid packs (quote)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-escritorio-de-contabilidade
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only for paid packs; free Pack Community reported
+      note: 'Comparison read 22/12/2026 (aggregator/blog): Alterdata Pack Community R$0 up to 3 clients/10
+        employees; paid Contábil packs quote-led with no published monthly figure. Free tier not recorded
+        as the product price, so unknown/null.'
+    - product: Contmatic (Contábil Phoenix)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-escritorio-de-contabilidade
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found
+      note: Comparison read 22/12/2026 (aggregator/blog) found no monthly price on Contmatic pages; vendor
+        sells via representative/demo. Simplifique ERP day-rate marketing is a different product (for businesses,
+        not escritórios) and was not used.
+    - product: Makro
+      plan: Light / Básico / Intermediário / Avançado (plus Gratuito)
+      price: 195
+      price_high: 595
+      currency: BRL
+      period: month
+      unit: per firm, 1 licence included (Light 6 companies, Básico 12, Intermediário 25, Avançado unlimited)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-escritorio-de-contabilidade
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Light R$195, Básico R$295, Intermediário R$395, Avançado R$595/month; Gratuito R$0 (3
+        companies/10 employees); extra licence R$60/month (R$90 Avançado)
+      note: 'Aggregator/comparison figure, not read on vendor pricing page: comparison read vendor pages 22/12/2026
+        and re-read 26/12/2026 with consistent values; vendor blog confirms plan names/free tier but publishes
+        no amounts in search results.'
+    - product: Calima
+      plan: Lite / Pro (plus Free; Enterprise quote)
+      price: 299
+      price_high: 399
+      currency: BRL
+      period: month
+      unit: per firm, 1 user (Lite up to 10 companies, Pro up to 50)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-escritorio-de-contabilidade
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Lite from R$299, Pro from R$399/month; Free R$0 (1 company); Enterprise on proposal; more
+        users via Enterprise
+      note: 'Aggregator/comparison figure, not read on vendor pricing page: comparison read vendor pages 22/12/2026
+        and re-read 26/12/2026 with consistent values; vendor terms confirm Free/Lite/Pro plan names and that
+        prices sit on the official site/platform at contracting.'
+    - product: Fortes (Total Contador)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.fortestecnologia.com.br/solucoes/fortes-fiscal/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found
+      note: Vendor solution pages (Contábil/Fiscal/Pessoal etc.) publish no prices; consultative/quote selling
+        via sales centre and representatives in Portuguese searches. Free academic version is for partner
+        institutions, not escritório pricing.
     pain_signals:
     - text: 'Brazilian accounting-risk coverage paraphrased: fixed monthly deadlines multiply with each
         client, so a small failure rate in filings such as DCTFWeb/eSocial or a wrong system parameterization

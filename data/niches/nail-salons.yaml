@@ -332,6 +332,71 @@ regions:
       and Avec/Trinks salon systems cover agenda, commissions, checkout and stock; manicure/esmalteria agenda
       tools include Gendo, Reservehora and Le Agenda. Sources: https://negocios.trinks.com/solucoes/o-essencial-para-o-seu-sucesso/
       ; https://www.gendo.app/br/blog/gestao-para-esmalteria-o-que-muda-quando-a-agenda-cresce ; https://reservehora.com.br/blog/agenda-para-manicure/'
+    incumbent_pricing:
+    - product: Trinks
+      plan: 1-2 profissionais (annual/monthly)
+      price: 76
+      price_high: 110
+      currency: BRL
+      period: month
+      unit: per business, 1-2 professionals
+      source_url: https://negocios.trinks.com/planos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$76/month annual-plan equivalent; R$110/month monthly plan; 3+ professionals quote-only;
+        add-ons extra
+      note: Vendor page showed both figures for 1-2 professionals; larger teams sob consulta.
+    - product: Avec
+      plan: quote/demo only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business
+      source_url: https://negocios.avec.app/controle-financeiro-para-salao-de-beleza-avec
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published plan price found; values by consultation
+      note: Salon system covering agenda/commissions/checkout; quote-only.
+    - product: Gendo
+      plan: 1 to 3-6 professionals
+      price: 49.98
+      price_high: 178.43
+      currency: BRL
+      period: month
+      unit: per business by professional count
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-salao-de-beleza
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Aggregator monthly: R$49.98 (1), R$99.86 (1-2), R$178.43 (3-6); 7+ quote-only; annual
+        totals R$479/R$839/R$1,499'
+      note: Aggregator prices read 22/12/2026. Vendor page showed expired Christmas annual promo (to 31/12),
+        not used as regular pricing.
+    - product: Reservehora
+      plan: Pro to Equipe
+      price: 29.9
+      price_high: 49.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://reservehora.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Pro R$29.90 (1 professional); Equipe R$49.90 (up to 5, +R$5/extra); free plan R$0; annual
+        2 months free; 14-day trial
+      note: Free tier excluded from paid range.
+    - product: Le Agenda
+      plan: Inicial
+      price: 19.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, up to 5 services
+      source_url: https://leagenda.com.br/artigos/agenda-para-manicure
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 7-day trial, no card; higher-plan prices not on opened page
+      note: Starting price only; Essencial/Profissional prices unpublished on opened vendor article.
     pain_signals:
     - text: A manicure's agenda mixes 30-minute services with gel extensions lasting over two hours while
         loyal clients return every one to three weeks and maintenance must happen on schedule, so WhatsApp

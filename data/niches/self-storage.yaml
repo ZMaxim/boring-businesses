@@ -323,6 +323,37 @@ regions:
       WhatsApp booking, contracts, Pix monthly fees (mensalidades) and occupancy, and Fragasoft SELFSTORAGE
       for box occupancy maps (mapa de ocupação dos boxes) and Pix billing; access-control hardware (controle
       de acesso) and generic ERP/accounting are labelled generic/adjacent.
+    incumbent_pricing:
+    - product: GuardaBox
+      plan: Start / Pro / Business / Enterprise
+      price: 497
+      price_high: 3497
+      currency: BRL
+      period: month
+      unit: per company (Start up to 5 users; Pro 10; Business 20; Enterprise 30)
+      source_url: https://techamericano.com.br/en/platforms/guardabox/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Start R$497, Pro R$897, Business R$2,497, Enterprise R$3,497/month; one-time activation
+        R$499 (Start/Pro), R$1,497 (Business), R$2,497 (Enterprise); fixed monthly fee invoiced after activation,
+        prices in BRL
+      note: 'Vendor page opened: public BRL prices as listed; >30 users custom proposal; migration/complex
+        integrations quoted separately. Access-control hardware excluded (non-software, vendor states it does
+        not open turnstiles/locks).'
+    - product: Fragasoft SELFSTORAGE
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/selfstorage
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; demo with team, no free trial
+      note: 'Vendor product page opened: SELFSTORAGE costs R$120/month per company (box occupancy map, Pix
+        billing); does not control gates/locks.'
     pain_signals:
     - text: A Curitiba self-storage operator and ASBRASS regional representative said in 2022 that the lack
         of specific regulation and of a commercial land-use classification for the self-storage CNAE (uso

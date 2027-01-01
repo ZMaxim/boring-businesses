@@ -306,6 +306,32 @@ regions:
       companies (medical regulation/regulação médica, fleet and GPS tracking, contracts and billing); AmbuHelp
       — platform/marketplace connecting hospitals, health plans and home-care firms to homologated ambulance
       companies for removal requests and quotes (not operator back-office software).
+    incumbent_pricing:
+    - product: MEDSAVE
+      plan: quote/demo only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      source_url: https://medsave.online/o-sistema/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published software price found
+      note: Management system for emergency/removal companies; contact/demo-led.
+    - product: AmbuHelp
+      plan: quote only / marketplace
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per organisation
+      source_url: https://ambuhelp.com.br/blog/gestao-de-remocoes-como-organizar-a-operacao-das-operadoras-de-saude-2026-w52
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published operator software price found
+      note: Marketplace/connection platform, not operator back-office software; removal-service prices/fees
+        excluded as non-software.
     pain_signals:
     - text: 'Paraphrase (vendor): AmbuHelp, a patient-removal request platform, says removal requests from
         hospitals and health plans often arrive unstructured across channels with no single auditable record,

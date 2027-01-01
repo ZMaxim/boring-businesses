@@ -321,6 +321,47 @@ regions:
     incumbent_software: Brazilian niche tools evidenced in search include Plataforma CERA and RTM Limp Gestão
       for higienização de estofados (orçamentos, agenda de visitas, financeiro, histórico e retorno do cliente),
       plus Gestão Clean for sofá/tapete cleaning firms.
+    incumbent_pricing:
+    - product: Plataforma CERA
+      plan: CERA Light to CERA Turbo
+      price: 149.9
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://plataformacera.com.br/sistema-insulfilm-ppf/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual plan: 12x R$99.77/month (Light) to 12x R$199.73/month (Turbo); free account to
+        start'
+      note: 'Vendor page opened: Light R$149.90/month, Turbo R$299/month, with lower annual-plan monthly equivalents
+        in FAQ.'
+    - product: RTM Limp Gestão
+      plan: Plano Mensal
+      price: 49.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://www.rtmlimpgestao.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual plan R$297.00/year or 12x R$30.54
+      note: 'Vendor homepage opened: monthly plan R$49.90/month, annual R$297/year.'
+    - product: Gestão Clean
+      plan: Plano Completo (single plan)
+      price: 79.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, unlimited technicians/users
+      source_url: https://gestaoclean.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Intro R$39.90/month for first 3 months, then R$79.90/month; 15-day free trial, no setup
+        fee, no lock-in
+      note: 'Vendor homepage price section opened: normal price R$79.90/month single all-included plan; recorded
+        list price, intro promo in billing note.'
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Brazilian upholstery-cleaning software marketing says the routine
         normally stays split between agenda, WhatsApp, notebook and spreadsheets (agenda, WhatsApp, caderno

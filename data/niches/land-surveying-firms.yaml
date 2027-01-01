@@ -289,6 +289,85 @@ regions:
       Posição and GeoOffice for processing/SIGEF work, plus niche management such as Fragasoft TOPOGRAFIA
       (topografia e georreferenciamento); generic CAD/GIS (Civil 3D, QGIS) is also used and labelled generic
       here.
+    incumbent_pricing:
+    - product: Métrica TOPO
+      plan: Individual licence (one computer)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per licence
+      source_url: https://www.tcm.pa.gov.br/mural-de-licitacoes/licitacoes/arquivo-s3/gZkBnL5UTN0QTMfZjM3ADMx8VO58lTJ9VZkFGZpZXazVHbjhXRfVGZf9WYjFmchx2YlR0L1EjMwMzM08iNzQjM08iM08iNyAjM/UERBRUSWl0UVx0QYVEIFREIPN4wHOcQSFETDVER
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: No vendor-published list price found. Public-procurement licence figures vary by term/quantity
+        (e.g. multi-year rentals) and are not vendor list pricing, so excluded.
+    - product: TopoGRAPH (Bentley)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per licence
+      source_url: https://blog.cpetecnologia.com.br/bentley-topograph-atualizacao/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Brazil distributor page pushes specialist contact for upgrade/purchase; no published price found.
+        Old academic/perpetual procurement figures excluded.
+    - product: TopoCAL
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://topografia2.com/aplicaciones-topografia/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Reported as free-distribution CAD/topographic software downloadable from topocal.com, but no current
+        vendor page with explicit BRL pricing was opened, so no price recorded.
+    - product: Sistema Posição
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://franciscobeltrao.pr.gov.br/wp-content/uploads/2018/03/Mural-de-Licitações-Municipais-30.pdf
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: No current vendor-published price found; only a 2018 municipal procurement reference price, excluded
+        as stale/non-list.
+    - product: GeoOffice
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.furtadonet.com.br/geooffice-v2-estradas-georref-agr-precisao-p281
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Reseller product page (Estradas + Georreferenciamento + Agricultura de Precisão) with contact
+        details and no price shown; Polish GeoOffice PLN pricing is a different product, excluded.
+    - product: Fragasoft TOPOGRAFIA
+      plan: null
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company, all modules, no per-user charge
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/topografia
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Charged monthly from signup; cancel anytime, no fee; demo with team, no free trial
+      note: 'Vendor product page opened: TOPOGRAFIA costs R$120 per month per company, every module included.
+        Generic Civil 3D/QGIS excluded under cap in favour of niche tools.'
     pain_signals:
     - text: A Brazilian surveying-management vendor frames the operator pain as guessed per-hectare/per-vertex
         quotes and forgotten technical filings (ART e peças técnicas) with expiry dates across client properties.

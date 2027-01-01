@@ -297,6 +297,99 @@ regions:
       buffet/event management systems (quotes, agenda, contracts, per-event finance); Evento em Dia — buffet/catering
       and rental system with per-guest kits, technical sheets (ficha técnica), shopping lists and per-event
       profit.
+    incumbent_pricing:
+    - product: BuffetFlow
+      plan: Essencial to Escala
+      price: 69.9
+      price_high: 289.9
+      currency: BRL
+      period: month
+      unit: per business (10/30/60 parties; 3/8/15 people by tier)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-buffet-e-festas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: WhatsApp add-on R$39.90/month reported
+      note: 'Aggregator only (prices read from vendor pages 23/12/2026): Essencial R$69.90, Profissional R$189.90,
+        Escala R$289.90/month. Vendor site not found in searches.'
+    - product: Festero
+      plan: Basic to Premium (Enterprise quote-only)
+      price: 69.9
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://www.festero.com.br
+      label: verified
+      checked: '2027-01-01'
+      billing_note: First charge half price (R$34.95/R$99.50/R$149.50); 15-day free trial, no lock-in; Enterprise
+        sob consulta
+      note: 'Vendor homepage plan section opened: list Basic R$69.90, Standard R$199, Premium R$299/month
+        with first-charge promo; recorded list prices.'
+    - product: Gestão Festa
+      plan: Single plan
+      price: 84
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://gestaofesta.com/termos-de-uso/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$84/month on annual plan per vendor terms; aggregator reports R$99 monthly billing
+      note: Figure from vendor terms of use (currently R$84/month on annual plan), not a vendor pricing page,
+        so unlabeled. Monthly-billing figure only from aggregator.
+    - product: Oniplataforma
+      plan: Starter to Enterprise
+      price: 199
+      price_high: 799
+      currency: BRL
+      period: month
+      unit: Starter up to 3 users/1 unit; Pro and Enterprise unlimited users, multi-unit
+      source_url: https://oniplataforma.com.br/sistema-para-espaco-de-eventos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Payment by boleto, PIX or card; cancel anytime via support
+      note: 'Vendor page opened: Starter R$199/month, Pro R$399/month, Enterprise R$799/month.'
+    - product: MeEventos
+      plan: Master to Experts
+      price: 209.9
+      price_high: 749.9
+      currency: BRL
+      period: month
+      unit: Master 2 users, Enterprise 6, Experts 14 (reported)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-buffet-e-festas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Implementation fee disclosed at contracting per vendor terms; per-note fees reported by
+        aggregator excluded
+      note: Aggregator figures Master R$209.90 / Enterprise R$399.90 / Experts R$749.90 per month. Vendor
+        homepage opened with no pricing; vendor terms suggest plan values may only show after login.
+    - product: SeuBuffet
+      plan: null
+      price: 280
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-buffet-e-festas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus R$1,200 one-time installation reported
+      note: 'Aggregator only: R$280/month plus R$1,200 installation. Vendor site not found in searches.'
+    - product: Evento em Dia
+      plan: Básico to Premium
+      price: 497
+      price_high: 1678
+      currency: BRL
+      period: one-time
+      unit: per company (lifetime licence per CNPJ)
+      source_url: https://evento-em-dia.eventoemdia.workers.dev/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: One-time payment, no monthly fee; or up to 12 card instalments (R$41.42/R$74.33/R$139.83);
+        2-day free trial
+      note: 'Vendor homepage plan section opened: Básico R$497, Médio R$892, Premium R$1,678 one-time, lifetime
+        licence per CNPJ, works offline.'
     pain_signals:
     - text: 'Paraphrase (client-facing guide): buffet contracts in Brazil commonly turn on final guest count
         closed 15-30 days before the event, menu and drink brands promised at the tasting, waiter-to-guest

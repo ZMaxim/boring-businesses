@@ -357,6 +357,20 @@ regions:
       label: unlabeled
     incumbent_software: 'BNDV (Sistema de Gestão para Lojas e Revendas de Veículos) for multi-brand/independent
       dealers (revendas independentes): stock, lead CRM, portal publishing, NF-e and RENAVE integration'
+    incumbent_pricing:
+    - product: BNDV
+      plan: Turbo and other flexible plans
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://bndv.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Joining fee (adesão) plus monthly fee by quote; plan cards show R$0.00 placeholder
+      note: Vendor homepage plan cards show R$0.00/month plus joining fee (Turbo etc.), i.e. no usable published
+        price; demo-led sales. Vehicle-history lookup fee R$9.90 excluded as a service fee.
     pain_signals:
     - text: Brazilian used-car dealer reporting in Dec 2026 described manufacturer discounts, high financing
         rates (average 1.97% per month in Oct 2026 per Banco Central as reported) and falling used prices

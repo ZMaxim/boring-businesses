@@ -338,6 +338,35 @@ regions:
       technician location, digital checklists/service orders, route and reports for fossa/pipe work); Auvo
       is a generic Brazilian external-team alternative labelled generic, and no septic-only Brazilian system
       was evidenced.
+    incumbent_pricing:
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; vendor publishes no price
+      note: Generic Brazilian field-service software, labelled generic in incumbent text (desentupidora/fossa
+        service). Vendor FAQ says price varies by number of technicians; aggregator figures conflict (Capterra-derived
+        R$295/user/month vs Omie Store Basic R$525/month for 4 licences + R$89/additional), so no aggregator
+        figure recorded — harmonised Field Control treatment.
+    - product: Auvo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: proposal after demo'
+      note: Generic Brazilian field-service software, labelled generic in incumbent text (septic service).
+        Vendor blog states price depends on technicians/users and modules, with no figure published.
     pain_signals:
     - text: Field Control's Brazilian desentupidora page frames the operator pain as difficulty managing
         the field team across fossa, pipe and drain jobs, with paper checklists, cameras and carbon-copy

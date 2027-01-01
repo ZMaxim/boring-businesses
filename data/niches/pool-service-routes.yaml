@@ -332,6 +332,74 @@ regions:
       Piscinas. Generic (labelled generic): Produttivo serves facilities/building maintenance field teams,
       not pool routes specifically. Sources: https://play.google.com/store/apps/details?id=com.piscinapro.app
       ; https://play.google.com/store/apps/details?id=com.piscimax.app ; https://www.produttivo.com.br/quem-somos/'
+    incumbent_pricing:
+    - product: Piscina Pro
+      plan: PRO (in-app)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=com.piscinapro.app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free download, PRO plan in app
+      note: 'Google Play listing (source in incumbent text): free download, in-app PRO plan screen mentioned
+        in Dec 2026 update, but no subscription price published on listing or in searches. Distinct from PiscinApp
+        Pro, whose USD in-app prices were not used.'
+    - product: Piscimax
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=com.piscimax.app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free download
+      note: 'Google Play listing (source in incumbent text): free download, routes/reports/receivables for
+        piscineiros, no subscription price published on listing or in searches; no vendor pricing site located.'
+    - product: AquaTech
+      plan: Plano Pro (Solo) / Plano Equipe
+      price: 49.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: Solo per piscineiro; Equipe per professional
+      source_url: https://www.aquatechsoftware.com.br
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Pro (Solo) R$49.90/month with first 15 days free; Equipe R$49.90/month per professional;
+        account creation via contact
+      note: Vendor homepage opened with both plan prices published.
+    - product: Fragasoft Piscinas
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/piscinas
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; demo with team, no free trial
+      note: 'Vendor product page opened: costs R$120 per month per company (pool maintenance).'
+    - product: Produttivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.produttivo.com.br/quem-somos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price varies by functionalities, 15-day free trial
+      note: 'Vendor page opened: paid, price varies with the functionalities the company needs, 15-day free
+        trial; no figure published (competitor comparison 18/12/2026 likewise found no values on plans page).
+        Generic facilities/field-service software, labelled generic in incumbent text (pool routes).'
     pain_signals:
     - text: Pricing a monthly pool plan only on time at the house loses money once round-trip travel, kilometres
         and chemicals are counted, and one-off visits break the route without guaranteeing next month's

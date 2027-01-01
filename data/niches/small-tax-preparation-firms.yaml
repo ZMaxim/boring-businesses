@@ -369,6 +369,63 @@ regions:
     incumbent_software: Receita Federal's free IRPF program/app and declaração pré-preenchida (gov.br) are
       the core incumbents, layered with escritório contábil systems (Domínio, Alterdata, Contmatic) and
       generic document-collection via WhatsApp/portal do cliente labelled generic.
+    incumbent_pricing:
+    - product: Receita Federal IRPF (PGD / Meu Imposto de Renda)
+      plan: Free government program/app, incl. declaração pré-preenchida
+      price: 0
+      price_high: null
+      currency: BRL
+      period: year
+      unit: per taxpayer/declaration
+      source_url: https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free official download; pre-filled return needs gov.br prata/ouro account
+      note: Official Receita Federal download page opened for the Programa Gerador de Declaração; the program/app
+        and pre-filled declaration are provided free to taxpayers. Recorded R$0; late-filing fines are tax
+        penalties, not software price.
+    - product: Domínio Sistemas (Thomson Reuters)
+      plan: Domínio One / Pro / Max
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per office, by users
+      source_url: https://cajunoar.com.br/blog/quanto-custa-o-dominio-sistemas
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Accounting-office system; Dec 2026 reading of 8 vendor pages and 3 catalog PDFs found no price
+        in reais, quote form asks state/city/user count. Domínio Cobranças per-boleto/NFS-e charges are usage
+        fees with no published unit price, excluded.
+    - product: Alterdata
+      plan: Pack Community (free tier); paid packs quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-escritorio-de-contabilidade
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only for paid packs; free Pack Community reported
+      note: 'Aggregator reading vendor pages 22/12/2026: Pack Community R$0 up to 3 clients and 10 employees;
+        paid Contábil packs publish no price (quote-based). Free tier of a paid product is not recorded as
+        the product price, so unknown/null (harmonised with small-accounting entry).'
+    - product: Contmatic Phoenix (Contábil Phoenix)
+      plan: Individual / Essencial / Avançado / Elite
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: by client portfolio size
+      source_url: https://files.contmatic.com.br/legal/termo-de-uso.pdf
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor terms (Dec 2026) list plan tiers and state prices sit in the commercial proposal; Dec 2026
+        comparison found no monthly price on Contmatic pages. Simplifique ERP 'from R$2.73/day' is a different
+        SME ERP product and was excluded.
     pain_signals:
     - text: 'A Brazilian escritório''s IRPF offer paraphrased: transmission order depends on complete documents,
         late documents join the general temporada queue or incur surcharges, and malha fina/retificadora

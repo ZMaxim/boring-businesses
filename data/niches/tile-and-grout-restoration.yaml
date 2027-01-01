@@ -342,6 +342,36 @@ regions:
       Brazilian construction quote apps (Orça Rápido) calculate flooring/tiling among other stages. Generic
       (labelled generic): Field Control cleaning segment could schedule crews but has no evidenced tile-restoration
       workflow. Sources: https://www.mariabrasileira.com.br/servicos/revitalizacao-de-piso ; https://play.google.com/store/apps/details?id=com.orcarapido'
+    incumbent_pricing:
+    - product: Orça Rápido
+      plan: Free app; Premium construction management
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user/device
+      source_url: https://play.google.com/store/apps/details?id=com.orcarapido
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Free download; Premium in-app price not published on listing
+      note: 'Google Play listing opened: construction quote calculator (incl. flooring/tiling) with Premium
+        management tier, but no subscription price published on the listing or in searches. Free download
+        not recorded as a price; generic construction tool, not tile-restoration-specific.'
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per field user (aggregator-reported)
+      source_url: https://fieldcontrol.com.br/segmentos/limpeza-geral.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor professional-cleaning segment page opened: demo/specialist contact, no prices. Aggregators
+        conflict (Capterra R$295/user/month vs Omie store R$525/month Basic with 4 licences), so no figure
+        recorded. Generic field-service software labelled generic in incumbent text; Maria Brasileira franchise
+        service excluded as non-software.'
     pain_signals:
     - text: A customer reported tiles lifting and grout releasing within four years of delivery, blaming
         missing double-bonding and uncollapsed mortar ridges, and demanded full re-laying under technical

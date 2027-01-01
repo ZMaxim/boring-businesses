@@ -273,6 +273,74 @@ regions:
     incumbent_software: 'Brazil waste-niche systems evidenced for hazardous/RSS chains: SISGR, Lottus and
       meuResíduo (MTR/CDF via SINIR/state systems, route/field app, licence and document control); no RSS-only
       Brazilian hauler system was evidenced, and generic Field Control/Auvo are labelled generic.'
+    incumbent_pricing:
+    - product: SISGR
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sisgr.com/gestao-de-residuos-de-saude/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor healthcare-waste page (modular system, recurring collection, MTR/CDF, SINIR/state integration)
+        with contact/demo flow; no published price found.
+    - product: Lottus Sistemas ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://lottussistemas.com.br/gestao-de-residuos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor waste-ERP page (SINIR/MTR, routes, contracts, finance) with presentation/contact flow;
+        no published price found. Unrelated Lotus/Lotic products excluded.
+    - product: meuResíduo
+      plan: Modular (Gerador / Transportador / Receptor / Transp-Recep / Gerenciador)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://meuresiduo.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor homepage opened (SaaS waste platform, MTR/CDF, routes/field app, contact-led sales) with
+        no published price; third-party profile reports modular/annual licensing but no usable figure.
+    - product: Field Control
+      plan: Basic (reported starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://infraspeak.com/pt-br/comparar/alternativa-field-control
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor price varies by number of technicians; demo/quote
+      note: 'Comparison page citing Capterra R$295/user/month, but conflicts with Omie store R$525/month for
+        Basic with 4 licences; vendor publishes no amount. Generic field-service software, labelled generic
+        in incumbent text. Same treatment as batch 06. Harmonised in audit: vendor quote-only, aggregator
+        figures conflict (R$295/user/mo vs R$525/mo 4 licences), so no figure recorded.'
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor page: price depends on technicians and modules, proposal after demo, no figures published.
+        Generic field-service software, labelled generic in incumbent text.'
     pain_signals:
     - text: "Paraphrase (A Verdade reporting on Alagoas state hospitals, 2026-12-29): Veolia, responsible for collection, transport and final disposal of infective healthcare waste, suspended regular collection after not receiving state payments amid repeated delays to suppliers, leaving tonnes of hospital waste retained in temporary shelters at state units including Hospital do Idoso in Maceió."
       urls:

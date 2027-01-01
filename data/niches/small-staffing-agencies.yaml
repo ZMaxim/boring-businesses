@@ -328,6 +328,90 @@ regions:
     incumbent_software: Brazil-evidenced ATS/recruiting platforms include Gupy (including Gupy Kenoby),
       Pandapé, VAGAS.com, Sólides, Abler and Recruta Simples, plus generic LinkedIn Recruiter labelled generic;
       agencies also buy testes, job boards and admissão digital tools.
+    incumbent_pricing:
+    - product: Gupy
+      plan: Candidato Já Voo Solo to Copiloto (Scale/Enterprise quote-only)
+      price: 149.9
+      price_high: 299.9
+      currency: BRL
+      period: per-job
+      unit: per job, companies up to 50 employees
+      source_url: https://www.iroof.com.br/conteudo/quanto-custa-gupy
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Pay per job, no monthly fee; Piloto Automático quote-only
+      note: 'Vendor pricing page opened: Scale/Enterprise are demo/quote only with no figures, Candidato Já
+        described as pay-per-job. Per-job figures are aggregator readings of the vendor offer (Dec 2026),
+        hence unlabeled.'
+    - product: Pandapé
+      plan: FIT / LITE / FULL (by annual hires)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.pandape.com/planes/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: ATS sold by proposal/demo; Brazilian comparisons (Dec 2026) found no published price, plans sized
+        by hires per year. Vendor plans page lists tiers without BRL figures.
+    - product: VAGAS.com (VAGAS for Business)
+      plan: Essential / Premium / Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: by hires per month
+      source_url: https://interviewersignal.com/blog/best-job-boards-brazil-for-employers-2027
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Employer recruiting platform plans sized by monthly hires (Essential up to 9, Premium 10-99, Enterprise
+        100+); Dec 2026 check of the vendor plans page found no published price. Free for job seekers is not
+        the employer software price.
+    - product: Sólides
+      plan: Start (intro, up to 30 employees); other plans quote-only
+      price: 76.89
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company, up to 30 employees
+      source_url: https://www.gescontreinamentos.com.br/quanto-custa-solides-planos-modulos/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$76.89/month for first 3 months per aggregator reading of official checkout; main plans/modules
+        by demo
+      note: 'Aggregator (17/12/2026) reading vendor pages/checkout: most Sólides plans publish no price (demo),
+        Start checkout figure is an introductory first-3-months price, hence unlabeled and not a list range.
+        Free recruitment module (up to 2 simultaneous jobs) excluded from paid price.'
+    - product: Abler
+      plan: Recrutador Básico/Essential (Elite custom)
+      price: 500
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company, up to 5 vacancies/month
+      source_url: https://www.reachr.com.br/blog/melhores-softwares-de-recrutamento
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Entry plan from R$500/month; Elite custom pricing
+      note: 'Aggregator comparison checked against vendor sites in Dec 2026: Abler entry plan from R$500/month.
+        Vendor pricing page itself not opened and an older aggregator lists different tiers (R$259.90-R$659.90),
+        hence unlabeled. Unrelated UK Abler (abler.io) prices excluded.'
+    - product: Recruta Simples
+      plan: Per active job slot
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per simultaneous active job
+      source_url: https://leadins.io/comparativo/recruta-simples
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; 5-day free trial, card required
+      note: Job-distribution tool charging per 'espaço de vaga' (simultaneous active jobs, reusable); Dec
+        2026 reading of vendor site found no published values, contact support for prices/quotes.
     pain_signals:
     - text: 'Brazilian market coverage paraphrased: agencies depend on speed and quality of delivery to
         renew client contracts, with many simultaneous vagas overloading triagem de currículos and pushing

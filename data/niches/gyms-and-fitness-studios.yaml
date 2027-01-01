@@ -379,6 +379,87 @@ regions:
       by active students/alunos, agenda/presence, access control, training records, student app, Wellhub/TotalPass
       integration), Sistema Pacto, ABC Evo (ex-W12), Nextfit, Cloud Gym, SCA, Actuar and others — a 2026
       Brazilian comparison lists 15 gym systems. Sources: https://www.tecnofit.com.br/precos/ ; https://blog.sistemapacto.com.br/melhores-sistemas-para-academias/'
+    incumbent_pricing:
+    - product: Tecnofit
+      plan: Starter (até 50 alunos) to Pro (500 alunos)
+      price: 149
+      price_high: 1099
+      currency: BRL
+      period: month
+      unit: per gym/studio, by active-student band
+      source_url: https://www.tecnofit.com.br/precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'By active students: up to 50 Starter R$149/Business R$289/Pro R$359, rising to 500 students
+        R$559/R$959/R$1,099; above 500 quote-only. Mandatory implementation fee extra (amount by contract);
+        NFS-e, custom app/site, WhatsApp and other add-ons extra.'
+      note: Top published band is 500 active students, not unlimited.
+    - product: Sistema Pacto
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sistemapacto.com.br/plataforma/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor platform page says monthly fee considers number of students and proposal covers modules/services/implementation;
+        no figure published. Market-range figures in vendor blog are not Pacto's price and not used.
+    - product: ABC Evo (ex-W12)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://w12.com.br/sistema-para-academia/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor page says monthly subscription value depends on number of units and students; contact specialist,
+        no published figure.
+    - product: Next Fit
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://nextfit.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor homepage requires free demonstration and publishes no price; December 2026 aggregator check
+        found monthly fee by student band with no public figure.
+    - product: Cloud Gym
+      plan: Studio to Infinity
+      price: 89.9
+      price_high: 649.9
+      currency: BRL
+      period: month
+      unit: per gym/studio
+      source_url: https://cloudgym.io/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Studio R$89.90/month up to 200 active clients plus implementation fee (amount not stated);
+        Safira R$299.90 unlimited students; Suíte R$429.90; Infinity R$649.90.
+      note: Brazilian Cloud Gym pricing; similarly named UK/EU prices not used.
+    - product: SCA
+      plan: SCA Online Iniciante to Completo
+      price: 149
+      price_high: 319
+      currency: BRL
+      period: month
+      unit: per gym
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-academia
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Iniciante R$149/month (reduced from R$319) up to 150 active students; Completo R$319/month
+        unlimited, or R$3,065/year; desktop variant from R$169/month also reported.
+      note: Aggregator read vendor pages 2026-12-22; vendor site opened but no figures extracted, hence unlabeled.
+        Actuar, also named in incumbent text, omitted under cap of 6.
     pain_signals:
     - text: Member non-payment (inadimplência) is reported as Brazilian gyms' third-biggest challenge, with
         operations above 15% default losing margin and staff time to collections while mature recurring-debit

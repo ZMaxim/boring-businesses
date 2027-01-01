@@ -338,6 +338,21 @@ regions:
       label: unknown
     incumbent_software: 'Plataforma CERA for automotive aesthetics/detailing businesses (estética automotiva
       e detailers): quotes, agenda, yard/service orders and finance; not evidenced as mobile-specific'
+    incumbent_pricing:
+    - product: Plataforma CERA
+      plan: CERA Light / CERA Turbo
+      price: 149.9
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://plataformacera.com.br/sistema-oficina-mecanica/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual plan 12x R$99.77 (Light) / 12x R$199.73 (Turbo); free account to start, no card;
+        monthly plan no cancellation penalty
+      note: 'Vendor page opened: CERA Light R$149.90/month, CERA Turbo R$299/month, same pricing across vendor
+        segment pages including detailing. Not evidenced as mobile-specific, per incumbent text.'
     pain_signals:
     - text: Brazilian detailing-shop owners in vendor testimonials described forgotten WhatsApp quotes,
         notebook-based scheduling and losing clients when appointments were not recorded

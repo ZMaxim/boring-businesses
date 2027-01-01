@@ -420,6 +420,88 @@ regions:
       Transportador aimed at small/medium carriers (CT-e/MDF-e/CIOT issuance, freight tables including the
       ANTT minimum-freight floor, billing), plus Brudam, ESL Cloud, TOTVS Logística TMS and Senior for larger
       carriers. Freight marketplaces and vehicle telematics/tracking are separate layers, not TMS.'
+    incumbent_pricing:
+    - product: Bsoft TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: by vehicles controlled
+      source_url: https://bsoft.com.br/produtos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor products page opened in search: TMS for small/medium carriers, plans vary by number of
+        vehicles controlled, no figures published; Dec 2026 TMS comparison likewise lists Bsoft as sob consulta.'
+    - product: Portal do Transportador
+      plan: Starter to Pro (Free and Enterprise excluded)
+      price: 249
+      price_high: 649
+      currency: BRL
+      period: month
+      unit: Starter up to 200 CT-e/month, 5 users, 1 CNPJ; Pro up to 1,500 CT-e, unlimited users, up to 5
+        CNPJ
+      source_url: https://www.empresasdobrasil.com.br/artigo/melhores-sistemas-tms-para-transportadoras-e-gestao-de-frota-em-2027-precos-e-comparativo
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Free plan up to 50 CT-e/month; extra documents R$1 each on paid plans; 14-day trial; Enterprise
+        quote-only
+      note: 'Aggregator tables (Dec 2026) reading the vendor''s published price table: Free R$0, Starter R$249,
+        Pro R$649/month. Vendor pricing page itself not opened, hence unlabeled; free tier excluded from paid
+        range.'
+    - product: Brudam TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: by users and documents issued
+      source_url: https://brudam.com.br/software-tms/quanto-custa-um-tms/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; monthly fee plus one-off implementation/training
+      note: 'Vendor pricing explainer opened: no public price table by design, proposal built from users,
+        document volume, migration, training and integrations.'
+    - product: ESL Cloud
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.empresasdobrasil.com.br/artigo/melhores-sistemas-tms-para-transportadoras-e-gestao-de-frota-em-2027-precos-e-comparativo
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Road/air/container TMS with 28+ modules; Dec 2026 Brazilian TMS comparison lists ESL Cloud as
+        sob consulta with no published price or trial.
+    - product: TOTVS Logística TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.totvs.com/logistica/tms/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor TMS page is contact/sales-led with no published prices; large-carrier product in incumbent
+        text.
+    - product: Senior TMS (TMS Transportador / TMS X)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://site.senior.com.br/sistema-de-logistica/tms-x/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only ('Solicite uma Proposta')
+      note: 'Vendor page opened in search: proposal request, no figures; Dec 2026 comparison lists Senior
+        as sob consulta for large carriers/logistics operators.'
     pain_signals:
     - flags:
       - paraphrase

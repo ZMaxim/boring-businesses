@@ -289,6 +289,47 @@ regions:
     incumbent_software: Brazilian psychology practice tools evidenced in search include PsicoVita, ZenLeve
       and Space PsiVault (agenda, prontuário, financeiro, teleatendimento); Zenklub and Psicologia Viva
       are therapy platforms/marketplaces rather than pure practice-management software.
+    incumbent_pricing:
+    - product: PsicoVita
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.psicovita.online/ajuda
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; 14-day free trial (up to 10 patients)
+      note: Vendor help/manual pages describe subscription plans and a 14-day trial but no plan prices were
+        found in Portuguese searches; patient-session amounts shown in product screenshots are practice revenue,
+        not software price.
+    - product: ZenLeve
+      plan: Consultório
+      price: 75
+      price_high: null
+      currency: BRL
+      period: month
+      unit: 1 professional included; +R$55/month per additional professional
+      source_url: https://zenleve.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly billing by Pix/boleto, no lock-in, no automatic card charge
+      note: 'Vendor homepage opened: R$75.00/month including 1 professional, +R$55.00 per additional professional.
+        Built for psychologists and other appointment-based health professionals.'
+    - product: Space PsiVault
+      plan: Essencial to Clínica (Profissional R$59.90)
+      price: 39.9
+      price_high: 79.9
+      currency: BRL
+      period: month
+      unit: per practice; Clínica up to 8 team members
+      source_url: https://www.spacepsivault.com.br/blog/software-para-psicologos
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly, no lock-in; 7-day free trial, no card; unlimited patients on all plans
+      note: 'Vendor page opened: Essencial R$39.90, Profissional R$59.90, Clínica R$79.90/month. Zenklub/Psicologia
+        Viva therapy-marketplace session fees excluded as non-software.'
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Brazilian practice-software marketing describes psychologists running
         scheduling on WhatsApp, records in a notebook (caderno) and payments from memory.'

@@ -292,6 +292,45 @@ regions:
       system (formula, batch, quality laudo, MRP, fiscal/SPED, ANVISA-validatable modules) and IVY ERP for
       cosmetics distributors (batch/expiry, ANVISA traceability, AFE/licence records). Sources: https://e-gestao.com.br/erp/cosmeticos-e-saneantes/
       ; https://teknisa.com/sistema-para-industria/cosmeticos ; https://ivyapp.com.br/segmentos/sistema-para-distribuidora-de-cosmeticos'
+    incumbent_pricing:
+    - product: e-Gestão ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://e-gestao.com.br/erp/cosmeticos-e-saneantes/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no prices or plan table on vendor segment page
+      note: Vendor cosmetics/saneantes page opened.
+    - product: Teknisa
+      plan: Sistema para indústria de cosméticos (diagnóstico-led)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://teknisa.com/sistema-para-industria/cosmeticos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; sale starts with Diagnóstico Teknisa and demo in client's scenario, no price
+        published
+      note: Vendor cosmetics page opened; no price/plan table.
+    - product: IVY ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://ivyapp.com.br/segmentos/sistema-para-distribuidora-de-cosmeticos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; volumetry pricing by users, issued invoices and CNPJs, plus implementation
+        consultancy; no fixed public price
+      note: Vendor segment page; pricing model explained on vendor site without figures.
     pain_signals:
     - text: Launching an independent brand means coordinating a licensed third-party manufacturer, formula
         ownership, samples and testing, packaging, ANVISA notification/registration, technical responsibility,

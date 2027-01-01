@@ -346,6 +346,77 @@ regions:
       roofing calculations among all construction stages). Generic (labelled generic): Field Control/Auvo/Produttivo
       field-service tools have no evidenced roofing vertical. Sources: https://loqalpro.app/pt-br/para/telhadistas
       ; https://play.google.com/store/apps/details?id=com.orcarapido'
+    incumbent_pricing:
+    - product: Loqal Pro
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://loqalpro.app/pt-br/para/telhadistas
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Free to start; paid-plan prices not published
+      note: 'Vendor telhadista page opened via search: quotes/clients/scheduling free from day one, advanced
+        extras (auto review replies, weekly competitor report) in paid plans, but no paid amount published
+        in Portuguese searches.'
+    - product: Orça Rápido
+      plan: Premium
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=com.orcarapido
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free download, Premium management tier
+      note: Play listing (source in incumbent text, developer Diogo Santos Martinez) names a Premium construction-management
+        tier with no amount. A same-name English quote app at orcarapido.app publishes $9.90/month, but identity
+        with the Play app (46 construction calculations incl. roofing) is not established, so that figure
+        was not recorded.
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; vendor publishes no price
+      note: Generic Brazilian field-service software, labelled generic in incumbent text (roofing). Vendor
+        FAQ says price varies by number of technicians; aggregator figures conflict (Capterra-derived R$295/user/month
+        vs Omie Store Basic R$525/month for 4 licences + R$89/additional), so no aggregator figure recorded
+        — harmonised Field Control treatment.
+    - product: Auvo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: proposal after demo'
+      note: Generic Brazilian field-service software, labelled generic in incumbent text (roofing). Vendor
+        blog states price depends on technicians/users and modules, with no figure published.
+    - product: Produttivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.produttivo.com.br/quem-somos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price varies by functionalities, 15-day free trial
+      note: 'Generic facilities/field-service software, labelled generic in incumbent text (roofing). Vendor
+        page: paid, price varies with functionalities needed, no figure published.'
     pain_signals:
     - text: A leak rarely sits above the stain, so quoting without an on-site diagnosis misses hidden structural,
         termite and infiltration problems and produces price surprises.

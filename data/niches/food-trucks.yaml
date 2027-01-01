@@ -313,6 +313,51 @@ regions:
       label: unknown
     incumbent_software: Generic Brazilian restaurant/delivery systems evidenced for food service, including
       Anota AI, Goomer and Consumer (cardápio digital/PDV); no food-truck-only incumbent was evidenced.
+    incumbent_pricing:
+    - product: Anota AI
+      plan: Até 150 pedidos to acima de 250 pedidos
+      price: 99.99
+      price_high: 299.99
+      currency: BRL
+      period: month
+      unit: per business, by monthly order band
+      source_url: https://anota.ai/blog/precos-e-planos/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly bands: up to 150 orders R$99.99, 151-250 R$199.99, above 250 R$299.99; annual
+        plan 12x R$99.99 with unlimited orders; 7-day free trial. Online-payment fees extra; no sales commission.'
+      note: Generic restaurant/delivery system, no food-truck-only incumbent evidenced. Figure from vendor
+        blog, hence unlabeled.
+    - product: Goomer
+      plan: Básico to Integrar
+      price: 99.9
+      price_high: 299.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://goomer.com.br/blog/conheca-os-planos-da-goomer
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly list: Básico R$99.90, Automatizar R$184.90, Integrar R$299.90; annual monthly
+        equivalents reported R$59.94/R$138.68/R$224.92. Free delivery plan up to 30 orders/month then R$1.39/excess
+        order excluded from paid range.'
+      note: Generic restaurant/delivery system. Vendor blog mislabels Automatizar/Integrar monthly figures
+        as annual; December 2026 aggregators reading Goomer plan page give the monthly/annual split used here,
+        hence unlabeled.
+    - product: Consumer
+      plan: Essencial to Alta Performance
+      price: 99.9
+      price_high: 359.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-restaurante
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly: Essencial R$99.90, Profissional R$249.90, Alta Performance R$359.90; annual
+        monthly equivalents R$59.90/R$179.90/R$269.90. Free PDV up to 200 orders/month excluded.'
+      note: Generic restaurant PDV/digital-menu system. Prices read from official Consumer store by aggregators
+        in December 2026; direct vendor store page not opened, hence unlabeled.
     pain_signals:
     - text: Food-truck traders in São José (SC) complained they were surprised by removal from the Beira-Mar
         for lack of a permit (alvará) just before the high-demand Christmas period, after saying they had

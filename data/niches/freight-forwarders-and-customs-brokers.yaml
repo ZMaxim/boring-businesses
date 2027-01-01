@@ -324,6 +324,33 @@ regions:
       source_url: https://sidra.ibge.gov.br/tabela/9418
       label: verified
     incumbent_software: "Logcomex LogDespachante for customs brokers (despachantes aduaneiros), integrated with Portal Único Siscomex for DUIMP, CE Mercante and licences; Portal Único Siscomex itself is the mandatory government system"
+    incumbent_pricing:
+    - product: Logcomex LogDespachante
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://logcomex.com/en/products/customs-broker
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor FAQ says cost depends on enabled modules and operation volume; demo/tailored proposal only.
+    - product: Portal Único Siscomex
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/importacao-e-exportacao/sistema-integrado-de-comercio-exterior-siscomex
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Government system; no commercial software price.
+      note: Mandatory Brazilian government system, not commercial software sold to brokers; no software price
+        recorded. Government habilitation/access requirements are non-software and not priced; price not recorded
+        as zero without explicit free-use source.
     pain_signals:
     - text: Brazilian customs brokers consulted by a vendor described the DUIMP filing as a bottleneck,
         with manual document checking and item-by-item typing taking hours for a single declaration

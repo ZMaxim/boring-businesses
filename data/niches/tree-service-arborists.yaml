@@ -368,6 +368,47 @@ regions:
       landscaping/grounds contracts including pruning. Generic (labelled generic): Produttivo facilities/building-maintenance
       field teams could dispatch crews but have no evidenced arborist workflow. Sources: https://exati.com/en/urban-forestry
       ; https://www.fragasoft.com.br/en/fabrica-40/jardinagem ; https://www.produttivo.com.br/quem-somos/'
+    incumbent_pricing:
+    - product: Exati Arborização
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per municipality
+      source_url: https://exati.com/pt-br/arborizacao
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor page opened: municipal tree-inventory/risk/work-order platform sold via demonstration
+        to city governments, no prices. Municipal product, not private tree-service software, per incumbent
+        text.'
+    - product: Fragasoft JARDINAGEM
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company, no per-user charge
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/jardinagem
+      label: verified
+      checked: '2027-01-01'
+      billing_note: First charge at signup, cancel anytime no fee; no free trial, demo with team
+      note: 'Vendor product page opened: JARDINAGEM costs R$120 per month per company, every module included.
+        B2B landscaping/grounds contracts including pruning; adjacent to private tree service, not arborist-specific.'
+    - product: Produttivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.produttivo.com.br/quem-somos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price varies by functionalities, 15-day free trial
+      note: 'Vendor page: paid, price varies with functionalities needed, no figure published. Generic facilities/field-service
+        software labelled generic in incumbent text, no evidenced arborist workflow.'
     pain_signals:
     - text: Pruning or removing the wrong tree, or without city authorisation, risks fines for the property
         owner as well as the crew, and work near power lines must go through the electricity distributor.

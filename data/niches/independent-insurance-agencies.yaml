@@ -367,6 +367,82 @@ regions:
       SGCOR, CRMSeguros, MIX CRM and AltroCRM named in December 2026 Brazilian comparisons. Sources: https://solucoesparacorretoras.quiver.net.br/one-gestao-multicalculo-a-solucao-que-integra-gestao-e-cotacao-em-um-so-lugar/
       ; https://agger.com.br/blog/plataformas-corretores-de-seguros/ ; https://www.altrocrm.com.br/sistema-para-corretora-de-seguros
       ; https://www.usemix.app/melhores-crms/corretora-de-seguros'
+    incumbent_pricing:
+    - product: Agger / Aggilizador
+      plan: Multicálculo Aggilizador
+      price: 98
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per licence
+      source_url: https://agger.com.br/blog/multicalculo-entenda-quanto-custa-para-implementar/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Unlimited calculations, 40+ insurers; 15-day trial, no card
+      note: 'Vendor blog opened: R$98 per licence/month.'
+    - product: Quiver
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://solucoesparacorretoras.quiver.net.br/one-gestao-multicalculo-a-solucao-que-integra-gestao-e-cotacao-em-um-so-lugar/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found, comparisons report price not disclosed on page
+      note: Standalone Quiver gestão pricing not published; joint ONE product recorded separately.
+    - product: ONE Gestão + Multicálculo
+      plan: ONE (Agger + Quiver)
+      price: 198
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per licence
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-corretora-de-seguros
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 15-day trial reported by comparisons
+      note: R$198/licence/month from comparison sites only; no vendor page with this price was opened, so
+        not verified.
+    - product: Segfy
+      plan: Multicálculo packs (50/100/200 calculations) to Gestão with multicálculo (1 user)
+      price: 35.9
+      price_high: 187
+      currency: BRL
+      period: month
+      unit: per brokerage/account (calculation packs; gestão per user)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-corretora-de-seguros
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Multicálculo R$35.90 (50 calcs) / R$49.90 (100) / R$59.90 (200), unlimited users, overage
+        charges; Gestão+multicálculo R$187 for 1 user — unlike tiers, range spans both
+      note: Comparison-site figures only; vendor pricing page not opened.
+    - product: SeguroLink
+      plan: 1 to 3 users
+      price: 99.6
+      price_high: 270.64
+      currency: BRL
+      period: month
+      unit: per brokerage/account (by user count)
+      source_url: https://www.altrocrm.com.br/sistema-para-corretora-de-seguros
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$99.60 (1 user) / R$190.15 (2) / R$270.64 (3); 30-day trial reported
+      note: Comparison-site figures only; vendor pricing not opened.
+    - product: SGCOR
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.altrocrm.com.br/sistema-para-corretora-de-seguros
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price on consultation by number of users, 30-day trial reported
+      note: 'Price not disclosed. Cap of 6 reached: CRMSeguros, MIX CRM and AltroCRM from the YAML text were
+        omitted.'
     pain_signals:
     - text: Renewals often start only when the insurer warns the corretora or the client receives a competing
         proposal; without one reliable expiry list policies lapse or are lost, and quoting every policy

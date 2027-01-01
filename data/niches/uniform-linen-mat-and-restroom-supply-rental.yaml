@@ -317,6 +317,49 @@ regions:
       contracts for hotelaria, uniformes e locação de enxoval, driver app, client portal, NFS-e) and Fragasoft
       LAVANDERIAS (enxoval inventory by client/lot, pickup-to-delivery board, contract minimums); HID InvoTech
       RFID uniform/linen tracking is present in Portuguese but is a global vendor.'
+    incumbent_pricing:
+    - product: Cleanifly
+      plan: Essential/Professional/Enterprise by volume
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: monthly tonnage / operation size
+      source_url: https://www.cleanifly.com/en/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: no price table; priced in demo by monthly tonnage, proposal by email; implementation
+        fee separate except Essential self-setup; 12-month minimum'
+      note: Vendor pricing page explicitly publishes no figures (same finding as dry-cleaners batch); Portuguese
+        demo pages likewise quote-led.
+    - product: Fragasoft LAVANDERIAS
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/lavanderias
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; demo with team, no free trial
+      note: 'Vendor product page opened/search extract: costs R$120 per month per company (industrial/linen
+        laundries, enxoval by client/lot).'
+    - product: HID InvoTech
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.hidglobal.com/pt/solutions/uniform-linen-laundry-management-system
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found; RFID tags/readers/heat-seal hardware priced separately
+        (non-software, excluded)
+      note: 'Vendor Portuguese page opened via search: RFID uniform/linen/laundry system (cloud/on-premise)
+        with no price; comparisons confirm HID does not publish prices, quoted by HID/reseller.'
     pain_signals:
     - text: 'Sindilav''s president, writing for Lavtech in 2026, paraphrased: laundries already struggle
         to fill vacancies as pay fell from around three minimum wages to under one-and-a-half, while electricity,

@@ -325,6 +325,62 @@ regions:
       (massoterapia) with scheduling, session records and finance, and Naclix markets a Brazil massage-practice
       system. Generic scheduling (labelled generic) tools also compete. Sources: https://bellory.com.br/sistema-para-massoterapia
       ; https://agendai.space/bemestar ; https://plexusclinic.com.br/ ; https://nadla.naclix.com/br/especialidades/masajes'
+    incumbent_pricing:
+    - product: Bellory
+      plan: Grátis / Básico / Plus / Premium
+      price: 69.9
+      price_high: 249.9
+      currency: BRL
+      period: month
+      unit: per business (Básico up to 2 professionals, Plus up to 5, Premium up to 10)
+      source_url: https://bellory.com.br/sistema-para-massoterapia
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Free plan forever (1 professional, 30 bookings/month); 10% discount on annual payment;
+        14-day paid-plan trial, no card; no setup fee
+      note: 'Vendor massoterapia page opened with pricing section: Básico R$69.90/month, Plus R$139.90/month,
+        Premium R$249.90/month.'
+    - product: Agendaí
+      plan: Starter / Profissional / Business
+      price: 29.9
+      price_high: 197.9
+      currency: BRL
+      period: month
+      unit: per unit (Starter 1 professional, Profissional up to 5, Business up to 10; extra professional
+        R$19.90/month)
+      source_url: https://agendai.space/bemestar
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 30-day trial; each unit has a separate subscription; Starter WhatsApp add-on R$21.90/month
+      note: 'Vendor bem-estar page opened: Starter R$29.90/month, Profissional R$99.90/month, Business R$197.90/month.'
+    - product: PlexusClinic
+      plan: Profissional / Equipe / Clínica
+      price: 59.9
+      price_high: 339.9
+      currency: BRL
+      period: month
+      unit: per clinic (Profissional 1 professional, Equipe up to 5, Clínica up to 20)
+      source_url: https://plexusclinic.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual plan advertised at 25% discount; 7-day trial, no card
+      note: 'Vendor homepage opened with pricing: Profissional R$59.90/month, Equipe R$159.90/month, Clínica
+        R$339.90/month.'
+    - product: Naclix
+      plan: Gratuito / Início / Profissional / Negócio / Sob medida
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://naclix.com/br
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/ambiguous currency; promotional BRL display not recorded
+      note: 'Vendor Brazil page opened showing promotional R$70/R$250/R$550 per month, but footnote says outside
+        Argentina list prices are in USD charged at the local-currency equivalent, so displayed BRL promo
+        pricing is ambiguous and not treated as verified BRL list pricing. Recorded unknown: no defensible
+        published currency for Brazil list pricing (promotional display R$70-R$550/month kept here only).'
     pain_signals:
     - text: No-shows and last-minute cancellations (faltas) plus WhatsApp rescheduling between sessions
         leave unrecoverable gaps in the diary, while package balances and contraindications (anamnese) tracked

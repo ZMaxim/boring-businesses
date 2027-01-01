@@ -352,6 +352,37 @@ regions:
     incumbent_software: 'Brazilian dental/clinic systems evidenced include Clinicorp for dental clinics
       (clínicas odontológicas: agenda, prontuário, financeiro e CRM) and Feegow for multi-specialty clinics
       including dentistry.'
+    incumbent_pricing:
+    - product: Clinicorp
+      plan: Standard to Premium
+      price: 159.9
+      price_high: 468.9
+      currency: BRL
+      period: month
+      unit: per clinic, unlimited users
+      source_url: https://www.clinicorp.com/post/software-odontologico-preco
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Credit-card monthly package; implementation, messages, NFS-e and payment fees extra; IA
+        combos quote-based on vendor page
+      note: 'Vendor blog article (Oct 2026, not pricing page) opened: Standard R$159.90, Premium R$369.90/month,
+        IA combos ''sob consulta''. Dec 2026 aggregators reported Combo Clinicorp IA at R$468.90/month, not
+        used as top due conflict with vendor page.'
+    - product: Feegow (Feegow Clinic)
+      plan: Pro to VIP (clinic plans)
+      price: 399
+      price_high: 499
+      currency: BRL
+      period: month
+      unit: per clinic, 2 professionals included
+      source_url: https://www.zigg.com.br/downloads/feegow/online/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus taxes; Personalizado quote for 10+ professionals; Doctoralia Practice per professional
+        at launch price (figure not in opened source)
+      note: Aggregator reading of vendor pricing page, Dec 2026. Older aggregator readings showed Starter/Plus/VIP
+        per professional (R$129-249 incl. taxes); plan structure appears changed, so only Pro-VIP clinic range
+        used.
     pain_signals:
     - text: A 2024 UNESP thesis summarised for Brazilian clinics found some dental-plan fee tables paid
         far below the CBHPO reference and, for a crown, below laboratory cost alone, before chair-time and

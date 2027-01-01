@@ -324,6 +324,35 @@ regions:
       board, driver app, exporter importing calls from insurer/assistance portals, CT-e/MDF-e invoicing);
       Fragasoft GUINCHOS — call board, km price tables (tabela de KM), insurer-agreement (convênio) calls
       grouped by protocol and driver commissions.
+    incumbent_pricing:
+    - product: controleAzul para Guincho
+      plan: Checklist (entry plan); complete Guincho plans sized with support
+      price: 49.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: 1 user, 1 truck, 1 driver, up to 50 checklists/month
+      source_url: https://app.controleazul.com.br/sistema-para-checklist-de-guincho
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 90 days free, then R$49.90/month, no automatic charge at trial end; fiscal module contracted
+        separately on complete plans
+      note: 'Vendor checklist page opened: R$49.90/month entry plan. Complete-plan price is not stated in
+        visible page text (structured data shows 249.90 BRL with no plan/period, not recorded); complete plans
+        are dimensioned with support.'
+    - product: Fragasoft GUINCHOS
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company, no per-user charge
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/guinchos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: First charge at signup, cancel anytime no fee; no free trial, demo with team
+      note: 'Vendor product page opened: GUINCHOS costs R$120 per month per company, every module included
+        (call board, km tables, insurer-agreement grouping, driver commissions).'
     pain_signals:
     - text: 'Paraphrase (vendor): towing firms working for insurers and assistance companies must pull each
         call from insurer portals and retype it into their own control, while recording acceptance, arrival

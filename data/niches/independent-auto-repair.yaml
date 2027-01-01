@@ -353,6 +353,33 @@ regions:
       label: unlabeled
     incumbent_software: 'Ultracar (sistema de gestão para oficinas) for independent workshops (oficinas
       mecânicas): service orders, stock, fiscal, scheduling and CRM; Plataforma CERA also serves workshops'
+    incumbent_pricing:
+    - product: Ultracar
+      plan: Plus (up to 3 users) / Master (up to 5) / Ultra (unlimited users)
+      price: 324
+      price_high: 694
+      currency: BRL
+      period: month
+      unit: per workshop/business
+      source_url: https://ultracar.com.br/creators/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Regular monthly prices from month 2 (R$324/R$494/R$694); creator coupon 20% off first
+        month only; implementation/training stated free
+      note: Vendor creators page opened with plan prices.
+    - product: Plataforma CERA
+      plan: CERA Light / CERA Turbo
+      price: 149.9
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per workshop/business
+      source_url: https://plataformacera.com.br/sistema-oficina-mecanica/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly R$149.90/R$299, or 12x R$99.77/R$199.73 on annual plan; free account/no card to
+        start; monthly plan no cancellation fine stated
+      note: Vendor workshop page opened with plan prices.
     pain_signals:
     - text: Brazilian repair-sector reporting describes scarcity of qualified labour as the main challenge,
         with workshops competing for technicians updated on embedded electronics, hybrids, EVs and computerised

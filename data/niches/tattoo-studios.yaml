@@ -315,6 +315,61 @@ regions:
       tattoo-studio systems in Brazil, almost all tattoo-specific. Sources: https://ageart.com.br/tattoocontrol/pro.html
       ; https://fadeo.com.br/sistema-para-estudio-de-tatuagem ; https://www.agendesim.com.br/sistema-para-estudio-de-tatuagem
       ; https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-estudio-de-tatuagem'
+    incumbent_pricing:
+    - product: TattooControl
+      plan: Básico to Equipe (Pro R$29.90)
+      price: 19.9
+      price_high: 59.9
+      currency: BRL
+      period: month
+      unit: per studio
+      source_url: https://ageart.com.br/tattoocontrol/pro.html
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual options R$179/R$269/R$539 per year; no lock-in, 7-day guarantee, paid via Kiwify
+        Pix/card
+      note: 'Vendor page opened: Básico R$19.90, Pro R$29.90, Equipe R$59.90/month (tracking parameters stripped
+        from source URL). Tattoo-specific agenda/deposit/clients/finance/stock.'
+    - product: FADEO
+      plan: Basico to Ultra (Platinum R$109.90)
+      price: 69.9
+      price_high: 189.9
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://fadeo.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual options R$699/R$1,099/R$1,899 per year; no setup fee or lock-in; 7-day free trial
+      note: Vendor homepage opened with plan prices; tattoo/piercing studio is a named segment with per-artist
+        agenda, Pix deposit and commission/chair-rent calculation. Unrelated foreign FADEO video-tool USD
+        prices excluded.
+    - product: Agende Sim
+      plan: Plano único (Agende Sim Mensal)
+      price: 30
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per studio, unlimited professionals/users/clients
+      source_url: https://www.agendesim.com.br/sistema-para-estudio-de-tatuagem
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Single all-included plan, pay by Pix after 7-day free trial, no lock-in; NFS-e included
+      note: 'Vendor tattoo-studio page opened: R$30.00/month single plan, unlimited professionals, commissions,
+        deposits and NFS-e.'
+    - product: Estalo Agenda
+      plan: Starter to Professional
+      price: 30
+      price_high: 50
+      currency: BRL
+      period: month
+      unit: Starter up to 2 professionals; Professional up to 5
+      source_url: https://www.estalotech.com.br/tatuagem
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 30-day free trial, no card, no lock-in; over 5 professionals by contact
+      note: 'Vendor tattoo page opened: Starter R$30/month, Professional R$50/month. No online deposit payment
+        in booking, per vendor FAQ.'
     pain_signals:
     - text: Appointments arrive scattered across WhatsApp, Instagram direct messages and notebooks, making
         deposits/sinal, artist splits, session history and reminders hard to track reliably.

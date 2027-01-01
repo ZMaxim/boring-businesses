@@ -349,6 +349,35 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Generic Brazilian cleaning-service software (generic, not chimney-specific): Field Control (limpeza profissional field teams) and ProTakip (pt-br residential-cleaning management)"
+    incumbent_pricing:
+    - product: Field Control
+      plan: Basic (reported starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://infraspeak.com/pt-br/comparar/alternativa-field-control
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor price varies by number of technicians; demo/quote
+      note: 'Comparison page (Nov 2026) citing Capterra R$295/user/month, but notes conflict with Omie store
+        R$525/month for Basic with 4 licences. Vendor publishes no price; generic field-service software,
+        not chimney-specific. Harmonised in audit: vendor quote-only, aggregator figures conflict (R$295/user/mo
+        vs R$525/mo 4 licences), so no figure recorded.'
+    - product: ProTakip
+      plan: Flat plan (all features, unlimited users reported)
+      price: 25
+      price_high: null
+      currency: USD
+      period: month
+      unit: per business
+      source_url: https://protakip.com/pt-br/software-limpeza-residencial/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual option 250 USD; first 3 months free
+      note: 'Vendor pt-br page opened: ''Mensal: 25 USD · Anual: 250 USD''. Foreign USD pricing sold to Brazil,
+        recorded as published, not converted. Generic residential-cleaning software, not chimney-specific.'
     pain_signals:
     - text: "Vendor-seeded paraphrase: Castellar Lareiras, a Brazilian wood-fireplace manufacturer based in Barão, Rio Grande do Sul, warns in its 2026 installation and operation manual that creosote build-up in the chimney is unpredictable in amount and speed, should be checked monthly while the owner is learning the fireplace, and the chimney must be inspected and cleaned at least once a year and checked for obstructions after long inactivity; it calls chimney cleaning difficult and dangerous and advises hiring a professional chimney cleaner for the work and first system inspection. This is manufacturer guidance to fireplace owners, with no Brazilian chimney-sweep operator or association complaint quoted."
       urls:

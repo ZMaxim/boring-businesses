@@ -323,6 +323,36 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Generic Brazilian HVAC/field-service software (generic, not dryer-vent-specific): Leankeep (climatização/PMOC, R$ pricing) and Atualiza Serviços (field teams, PIX billing, cleaning/HVAC segments)"
+    incumbent_pricing:
+    - product: Leankeep
+      plan: Plans from (final plan sized in demo)
+      price: 297
+      price_high: null
+      currency: BRL
+      period: month
+      unit: company/operation (users = managers/technicians with individual access)
+      source_url: https://leankeep.com/faq
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From R$297.00/month, no lock-in (sem fidelidade); top price not published; plan defined
+        in demo by operation size
+      note: 'Generic HVAC/PMOC maintenance software, not dryer-vent-specific. Vendor FAQ: ''planos não têm
+        fidelidade obrigatória e começam em R$ 297,00 por mês''.'
+    - product: Atualiza Serviços
+      plan: Solo to Equipe
+      price: 82.5
+      price_high: 165.83
+      currency: BRL
+      period: month
+      unit: Solo 1 user; Equipe admin + 2 team; extra user R$49/month
+      source_url: https://servicos.atualizadigital.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual option R$990/year Solo, R$1,990/year Equipe (pay 10 months, use 12); monthly figures
+        are the annual-plan monthly equivalents as published; 7 days free
+      note: 'Generic field-service software. BRL as published on the vendor''s default pt-BR page: Solo R$82.50/month
+        (R$990/year), Equipe R$165.83/month (R$1,990/year), R$49 per extra user. Earlier EUR figures came
+        from the vendor''s Portugal (pt-PT) page and were replaced; no conversion made.'
     pain_signals:
     - text: No Brazilian operator complaint specific to dryer vent cleaning was found in free public search;
         US/Canada pain was not reused

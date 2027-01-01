@@ -326,6 +326,37 @@ regions:
     incumbent_software: 'No Brazil portable-restroom-specific rental/service system was evidenced; generic
       field-service/rental tools labelled generic here: Field Control and Auvo for external teams, routes
       and service orders.'
+    incumbent_pricing:
+    - product: Field Control
+      plan: Basic (reported starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://infraspeak.com/en/compare/field-control-alternative
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor price varies by number of technicians; demo/quote
+      note: 'Aggregator/comparison page (Nov 2026) citing Capterra R$295/user/month, but notes conflict with
+        Omie store R$525/month for Basic with 4 licences (+R$89/additional). Vendor publishes no price; generic
+        field-service software, labelled generic in incumbent text (portable restroom service). Harmonised
+        in audit: vendor quote-only, aggregator figures conflict (R$295/user/mo vs R$525/mo 4 licences), so
+        no figure recorded.'
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; proposal after demo
+      note: 'Vendor page: price depends on product (Auvo Service/OPS), technicians/users and modules; proposal
+        after demo, no figures published. Generic field-service software, labelled generic in incumbent text
+        (portable restroom service).'
     pain_signals:
     - text: A Brazilian chemical-toilet rental operator's licensing guide paraphrased the pain as complex
         licensing procedures with requirements varying between jurisdictions, with improper effluent disposal

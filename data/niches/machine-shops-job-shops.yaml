@@ -302,6 +302,45 @@ regions:
       operation times, setups and tooling/mould projects. Generic ERP (labelled generic): broader industrial
       ERPs are the incumbent pattern rather than a single job-shop vertical. Sources: https://www.fabricantepro.com.br/sistema-erp-industria
       ; https://www.producaopro.com.br/ ; https://www.entererp.com/pt-br/industries/machinery-metal/'
+    incumbent_pricing:
+    - product: Fabricante Pro
+      plan: GestãoGPT / Flex / Produção / Prime
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.fabricantepro.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor homepage plans (GestãoGPT/Flex/Produção/Prime) shown as 'Sob Consulta'; no published prices.
+    - product: ProduçãoPro
+      plan: Flex / Produção / Prime (Gestão de Produção / Gestão Prime)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.producaopro.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor homepage: ''Valores sob consulta''; Gestão de Produção/Gestão Prime priced by plant size,
+        scope and implementation model.'
+    - product: Enter ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.entererp.com/pt-br/industries/machinery-metal/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor industry page cited in incumbent text; no BRL vendor price found. Aggregator UK GBP per-user
+        figures are a different market/currency and not used.
     pain_signals:
     - text: Quotes live in a spreadsheet only the estimator (orçamentista) understands while sales promises
         deadlines without seeing machine load, so slow quoting, wrong drawing revisions and unknown real

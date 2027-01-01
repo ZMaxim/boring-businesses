@@ -311,6 +311,45 @@ regions:
       label: unknown
     incumbent_software: EquinoGestor, Haras Gestão, HarasPlan and Haras Fácil — Brazilian haras/hípica systems
       evidenced with boarding (hospedagem), stall, monthly billing (mensalidades) and horse health modules.
+    incumbent_pricing:
+    - product: EquinoGestor
+      plan: Up to 20 animals to unlimited animals (all features)
+      price: 89.9
+      price_high: 379.9
+      currency: BRL
+      period: month
+      unit: per haras/business (by herd size)
+      source_url: https://equinogestor.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 14-day trial; no lock-in or extra fees stated by vendor
+      note: 'Vendor homepage opened: R$89.90/month up to 20 animals to R$379.90/month unlimited.'
+    - product: HarasPlan
+      plan: Campo (up to 10 horses) / Haras (up to 40) / Criatório (unlimited, multiple properties)
+      price: 50
+      price_high: 250
+      currency: BRL
+      period: month
+      unit: per haras/business (by horse count)
+      source_url: https://harasplan.com/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly R$50/R$150/R$250; annual equivalents R$500/R$1,500/R$2,500; 14-day trial, no card
+      note: Vendor homepage opened with full plan table.
+    - product: Haras Fácil
+      plan: Criador Individual / Start / Pro
+      price: 9.9
+      price_high: 249.9
+      currency: BRL
+      period: month
+      unit: per haras/business
+      source_url: https://harasfacil.com/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Monthly card billing via Stripe, no lock-in; tiers R$9.90 / R$49.90 / R$249.90 per month
+      note: 'Tiers from a search-engine index of the vendor homepage (crawled ~10h before checking), not from
+        the page as opened — live page text shows only R$9.90/month — so labeled unlabeled, not verified:
+        Criador Individual R$9.90, Start R$49.90, Pro R$249.90 per month.'
     pain_signals:
     - flags:
       - paraphrase

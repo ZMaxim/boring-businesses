@@ -372,6 +372,80 @@ regions:
       certificates, monitoring points, recurring contracts and chemical stock. Generic (labelled generic):
       Field Control lists dedetizadoras among its field-service segments. Sources: https://gestao.nidac.com.br/
       ; https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-dedetizadora ; https://fieldcontrol.com.br/blog/reinvente-sua-empresa.html'
+    incumbent_pricing:
+    - product: NIDAC Gestão
+      plan: Mensal
+      price: 199
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://gestao.nidac.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual R$1,990/year (R$165.83/month equivalent); all features; 14-day trial
+      note: Founder price for first 10 subscribers while subscription active.
+    - product: SmartDB
+      plan: demo only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per pest-control company
+      source_url: https://www.smartdb.com.br/produtos/software-dedetizacao
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published software price; request demonstration
+      note: Page price-per-m2 refers to firms' own services, not SmartDB subscription.
+    - product: Pragfy
+      plan: 2 to 10 users
+      price: 90
+      price_high: 250
+      currency: BRL
+      period: month
+      unit: per business by users
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-dedetizadora
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$90 (2 users), R$150 (5), R$250 (10); 1-month trial
+      note: Aggregator prices read 23/12/2026.
+    - product: Gestão Dedetizadora
+      plan: single plan
+      price: 97
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, no per-user charge
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-dedetizadora
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Or R$970/year; 7-day trial
+      note: Aggregator-reported; NFS-e cited via help centre.
+    - product: PestWase
+      plan: Duo to Pro
+      price: 187
+      price_high: 347
+      currency: BRL
+      period: month
+      unit: per business by users
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-dedetizadora
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Duo R$187 (2), Basico R$287 (5), Pro R$347 (10); NFS-e only Pro; 7-day trial
+      note: Aggregator-reported; GetApp says pricing not provided by vendor.
+    - product: Dedetech
+      plan: Essencial to Enterprise
+      price: 197
+      price_high: 1290
+      currency: BRL
+      period: month
+      unit: per business by users/service orders
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-dedetizadora
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Essencial R$197, Starter R$399, Pro R$699, Enterprise R$1,290; NFS-e from Pro
+      note: Aggregator-reported; another third party claimed plans start at R$399, conflicting with R$197
+        Essencial.
     pain_signals:
     - text: Paper service orders arrive illegible or go missing, while the legally required certificate
         needs the product, concentration, sanitary licence and technical manager from what the technician
