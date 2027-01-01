@@ -186,104 +186,18 @@ regions:
     incumbent_pricing:
     - product: Local Line
       plan: Core
-      price: 87
+      price: null
       price_high: null
-      currency: USD
-      period: month
+      currency: null
+      period: unknown
       unit: per farm/food hub account
       source_url: https://www.furrowstack.com/blog/what-farm-direct-sales-software-costs
-      label: verified
+      label: unknown
       checked: '2027-01-01'
       billing_note: $87/mo billed annually ($1,044/yr); $109/mo billed monthly (12-month commitment on monthly
         plans from 2027-01-01); subscriptions/CSA add-on $29/mo on Core
-      note: Canadian (Waterloo/Kitchener) vendor; vendor pages print $ without naming plan currency, so currency
-        left null (aggregators read the list as USD; platform supports CAD sales). Premium $159/mo annual
-        ($199 monthly, subscriptions included), Ultimate $319 ($399); card processing 2.9%+$0.30 Core to 2.5%+$0.30
-        Ultimate, no sales commission.
-    pain_signals:
-    - flags:
-      - paraphrase
-      - old
-      text: Canadian CSA farmers described struggling to keep members interested and demand not growing
-        past the same share of local-city population, with upfront payment, lack of box choice and narrow
-        pickup windows as model frictions
-      urls:
-      - https://www.country-guide.ca/guide-business/can-covid-19-save-community-supported-agriculture/
-    buyer:
-      role: owner-operator
-      text: "Family farm owner-operators in Ontario: Local Line case study says Steve and Lisa Cooper of Coopers CSA Farm (Zephyr, Ontario) trialled several CSA systems before choosing Local Line for their 500-member CSA."
-      source_url: https://www.localline.co/blog/coopers-csa-farm
-      label: verified
-    regulation:
-      level: moderate
-      note: Provincial food-premises, meat slaughter/inspection, egg/dairy/poultry marketing-board quota
-        and farm-gate rules vary sharply by province and product; federal Safe Food for Canadians rules
-        apply mainly to interprovincial/import/export and larger processors, labelling and traceability
-        still matter
-    recurring_revenue: 'yes'
-    software_saturation: few
-    economics:
-      currency: CAD
-      typical_ticket:
-        text: Cedar Down Farm (Ontario) regular summer share CAD 925 for the season; large share CAD 1,385
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-        label: unlabeled
-      purchase_frequency:
-        text: Weekly or bi-weekly pickup over a summer share season, with separate spring and winter shares
-          at Cedar Down Farm
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-        label: unlabeled
-      gross_margin:
-        text: 'unknown: no reliable region-specific source found for this metric'
-        source_url: null
-        label: unknown
-      startup_capex:
-        text: Market garden and CSA startup estimated at CAD 15,000-50,000 excluding land for a small acreage,
-          including tiller, irrigation, hoop houses, tools and seeds
-        source_url: https://canadiancountrylife.ca/2026/02/19/canadian-hobby-farm-ideas-costs/
-        label: estimate
-      working_capital:
-        text: 'unknown: no reliable region-specific source found for this metric'
-        source_url: null
-        label: unknown
-      owner_earnings:
-        text: 'unknown: no reliable region-specific source found for this metric'
-        source_url: null
-        label: unknown
-      sale_multiple:
-        text: 'unknown: no reliable region-specific source found for this metric'
-        source_url: null
-        label: unknown
-      seasonality:
-        level: strong
-        note: Summer share runs mid-June to end of October at Cedar Down Farm, with separate winter and spring
-          shares
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-    customer_acquisition:
-      discovery_channels:
-        text: Direct-to-consumer sales through farmers markets, CSA subscriptions and online platforms are
-          listed as channels for small Canadian farms
-        source_url: https://agroreality.com/small-farm-business-profit-canada/
-        label: estimate
-      contract_length:
-        text: Season-long share commitment; Cedar Down summer share is a seasonal programme with weekly or
-          bi-weekly pickup
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-        label: unlabeled
-      churn:
-        text: 'unknown: no reliable region-specific source found for this metric'
-        source_url: null
-        label: unknown
-      payment_terms:
-        text: Farmers receive income at the beginning of the year when costs are incurred, with instalment
-          payment possible at Cedar Down Farm
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-        label: unlabeled
-      collection_risk:
-        text: Prepaid or instalment share model reduces collection exposure, as payment is arranged at signup
-          or by instalments at Cedar Down Farm
-        source_url: https://cedardownfarm.ca/community-supported-agriculture/info-and-pricing/
-        label: unlabeled
+      note: 'Vendor pages print $ without a published CAD amount; policy bills local currency where possible (USD otherwise) and one page says plans billed monthly in USD, so no CAD figure is recorded and price is unknown for Canada.'
+
   BR:
     operators:
       count: null

@@ -253,8 +253,7 @@ regions:
       checked: '2027-01-01'
       billing_note: Monthly (annual Spa $100, Play $142, Stay $154/mo); Stay $179 with integrated payments,
         $209 without; setup/data import varies
-      note: 'Aggregator reading vendor pricing Oct 31, 2026: Spa $109, Play $169, Stay $179/mo. Currency not
-        stated on page as read by Canadian comparison Dec 2026, so currency left null.'
+      note: 'Aggregator reading vendor pricing Oct 31, 2026: Spa $109, Play $169, Stay $179/mo. Currency USD per vendor standard terms: payment in U.S. Dollars unless order expressly says otherwise.'
     - product: DaySmart Pet
       plan: Basic to Premium (Premium Growth custom)
       price: 29
@@ -267,9 +266,7 @@ regions:
       checked: '2027-01-01'
       billing_note: Monthly with DaySmart Payments $29/$69/$149/$199, without $39/$89/$169/$219; extra user
         $9/mo; daycare/boarding calendars $25/mo each
-      note: 'Aggregator reading vendor pricing Oct 31, 2026: Basic $29 with payments ($39 without) to Premium
-        $199 ($219 without). Currency not stated in source read, so left null; range spans payments/no-payments
-        prices.'
+      note: 'Aggregator reading vendor pricing Oct 31, 2026: Basic $29 with payments ($39 without) to Premium $199 ($219 without). Currency USD in vendor pricing page structured data (''Price: 29 USD''); visible text prints bare $.'
     - product: Pawfinity
       plan: Groom & Train to Royal
       price: 65

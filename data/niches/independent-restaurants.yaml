@@ -239,9 +239,7 @@ regions:
       checked: '2027-01-01'
       billing_note: Monthly; hardware/processing/add-ons extra on Point of Sale; Essentials adds hardware+integrated
         payments
-      note: 'Aggregator reading vendor pricing page Dec 2026: Point of Sale from $69/mo, Essentials Bundle
-        from $119/mo, Custom quote. Vendor page states no currency and no separate Canadian list; Canadian
-        guides list CAD, Capterra lists US$69, so currency left null rather than guessed.'
+      note: 'Aggregator reading vendor pricing Dec 2026: Point of Sale from $69/mo, Essentials Bundle from $119/mo. Pricing page prints no currency; vendor comparison pages label same plans $69 USD and $119 USD per month, so USD recorded, no CAD list published.'
     - product: Clover
       plan: Counter Service Restaurant to Restaurant Growth (one dealer)
       price: 49.95

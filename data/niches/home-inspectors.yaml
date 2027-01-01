@@ -187,22 +187,20 @@ regions:
       checked: '2027-01-01'
       billing_note: $109/mo or $1,090/yr; extra inspector $99/mo or $999/yr; Advanced add-on $4/published
         inspection; websites extra
-      note: Aggregator reading vendor pricing/support pages 2026-12-23; Canadian comparison notes vendor pricing
-        page does not state currency, so currency null (subscription agreement reported USD).
+      note: 'Aggregator reading vendor pricing/support pages 2026-12-23, $109/mo. Currency USD per vendor subscription agreement s4.2: fees payable in U.S. Dollars unless order specifies otherwise.'
     - product: ISN
       plan: Per-inspection tiers
-      price: 3.75
-      price_high: 7.25
-      currency: USD
-      period: per-job
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
       unit: per completed inspection, by monthly volume
       source_url: https://www.wplegible.com/blog/best-inspection-scheduling-software-for-multi-inspector-firms/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: First 50/mo $7.25 each, 51-100 $5.50, 101-150 $3.75, >150 contact sales; monthly minimum
         may apply (amount unpublished); 30-day trial
-      note: Aggregator reading vendor pricing page Dec 2026; vendor page does not state currency per Canadian
-        comparison, so currency null.
+      note: 'Aggregator figures $3.75-$7.25 per inspection print $ with no currency; vendor pricing/terms name no currency, so price unknown.'
     - product: HomeGauge
       plan: HomeGauge Software
       price: 89
@@ -214,8 +212,7 @@ regions:
       label: unlabeled
       checked: '2027-01-01'
       billing_note: $89/mo after 30-day free trial; no annual or extra-inspector price published
-      note: Aggregator reading vendor pricing page Nov/Dec 2026; vendor page does not state currency per Canadian
-        comparison, so currency null.
+      note: 'Aggregator reading vendor pricing Nov/Dec 2026, $89/mo. Currency USD in vendor pricing page structured price data (''Price: 89 USD''); visible text prints bare $.'
     - product: Expert Check
       plan: One plan, per finalized report
       price: 4.99

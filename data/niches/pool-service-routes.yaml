@@ -200,9 +200,7 @@ regions:
       checked: '2027-01-01'
       billing_note: Monthly minimums $49 (Getting Started) / $98 (Scaling Up), each including 49 locations;
         add-ons extra
-      note: 'Aggregator reading vendor pricing page Dec 9, 2026: Getting Started $1/serviced location/mo from
-        $49, Scaling Up $2 from $98, Enterprise (1,000+ pools) custom. Figures printed with $ and no currency
-        label, so currency left null; no CAD list found.'
+      note: 'Aggregator reading vendor pricing Dec 9, 2026: Getting Started $1/serviced location/mo from $49, Scaling Up $2 from $98. Currency USD in vendor pricing page structured data (''Price: 49.00 USD''); visible text prints bare $.'
     - product: Pool Brain
       plan: All features (single plan)
       price: 115
@@ -214,9 +212,7 @@ regions:
       label: unlabeled
       checked: '2027-01-01'
       billing_note: $50/mo base plus $65/mo per active field technician; free setup
-      note: 'Aggregator reading vendor pricing page Dec 30, 2026: $50/mo base with unlimited office users
-        plus $65/mo per active field tech ($115 at 1 tech, $375 at 5, $700 at 10). No currency label in the
-        figures read, so currency left null; no CAD list found.'
+      note: 'Aggregator reading vendor pricing Dec 30, 2026: $50/mo base plus $65/mo per active field tech ($115 at 1 tech). Currency USD per vendor terms: payments made in United States dollars.'
     - product: Jobber
       plan: Core (1 user) to Plus (15 users)
       price: 29

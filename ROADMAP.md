@@ -11,8 +11,8 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   the software they already use — product, plan, price, currency, billing
   period and source, per niche and region. The pricing schema is done;
   US pricing is in (113 niches, 357 entries) and Canada pricing is in
-  this pass: 115 niches gained structured pricing (94 with at least one
-  priced entry, 382 entries — 137 verified, 101 unlabeled, 144
+  this pass: 115 niches gained structured pricing (92 with at least one
+  priced entry, 382 entries — 132 verified, 94 unlabeled, 156
   quote-only recorded as unknown; currencies as published, mostly USD
   and CAD). Quote-only ("contact sales") pricing is recorded as such,
   never guessed. Brazil is next, then Argentina, Germany and Japan.

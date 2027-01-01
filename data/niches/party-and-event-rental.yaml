@@ -211,8 +211,7 @@ regions:
       label: unlabeled
       checked: '2027-01-01'
       billing_note: Annual billing (monthly $35/$87/$187); Custom from $349/mo; no booking commission
-      note: 'Aggregator reading vendor pricing Dec 2026: Start $29, Grow $69, Scale $149/mo billed annually.
-        Vendor pricing page as read Dec 2, 2026 showed figures with no currency label, so currency left null.'
+      note: 'Aggregator reading vendor pricing Dec 2026: Start $29, Grow $69, Scale $149/mo billed annually. Vendor pricing comparison labels these USD/mo explicitly.'
     - product: Rentman
       plan: Rental bundle Standard to Pro (1 power user, platform included)
       price: 63
@@ -229,19 +228,17 @@ regions:
         power user including $39 platform fee. Vendor also lists EUR pricing; no CAD list found.'
     - product: Alert Rental Software
       plan: Starter Subscription to Subscription
-      price: 200
-      price_high: 500
-      currency: USD
-      period: month
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
       unit: per account (Starter 1 user/1 location; Subscription up to 4 users)
       source_url: https://autosavo.com/blog/best-equipment-rental-fleet-management-software/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: Plus $1,000 setup (Starter); extra user $50/mo, extra location $100/mo; perpetual licences
         also sold
-      note: 'Aggregator reading vendor pages Dec 2026: Starter $200/mo + $1,000 setup (1 user/1 location),
-        Subscription $500/mo up to 4 users. Figures printed with $ and no currency stated in source read,
-        so currency left null. Stated US/Canada/Caribbean.'
+      note: 'Vendor lists Starter $200/mo + $1,000 setup and Subscription $500/mo with bare $ and no currency wording found; price unknown.'
     - product: Point of Rental
       plan: Essentials / Elite (quote)
       price: null

@@ -212,99 +212,17 @@ regions:
         26-200, every feature included.'
     - product: ChiroTouch
       plan: Launch (new practices) to Scale
-      price: 99
-      price_high: 529
-      currency: USD
-      period: month
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
       unit: per practice, flat rate
       source_url: https://www.g2.com/products/chirotouch/reviews
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: Monthly; add-ons (insurance billing, texting) extra; exact price confirmed in quote
-      note: 'Aggregator Dec 2026: vendor pricing page shows Start/Grow/Scale with no dollar amounts (quote-only);
-        Capterra lists Start $139, Grow $329, Scale $529/mo and vendor advertises Launch from $99/mo for new
-        practices. Currency not labelled in source, left null; older Core/Advanced $159/$299 plans superseded.'
-    pain_signals:
-    - flags:
-      - paraphrase
-      - vendor-seeded
-      text: 'Paraphrase: Canadian allied-health clinics direct-billing insurers face split payments (patient
-        copay, delayed insurer payment, patient balance), denials/short-pays and receivables reconciliation
-        across TELUS Health eClaims and insurer portals (vendor/accounting guide).'
-      urls:
-      - https://cliniccpa.com/direct-billing-insurance-receivables/
-    buyer:
-      role: owner-operator
-      text: "Clinic owner/practitioner-owner in Canada: Jane App Canadian pricing is CAD per practitioner for chiropractic/physiotherapy clinics, from a single-practitioner plan upward, implying the clinic owner-practitioner pays."
-      source_url: https://www.zeepalm.com/blog/jane-app-pricing-canada
-      label: estimate
-    regulation:
-      level: heavy
-      note: Both professions are provincially regulated/licensed (provincial chiropractic and physiotherapy
-        colleges/regulators, national exams for chiropractors), with scope-of-practice, records, advertising
-        and privacy rules (PIPEDA/PHIPA-type provincial health privacy laws); insurer, WSIB/workers-compensation
-        and auto-insurance billing rules add administrative burden.
-    recurring_revenue: partly
-    software_saturation: some
-    economics:
-      currency: CAD
-      typical_ticket:
-        text: $65 median chiropractic visit of twenty minutes or less, middle half $55 to $75 CAD (Jane, 2026);
-          Jane clinics only, physiotherapy differs
-        source_url: https://jane.app/resources/blog/billing-and-insurance/chiropractor-rates-canada
-        label: unlabeled
-      purchase_frequency:
-        text: 'unknown: no sourced visit frequency per patient found'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: no region-specific sourced figure found for this metric'
-        source_url: null
-        label: unknown
-      startup_capex:
-        text: CA$114,000 to CA$379,000 typical startup investment for rehabilitation practice (Klindeck, 2026);
-          site estimate, discipline mix varies
-        source_url: https://klindeck.com/pages/rehabilitation-practice-finance
-        label: estimate
-      working_capital:
-        text: 'unknown: startup range includes soft costs in estimator description but no separate working-capital
-          figure sourced'
-        source_url: null
-        label: unknown
-      owner_earnings:
-        text: 'unknown: no sourced owner earnings figure found'
-        source_url: null
-        label: unknown
-      sale_multiple:
-        text: 'unknown: no region-specific sourced figure found for this metric'
-        source_url: null
-        label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: no region-specific seasonality evidence found in sources reviewed'
-        source_url: null
-    customer_acquisition:
-      discovery_channels:
-        text: 'unknown: no sourced patient acquisition channel mix found'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: Per-visit fee for timed chiropractic visit (Jane, 2026); packages and plans not stated
-        source_url: https://jane.app/resources/blog/billing-and-insurance/chiropractor-rates-canada
-        label: unlabeled
-      churn:
-        text: 'unknown: no region-specific sourced figure found for this metric'
-        source_url: null
-        label: unknown
-      payment_terms:
-        text: Per-visit fee charged by clinic (Jane, 2026); insurer direct-billing terms not stated in this
-          source
-        source_url: https://jane.app/resources/blog/billing-and-insurance/chiropractor-rates-canada
-        label: unlabeled
-      collection_risk:
-        text: 'unknown: no region-specific sourced figure found for this metric'
-        source_url: null
-        label: unknown
+      note: 'Aggregator Dec 2026: vendor pricing page shows Start/Grow/Scale with no dollar amounts (quote-only); Capterra lists $139-$529/mo and vendor advertises Launch from $99/mo, but currency is not labelled in the source, so price unknown.'
+
   BR:
     operators:
       count: 67609

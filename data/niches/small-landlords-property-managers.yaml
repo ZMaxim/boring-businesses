@@ -199,10 +199,7 @@ regions:
       checked: '2027-01-01'
       billing_note: $1/unit/mo with $100/mo minimum on annual agreement; Breeze Premier $1/unit/mo bundled
         with screening+renters insurance ($2 unbundled) with $400/mo minimum; commercial $2/unit, $200 minimum
-      note: 'Aggregator reading vendor pages Dec 2026: pricing page does not name CAD or USD and the Canadian
-        site shows no prices, so currency left null; confirm billing currency for Canada. Voyager (enterprise)
-        is quote-based with no published price. Canada TOU: pricing in CAD, $1/unit, $100 minimum; US Premier
-        minimum not used.'
+      note: 'Canada terms: pricing in CAD, $1/unit with $100 minimum; Voyager enterprise quote-based. US Premier minimum not used.'
     - product: Buildium
       plan: Essential (1-20 units)
       price: 65
@@ -227,14 +224,12 @@ regions:
       period: month
       unit: per unit
       source_url: https://landlordsoftware.ca/
-      label: verified
+      label: unlabeled
       checked: '2027-01-01'
       billing_note: 'Yearly billing: One $2.50/unit/mo (minimum $199/mo; $1.50/unit above 100), Connect $4.00
         (minimum $299/mo), Multiply $5.00 (minimum $399/mo); monthly billing $3.00/$4.80/$6.00 per unit with
         higher minimums; excl. sales tax'
-      note: Vendor pricing page prints $ without naming currency; Canada offering collects rent in CAD and
-        USD in separate accounts, so currency left null rather than guessed. Small portfolios pay the monthly
-        minimum, not the per-unit rate.
+      note: 'Third-party page reading vendor pricing: from $2.50 per unit/mo. Currency USD in vendor pricing page structured price data (''Price: 2.50 USD''); visible text prints bare $, no CAD pricing found. Small portfolios pay monthly minimum.'
     - product: Mi Property Portal
       plan: Basic (lowest paid; Free to 25 units)
       price: 24.99

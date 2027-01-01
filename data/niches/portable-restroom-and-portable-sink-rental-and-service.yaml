@@ -207,19 +207,17 @@ regions:
         mention. Origin/conference is not); recorded unknown, figure not used.'
     - product: ServiceCore
       plan: Grow / Pro (starting price)
-      price: 200
+      price: null
       price_high: null
-      currency: USD
-      period: month
+      currency: null
+      period: unknown
       unit: per account by trucks/plan/add-ons
       source_url: https://sortvio.com/blog/best-software-for-septic-job-management/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: Plans start at $200/mo; billed monthly on annual contract, one-time implementation fee;
         exact price by demo
-      note: 'Aggregator reading vendor pricing Dec 2026: plans start at $200/month for septic/grease/portable-restroom
-        operators, final price by business size/features. Currency not labelled in the aggregator figure,
-        so currency is null rather than assumed USD.'
+      note: 'Aggregator figure from $200/month; vendor pricing page publishes no figures or currency (price by trucks/plan on a call), so price unknown.'
     - product: PRO Software Solutions
       plan: PRO Enterprise (quote)
       price: null

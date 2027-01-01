@@ -222,12 +222,11 @@ regions:
       period: month
       unit: per location by active members (0-45 to 251+)
       source_url: https://memberora.com/data/gym-software-prices-canada
-      label: verified
+      label: unlabeled
       checked: '2027-01-01'
       billing_note: Month-to-month; Studio $99-289 by active-member band, Essentials $198-388, Ultimate $348-538;
         branded app/card reader $39/mo each
-      note: Vendor pricing-tier page prints $ figures with no currency label, so currency is null; aggregators
-        reading the same page report the figures as USD and note no CAD list.
+      note: 'Aggregator figure $99/mo; vendor pricing page prints bare $. Currency USD per parent Daxko master service agreement: payments denominated in United States dollars unless order form indicates otherwise.'
     - product: Wodify
       plan: Essentials to Ultimate (list)
       price: 199

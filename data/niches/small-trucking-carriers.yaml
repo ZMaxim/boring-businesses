@@ -300,18 +300,17 @@ regions:
         conflict and are not recorded.
     - product: Tailwind
       plan: Tailwind TMS Pro
-      price: 99
+      price: null
       price_high: null
-      currency: USD
-      period: month
+      currency: null
+      period: unknown
       unit: per user
       source_url: https://tekenza.com/blog/best-carrier-management-software/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: $99/user/mo Pro (up to 25 loads/mo per user); Enterprise $149/user/mo, Unlimited $199/user/mo;
         no setup fees reported
-      note: Aggregator reading vendor (CargoWise Tailwind TMS) pricing Dec 2026. Reads print $ without naming
-        currency, so currency left null. Per office user, not per truck.
+      note: 'Vendor has separate US (USD) and Canada (CAD) checkouts but publishes no numeric CAD amount; aggregator $99 figure currency unsupported, so price unknown.'
     - product: Loadlink
       plan: Load board subscription packages
       price: null

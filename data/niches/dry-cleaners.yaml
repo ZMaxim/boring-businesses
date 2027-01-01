@@ -204,18 +204,17 @@ regions:
         per terminal/station. Currency unlabelled; confirm unit and currency in quote.'
     - product: Geelus
       plan: Starter to Medium (Large quote)
-      price: 9
-      price_high: 129
-      currency: CAD
-      period: month
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
       unit: per store (1 / 2 / 10 staff users by tier)
       source_url: https://www.cleandysoft.com/en/blog/geelus-alternative-dry-cleaning-software
-      label: verified
+      label: unknown
       checked: '2027-01-01'
       billing_note: 'Term-dependent: monthly Starter $19, Small $39, Medium $129; annual $15/$29/$109; two-year
         from $9/$19/$89; extra users/order packs extra'
-      note: Vendor USA page tables Starter $9-19, Small $19-39, Medium $89-129/month by term; $ not currency-labelled
-        on page, so currency null. 30-day trial, no setup fee.
+      note: 'Third-party page tables Starter $9-19, Small $19-39, Medium $89-129/month by term; vendor pricing/terms name no currency, so figures not recorded, price unknown.'
     - product: Enlite POS (Dark POS)
       plan: Essential / Professional / Enterprise (quote)
       price: null

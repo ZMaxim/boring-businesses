@@ -187,19 +187,17 @@ regions:
     incumbent_pricing:
     - product: Jackrabbit Dance
       plan: Standard, 0-100 to 3,001+ students (Plus branded app $93-$331)
-      price: 49
-      price_high: 245
-      currency: USD
-      period: month
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
       unit: per studio, by total student count at month-end
       source_url: https://listopedia.io/company/jackrabbit-dance/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
       billing_note: Monthly by student band incl. inactive students; Plus adds branded app $93-$331/mo + $169
         one-time setup; Enterprise $245/mo flat
-      note: 'Aggregator transcribing vendor pricing page Dec 2026: Standard $49/mo (0-100 students) rising
-        $89/$129/$169/$209 to $245 (3,001+); Plus $93-$331/mo. Source prints $ with no currency label, left
-        null.'
+      note: 'Vendor pricing from $49/mo (Plus $93, Enterprise $245) prints $ with no currency named, and the subscription agreement names no currency; figure not recorded, price unknown.'
     - product: Studio Pro
       plan: Essentials to Elite
       price: 49
@@ -240,10 +238,7 @@ regions:
       checked: '2027-01-01'
       billing_note: Monthly plus 1% service fee per invoice and card processing 2.85%/2.75% + 30c; implementation
         from $899 (Standard)/$2,999 (Advanced); Custom quote
-      note: 'Aggregator fetching vendor pricing Oct-Dec 2026: Standard $99/mo (5,000 accounts/10 facilities),
-        Advanced $499/mo (10,000/20), Custom quote-only. Pricing page prints $ unlabelled and vendor terms
-        make currency depend on contracting entity (CAD for Canadian entity, USD for US), so currency left
-        null.'
+      note: 'Aggregator fetching vendor pricing Oct-Dec 2026: Standard $99/mo, Advanced $499/mo, Custom quote-only. Pricing page prints $ unlabelled; vendor terms make currency depend on contracting entity, CAD for the Canadian entity, so CAD recorded for Canada.'
     - product: Mindbody
       plan: Starter (from); Accelerate/Ultimate/Enterprise quote
       price: 79

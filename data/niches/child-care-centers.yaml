@@ -220,17 +220,16 @@ regions:
         price list, and warns third-party figures are often inaccurate; reported operator ranges not used.
     - product: Storypark
       plan: Family engagement (from); Multi-site custom
-      price: 1.29
+      price: null
       price_high: null
-      currency: CAD
-      period: month
+      currency: null
+      period: unknown
       unit: per child
       source_url: https://ca.storypark.com/pricing
-      label: verified
+      label: unknown
       checked: '2027-01-01'
       billing_note: Monthly per child; multi-site/add-ons by quote
-      note: 'Vendor Canadian pricing page: Family engagement from $1.29/month per child, Multi-site custom
-        quote. Page prints $ with no currency label, so currency left null rather than assumed CAD.'
+      note: 'Vendor Canadian pricing page shows Family engagement from $1.29/month per child, Multi-site custom quote, but prints $ with no currency label and terms defer currency to the order form; figure not recorded as CAD or USD, so price unknown.'
     - product: Digital Childcare
       plan: Starter (free, 0-5 children) to paid plans (from)
       price: 0
@@ -242,9 +241,7 @@ regions:
       label: unlabeled
       checked: '2027-01-01'
       billing_note: Free Starter for 0-5 children; paid from 62/month flat rate per aggregator
-      note: 'Aggregator (Capterra, updated Oct 2026): free Starter Plan for home providers (0-5 children),
-        starting price CA$62 flat rate/month; Capterra Canada lists the same 62 as US$, so currency left null.
-        No vendor price list found.'
+      note: 'Aggregator (Capterra, updated Oct 2026): free Starter for home providers (0-5 children), starting price CA$62 flat rate/month; a conflicting Capterra listing reads 62 as US$, so CAD rests on the CA$ listing only. No vendor price list found.'
     - product: CentreBloom
       plan: Up to 15 students to 100+ students
       price: 69
