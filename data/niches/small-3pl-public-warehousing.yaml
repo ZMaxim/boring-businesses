@@ -772,6 +772,61 @@ regions:
     incumbent_software: LOGILESS (order and warehouse management for EC fulfilment); COOOLa (WMS including
       3PL multi-client operations); CLOUD SLIMS (Seino group's WMS for 3PL/logistics centres); Cloud Thomas
       (クラウドトーマス, WMS for small-to-large warehouses)
+    incumbent_pricing:
+    - product: LOGILESS
+      plan: Lite / Standard
+      price: 20000
+      price_high: 25000
+      currency: JPY
+      period: month
+      unit: per warehouse/account
+      billing_note: Tax excluded; Lite 20000 up to 300 shipments/month, Standard 25000 up to 500 shipments/month;
+        initial fee free; excess-shipment usage fees extra
+      source_url: https://www.logiless.com/platforms/amazon/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Caveat: basic/usage fees are borne by the EC merchant, not the warehouse operator, per aggregator
+        evidence; warehouse-efficiency options may be operator-paid.'
+    - product: COOOLa
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://furusatohonpo.jp/best/warehouse-management-system-conparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: Initial + monthly by shippers/sites/shipment-detail lines; price on enquiry (要問合せ). Third-party
+        industry-estimate bands not used.
+    - product: CLOUD SLIMS (SLIMS)
+      plan: <=60,000 / 60,000-100,000 shipment-detail lines
+      price: 150000
+      price_high: 220000
+      currency: JPY
+      period: month
+      unit: per account
+      billing_note: Cloud software usage fee; server usage extra at 3000/month per 1,000 shipment-detail lines
+        rounded up; implementation/customisation by estimate; handy-terminal option excluded; tax treatment
+        not stated in extracted table
+      source_url: https://www.siscloud.jp/logistics-it-cloud/solution/slims/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor current page; supersedes older aggregator figure of 54780/month.
+    - product: クラウドトーマス (Cloud Thomas)
+      plan: Basic usage fee (from)
+      price: 99000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per account
+      billing_note: Tax included from-price per aggregator; add-ons/equipment/implementation extra; aggregator
+        add-on figures conflict
+      source_url: https://furusatohonpo.jp/best/warehouse-management-system-conparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator WMS comparison only; vendor homepage opened published no price.
     pain_signals:
     - text: WMS vendors pitch against picking/inspection errors, stocktaking burden and multi-client inventory
         complexity in small and mid-size 3PL warehouses.

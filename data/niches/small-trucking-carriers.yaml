@@ -877,6 +877,70 @@ regions:
       label: unlabeled
     incumbent_software: ロジポケ (Logipoke), ロジックス (Logix), Good Truck, トラックマネージャー (Truck Manager), コムトラックシステム
       (Comtruck System) and other Japanese dispatch/operations systems
+    incumbent_pricing:
+    - product: ロジポケ (Logipoke)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only (要問い合わせ); no published price
+      source_url: https://www.itmedia.co.jp/itselect/transportation-management-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator table lists price as enquiry-only.
+    - product: ロジックス (Logix)
+      plan: null
+      price: 100000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: up to 40 vehicles
+      billing_note: Tax excl.; +¥2,500/month per vehicle over 40
+      source_url: https://www.itmedia.co.jp/itselect/product/481
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator; another aggregator's '¥11/month' treated as typo and ignored.
+    - product: Good Truck
+      plan: Entry (as listed)
+      price: 11000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per organization
+      billing_note: Tax incl. per aggregator snippet; initial ¥0 in opened table; higher tiers not encoded
+        as opened page only showed ¥11,000
+      source_url: https://www.shopowner-support.net/attracting_customers/shipping_car/transport/transport-truck-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator opened page table showed ¥11,000/month only; ¥22,000/¥33,000 tiers seen only in unopened
+        snippet, so not used.
+    - product: トラックマネージャー (Truck Manager)
+      plan: 監査対応プラン/運行管理プラン
+      price: 50000
+      price_high: 85000
+      currency: JPY
+      period: month
+      unit: per organization
+      billing_note: Tax excl.; 監査対応プラン ¥50,000+, 運行管理プラン ¥85,000+
+      source_url: https://www.itmedia.co.jp/itselect/transportation-management-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator pricing-model section; same page comparison table said both plans quote-only - internal
+        conflict flagged. Distinct from トラッカーズマネージャー.
+    - product: コムトラックシステム (Comtruck System)
+      plan: LIGHT/REPORT/FULLPACKAGE
+      price: 11000
+      price_high: 52800
+      currency: JPY
+      period: month
+      unit: per organization
+      billing_note: LIGHT ¥11,000, REPORT ¥33,000, FULLPACKAGE ¥52,800; tax treatment as listed
+      source_url: https://www.shopowner-support.net/attracting_customers/shipping_car/transport/transport-truck-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator source.
     pain_signals:
     - flags:
       - paraphrase

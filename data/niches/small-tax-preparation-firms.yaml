@@ -815,6 +815,91 @@ regions:
       label: unlabeled
     incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS tax-filing
       systems with e-Tax electronic filing workflows
+    incumbent_pricing:
+    - product: TKC (FX4クラウド / FXクラウドシリーズ)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / price not published; used via TKC tax accountant
+      source_url: https://note.com/itobackoffice/n/nc8df120491eb
+      label: unknown
+      checked: '2027-01-01'
+      note: Third-party comparison (prices checked Nov 2026) states TKC price is not published and is used
+        through a TKC accounting firm. Firm/multi-client professional pricing is quote-based.
+    - product: 弥生会計 27
+      plan: Standard/Professional/Professional 2-user
+      price: 60000
+      price_high: 120000
+      currency: JPY
+      period: one-time
+      unit: per licence
+      billing_note: Tax excl.; Standard ¥60,000, Professional ¥90,000, Professional 2-user ¥120,000; annual
+        support extra from year 2 (¥44,000+)
+      source_url: http://backoffice-navi.com/articles/yayoi-kaikei-muryo-plan/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator; published corporate/sole-business licence pricing, not tax-firm multi-client licence.
+    - product: freee会計 (法人向け)
+      plan: ひとり法人/スターター/スタンダード (annual billing)
+      price: 35760
+      price_high: 107760
+      currency: JPY
+      period: year
+      unit: per corporation
+      billing_note: Tax excl., annual billing; ひとり法人 ¥35,760, スターター ¥65,760, スタンダード ¥107,760; Advance (monthly-equivalent
+        ¥39,780+) and Enterprise (quote) excluded from range
+      source_url: https://mitsu-karu.jp/magazine/proni-1894
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator checked official page 2026-12-14; published corporate plans, not tax-firm multi-client
+        licence.
+    - product: マネーフォワード クラウド会計・確定申告 (法人向け)
+      plan: ひとり法人/スモールビジネス/ビジネス (annual billing)
+      price: 29760
+      price_high: 77760
+      currency: JPY
+      period: year
+      unit: per corporation
+      billing_note: Tax excl., annual billing, current at checked date; ひとり法人 ¥29,760, スモールビジネス ¥53,760, ビジネス
+        ¥77,760
+      source_url: https://biz.moneyforward.com/mfc-partner/wp-content/uploads/Notice-of-Price-Revision_202609.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor price-revision PDF (not a pricing page, hence unlabeled; demoted from verified in pre-PR
+        audit 2027-01-01 for consistency with the accounting entry from the same PDF). Same corporate plan
+        set as the accounting entry (ひとり法人/スモールビジネス/ビジネス), shown here as annual totals; the accounting entry
+        shows the monthly equivalents. Rises 2027-06-01 to ¥35,760 / ¥64,560 / ¥83,760. Published corporate
+        plans, not tax-firm multi-client licence.
+    - product: JDL IBEX財務
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No usable period published; aggregator band ¥100,000-500,000 with no period, so not encoded
+        as priced
+      source_url: https://ls.ipros.jp/cg1/ソフト/会計/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator band lacked period; government subsidy listing (¥385,000) deliberately not used (gov
+        excluded).
+    - product: ミロク情報サービス かんたんクラウド会計
+      plan: Basic/Plus (web direct)
+      price: 21600
+      price_high: 30000
+      currency: JPY
+      period: year
+      unit: per organization
+      billing_note: Tax excl.; Basic ¥21,600/year, Plus ¥30,000/year
+      source_url: https://kaikei-ai.com/2026/12/01/mjs-accounting-reputation/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator; published small-business cloud plan. Firm-facing ACELINK NX-Pro/CE is quote-based.
+        ICS omitted due to cap 6.
     pain_signals:
     - flags:
       - paraphrase

@@ -665,6 +665,20 @@ regions:
       source_url: https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kijun_13/siryou_2c.pdf
       label: unlabeled
     incumbent_software: "Shifton Field Service"
+    incumbent_pricing:
+    - product: Shifton Field Service
+      plan: Base Tasks + optional modules (free ≤2 employees excluded)
+      price: 5
+      price_high: 25
+      currency: USD
+      period: month
+      unit: per employee
+      billing_note: Base Tasks $5/employee/month for teams >2; 4 optional modules (GPS/workplace, inventory,
+        invoicing, customer portal) $5/employee/month each, max $25; annual billing 20% off
+      source_url: https://shifton.com/service/ja/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor Japanese page publishes USD only; no JPY price found, not converted.
     pain_signals:
     - text: 'In an undated interview on recruitment site 24ROAD, live in December 2026 and referencing October 2026, the president
         of Japanese road-service/towing firm Torque Co. said labour shortage is serious at his company and across the industry,

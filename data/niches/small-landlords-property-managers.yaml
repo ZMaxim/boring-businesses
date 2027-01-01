@@ -748,6 +748,45 @@ regions:
     incumbent_software: ielove CLOUD (いえらぶCLOUD, rental management from leasing to rent collection and owner
       reporting); Chintai Kakumei (賃貸革命, rental management system); E-Seikatsu rental-management cloud (いい生活
       賃貸管理クラウド)
+    incumbent_pricing:
+    - product: いえらぶCLOUD (ielove CLOUD)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only; estimate by industry, size and functions; no published amount
+      source_url: https://nobias.jp/hikaku/fudosan-gyomu/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator stated checked against official sites 2026-11-27; no published price.
+    - product: 賃貸革命 (Chintai Kakumei)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only; install/cloud versions, options separate; no published amount
+      source_url: https://nobias.jp/hikaku/fudosan-gyomu/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator stated checked against official sites 2026-11-27; no published price.
+    - product: いい生活賃貸管理クラウド
+      plan: Plan 500 example (500 units/sections, ~5GB)
+      price: 20000
+      price_high: 40000
+      currency: JPY
+      period: month
+      unit: per corporation
+      billing_note: Tax treatment not stated in source; ¥20,000 dedicated-management type, ¥40,000 incl. rent
+        collection example; initial fee examples ¥300,000-500,000
+      source_url: https://journal.bizocean.jp/corp07/g02/8060/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator example pricing; another aggregator showed ¥78,000 for rent-management type - conflict
+        flagged, bizocean examples used.
     pain_signals:
     - text: 'In an interview published 8 May 2025 on vendor GMO Chintai DX''s media site, the secretary-general of the Japan
         Property Management Association (Nikkankyo, over 2,600 member companies) said rental-housing management is so little

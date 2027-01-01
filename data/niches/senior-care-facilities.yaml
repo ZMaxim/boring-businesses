@@ -720,6 +720,58 @@ regions:
     incumbent_software: 'Japanese long-term care software (介護ソフト): ほのぼのNEXT (NDソフトウェア), ワイズマンシステムSP, カイポケ
       (エス・エム・エス) and カナミッククラウドサービス, covering care records, care plans and long-term care insurance billing
       (介護報酬請求).'
+    incumbent_pricing:
+    - product: カイポケ
+      plan: サ高住・有料老人ホーム
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per office/location
+      billing_note: Tax excluded (+10% consumption tax); flat regardless of users/PCs; initial, law-change,
+        support, internet claim transmission, renewal and cancellation fees stated as free
+      source_url: https://ads.kaipoke.biz/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Serviced elderly housing / paid nursing-home plan from vendor pricing page. Price table has no
+        特養・老健 plan; wider service range not used for this slug.
+    - product: カナミッククラウドサービス
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.kanamic.net/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor FAQ: price by office type/scale/functions, free estimate; no figure published.'
+    - product: ほのぼのNEXT
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.ndsoft.jp/support/flow.php
+      label: unknown
+      checked: '2027-01-01'
+      note: Five-year software usage-right purchase model; licence-pack price varies by requirements, enquiry
+        required; no figure.
+    - product: ワイズマンシステムSP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.wiseman.co.jp/products/welfare/price/
+      label: unknown
+      checked: '2027-01-01'
+      note: Five-year usage-right pack plus initial implementation fee; individual estimate, no figures published.
     pain_signals:
     - text: 'Paraphrase: a Welfare and Medical Service Agency (福祉医療機構) survey of special nursing homes found
         69.0% of responding facilities reporting staff shortages, with lower wages than other industries
