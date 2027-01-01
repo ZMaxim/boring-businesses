@@ -578,10 +578,13 @@ regions:
       - paraphrase
       - no-operator-complaint
     buyer:
-      role: unknown
-      text: "unknown: no Germany source naming the software buyer was found in the sources checked"
-      source_url: null
-      label: unknown
+      role: owner-operator
+      text: 'The Bausachverständige (building surveyor/inspector) practising independently: Potsdam-based
+        Bauexpert is ''Software für Bausachverständige'' covering Gutachtenerstellung, Regulierung, Verwaltung
+        and Rechnungserstellung for the individual Sachverständigen, pointing to the owner-operator inspector
+        (Bauexpert).'
+      source_url: https://www.bauexpert.com/storage/Komplett-Prospekt_2022.pdf
+      label: estimate
     regulation:
       level: moderate
       note: The titles Sachverständiger/Gutachter are not generally protected and there is no home-inspector
