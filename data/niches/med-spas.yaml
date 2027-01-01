@@ -334,6 +334,91 @@ regions:
       serves clínicas de estética as broader beauty software. Sources: https://www.clinicorp.com/melhor-software-para-clinica-de-estetica-ads
       ; https://www.fullprooficial.com.br/funcionalidades ; https://clinicatotal.com.br/blog/sistema-gestao-clinicas-estetica
       ; https://faceflow.com.br/'
+    incumbent_pricing:
+    - product: Clinicorp
+      plan: Standard / Premium / Combo Clinicorp IA
+      price: 159.9
+      price_high: 468.9
+      currency: BRL
+      period: month
+      unit: per clinic, unlimited users
+      source_url: https://www.clinicorp.com/planos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Mandatory one-time implementation R$149.90 (digitalisation package) or R$299 (migration
+        package); some resources usage-billed; Combo Agentes Clinicorp IA quote-only
+      note: 'Vendor pricing page opened: Standard R$159.90/month, Premium R$369.90/month, Combo Clinicorp
+        IA R$468.90/month. Other vendor pages showed Standard at R$149.90/month; pricing-page figure used.'
+    - product: Belle Software
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.bellesoftware.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/proposal only for base price; published add-ons only (e.g. WhatsApp, NFS-e, e-signature)
+      note: Vendor homepage opened; multiple Dec 2026 readings report base monthly price is not published
+        and is quoted by agendas/professionals/modules. One blog comparison claiming a base range conflicts
+        with those readings, so no base price recorded; add-on prices excluded.
+    - product: FullPro
+      plan: Básico / Crescimento / Profissional
+      price: 197
+      price_high: 397
+      currency: BRL
+      period: month
+      unit: per clinic (Básico up to 3 professionals, Crescimento up to 6, Profissional up to 8; above 8/multiple
+        units custom)
+      source_url: https://www.fullprooficial.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: All modules in all plans; no lock-in
+      note: 'Vendor homepage opened with pricing: Básico R$197/month, Crescimento R$297/month, Profissional
+        R$397/month.'
+    - product: Clínica Total/RoyalSoft
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per simultaneous agenda (pricing basis)
+      source_url: https://clinicatotal.com.br/blog/sistema-gestao-clinicas-estetica
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/proposal only; monthly billing by simultaneous agenda, values not disclosed
+      note: Vendor content states values are not disclosed because they vary by number of simultaneous agendas;
+        commercial conditions are given in a proposal. No published price recorded.
+    - product: FaceFlow
+      plan: Solo/Injetora Autônoma / Boutique / Master Black
+      price: 137
+      price_high: 367
+      currency: BRL
+      period: month
+      unit: per clinic (Solo 1 injector, Boutique up to 4 injectors plus reception, Master Black unlimited
+        injectors up to 5 units)
+      source_url: https://faceflow.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Prices are monthly equivalents on the annual plan; 7-day free trial
+      note: 'Vendor homepage opened: Solo R$137/month, Boutique R$217/month, Master Black R$367/month, all
+        on annual plan. Unrelated foreign FaceFlow face-yoga app pricing excluded.'
+    - product: Trinks
+      plan: 1-2 profissionais (3+ sob consulta)
+      price: 76
+      price_high: 110
+      currency: BRL
+      period: month
+      unit: per business with 1-2 professionals; 3-4, 5-10, 11-20 and 21+ professionals quote-only
+      source_url: https://negocios.trinks.com/planos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$76/month on annual plan, R$110/month on monthly plan; no joining fee; WhatsApp routines,
+        NFS-e, subscription club etc. are paid add-ons; 5-day free trial
+      note: 'Vendor pricing page opened: only the 1-2 professional band is priced (R$76 annual-plan / R$110
+        monthly-plan per month); all larger bands are ''sob consulta''. Broader beauty software serving clínicas
+        de estética, per incumbent text.'
     pain_signals:
     - text: Aesthetic clinics lose money to no-shows, expiring injectable/product stock, session packages
         where nobody knows how many sessions remain, evaluations that do not convert into treatment plans

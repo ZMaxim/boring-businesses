@@ -315,6 +315,20 @@ regions:
     incumbent_software: 'OficinaTop system for Brazilian oil-change shops and workshops (troca de óleo e
       lubrificação): plate/km/oil-and-filter service orders, lubricant stock control, next-change windshield
       label and WhatsApp return reminders; evidenced for fixed shops, not mobile-specific'
+    incumbent_pricing:
+    - product: OficinaTop
+      plan: Starter (free) / Basic / Enterprise / Ultra
+      price: 119.9
+      price_high: 249.9
+      currency: BRL
+      period: month
+      unit: per shop (free Starter limited to 10 clients/vehicles/service orders/quotes per month)
+      source_url: https://oficinatop.com.br/sistema-para-troca-de-oleo
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No setup fee or lock-in stated; 'Meu Atendente' add-on R$49.90/month, included in Ultra
+      note: 'Vendor oil-change page opened: Basic R$119.90/month, Enterprise R$149.90/month, Ultra R$249.90/month.
+        Evidenced for fixed oil-change shops/workshops, not mobile-specific, per incumbent text.'
     pain_signals:
     - text: 'For Brazilian oil-change operators generally (no mobile-specific complaint found), vendor guidance
         describes the trade as repeat-purchase: operators who do not record mileage and call the customer

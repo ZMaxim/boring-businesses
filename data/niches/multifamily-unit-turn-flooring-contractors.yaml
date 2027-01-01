@@ -344,6 +344,48 @@ regions:
       field-service tools Field Control and Auvo (agenda, ordens de serviço, fotos) and construction/finishing
       management tools such as Sienge for larger contractors are the evidenced incumbents, labelled generic
       here.
+    incumbent_pricing:
+    - product: Field Control
+      plan: Basic (reported starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://infraspeak.com/pt-br/comparar/alternativa-field-control
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor price varies by number of technicians; demo/quote
+      note: 'Comparison page citing Capterra R$295/user/month, but conflicts with Omie store R$525/month for
+        Basic with 4 licences; vendor publishes no amount. Generic field-service software, labelled generic
+        in incumbent text. Same treatment as batch 06. Harmonised in audit: vendor quote-only, aggregator
+        figures conflict (R$295/user/mo vs R$525/mo 4 licences), so no figure recorded.'
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor page: price depends on technicians and modules, proposal after demo, no figures published.
+        Generic field-service software, labelled generic in incumbent text.'
+    - product: Sienge
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sienge.com.br/pronto-para-a-reforma-preco-sob-medida/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/proposal only; price tailored by company size, modules and simultaneous users (monthly/annual)
+      note: Generic construction/finishing ERP for larger contractors, labelled generic in incumbent text;
+        vendor page states price is made to measure, no published figure.
     pain_signals:
     - text: 'Customer-side paraphrase: a 2022 Paraná court case over vinyl flooring installed in a home
         shows the recurring dispute for Brazilian flooring installers — planks debonded and lifted within

@@ -349,6 +349,89 @@ regions:
       among other trades. Generic (labelled generic): Produttivo/Auvo field-service tools have no evidenced
       painting vertical. Sources: https://play.google.com/store/apps/details?id=br.xyz.sindico.pintoria&hl=en&gl=US
       ; https://projflow.com.br/artigos/app-para-pintor-como-fazer-orcamento-organizar-obras-e-receber-em-dia-pelo-celular/'
+    incumbent_pricing:
+    - product: PintorIA
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=br.xyz.sindico.pintoria&hl=en&gl=US
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free download
+      note: 'Google Play listing (source in incumbent text): painter quote/management app, free download,
+        no subscription/in-app price published on listing or in Portuguese searches. Free download not recorded
+        as a price.'
+    - product: Projflow
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://projflow.com.br/artigos/app-para-pintor-como-fazer-orcamento-organizar-obras-e-receber-em-dia-pelo-celular/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free download
+      note: Vendor painter guide pushes free download with no plan/price; Play listing likewise publishes
+        no price and aggregators mention possible in-app purchases without a BRL figure. Distinct from ProFlow
+        (different product), whose prices were not used.
+    - product: Orçamento Perfeito
+      plan: Pro (monthly / semi-annual / annual)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=br.com.smartappsprecision.orcamento.perfeito.app
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No BRL price published; free version + Pro monthly/semi-annual/annual, trial on selected
+        plans
+      note: Play listing names Pro terms but no amount. Aggregator (appshunter) lists USD in-app figures ($4.99/month,
+        $22.99/6 months, $39.99/year) from a non-Brazil storefront; not recorded as a BRL price. Generic quote
+        app targeting pintores among other trades.
+    - product: Fazer Orçamento
+      plan: Monthly / semi-annual / annual (same features)
+      price: 39
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per account
+      source_url: https://fazerorcamento.com/blog/melhores-aplicativos-orcamento-pintores
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$39/month, R$159/semester or R$199/year; 14-day free trial, no credit card
+      note: 'Vendor page opened (founder-authored painter guide): plans R$39/month, R$159/semester, R$199/year,
+        same features. Generic quote app targeting pintores among other trades.'
+    - product: Produttivo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.produttivo.com.br/quem-somos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price varies by functionalities, 15-day free trial
+      note: 'Generic facilities/field-service software, labelled generic in incumbent text (painting). Vendor
+        page: paid, price varies with functionalities needed, no figure published.'
+    - product: Auvo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: proposal after demo'
+      note: Generic Brazilian field-service software, labelled generic in incumbent text (painting). Vendor
+        blog states price depends on technicians/users and modules, with no figure published.
     pain_signals:
     - text: Painters and other autonomous trades finish the job and then chase late or missing payment,
         which is why written quotes, deposits covering materials and staged payments are pushed as basic

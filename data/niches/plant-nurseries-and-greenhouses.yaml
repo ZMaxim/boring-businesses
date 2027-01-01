@@ -309,6 +309,50 @@ regions:
     incumbent_software: FloraGest (ANE Tecnologia, for floriculturas and viveiros de mudas), Soften and
       ERPClass floricultura/garden-centre systems, and Gros.farm nursery lot-management software, all evidenced
       in Portuguese for Brazilian plant businesses.
+    incumbent_pricing:
+    - product: Soften
+      plan: Soften SIEM (Fiscal / Completo / Completo Plus / Personalizado)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://blog.softensistemas.com.br/post/sistema-para-floricultura
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor floricultura article names scalable plans with no values; Soften SIEM plans (Fiscal/Completo/Completo
+        Plus/Personalizado) are quote/demo-led. 'Under R$3.99/day' marketing on stock/NF-e landing pages is
+        not an exact floricultura plan price and was not recorded.
+    - product: ERPClass
+      plan: Essencial / Gestão / Omnichannel / Completo
+      price: 79.9
+      price_high: 289.9
+      currency: BRL
+      period: month
+      unit: 'per company (Essencial: 1 terminal)'
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-acougue
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Monthly list prices read 22/12/2026 by comparison: Essencial R$79.90, Gestão R$129.90,
+        Omnichannel R$199.90, Completo R$289.90; features may require other plans/modules/add-ons'
+      note: 'Aggregator/comparison figure, not read on vendor page: vendor (SOFTClass) pages push specialist
+        demo/proposal and state values are in the proposal/contract. Generic retail ERP evidenced for floricultura/garden
+        centre in incumbent text.'
+    - product: Gros.farm
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: http://gros.farm/pt-br
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found; free to start
+      note: 'Vendor pt-br homepage opened: nursery/greenhouse lot and crop management, start free / free app
+        download, but no subscription price published in searches; aggregators say ''check website/free to
+        start''. Free download not recorded as a price.'
     pain_signals:
     - flags:
       - paraphrase

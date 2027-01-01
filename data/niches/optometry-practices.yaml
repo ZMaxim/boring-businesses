@@ -310,6 +310,46 @@ regions:
     incumbent_software: Brazilian optical-shop systems evidenced include ssOtica, TekÓtica and Opticalora
       for óticas (clientes/receitas, ordens de serviço, estoque, crediário e nota fiscal); no optometry-practice-only
       incumbent was evidenced.
+    incumbent_pricing:
+    - product: ssOtica
+      plan: quote via consultants
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per optical shop
+      source_url: https://ssotica.com.br/planos-e-precos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Minimum 12-month contract; activation fee amount unpublished
+      note: Vendor pricing page publishes no prices; third-party estimates not recorded.
+    - product: TekÓtica
+      plan: Pro to Pro + Nota Fiscal
+      price: 99.9
+      price_high: 149.9
+      currency: BRL
+      period: month
+      unit: per optical shop, unlimited users
+      source_url: https://tekotica.com.br/blog/quanto-custa-sistema-para-otica/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: No setup fee, no lock-in, 7-day trial; Otica Turbo add-on R$50/month
+      note: Optical-shop system; no optometry-practice-only incumbent evidenced.
+    - product: Opticalora
+      plan: Solo to Store
+      price: 89
+      price_high: 179
+      currency: BRL
+      period: month
+      unit: per optical shop
+      source_url: https://www.opticalora.com/pt/melhor-software-optico-brasil/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Solo R$89, Studio R$129, Store R$179/month; annual R$828/R$1,188/R$1,668; free tier 33
+        appointments/month
+      note: 'Vendor-owned comparison page (revised 15/12/2026) states paid prices appear in app at signup,
+        not on a public pricing page — hence unlabeled, not verified (verified = vendor pricing page only).
+        Prices as stated there: Solo R$89 / Studio R$129 / Store R$179 per month.'
     pain_signals:
     - text: "Adjacent-category evidence, not an optometry-practice complaint: Abióptica represents the whole optical sector (manufacturers, importers, labs, franchise chains and retailers), i.e. optical retail and industry. In October 2026 reporting, Abióptica (Brazilian optical industry association) executive director Ambra Nobre Sinkoc said optical sales fell 3% year-on-year in October 2026 and 0.9% January-October, blaming indebted consumers and high interest rates, plus unfair competition from the illegal market, which she said undermines firms' competitiveness and investment; Abióptica cited FNPC data that about half of 106.5 million glasses sold yearly in Brazil (2025 balance) are counterfeit or illegal."
       urls:

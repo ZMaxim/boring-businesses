@@ -385,6 +385,84 @@ regions:
       and CãoGestão (reservations, occupancy, routine/vaccine records, monthly plans/credits, tutor updates).
       Sources: https://simples.vet/ ; https://simples.vet/plano-simplesvet-para-petshops/ ; https://vetus.com.br/universidade/funcionalidades-da-plataforma-vetus/
       ; https://milisa.net/ ; https://pet.timbe.com.br/ ; https://www.trimlysoft.com.br/sistema-para-hotel-pet'
+    incumbent_pricing:
+    - product: SimplesVet
+      plan: Pet shop Basico to Clinicas e hospitais unlimited
+      price: 157
+      price_high: 1099
+      currency: BRL
+      period: month
+      unit: per business by plan/users
+      source_url: https://simples.vet/precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From R$157/month; Clinicas e hospitais R$359 (3 users) to R$1,099 (unlimited); fiscal/internacao
+        modules and messages extra
+      note: 'Vendor homepage confirms from R$157; pricing page confirms clinic tiers. Niche-specific reading:
+        pet-shop-inclusive range starts at the R$157 pet-shop plan; the veterinary-clinics entry starts at
+        R$359 (clinic/hospital tiers only), so the two entries deliberately differ.'
+    - product: Vetus / PetVet
+      plan: quote only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per pet business
+      source_url: https://vetus.com.br/universidade/alguns-motivos-para-voce-usar-a-plataforma-vetus/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pricing by need/size; contact vendor
+      note: No published plan price found.
+    - product: Milisa
+      plan: complete plan, from
+      price: 135
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, unlimited users
+      source_url: https://milisa.net/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: All modules, no setup/long lock-in; newly opened daycares R$79/month first 6 months (promo
+        excluded from regular price)
+      note: Exact plan by business size via quote; starting price published.
+    - product: TIMBE Pet
+      plan: plans from, 1 unit
+      price: 89
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per unit, unlimited users
+      source_url: https://pet.timbe.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Monthly, no lock-in; WhatsApp overage, extra units and gateway fees extra; annual IPCA
+        adjustment
+      note: Starting price only; module/plan tiers not fully priced on page.
+    - product: Trimly
+      plan: Plano Completo
+      price: 99.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, unlimited users
+      source_url: https://www.trimlysoft.com.br/sistema-para-hotel-pet
+      label: verified
+      checked: '2027-01-01'
+      billing_note: First month R$9.99 promo, then R$99.90/month; no lock-in; Stripe card billing
+      note: One complete plan; does not issue NF-e/NFC-e/NFS-e per prior research.
+    - product: Ledog PRO
+      plan: quote/trial only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per pet business
+      source_url: https://ledog.pro.br/posts/ledog-pro-sistema-gestao-hotel-daycare-pet
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 7-day trial; no published price found
+      note: GetApp says pricing not provided by vendor.
     pain_signals:
     - text: Packages sold and recorded manually make remaining grooming/daycare credits hard to know, holiday
         boarding fills while following weeks sit empty, medication and routine instructions can be missed,

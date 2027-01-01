@@ -294,6 +294,58 @@ regions:
       quoting, artwork files, production stages, installation, PDV and finance. Sources: https://orcagrafica.vercel.app/lp
       ; https://www.atrupe.com.br/ ; https://graficavaptvupt.com.br/sistema-para-grafica-conheca-o-vaptcrm-para-pedidos-catalogo-e-pdv/
       ; https://geranetsistemas.com.br/sistema-grafica-rapida/'
+    incumbent_pricing:
+    - product: OrçaGrafica
+      plan: Plano completo
+      price: 49.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per shop, 1 employee included; +R$49.90/month per additional employee
+      source_url: https://orcagrafica.vercel.app/lp
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No setup fee or lock-in; 3-day free trial, no card; Pix/boleto/card
+      note: 'Vendor landing page opened: R$49.90/month complete plan.'
+    - product: Atrupe
+      plan: Atrupe Start / Atrupe Lite
+      price: 147
+      price_high: 247
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.atrupe.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Start R$147/month, Lite R$247/month; 7-day free trial, no card, no lock-in; later stages
+        (Pro/Elite/Full) unpriced on page; fiscal module contracted separately
+      note: 'Vendor homepage opened: Start R$147/month published; Lite R$247/month on vendor segment pages.'
+    - product: VaptCRM
+      plan: Essencial / Profissional / Equipe
+      price: 49
+      price_high: 129
+      currency: BRL
+      period: month
+      unit: per shop (2 / 3 / 5 users)
+      source_url: https://app.graficavaptvupt.com.br/#planos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Monthly: Essencial R$49, Profissional R$89, Equipe R$129; annual equivalents R$490/R$890/R$1,290
+        per year via team; 14-day free trial, no card; Empresarial (6+ users) quote-only'
+      note: Vendor plans page opened via vendor guide link, all three prices published.
+    - product: Geranet (gráfica rápida)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://geranetsistemas.com.br/sistema-grafica-rapida/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor quick-print page opened (source in incumbent text): catalog/online quote/store, chat contact
+        and demo, no price or plan values published.'
     pain_signals:
     - text: Sales promises five days while production needs eight after artwork approval (aprovação da arte),
         because the quote template, message-group queue and production order carry different deadlines and

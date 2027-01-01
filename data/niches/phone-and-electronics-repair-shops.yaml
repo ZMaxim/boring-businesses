@@ -310,6 +310,21 @@ regions:
       label: unlabeled
     incumbent_software: Fragasoft Assistência Técnica (sistema para assistência técnica) — Brazilian service-order/management
       system marketed to phone repair shops, evidenced in its own CNAE guide for repair shops.
+    incumbent_pricing:
+    - product: Fragasoft Assistência Técnica
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/assistenciatecnica
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; demo with team, no free trial
+      note: 'Vendor product page opened: costs R$120 per month per company (phone/electronics repair service
+        orders).'
     pain_signals:
     - text: 'Paraphrase (vendor blog for repair-shop software): phone repair is a durable service under
         Brazil''s Consumer Defence Code, so customers have 90 days to complain about defects even without

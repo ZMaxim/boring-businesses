@@ -317,6 +317,20 @@ regions:
     incumbent_software: Mandatory national platform e-Notariado (Colégio Notarial do Brasil/CNB-CF) for
       electronic notarial acts and certificado digital notarizado, integrated with centrais such as CENAD/Censec
       and SERP; local cartório management systems sit around that regulated core.
+    incumbent_pricing:
+    - product: e-Notariado
+      plan: mandatory national platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per cartorio/notary
+      source_url: https://cnbpr.org.br/wp-content/uploads/2026/07/a3-nova-versao-2.pdf
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No software subscription price; notarized digital certificate free
+      note: Regulated platform integrated with CENAD/Censec/SERP. State emoluments and per-act operational
+        pass-through charges excluded as non-software/regulated fees.
     pain_signals:
     - text: 'CNJ reporting paraphrased: electronic notarial coverage was incomplete in 2024, with many mixed-attribution
         cartórios not yet performing electronic acts or credentialed to issue notarized digital certificates,

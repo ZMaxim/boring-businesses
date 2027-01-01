@@ -337,6 +337,33 @@ regions:
       Salesforce markets generic CRM/field-service software for oilfield services and equipment in Brazil,
       and local firms such as ZERO-D (Espírito Santo) build custom contract/field-service systems for oil-and-gas
       maintenance, inspection and logistics suppliers — generic/custom software, not a niche product.'
+    incumbent_pricing:
+    - product: Salesforce Field Service and Operations
+      plan: Despachante/Technician to Field Service Max
+      price: 175
+      price_high: 650
+      currency: USD
+      period: month
+      unit: per user
+      source_url: https://www.salesforce.com/br/service/field-service-management/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Billed annually; Core US$250, Advanced US$450, Max US$650; Contractor Plus US$80/user
+        or US$32/login; requires Service Cloud licence
+      note: Generic CRM/field-service, not oilfield-specific. Brazil page publishes USD explicitly; not converted
+        to BRL.
+    - product: ZERO-D
+      plan: custom build
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per project/company
+      source_url: https://www.zerod.com.br/EN/sectors/industry-infrastructure/oil-gas
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Price/timeline after scope discovery
+      note: Custom systems for oil-and-gas suppliers, not off-the-shelf software.
     pain_signals:
     - text: 'Paraphrase: Petrobras'' Mais Valor programme lets suppliers anticipate receivables through
         a reverse auction with financial institutions because invoices are paid only on contracted terms

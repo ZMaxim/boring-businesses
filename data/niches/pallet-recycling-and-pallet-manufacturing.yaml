@@ -310,6 +310,45 @@ regions:
       (wood/furniture and packaging segments) and retail/industrial systems like eGestor cover production
       orders, stock and NF-e but no pallet-yard vertical was evidenced. Sources: https://www.linkedin.com/posts/palletcontrol_palletcontrol-logistica-supplychain-activity-7514443550525186048-d1KJ
       ; https://www.producaopro.com.br/erp-industrial ; https://egestor.com.br/segmentos/fabrica-de-moveis-e-marcenaria.php'
+    incumbent_pricing:
+    - product: PalletControl
+      plan: quote only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      source_url: https://www.linkedin.com/posts/palletcontrol_palletcontrol-logistica-supplychain-activity-7514443550525186048-d1KJ
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found
+      note: Brazilian SaaS for pallet stock/returns; pool/logistics-adjacent rather than small-yard manufacturing/recycling.
+    - product: ProduçãoPro
+      plan: Gestao de Producao / Gestao Prime
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per plant/company
+      source_url: https://www.producaopro.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Sob consulta by plant size, scope and implementation
+      note: Generic industrial ERP, quote-only.
+    - product: eGestor
+      plan: Iniciante to Ultra (annual contract)
+      price: 309.9
+      price_high: 399.9
+      currency: BRL
+      period: month
+      unit: per company (1/10/unlimited users)
+      source_url: https://blog.egestor.com.br/nf-e-como-escolher-um-emissor-de-nota-fiscal/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual-contract monthly equivalents; monthly billing R$439.90-R$539.90; add-ons e.g. Producao
+        R$49.90, PDV R$59.90
+      note: Vendor blog reporting October 2026 plan-page values; current plans page extraction did not show
+        base prices, so not labelled verified. Generic ERP.
     pain_signals:
     - text: Pallets not returned, lost paper vouchers (vale-palete) and balance divergences turn apparently
         profitable operations into losses, because returnable-asset control sits outside fiscal/transport
