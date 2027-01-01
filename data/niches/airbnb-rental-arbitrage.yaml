@@ -963,7 +963,7 @@ regions:
         general sublet permission does not automatically cover day-wise tourist letting
         (BGH 2014), and profit-making subletting gives no consent claim (BGH 2026).
         Berlin's Zweckentfremdungsverbot requires permits and a registration number shown
-        in offers, with secondary homes generally capped at 90 days/year; Munich's 2026
+        in offers, permits are for self-used main/secondary homes (secondary at most 90 days/year), so a non-resident arbitrage unit generally has no permit route; Munich's 2026
         bylaw provides for online registration of each home before offering, with
         registration breaches finable up to EUR 50,000.
     recurring_revenue: partly
@@ -980,8 +980,7 @@ regions:
       purchase_frequency:
         text: >-
           Average listing booked about 38% of available nights, grossing about EUR 1,100
-          per month (same guide basis); Berlin's 90-day secondary-home cap limits legal
-          nights regardless of demand.
+          per month (same guide basis); Berlin permits cover self-used homes only, so arbitrage units generally have no legal-night route there.
         source_url: https://investropa.com/blogs/news/germany-airbnb
         label: estimate
       gross_margin:
@@ -989,7 +988,7 @@ regions:
           unknown: no defensible arbitrage gross-margin percentage found; the cited guide
           puts owner running costs at roughly 40-60% of gross before mortgage, and an
           arbitrageur must additionally pay lease rent, so no gross margin is promoted.
-        source_url: null
+        source_url: https://investropa.com/blogs/news/germany-airbnb
         label: unknown
       startup_capex:
         text: >-
@@ -1009,7 +1008,7 @@ regions:
           unknown: no arbitrage-specific owner earnings after lease rent found; the cited
           guide's EUR 300-900/month net operating profit is an owner model before
           mortgage and income tax, with no arbitrage rent deducted.
-        source_url: null
+        source_url: https://investropa.com/blogs/news/germany-airbnb
         label: unknown
       sale_multiple:
         text: >-
@@ -1019,9 +1018,9 @@ regions:
       seasonality:
         level: strong
         note: >-
-          Berlin seasonality rated high with demand peaking in July-August and weakest in
-          April (Airbtics Berlin basis, Dec 2025-Nov 2026).
-        source_url: https://airbtics.com/annual-airbnb-revenue-in-berlin-united-states
+          German Airbnb demand is seasonal: low season January, February and November,
+          high season May-September plus Christmas markets (cited guide).
+        source_url: https://investropa.com/blogs/news/germany-airbnb
     customer_acquisition:
       discovery_channels:
         text: >-
@@ -1044,12 +1043,10 @@ regions:
         label: unknown
       payment_terms:
         text: >-
-          Airbnb's non-EEA Payments Terms generally initiate host payout 24 hours after
-          the guest's scheduled check-in, with monthly payouts on bookings of 28+ nights;
-          the applicable EEA terms were not opened, so the German timing is not directly
-          sourced here.
-        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
-        label: unlabeled
+          unknown: German host payout timing not sourced here; the EEA Payments Terms
+          were not opened and non-EEA terms do not apply to Germany.
+        source_url: null
+        label: unknown
       collection_risk:
         text: >-
           Platform refunds and holds sit with the operator while rent is due regardless of
@@ -1085,8 +1082,7 @@ regions:
       billing_note: Percentage platform fee, not a monthly subscription price.
       note: >-
         Most hosts pay a 15.5% single service fee (Airbnb Help Centre, opened
-        2027-01-01), but Japanese operator data still shows split-fee hosts at about 3%
-        host fee, so the structure varies by account; null price because a percentage
+        2027-01-01), split-fee hosts pay about 3% generally, but hosts on site-controller connections moved to 15.5% host-paid from 2025-10-27 (MOSVA operator data), so the structure varies by account; null price because a percentage
         has no schema currency.
     - product: AirHost ONE HMS
       plan: Lite
@@ -1098,7 +1094,7 @@ regions:
       source_url: https://www.airhost.jp/pricing
       label: verified
       checked: '2027-01-01'
-      billing_note: Volume discounts at larger room counts; 20+ rooms by consultation.
+      billing_note: Price is the 10-room-or-fewer tier; lower per-room tiers at volume, 20+ rooms by consultation; setup from JPY 11,000 tax incl.; reverse-charge consumption tax.
       note: Japanese vendor pricing page for site-controller plus PMS (hotel/minpaku).
     - product: AirHost ONE HMS
       plan: Pro
@@ -1110,7 +1106,7 @@ regions:
       source_url: https://www.airhost.jp/pricing
       label: verified
       checked: '2027-01-01'
-      billing_note: Volume discounts at larger room counts.
+      billing_note: Price is the 10-room-or-fewer tier; lower per-room tiers at volume; setup from JPY 11,000 tax incl.; reverse-charge consumption tax.
       note: Mid plan on the same vendor page; Premium JPY 3,000 per room also listed.
     - product: PriceLabs
       plan: Dynamic Pricing (rest of world)

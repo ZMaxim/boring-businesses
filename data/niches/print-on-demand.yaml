@@ -600,8 +600,8 @@ regions:
       note: 'Vendor pricing page opened: tiers by sales/month, ''No fee'', pay per order; prices ex-VAT. Return
         Pro add-on €12/month.'
       price_high: null
-    - product: Spreadshop
-      plan: null
+    - product: Spreadshirt
+      plan: Spreadshop
       price: 0
       currency: EUR
       period: month
@@ -621,8 +621,7 @@ regions:
       source_url: https://podvector.ai/articles/suppliers-and-fulfillment/supplier-costs-plans-and-price-changes/printify-premium-cost-or-pricing-subscription
       label: unlabeled
       checked: '2027-01-01'
-      note: 'Aggregator citing Printify help center: EUR from 34.99/month, 299/year; vendor EUR pricing page not
-        opened, so unlabeled.'
+      note: 'Aggregator citing Printify help center: EUR from 34.99/month, 299/year; EUR billing-currency price, not Germany-specific; vendor EUR pricing page not opened, so unlabeled.'
       billing_note: 299 EUR/year
       price_high: null
     pain_signals:
@@ -649,9 +648,9 @@ regions:
     economics:
       currency: EUR
       typical_ticket:
-        text: Example shirt retail €24.90-€31.40 (plus shipping) in worked German Etsy examples across providers;
-          €10-€13 typically remains before tax after production, shipping and Etsy fees in that guide (after-fee
-          remainder, not gross margin)
+        text: Shirt retail typically €25-€28 plus shipping in the German Etsy guide; €10-€13 usually remains
+          before tax after production, shipping and Etsy fees (worked examples €24.90+€4.90 Printify, €27.90+€4.90
+          Printful, Shirtigo order €31.40; after-fee remainder, not gross margin)
         source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
         label: estimate
       purchase_frequency:
@@ -686,8 +685,8 @@ regions:
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: Etsy marketplace shops and own Shopify/WooCommerce stores connected to providers; native Etsy integration
-          is the norm for five of six providers in the German guide
+        text: Etsy marketplace shops connected to providers; native Etsy integration is the norm for five of six
+          providers in the German guide
         source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
         label: unlabeled
       contract_length:
@@ -699,8 +698,8 @@ regions:
         source_url: null
         label: unknown
       payment_terms:
-        text: Buyer pays seller via marketplace/store; seller pays provider production + shipping per order, wallet/collective
-          direct debit at Shirtigo (vendor pricing page)
+        text: Seller pays provider production + shipping per order; Shirtigo wallet with weekly collective invoice
+          in all packages, purchase on account (collective direct debit) at Premium 250+ sales/month (vendor pricing page)
         source_url: https://cockpit.shirtigo.com/en/pricing
         label: unlabeled
       collection_risk:
@@ -727,7 +726,7 @@ regions:
       label: unlabeled
       checked: '2027-01-01'
       note: 'Vendor creator guide (not a pricing page): no initial or monthly fees; profit (トリブン) added on top
-        of item cost; unlabeled under verified=vendor-pricing-page-only.'
+        of item cost, plus a fee of 10% of the トリブン added to item cost; unlabeled under verified=vendor-pricing-page-only.'
       price_high: null
     - product: BASE
       plan: Standard
@@ -735,11 +734,11 @@ regions:
       currency: JPY
       period: month
       unit: per store
-      source_url: https://aiworkservices.com/design/ai-goods-hanbai
-      label: unlabeled
+      source_url: https://thebase.com/price/
+      label: verified
       checked: '2027-01-01'
-      note: 'Third-party comparison: BASE standard plan initial/monthly ¥0 with transaction fees; aggregator, so
-        unlabeled.'
+      note: 'Vendor pricing page: BASE Standard initial/monthly ¥0, payment fee 3.6% + ¥40/order, service fee 3%;
+        storefront (ASP), not fulfilment - external POD production/shipping required.'
       price_high: null
     pain_signals:
     - text: Japanese POD analysis notes per-item creator take is thin (SUZURI トリブン commonly a few hundred to ¥1,000)
@@ -765,18 +764,18 @@ regions:
     economics:
       currency: JPY
       typical_ticket:
-        text: Example standard t-shirt retail ¥3,316 (item cost ¥2,816 + ¥500 creator profit/トリブン) in a Japanese
-          SUZURI explainer; many creators set トリブン ¥100-¥1,000
-        source_url: https://watasiino.com/contents/4714
+        text: Example standard t-shirt retail ¥3,641 excl. shipping (SUZURI item cost from ¥3,091 plus ¥50 fee,
+          10% of ¥500 トリブン + ¥500 トリブン; SUZURI official item list/help); トリブン commonly a few hundred-¥1,000
+        source_url: https://suzuri.jp/item_templates
         label: estimate
       purchase_frequency:
         text: 'unknown: no defensible Japan repeat-purchase frequency found'
         source_url: null
         label: unknown
       gross_margin:
-        text: Example gross take ¥500 on ¥3,316 retail (about 15%) at a ¥500 トリブン in the same explainer; creator-set,
-          product-dependent, before transfer fees
-        source_url: https://watasiino.com/contents/4714
+        text: Example gross take ¥500 on ¥3,641 retail (about 13.7%) at a ¥500 トリブン; creator-set,
+          product-dependent, before payout transfer fee
+        source_url: https://suzuri.jp/item_templates
         label: estimate
       startup_capex:
         text: ¥0 initial and monthly fees on SUZURI; no inventory, factory produces only on order (vendor creator
@@ -801,8 +800,7 @@ regions:
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: Platform-internal discovery on SUZURI marketplace/shop pages; creator uploads a design and sells from
-          one item (vendor creator guide)
+        text: SUZURI shop pages; creator uploads a design and sells from one item (vendor creator guide)
         source_url: https://suzuri.jp/creator-guide
         label: unlabeled
       contract_length:
@@ -814,8 +812,8 @@ regions:
         source_url: null
         label: unknown
       payment_terms:
-        text: Creator profit (トリブン) is paid to registered bank account at end of following month on application
-          (SUZURI vendor guide)
+        text: Creator profit (トリブン) is paid to registered bank account at end of following month on application,
+          minus transfer fee ¥176 under ¥30,000 / ¥275 at ¥30,000+ (SUZURI vendor guide/help)
         source_url: https://suzuri.jp/creator-guide
         label: unlabeled
       collection_risk:

@@ -580,18 +580,18 @@ regions:
       period: month
       unit: flat
       billing_note: 'No monthly or annual fees; vendor fee from 4.9% + EUR 1 per sale, Klarna orders 6.99% + EUR 1'
-      note: 'Vendor help page on the CopeCart fee.'
+      note: 'Vendor help page on the CopeCart fee; page is not Germany-specific, Germany evidenced by the 19% VAT worked example.'
       source_url: https://intercom.help/copehelp/en/articles/6990780-copecart-fee
       label: verified
       checked: '2027-01-01'
     - product: ablefy
-      plan: Create & Sell (entry tier)
+      plan: Create & Sell (up to 150 members)
       price: 59
       price_high: null
       currency: EUR
       period: month
       unit: flat
-      billing_note: 'Aggregator-reported entry tier; payment and reseller fees extra'
+      billing_note: 'Aggregator-reported; Sell plan EUR 27/mo also offered; standard payment 2.7% + EUR 0.50, optional reseller model +2.5% + EUR 1 per payment'
       note: 'Aggregator figure, not checked on a vendor pricing page.'
       source_url: https://zahlungsanbieter24.info/ablefy/
       label: unlabeled
@@ -622,7 +622,7 @@ regions:
         source_url: https://mia.store/blog/how-to-price-digital-products
         label: estimate
       purchase_frequency:
-        text: 'One-time guide, course and template purchases alongside monthly memberships where offered (Mia pricing guide for Western European buyers including Germany).'
+        text: 'One-time guide, course and template purchases alongside monthly memberships where offered (Mia pricing guide); one-time character inferred from product types, not stated in the guide.'
         source_url: https://mia.store/blog/how-to-price-digital-products
         label: estimate
       gross_margin:
@@ -651,11 +651,11 @@ regions:
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'Affiliate and joint-venture partners are a built-in discovery and sales channel on German reseller platforms, with affiliate commissions handled by the platform (CopeCart vendor help).'
+        text: 'Affiliate and joint-venture partner commissions are supported and handled by the platform (CopeCart vendor help).'
         source_url: https://intercom.help/copehelp/en/articles/6990780-copecart-fee
         label: unlabeled
       contract_length:
-        text: 'No customer contract for one-time course and guide purchases; memberships bill monthly where offered (Mia pricing guide).'
+        text: 'No customer contract for one-time course and guide purchases; memberships bill monthly where offered (Mia pricing guide); no-contract character inferred, not stated in the guide.'
         source_url: https://mia.store/blog/how-to-price-digital-products
         label: estimate
       churn:
@@ -697,7 +697,7 @@ regions:
       currency: JPY
       period: month
       unit: flat
-      billing_note: 'Tax included on annual contract; monthly contract JPY 3,960; payment fee 3.6% and up; vendor page states Standard rises on renewal from 2027-02-01'
+      billing_note: 'Per store; tax included on annual contract; monthly contract JPY 3,960; payment fee 3.6% and up; from 2027-02-01 renewal Standard rises to JPY 4,950/mo annual contract, JPY 6,930/mo monthly contract'
       note: 'Vendor page for selling digital content on STORES.'
       source_url: https://stores.fun/ec/categories/digital
       label: verified
@@ -709,7 +709,7 @@ regions:
       currency: JPY
       period: month
       unit: flat
-      billing_note: 'No fee to open a membership; platform fee 10% of membership fees, same rate as paid articles and magazines, plus payment-processing deductions'
+      billing_note: 'No fee to open a membership; platform fee 10%, same rate as paid articles and magazines; further deductions per note linked fee help (aggregator: 10% applied after payment-method transaction fee)'
       note: 'Vendor help centre membership FAQ.'
       source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
       label: verified
@@ -787,9 +787,9 @@ regions:
         source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
         label: unlabeled
       churn:
-        text: 'No churn rate recorded: note vendor help says some memberships see about 80% of free-trial readers continue into the following month, which is a trial-continuation anecdote, not a churn rate, and is not converted.'
-        source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
-        label: unlabeled
+        text: 'unknown: no defensible Japan membership churn rate found; note vendor help says some memberships see about 80% of free-trial readers continue into the following month and beyond, a trial-continuation anecdote, not a churn rate and not converted'
+        source_url: null
+        label: unknown
       payment_terms:
         text: 'Brain withdrawals are aggregator-reported as manually requestable once 30+ days have passed since the sale, with payout processed at the end of the month following the application month, so payout lag is long (aggregator comparison).'
         source_url: https://riala.jp/blog/note-brain-hanbai/
