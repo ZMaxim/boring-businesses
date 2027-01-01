@@ -704,6 +704,59 @@ regions:
     incumbent_software: JWNET (electronic manifest system, 電子マニフェスト); e-reverse.com (electronic manifest
       and waste-compliance system used by collectors and disposers); Mr.Dust (collection route/reporting
       system); DXE Station (order, manifest and invoicing system)
+    incumbent_pricing:
+    - product: JWNET (電子マニフェスト)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Government/public system fees excluded.
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: Public-interest electronic manifest system; per-manifest/government-system fees excluded, no software
+        price recorded.
+    - product: e-reverse.com
+      plan: Collector/hauler (収集運搬業者, from)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Volume/transaction-based; only vendor price table found dated 2020-04
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Aggregator comparison opened; vendor pricing page not opened. Hauler role used for this niche;
+        from-price. Audit: demoted to unknown, consistent with medical-waste entry (stale 2020 volume table
+        excluded).'
+    - product: Mr.Dust
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator lists fees as inquiry-only.
+    - product: DXE Station
+      plan: Trial–Collector/Disposer mode
+      price: 11000
+      price_high: 88000
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly; trial 11,000, standard collector 55,000, collector+disposer 88,000; setup 33,000,
+        options extra; tax not stated in aggregator table
+      source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator comparison opened; vendor pricing page not opened. Trial is lowest paid plan shown.
     pain_signals:
     - text: Paper manifests and permit-expiry tracking across many prefectures create heavy compliance administration
         that electronic-manifest vendors pitch automation against.

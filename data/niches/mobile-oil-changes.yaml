@@ -655,6 +655,33 @@ regions:
       source_url: https://motorpress.jp/content/2316352
       label: unknown
     incumbent_software: "ヤマダマイくる, Carlhos"
+    incumbent_pricing:
+    - product: ヤマダマイくる
+      plan: consumer/partner platform — no operator software price
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No published operator back-office software subscription found.
+      source_url: https://www.yamada-holdings.jp/ir/press/2025/250620_2.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Search finding: consumer car-life app/platform with mobile maintenance via partner businesses.
+        Source not opened; no operator software price identified.'
+    - product: Carlhos
+      plan: marketplace / no JPY price
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No Japan/JPY operator software pricing found.
+      source_url: https://us.carlhos.com/Mobile-mechanic/City/ORLAND-PARK
+      label: unknown
+      checked: '2027-01-01'
+      note: Identifiable Carlhos is a non-JP mobile mechanic/car-wash marketplace where pros set rates. Marketplace/transaction
+        model excluded; non-JP consumer prices not imported.
     pain_signals:
     - flags:
       - paraphrase

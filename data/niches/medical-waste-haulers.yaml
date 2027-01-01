@@ -641,6 +641,35 @@ regions:
       label: unknown
     incumbent_software: JWNET (electronic manifest system, 電子マニフェスト); e-reverse.com (electronic manifest
       and waste-compliance system)
+    incumbent_pricing:
+    - product: JWNET (電子マニフェスト)
+      plan: government/mandatory system — excluded
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Excluded: designated information-processing center system; annual basic fee plus per-manifest
+        usage fees, with fees changing 2027-04-01.'
+      source_url: https://sanpai-base.com/generator/denshi-manifest/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator page opened. Government/mandatory-system and transaction-based charges excluded, not
+        recorded as software pricing.
+    - product: e-reverse.com
+      plan: volume/transaction-based — excluded
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Excluded: monthly tiers by manifest-report volume plus per-report charges; only price
+        table found dated 2020-04.'
+      source_url: https://e-reverse.platepre.net/cms/wp-content/uploads/newprice_202004.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Price PDF opened is dated 2020-04 and host is not clearly vendor's current pricing page. Transaction/volume-based
+        manifest reporting excluded; stale figures not recorded.
     pain_signals:
     - text: 'No operator complaint found; paraphrase: In the Japan Industrial Waste Management Foundation (JW Center) survey
         conducted August-November 2020 of infectious-waste collection/transport and disposal operators (83 responses from 671

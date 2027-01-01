@@ -751,6 +751,22 @@ regions:
       source_url: https://www.jaspa.or.jp/Portals/0/resources/jaspahp/member/data/pdf/R05jittaityousa.pdf
       label: verified
     incumbent_software: symphony整備請求 (estimating, billing, customer/vehicle and in-out management)
+    incumbent_pricing:
+    - product: symphony整備請求
+      plan: basic
+      price: 8000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per shop/contract
+      billing_note: Tax excluded; includes estimate/invoice issuance, customer/vehicle management, sales aggregation
+        and in/out management; additional simultaneous login ¥2,500/person/month tax excluded; data migration
+        from ¥40,000 tax excluded
+      source_url: https://www.kurumaerabi.co.jp/lp-quicar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page read (canonicalised in audit from car-dealership batch): basic fee ¥8,000/mo tax-excluded
+        including estimates/invoices, customer/vehicle management, sales aggregation and in/out management.'
     pain_signals:
     - flags:
       - paraphrase

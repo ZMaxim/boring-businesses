@@ -788,6 +788,33 @@ regions:
       label: unknown
     incumbent_software: Generic Japanese construction and renovation management software such as ANDPAD
       and ダンドリワーク; property-management systems on the landlord side.
+    incumbent_pricing:
+    - product: ANDPAD
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Initial fee + monthly fee + options; amounts not published, enquiry/estimate required.
+      source_url: https://andpad.jp/help/pricing
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing page opened with no amounts. Generic construction-management software, not flooring-specific.
+    - product: ダンドリワーク
+      plan: minimum/starting plan
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per company/contract
+      billing_note: Monthly fee from ¥15,000; initial fee from ¥200,000; tax treatment not stated on opened
+        page; final plan by user count/options and estimate, no published ceiling
+      source_url: https://dandori-work.com/plan/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page ¥15,000/mo from (aggregator ¥19,800 superseded; canonicalised in audit). Generic
+        construction-management software. Tax treatment unstated on vendor page; initial fee ¥200,000+ noted.
     pain_signals:
     - text: 'No operator complaint found; adjacent category: Japanese apartment restoration/interior contractors handling flooring
         as part of unit turns, not flooring-only firms. Paraphrase: Tama-based interior firm TRUSTEQ, in an undated post, says

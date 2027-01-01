@@ -799,6 +799,20 @@ regions:
       label: estimate
     incumbent_software: medicalforce (メディカルフォース, reservations, electronic medical records, questionnaires,
       billing and LINE messaging for aesthetic and other self-pay clinics)
+    incumbent_pricing:
+    - product: medicalforce (メディカルフォース)
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No published JPY price found; document request/demo model.
+      source_url: https://service.medical-force.com
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor site opened with no published price. Reservations/EMR/questionnaires/billing/LINE for aesthetic/self-pay
+        clinics. Older third-party ¥50,000/month figure not used as recent sources describe quote-only pricing.
     pain_signals:
     - flags:
       - paraphrase

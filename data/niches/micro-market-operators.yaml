@@ -630,6 +630,71 @@ regions:
       source_url: https://www.atpress.ne.jp:443/news/6099458/print
       label: unknown
     incumbent_software: "TOUCH TO GO（TTG-SENSE MICRO）, WelcomID無人店舗, 無人店舗JP, スマートストア, むじんLOCK"
+    incumbent_pricing:
+    - product: TOUCH TO GO (TTG-SENSE MICRO)
+      plan: bundled hardware/service system — excluded
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      billing_note: Excluded hardware/service bundle; no current pure-software subscription price recorded.
+      source_url: https://ttg.co.jp/wp-content/uploads/2022/06/SENSEMICRO_TTG_0516.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor leaflet (2022) opened stated ¥200,000/month for bundled cameras/sensors/gate/payment/call-centre
+        system; later aggregator cited ¥170,000/month-equivalent. Stale/conflicting bundled hardware/service
+        figures excluded.
+    - product: WelcomID無人店舗
+      plan: quote-only / hardware
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      billing_note: No published price on vendor page; purchase/rental of face-recognition terminal and lock
+        integration.
+      source_url: https://www.housei-inc.com/product-services/welcomid
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page opened. Hardware excluded; no published software price found.
+    - product: 無人店舗JP
+      plan: hardware leasing / quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      billing_note: Equipment leasing model; no specific published monthly software price found.
+      source_url: https://www.shopowner-support.net/attracting_customers/btob-business/unmanned-store-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator page opened. Self-checkout/vending/gate equipment lease excluded as hardware.
+    - product: スマートストア
+      plan: quote-only / hardware bundle
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      billing_note: No general published JPY software price found.
+      source_url: https://www.shopowner-support.net/attracting_customers/btob-business/unmanned-store-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator page opened describing NTT East smart-store concepts with no price. Single-store reported
+        costs not used as product pricing; hardware/store bundle.
+    - product: むじんLOCK
+      plan: quote-only / hardware
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No published price found.
+      source_url: https://www.shopowner-support.net/attracting_customers/btob-business/unmanned-store-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator page opened. Vendor site failed to load and was not retried. Smart-lock hardware excluded.
     pain_signals:
     - text: 'No operator complaint found; adjacent category: a large chain retailer''s checkout-free workplace store, not an
         independent micro-market operator. Paraphrase: Nikkei reported on 25 February 2026 that Aeon subsidiary Daiei had temporarily
