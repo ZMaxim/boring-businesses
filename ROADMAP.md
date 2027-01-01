@@ -13,7 +13,7 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   done; US pricing is in (113 niches, 357 entries), Canada pricing is in
   (115 niches, 382 entries), and Brazil pricing is in this pass: 117
   niches gained structured pricing (64 with at least one priced entry,
-  343 entries — 84 verified from the vendor's own pricing page, 48
+  343 entries — 83 verified from the vendor's own pricing page, 49
   unlabeled from aggregators/comparisons, 211 quote-only recorded as
   unknown; currencies as published, mostly BRL, never converted).
   Quote-only ("contact sales") pricing is recorded as such, never

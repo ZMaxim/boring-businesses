@@ -344,13 +344,12 @@ regions:
       period: month
       unit: per haras/business
       source_url: https://harasfacil.com/
-      label: verified
+      label: unlabeled
       checked: '2027-01-01'
       billing_note: Monthly card billing via Stripe, no lock-in; tiers R$9.90 / R$49.90 / R$249.90 per month
-      note: 'Vendor homepage plan table re-verified 2027-01-01 afternoon via search index of harasfacil.com
-        (crawled ~10h earlier): Criador Individual R$9.90, Start R$49.90, Pro R$249.90 per month. Fetched
-        page text still exposes only FAQ plus structured price 49.00 BRL; tiers confirmed in the indexed homepage
-        content.'
+      note: 'Tiers from a search-engine index of the vendor homepage (crawled ~10h before checking), not from
+        the page as opened — live page text shows only R$9.90/month — so labeled unlabeled, not verified:
+        Criador Individual R$9.90, Start R$49.90, Pro R$249.90 per month.'
     pain_signals:
     - flags:
       - paraphrase

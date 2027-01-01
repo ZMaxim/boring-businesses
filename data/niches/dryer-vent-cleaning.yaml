@@ -339,19 +339,20 @@ regions:
       note: 'Generic HVAC/PMOC maintenance software, not dryer-vent-specific. Vendor FAQ: ''planos não têm
         fidelidade obrigatória e começam em R$ 297,00 por mês''.'
     - product: Atualiza Serviços
-      plan: Solo to Equipa
-      price: 22.5
-      price_high: 60
-      currency: EUR
+      plan: Solo to Equipe
+      price: 82.5
+      price_high: 165.83
+      currency: BRL
       period: month
-      unit: Solo 1 user; Equipa admin + 2 team; extra user €17/month
-      source_url: https://servicos.atualizadigital.com.br/?lang=pt-PT
+      unit: Solo 1 user; Equipe admin + 2 team; extra user R$49/month
+      source_url: https://servicos.atualizadigital.com.br/
       label: verified
       checked: '2027-01-01'
-      billing_note: Annual option €270/year Solo, €720/year Equipa (pay 10 months, use 12); 7 days free
-      note: Generic field-service software. EUR as published on vendor pt-PT page; page states Brazil payment
-        by PIX/boleto/card and USD/EUR card outside Brazil, but readable BRL plan prices were not shown (structured
-        data '99 BRL' was ambiguous as to plan/period and was not used). No conversion made.
+      billing_note: Annual option R$990/year Solo, R$1,990/year Equipe (pay 10 months, use 12); monthly figures
+        are the annual-plan monthly equivalents as published; 7 days free
+      note: 'Generic field-service software. BRL as published on the vendor''s default pt-BR page: Solo R$82.50/month
+        (R$990/year), Equipe R$165.83/month (R$1,990/year), R$49 per extra user. Earlier EUR figures came
+        from the vendor''s Portugal (pt-PT) page and were replaced; no conversion made.'
     pain_signals:
     - text: No Brazilian operator complaint specific to dryer vent cleaning was found in free public search;
         US/Canada pain was not reused
