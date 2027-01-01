@@ -620,6 +620,32 @@ regions:
     incumbent_software: German rental ERPs such as Softengine rentERP for Baumaschinenvermietung and Rentsoft
       rental software (booking calendar, contracts, invoicing, DATEV/Lexware interfaces); generic ERP/accounting
       also used by dealer-rental firms.
+    incumbent_pricing:
+    - product: Softengine rentERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.softengine.de/loesungen/renterp/
+      label: unknown
+      checked: '2027-01-01'
+      note: Modular ERP for construction-equipment rental; vendor product page publishes no price, consultation/quote
+        model.
+    - product: Rentsoft
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://rentsoft.de/preise/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing page lists Starter (1 user), Basic (5 users) and Pro (unlimited) packages without
+        figures; price is set individually by user count and number of rental objects/items (quote-only).
+        Aggregator starting-price claims not used.
     pain_signals:
     - text: 'On 9 March 2026, the Bundesverband der Baumaschinen-, Baugeräte- und Industriemaschinen-Firmen
         (bbi), representing dealers and renters (Händler und Vermieter) of construction machinery, industrial

@@ -586,6 +586,49 @@ regions:
     incumbent_software: 'Hausmeister-specific German software: Hausmeisterapp.com, EP-Hausmeister and similar
       object/round-based tools (Objektbetreuung, winter service, defect tickets); generic HERO/ToolTime
       for mixed trades firms. MyHammer/CHECK24 are lead platforms, not back-office software.'
+    incumbent_pricing:
+    - product: Hausmeisterapp.com
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.hausmeisterapp.com/agb/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote/tariff-based; vendor AGB states prices follow the booked tariff or an individually agreed
+        offer, with monthly or yearly employee licences. No public price figures published.
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business, incl. 1 standard licence
+      billing_note: Select €69, OS €119, OS Plus €299 per month, all plus VAT (zzgl. MwSt.). Extra standard
+        licence €69/user/month (not available in Select), app licence €22/user/month. 24-month new-customer
+        term with annual payment reduces to €55.20/€105.20/€285.20 per month.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades/handwerker software, not Hausmeister-specific; adjacent incumbent for handyman
+        businesses.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 licence, Team 5, Max 10)
+      billing_note: 'Regular prices after the first year: Solo €79, Team €149, Max €299 per month; first year
+        €69/€145/€279, monthly-payment figures €89/€169/€329. 12-month minimum term. Extra Max licence €29.90/employee/month,
+        DATEV integration €19/month extra. VAT treatment not stated on the pricing page.'
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades/handwerker software, not Hausmeister-specific; adjacent incumbent for handyman
+        businesses. New-customer promo prices excluded from range.
     pain_signals:
     - text: 'Adjacent category: broader skilled trades (Handwerk) in Upper Bavaria, not handyman firms alone.
         In the Handwerkskammer für München und Oberbayern ''Handwerkstrends 2027'' special survey published

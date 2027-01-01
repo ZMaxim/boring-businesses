@@ -532,6 +532,35 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Generic German workshop/booking software used for oil-change services (generic, not mobile-oil-change-specific): autronis, TerminJet, Reserved Now and Anolla serve Kfz-Werkstätten in Germany with oil-change appointment types."
+    incumbent_pricing:
+    - product: TerminJet
+      plan: Start to Pro
+      price: 89
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Excl. statutory VAT per vendor terms; setup EUR 490 (Start) / EUR 1,900 (Pro); Scale from
+        EUR 549/month + from EUR 3,900 setup not used as price_high; 12-month term
+      source_url: https://terminjet.de/en/industries/handwerk
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Generic workshop/booking adjacency: oil-change appointment types, not mobile-oil-change-specific.
+        Prices on vendor industry page, not a dedicated pricing page, hence unlabeled.'
+    - product: Anolla
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://anolla.com/de/autowerkstattsoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Generic Kfz-Werkstatt booking adjacency incl. oil-change services, not mobile-specific. Free
+        software (EUR 0) plus usage-based paid features with no published paid amounts, so quote/usage-unknown
+        rather than a free entry. VAT treatment not stated. autronis and Reserved Now omitted: no identifiable
+        vendor/pricing found.'
     pain_signals:
     - text: 'Adjacent category: motor-vehicle workshops and dealers (Kfz-Gewerbe/Kfz-Werkstätten); no German
         mobile-oil-change operator source was found. Reporting the ZDK association''s annual press conference

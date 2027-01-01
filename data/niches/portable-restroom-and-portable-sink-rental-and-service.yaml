@@ -568,6 +568,46 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Renttix (German portable-accommodation/mobile-toilet rental and service-round software), MCS Rental Software (DE/AT/CH rental software used by German sanitary-rental firms such as Sani Mobil) and VARIOSUITE (German Rohr-/Kanaltechnik software with Miettoiletten/Mobilhygiene module) serve portable-restroom rental/service in Germany."
+    incumbent_pricing:
+    - product: Renttix
+      plan: Starter to Scale
+      price: 49
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per business (Starter up to 2 users/1 depot; Growth $99, up to 8 users/3 depots; Scale up to 20
+        users/unlimited depots)
+      billing_note: Prices published as US$; VAT/tax treatment not stated.
+      source_url: https://www.renttix.com/en-gb/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic rental/service-round software used for portable accommodation/mobile toilets.
+    - product: MCS Rental Software
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.mcsrentalsoftware.com/en/mcs-vs-point-of-rental/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: vendor states cost depends on business size, users, functionality, implementation
+        and complexity (tailored pricing); no published price list. VAT basis not published.'
+    - product: VARIOSUITE
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://vario-suite.com/miettoiletten/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only/no published price found: German Rohr-/Kanaltechnik software with Miettoiletten/Mobilhygiene
+        module; vendor site (vario-suit.com, per press references) did not resolve when checked and no pricing
+        was found. Not to be confused with VARIO ERP (vario-software.de), a different product. VAT basis not
+        published. Vendor product page publishes no price (checked 2027-01-01); quote-only.'
     pain_signals:
     - text: 'Adjacent/customer-side (municipal provision of mobile/public toilets, not rental operators speaking
         for themselves; portable sinks not covered): the Mainz city administration, in its 2025 statement

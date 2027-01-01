@@ -581,6 +581,88 @@ regions:
     incumbent_software: 'German Werkstattsoftware evidenced for independent workshops (freie Werkstätten):
       WERBAS//KSR, easyWerkstatt, CATAMA, KfzPilot, Loco-Soft and repdoc parts/workshop systems, with DAT/Audatex
       estimating and DATEV/E-Rechnung interfaces'
+    incumbent_pricing:
+    - product: WERBAS//KSR NXT
+      plan: Mechanik to Karosserie & Lack
+      price: 59
+      price_high: 89
+      currency: EUR
+      period: month
+      unit: per workshop incl. 3 users
+      billing_note: Mechanik €59/month, Karosserie & Lack €89/month, each plus VAT (zzgl. MwSt.). Extra user
+        €19/month; inventory/AI vehicle scan €15 each; interfaces from €15/month. Annual term after 14-day
+        trial. Installed VCS/NET variants quote-only.
+      source_url: https://www.mechaniczen.com/de/beste-werkstattsoftware-deutschland/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from a third-party comparison; no vendor pricing page found.
+    - product: easyWerkstatt
+      plan: Basis to Komplett
+      price: 49
+      price_high: 99
+      currency: EUR
+      period: month
+      unit: per workshop, unlimited users/devices
+      billing_note: Basis €49 net/month, Komplett €99 net/month (netto, excl. VAT). Add-on packages €15/month
+        each (included in Komplett). Cancel monthly; annual payment 12 months for the price of 11; no setup
+        fee.
+      source_url: https://easywerkstatt.com/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: Developed in Austria, optimised for DE/CH; German E-Rechnung/TSE supported.
+    - product: CATAMA
+      plan: Enterprise to Unlimited
+      price: 139
+      price_high: 499
+      currency: EUR
+      period: month
+      unit: 'per workshop, unlimited users (Unlimited: multi-location)'
+      billing_note: Enterprise €139/month, Unlimited €499/month, all net plus VAT. One-time setup €1,799 (incl.
+        data import/training) on both plans, or spread over 6 months. Cancel monthly, no minimum term.
+      source_url: https://www.catama-software.de/en/products/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor pricing page lists two versions only. Audit: demoted verified->unlabeled, price on vendor
+        product/homepage/docs page, not dedicated pricing page.'
+    - product: KfzPilot
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.attribut.de/wp-content/uploads/S6S-Automobile_attRiBut.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only tailored DMS (attRiBut GmbH), mainly for dealerships/multi-brand houses; adjacency
+        for small independents. No public prices.
+    - product: Loco-Soft
+      plan: Rental by concurrent licences (1 to 10)
+      price: 99
+      price_high: 420
+      currency: EUR
+      period: month
+      unit: per workshop by concurrent users (€99 for 1 licence, +€49 each for 2nd–4th, +€29 each from 5th;
+        €420 at 10)
+      billing_note: Net prices plus VAT (zzgl. MwSt. per vendor AGB). All modules, installation, first on-site
+        support and data takeover included. Extra branch €130/month; annual update €39/installation/year.
+      source_url: https://www.mechaniczen.com/de/beste-werkstattsoftware-deutschland/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from a third-party comparison. DMS for dealerships/multi-brand houses, Windows on-premise;
+        adjacency for small independents.
+    - product: repdoc
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.wm.de/en/services/wmkat-plus
+      label: unknown
+      checked: '2027-01-01'
+      note: Parts/technical catalog and workshop software (WM SE); access tied to WM SE customer credentials,
+        no public software price published.
     pain_signals:
     - text: ZDK member firms surveyed in early 2025 put over-regulation and bureaucracy at the top of their
         concerns, ahead of taxes/charges and skilled-worker shortages, with most rating their business situation

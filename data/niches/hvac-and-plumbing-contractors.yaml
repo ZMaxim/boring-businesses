@@ -612,6 +612,87 @@ regions:
     incumbent_software: 'SHK-specific German trades software: Labelwin/Label, pds, STREIT V.1 and kwp-bnWin.net
       (maintenance contracts, wholesale/DATANORM-IDS interfaces), plus cloud/generic HERO, ToolTime and
       plancraft for smaller SHK firms.'
+    incumbent_pricing:
+    - product: Labelwin
+      plan: Starter to Profi Plus (one-time packages)
+      price: 1850
+      price_high: 4150
+      currency: EUR
+      period: one-time
+      unit: per package incl. first workstation licence (Starter max 2 users; Profi/Profi Plus from 3 users)
+      billing_note: 'From-prices: Starter from €1,850, Profi from €3,750, Profi Plus from €4,150 one-time,
+        all plus VAT (zzgl. MwSt.). Extra network workstation from €495. Modules, installation, maintenance
+        and training extra.'
+      source_url: https://www.label-software.de/preise-pakete/labelwin-buerosoftware
+      label: verified
+      checked: '2027-01-01'
+      note: SHK-specific office software (maintenance contracts, DATANORM/IDS/UGL/OMD interfaces).
+    - product: pds
+      plan: SaaS
+      price: 90
+      price_high: 130
+      currency: EUR
+      period: month
+      unit: per office workstation
+      billing_note: Comparison-reported SaaS €90–€130/office workstation/month; purchase alternative €1,400–€2,100/workstation,
+        apps €16/employee/month, ERP variant €180–€230/workstation/month. VAT treatment not stated.
+      source_url: https://hackceleration.com/de/labs/vergleich/klempner-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from a third-party comparison; no vendor pricing page found.
+    - product: STREIT V.1
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.streit-software.de/handwerkersoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only; no published prices. Quote by trade, licences and apps; purchase or rental licence
+        incl. all modules.
+    - product: kwp-bnWin.net
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://kwpsoftware.de/moduluebersicht
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor quote-only; module overview page carries no prices. A DATEV marketplace from-price was
+        not used as vendor pricing.
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business, incl. 1 standard licence
+      billing_note: Select €69, OS €119, OS Plus €299 per month, all plus VAT (zzgl. MwSt.). Extra standard
+        licence €69/user/month (not available in Select), app licence €22/user/month. 24-month new-customer
+        term with annual payment reduces to €55.20/€105.20/€285.20 per month.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades software used by SHK firms; not HVAC/plumbing-specific.
+    - product: plancraft
+      plan: Business to Premium (annual prepay)
+      price: 59.9
+      price_high: 199.9
+      currency: EUR
+      period: month
+      unit: per business (Business 1 office user, Pro 2, Premium 3 incl. planning board)
+      billing_note: 'Annual prepay: Business €59.90, Pro €109.90, Premium €199.90 per month, all plus VAT
+        (zzgl. USt.). Monthly prepay €74.90/€139.90/€249.90; two-year prepay €47.92/€87.92/€159.92. Extra
+        office user +€49.90/month (annual), mobile user +€19.90/month (annual).'
+      source_url: https://plancraft.com/de-de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades software; SHK among target trades (DATANORM/GAEB in Pro and above). Range shown
+        is annual-prepay lowest-to-highest plan.
     pain_signals:
     - text: German SHK operators, via the ZVSHK, complain that bureaucracy and documentation duties stay
         high, orders and investment are being postponed amid unreliable policy frameworks, and around half

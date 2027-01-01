@@ -546,6 +546,47 @@ regions:
     incumbent_software: 'Moving software (Umzugssoftware) evidenced in Germany: MovingStar/Movingstar.app
       for furniture forwarders (Möbelspediteure), Xlado and Relofair/Relo OS for moving companies (Umzugsunternehmen),
       covering surveys, dispatch, quotes and E-Rechnung'
+    incumbent_pricing:
+    - product: MovingStar
+      plan: Movingstar.app
+      price: 99
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business (from price)
+      billing_note: Net plus VAT (netto zzgl. USt.); from-price on vendor site, no dedicated pricing page
+      source_url: https://www.prime2000.de/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German moving-company software; vendor site states Movingstar.app usable from EUR 99/month net.
+    - product: Xlado
+      plan: Business to Premium
+      price: 49
+      price_high: 159
+      currency: EUR
+      period: month
+      unit: per company (Business up to 5 users, Premium unlimited users/storage)
+      billing_note: Excl. VAT, no setup fee, cancellable monthly; add-ons e.g. invoice archive EUR 4.90/month,
+        online moving request EUR 69.90-129/month plus VAT
+      source_url: https://www.xlado.com/en/moving-software-pricing.html
+      label: verified
+      checked: '2027-01-01'
+      note: German moving-company software (quotes, inventories/surveys, dispatch, e-invoicing). Free Basic
+        tier excluded.
+    - product: Relofair (Relo OS with Relo Funnel)
+      plan: Relo OS with Relo Funnel
+      price: 349
+      price_high: 465
+      currency: EUR
+      period: month
+      unit: per company, 1 user included
+      billing_note: EUR 349/month on 12-month contract, EUR 465/month cancellable monthly; VAT treatment not
+        stated on page; website/marketing bundle from EUR 1,090/month both together, AI usage included
+      source_url: https://www.relofair.com/en
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Moving-company software bundled with website/Google marketing and inquiry funnel (adjacency:
+        not standalone software only). Prices on vendor homepage, not a dedicated pricing page, hence unlabeled.'
     pain_signals:
     - text: AMÖ complained that some low-price removal rivals in conurbations ignore the legal rules, leaving
         staff uninsured and issuing no invoice/VAT, which lets them offer disproportionately low prices

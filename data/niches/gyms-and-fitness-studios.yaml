@@ -691,6 +691,40 @@ regions:
     incumbent_software: Magicline is the established German gym-management system for contract studios (Fitnessstudios)
       with SEPA collection and check-in, while Eversports Manager (platform, with marketplace) serves class-based
       studios with online booking.
+    incumbent_pricing:
+    - product: Magicline
+      plan: Basic to Ultimate
+      price: 189
+      price_high: 699
+      currency: EUR
+      period: month
+      unit: per location by members with fixed-term contracts (Basic up to 500, Advanced up to 1,500, Pro
+        up to 7,500, Ultimate unlimited)
+      billing_note: Excl. VAT; free tier (up to 25 members) excluded; MySports member platform €149/month
+        extra (included in Ultimate), branded app and other add-ons extra, start package/data migration €399
+        each
+      source_url: https://scraler.com/de/blog/magicline-alternativen
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Established German gym-management system for contract studios. Numeric prices from comparison
+        page (stated as of 2026-12-10); vendor pricing page opened but package prices not extractable there,
+        so not labelled verified.
+    - product: Eversports Manager
+      plan: Light to Champion
+      price: 49
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per studio/location by monthly bookings (Light up to 49, Starter up to 199, Accelerate up to 599,
+        Professional up to 1,499, Champion from 1,500)
+      billing_note: Annual payment €49/€84/€124/€174/€249 per month excl. VAT; monthly payment €59/€94/€139/€189/€269;
+        €99 one-off setup, 12-month contract; transaction/marketplace fees excluded
+      source_url: https://scraler.com/de/blog/eversports-kosten
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Class-based studio software with marketplace (platform adjacency); marketplace/referral/transaction
+        fees excluded from software price. Numeric prices from comparison page (stated checked 2026-12-10);
+        vendor pricing page opened but tier prices not extractable there, so not labelled verified.
     pain_signals:
     - text: Consumer advice centres warn members about long minimum terms, automatic renewal and price-increase
         clauses in fitness contracts, with cancellation rules tightened for newer contracts.

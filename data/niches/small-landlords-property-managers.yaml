@@ -590,6 +590,70 @@ regions:
       label: unlabeled
     incumbent_software: German Hausverwaltung software includes DOMUS, Immoware24, casavi, iX-Haus and Haufe/Aareon
       PowerHaus for WEG and rental management (Mietverwaltung), plus smaller landlord tools (generic).
+    incumbent_pricing:
+    - product: DOMUS (DOMUS 1000 / DOMUS ERP)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.domus-software.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; modular Hausverwaltung software (DOMUS 1000 up to approx. 500 units, DOMUS
+        ERP from approx. 500 units) sold by quote via sales partner. WEG and rental management.
+    - product: Immoware24
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://immoware24.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: No public price list; quote-based by managed units, active users and modules, 12-month minimum
+        term, 30-day trial. Cloud Miet-/WEG-/Sondereigentumsverwaltung.
+    - product: casavi
+      plan: Core S to Core L (price examples)
+      price: 219
+      price_high: 599
+      currency: EUR
+      period: month
+      unit: 'per business (Core S: 1 staff licence, up to 500 units; Core M EUR 329, 2 licences, up to 1,500
+        units; Core L: 4 licences, up to 4,000 units)'
+      billing_note: From-prices plus VAT (zzgl. MwSt.); from 4,000 units individual quote; optional MyBrand
+        Premium add-on EUR 199/month plus VAT.
+      source_url: https://www.casavi.com/de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: Tenant/owner portal and property-management platform for Hausverwaltungen; portal accesses capped
+        per package (200/500/1,500).
+    - product: iX-Haus (IX HAUS, CREM Solutions)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.crem-solutions.de/softwareloesungen/ix-haus/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; modular real-estate ERP (base price plus usage components by managed units
+        per vendor guidance), sold by consultation/demo. Commercial, residential and corporate real estate.
+    - product: Aareon PowerHaus (formerly Haufe PowerHaus)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aareon.de/immomanagement/weg-verwaltungssoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; modular on-premises ERP for Miet- and WEG-Verwaltung with object accounting,
+        quote-only via Aareon.
     pain_signals:
     - flags:
       - paraphrase

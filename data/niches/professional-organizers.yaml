@@ -528,6 +528,48 @@ regions:
       source_url: https://poidata.io/report/professional-organizer/germany
       label: unknown
     incumbent_software: "Generic German coach/booking software (generic, not organizer-specific): meetergo, Orbnet, Bookicorn and EasyWeek serve coaches/consultants incl. Ordnungscoaches in Germany with booking, CRM and invoicing; no organizer-specific product was evidenced."
+    incumbent_pricing:
+    - product: meetergo
+      plan: Light to Premium
+      price: 12.9
+      price_high: 179
+      currency: EUR
+      period: month
+      unit: Light per person; Suite €99 and Premium €179 per team with 3 people included (further person €19
+        Suite / €24 Premium)
+      billing_note: Yearly-billing prices excl. VAT; Suite/Premium first year €79/€149 per month, then €99/€179.
+        Free plan and Enterprise (contact sales) excluded.
+      source_url: https://meetergo.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German coach/booking software, not organizer-specific.
+    - product: Bookicorn
+      plan: Starter to Premium
+      price: 14
+      price_high: 74
+      currency: EUR
+      period: month
+      unit: per business, booking-volume tiers (Starter €14; Professional €32; Premium €74); extra bookings
+        €1 each beyond included volume
+      billing_note: Annual-billing prices excl. VAT; monthly billing costs €3/€7/€15 more per month respectively.
+        Free plan excluded; Enterprise on request.
+      source_url: https://www.bookicorn.net/de/b2b/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German coach/booking software, not organizer-specific.
+    - product: EasyWeek
+      plan: Solo to Unlimited
+      price: 8.33
+      price_high: 33.27
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 staff member; Professional €16.66, up to 5 staff; Unlimited unlimited staff)
+      billing_note: Prices as published when paid for 2 years; first-month 50% promo excluded. Free Basic
+        plan excluded. VAT treatment not stated on the page.
+      source_url: https://easyweek.de/business/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German coach/booking software, not organizer-specific.
     pain_signals:
     - text: 'On 28 August 2025, a German professional organizer (Ordnungscoach) writing on findeeinenweg.de
         described the downsides of the job: clients projecting frustration onto her, hour-long enquiry calls

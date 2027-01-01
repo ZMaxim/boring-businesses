@@ -566,6 +566,21 @@ regions:
       label: unknown
     incumbent_software: opta data CareMan Office (Disposition) for dispatch and billing of Krankenfahrten
       and Krankentransport in Germany
+    incumbent_pricing:
+    - product: opta data CareMan Office
+      plan: Modular (Disposition, CareMan Mobile, Einsatzabrechnung etc.)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator (modules)
+      billing_note: 'Quote-only: vendor product page publishes no software price, consultation booking only;
+        opta data outsourced billing-service percentage tariffs are a service, not CareMan Office software
+        pricing, and are excluded'
+      source_url: https://www.optadata.de/loesungswelten/digital/branchensoftware/careman-office/
+      label: unknown
+      checked: '2027-01-01'
+      note: German dispatch/billing software for Krankenfahrten, Krankentransport and rescue operations.
     pain_signals:
     - flags:
       - paraphrase

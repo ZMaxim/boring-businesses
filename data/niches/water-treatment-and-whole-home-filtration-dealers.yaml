@@ -541,6 +541,33 @@ regions:
       label: unknown
     incumbent_software: Labelwin and MOSER are established SHK branch software (generic to SHK, not filtration-specific)
       for customer service, maintenance and invoicing.
+    incumbent_pricing:
+    - product: Labelwin
+      plan: Starter to Profi Plus (package incl. first workstation licence)
+      price: 1850
+      price_high: 4150
+      currency: EUR
+      period: one-time
+      unit: per package (Starter max. 2 users from €1,850; Profi from €3,750; Profi Plus from €4,150)
+      billing_note: Excl. VAT; each further workstation licence from €495 one-time. Modules, installation,
+        maintenance/software-care contract and training extra; rental option mentioned without published price.
+      source_url: https://www.label-software.de/preise-pakete/labelwin-buerosoftware
+      label: verified
+      checked: '2027-01-01'
+      note: Generic SHK/electrical branch software (customer service, maintenance, invoicing), not filtration-specific;
+        adjacent trade software used by such dealers.
+    - product: MOSER (MOS'aik / MOSER Hybrid)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.moser.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: generic SHK branch software, not filtration-specific; vendor publishes no prices,
+        terms state prices come from the individual offer and are net excl. VAT.'
     pain_signals:
     - text: 'Adjacent-category evidence only (manufacturers and service providers for drinking-water installations,
         Trinkwasserinstallation, rather than whole-home filtration dealers specifically): in a joint association

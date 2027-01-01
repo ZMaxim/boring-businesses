@@ -623,6 +623,78 @@ regions:
     incumbent_software: 'Flooring/interior-specific German software: Sander & Doll Caro Boden (Parkett-/Bodenleger)
       and Caro Raum (Raumausstatter), Kaiser EDV raum level for Raumausstatter/Bodenleger; plus generic
       HERO/ToolTime.'
+    incumbent_pricing:
+    - product: Sander & Doll Caro Boden
+      plan: Base module to Finance package
+      price: 24.44
+      price_high: 80.56
+      currency: EUR
+      period: month
+      unit: per licence/module package
+      billing_note: 36-month 0% leasing figures; one-off purchase EUR 880 (base module) / EUR 2,900 (Finance
+        package); further modules extra; VAT treatment not stated on product page
+      source_url: https://sander-doll.com/produkte/caro-boden
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Flooring-specific (Parkett-/Bodenleger) trade software, adjacent to unit-turn flooring contractors.
+        Prices on vendor product page, not a dedicated pricing page, hence unlabeled.
+    - product: Sander & Doll Caro Raum
+      plan: Base module to Finance package
+      price: 24.44
+      price_high: 80.56
+      currency: EUR
+      period: month
+      unit: per licence/module package
+      billing_note: 36-month 0% leasing figures; one-off purchase EUR 880 (base module) / EUR 2,900 (Finance
+        package); further modules extra; VAT treatment not stated on product page
+      source_url: https://sander-doll.com/produkte/caro-raum
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Interior/Raumausstatter trade software incl. flooring, adjacent to unit-turn flooring contractors.
+        Prices on vendor product page, not a dedicated pricing page, hence unlabeled.
+    - product: Kaiser EDV raum level11
+      plan: Basis-Einzelplatz-Version
+      price: 2590
+      price_high: null
+      currency: EUR
+      period: one-time
+      unit: single-workstation base licence
+      billing_note: Excl. VAT; price list valid from 2027-01-01; extra network licence EUR 590/workplace,
+        optional modules EUR 390-990, support package from EUR 49/month
+      source_url: https://www.kaiseredv.de/assets/pdf/prospekt_raum_level11_Jan_2027
+      label: verified
+      checked: '2027-01-01'
+      note: Raumausstatter/Bodenleger industry software, adjacent to unit-turn flooring contractors. One-off
+        licence model, not a subscription; price_high null because modules/support are add-ons, not a higher
+        plan.
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per package incl. 1 standard licence
+      billing_note: Excl. VAT; Select EUR 69, OS EUR 119, OS Plus EUR 299/month; extra standard licence EUR
+        69/user/month, app licence EUR 22/user/month; 24-month new-customer discount figures excluded
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades adjacency. Prices from vendor tariff article (Tarife und Funktionen).
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per package (Solo 1, Team up to 5, Max up to 10 licences)
+      billing_note: Regular prices after first year at annual payment (first year EUR 69/145/279; monthly
+        payment EUR 89/169/329); 12-month minimum term; DATEV integration EUR 19/month extra; VAT treatment
+        not stated on pricing page
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades adjacency. Solo EUR 79, Team EUR 149, Max EUR 299/month regular; new-customer promo
+        figures on page excluded.
     pain_signals:
     - text: German flooring-trade (Bodenhandwerk) organisations complain of a persistent skilled-worker
         and trainee shortage (Fachkräftemangel/Nachwuchsmangel), with passed journeyman exams for parquet

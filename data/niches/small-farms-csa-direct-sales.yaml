@@ -554,6 +554,40 @@ regions:
       used in Germany); OpenOlitor (open-source CSA/Solawi subscription and member administration with German
       hosting community); Farmerino is a direct-sales platform/marketplace for farm shops, not back-office
       software
+    incumbent_pricing:
+    - product: CSA Admin
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://csa-admin.org/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'No fixed monetary price: vendor charges 1% of the amount invoiced through CSA Admin, billed once
+        a year, capped at 2,400 CHF/EUR per year (examples: EUR 50,000 invoiced = EUR 500/year; EUR 150,000
+        = EUR 1,500; EUR 240,000+ = max EUR 2,400). Percentage-of-invoiced model recorded as unknown rather
+        than as a monetary price. Hosting/support included, no setup fee; VAT treatment not stated on vendor
+        page. Solawi/CSA member administration with SEPA Direct Debit and farm-shop add-ons.'
+    - product: OpenOlitor
+      plan: German hosting community (self-hosting free)
+      price: 1
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per member
+      billing_note: Reference value approx. EUR 1 per member per month for hosting and support in the German
+        hosting community (Hostsharing cloud, data in Germany), alternatively 1.66% of annual Solawi turnover,
+        set by bidding-round principle; Swiss association hosting approx. CHF 30/month. VAT treatment not
+        stated.
+      source_url: https://openolitor.org/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Open-source (AGPL v3) CSA/Solawi subscription and member administration; no licence fees when
+        self-hosted (genuinely free software, server costs extra). Price from vendor homepage cost table,
+        not a dedicated pricing page, hence unlabeled. Farmerino excluded: direct-sales platform/marketplace,
+        not back-office software.'
     pain_signals:
     - text: German farm and horticulture associations warn that a planned mandatory cash-register regime
         and longer record-retention periods would add disproportionate cost and administration to farm shops,

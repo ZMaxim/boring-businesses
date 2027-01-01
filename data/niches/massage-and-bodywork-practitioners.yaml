@@ -612,6 +612,52 @@ regions:
     incumbent_software: Thevea serves German remedy practices (Heilmittelpraxen) with prescription and insurer
       billing, while generic booking platforms such as Treatwell (platform) and EasyWeek handle online appointments
       for wellness massage studios (Massagestudios).
+    incumbent_pricing:
+    - product: Thevea
+      plan: Starter to Plus
+      price: 39.9
+      price_high: 99.9
+      currency: EUR
+      period: month
+      unit: per practice, 1 user included
+      billing_note: Net prices excl. VAT; extra user EUR 9.90/month, data import EUR 149 one-off, billing
+        service 0.99% of prescription value
+      source_url: https://support.thevea.de/hc/de/articles/35061243976605-thevea-Tarife-und-Preise
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacent: software for German Heilmittelpraxen (physio/ergo/logo/podology) with prescription
+        and insurer billing, not wellness-massage-specific. Starter EUR 39.90, Basis EUR 69.90, Plus EUR 99.90
+        net/month on vendor support tariff page (not a dedicated pricing page, hence unlabeled).'
+    - product: Treatwell Connect
+      plan: Starter to Advanced
+      price: 39
+      price_high: 49
+      currency: EUR
+      period: month
+      unit: per salon, unlimited team
+      billing_note: Excl. VAT; Advanced plus EUR 7.50/month TSE fee; new-client marketplace commission set
+        in contract (varies by location) plus 2% + VAT on online prepayments per pricing page (help centre
+        says 2.5%)
+      source_url: https://slotsy.io/blog/treatwell-alternative
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Platform/marketplace adjacency: generic salon/beauty booking used by massage studios; listing
+        on Treatwell marketplace required. Figures from comparison citing Treatwell German partner pricing
+        page read 2026-12-22; vendor pricing page itself not opened, hence unlabeled.'
+    - product: EasyWeek
+      plan: Solo to Unlimited
+      price: 8.33
+      price_high: 33.27
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 employee, Professional up to 5, Unlimited unlimited staff)
+      billing_note: At 2-year payment; first-month 50% promo excluded; Cloud-TSE in Germany EUR 15/POS/month
+        extra; VAT treatment not stated on pricing page
+      source_url: https://easyweek.de/business/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic booking software used by massage/wellness studios. Free Basic tier (30 bookings/month)
+        excluded. Solo EUR 8.33, Professional EUR 16.66, Unlimited EUR 33.27/month.
     pain_signals:
     - text: 'Adjacent category: physiotherapy practices (Physiotherapie), which in Germany also cover state-recognised
         masseurs. Responding to the Barmer Heilmittelreport 2024, the VPT association (VPT-Verband für Physiotherapie)

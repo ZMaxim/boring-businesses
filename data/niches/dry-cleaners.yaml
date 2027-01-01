@@ -574,6 +574,57 @@ regions:
       source_url: https://www.lobbyregister.bundestag.de/media/ca/f5/359580/Stellungnahme-Gutachten-SG2409300003.pdf
       label: verified
     incumbent_software: "TEKAS and TIKOS (socom), Caesar3 (Düchting, used in 600+ textile-care businesses incl. Germany) and Lagutta (KassenSichV-compliant POS for textile care in Germany) serve German dry cleaners/Textilreinigungen."
+    incumbent_pricing:
+    - product: TEKAS (socom)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.socom.de/en/products/tekas-dry-clean-solutions/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page publishes no price; POS solution also offered in a software-as-a-service rental
+        model, individually configured (quote-only). TSE interface module for KassenSichV compliance.
+    - product: TIKOS (socom)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.socom.de/en/usage-areas/logistics-and-process-management/
+      label: unknown
+      checked: '2027-01-01'
+      note: Modular ERP for textile service; vendor pages publish no price, configuration/inquiry model (quote-only).
+    - product: Caesar3 (Düchting)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://software-duechting-gmbh.de/images/DOWNLOAD/CAESAR_Kassensystem.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor datasheet for the Caesar3 POS/branch software (600+ textile-care businesses) publishes
+        no price (quote-only); software also offered for rent per vendor materials.
+    - product: Lagutta
+      plan: Starter to Pro
+      price: 39
+      price_high: 129
+      currency: EUR
+      period: month
+      unit: per store (Starter 1 station, Advanced 2, Pro 3)
+      billing_note: EUR prices exclude VAT, billed monthly after 30-day trial; additional store EUR 35-80/month
+        by plan; Germany Cloud-TSE (KassenSichV) EUR 12/month billed annually extra; hardware not included.
+      source_url: https://www.lagutta.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Textile-care POS (dry cleaners/laundries/tailors). Vendor pricing page publishes EUR Starter 39
+        / Advanced 55 / Pro 129 per month alongside CHF, with a Germany KassenSichV Cloud-TSE add-on, so EUR
+        range recorded as the Germany-facing price; earlier CHF aggregator figure replaced.
     pain_signals:
     - text: German laundry and textile-cleaning (Textilreinigung) operators say energy is a large share
         of costs, electricity and total energy costs have risen sharply since the start of the decade, and

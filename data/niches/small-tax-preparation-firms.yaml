@@ -678,6 +678,53 @@ regions:
     incumbent_software: DATEV is the incumbent Steuerberater platform in Germany for tax, accounting and
       payroll; Lexware Office (lexoffice) and sevDesk serve SME self-filing/bookkeeping with ELSTER and
       DATEV interfaces, and Lohnsteuerhilfevereine use their own member/advice systems.
+    incumbent_pricing:
+    - product: DATEV Unternehmen online
+      plan: Licence (unlimited users), ordered via DATEV member/tax firm
+      price: 11.9
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per client company
+      billing_note: Plus VAT (zzgl. USt.), monthly; add-on modules extra (Belege online EUR 3.83/month per
+        client record, Auftragswesen next EUR 7.00/month); recurring DATEV prices rise 3%/year from 2027 per
+        price list reporting. Price from comparison citing DATEV price list for companies (edition 08/2026),
+        vendor price list not opened, hence unlabeled.
+      source_url: https://vivid.money/de-de/blog/lexware-office-vs-datev-unternehmen-online/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Adjacency: this is the client-to-Kanzlei exchange platform, not the Steuerberater Kanzlei software
+        itself; no public price obtained for the DATEV Kanzlei platform. DATEV is the incumbent German tax/accounting/payroll
+        platform.'
+    - product: Lexware Office (lexoffice)
+      plan: S to XL
+      price: 7.9
+      price_high: 32.9
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Regular prices plus VAT, monthly cancellable (S EUR 7.90, M EUR 12.90, L EUR 21.90, XL
+        EUR 32.90); page showed a 50%-off-for-3-months promotion, not used.
+      source_url: https://www.lexware.de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacency: SME self-filing/bookkeeping (EÜR/UStVA from L) with ELSTER and DATEV interfaces, not
+        tax-firm Kanzlei software.'
+    - product: sevDesk
+      plan: Rechnung to Buchhaltung Pro
+      price: 11.9
+      price_high: 34.9
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Regular prices plus VAT (zzgl. MwSt.) with monthly billing (Rechnung EUR 11.90, Buchhaltung
+        EUR 25.90, Buchhaltung Pro EUR 34.90); annual billing EUR 9.90/22.90/30.90 per month; coupon promo
+        prices on page not used; free tier excluded.
+      source_url: https://sevdesk.de/buchhaltung-tarif/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacency: SME self-filing/bookkeeping with ELSTER UStVA and DATEV interface, not tax-firm Kanzlei
+        software.'
     pain_signals:
     - text: German Steuerberater complain that E-Rechnung duties, GoBD documentation, money-laundering checks
         and audit evidence demands keep raising work per mandate while qualified staff and successors are

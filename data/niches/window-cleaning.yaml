@@ -551,6 +551,35 @@ regions:
     incumbent_software: PlanD and Mendato are German building-cleaning (Gebäudereinigung) systems that plan
       glass cleaning (Glasreinigung) as a separate service per property, with scheduling, time recording
       and invoicing; a vendor comparison lists many specialised cleaning-software providers in Germany.
+    incumbent_pricing:
+    - product: PlanD
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://pland.app/blog/pland-vs-mendato-2026-beide-softwarelosungen-im-vergleich
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: German building-cleaning software (glass cleaning planned as a separate service per
+        property); vendor states prices are given after a personal demo as an individual offer. VAT basis
+        not published.'
+    - product: Mendato
+      plan: Mini to Enterprise
+      price: 99
+      price_high: 499
+      currency: EUR
+      period: month
+      unit: per business by cleaning staff (Mini up to 15, €99; Starter 16-30, €199; Pro 31-50, €299; Pro
+        Plus 51-100, €499; Enterprise over 100 from €714 by formula)
+      billing_note: Net excl. VAT; no setup fee; 7-day free trial.
+      source_url: https://www.mendato.com/preise
+      label: verified
+      checked: '2027-01-01'
+      note: 'German building-cleaning software (glass cleaning as separate service per property) with scheduling,
+        time recording and invoicing. Audit: canonical range 99-499; Enterprise formula from 714 excluded
+        from range.'
     pain_signals:
     - text: A German building-cleaning operator reports employers pointing to falling orders and customers
         cutting services while social charges rise, in the context of sector wage negotiations.

@@ -596,6 +596,41 @@ regions:
     incumbent_software: Warehouse-management systems for Kühllogistik/Kühlhäuser such as AEB WMS cold-storage
       software and w3logistics w3/max (used by a German Kühlhaus) for temperature zones, batch/expiry and
       multi-client billing; generic SAP EWM also present in larger logistics groups.
+    incumbent_pricing:
+    - product: AEB WMS (Cold Storage)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aeb.com/de/warehouse-management-software/cold-storage-warehouse-management-software.php
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price on vendor product page; enterprise quote by sites/users/modules.
+    - product: w3logistics w3/max
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://w3logistics.com/lvs/coldstore.php
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price found; project/quote-based WMS implementation for cold stores.
+    - product: SAP EWM
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.sap.com/germany/products/scm/extended-warehouse-management/features.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic adjacency (larger logistics groups); no published DE list price, licensed with/alongside
+        SAP S/4HANA by quote. Vendor product page publishes no price (checked 2027-01-01); quote-only.
     pain_signals:
     - text: VDKL and Kühlhaus operators complain that high electricity prices, grid fees and bureaucracy
         are barely manageable for energy-intensive cold stores and demand lower energy costs and deregulation.

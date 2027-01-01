@@ -606,6 +606,77 @@ regions:
       label: verified
     incumbent_software: German optician software includes Ipro winIpro, prisma.augenoptik, Amparex, Comcept
       and Optik-Office, covering refraction records, lens ordering, frame stock and till.
+    incumbent_pricing:
+    - product: Ipro winIpro / winIpro flex
+      plan: Modular rental
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice
+      billing_note: 'Quote-only: vendor describes fixed monthly rental incl. modules/support with monthly
+        cancellation but publishes no amount; VAT treatment not stated'
+      source_url: https://www.ipro.de/en/software/winipro-flex
+      label: unknown
+      checked: '2027-01-01'
+      note: German optician practice software.
+    - product: Amparex (opticians)
+      plan: All modules incl. support
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice/branch
+      billing_note: 'Quote-only for opticians: vendor states low monthly usage fee incl. all modules/support,
+        monthly cancellation, no amount published; hearing-acoustics prices found elsewhere not used; VAT
+        treatment not stated'
+      source_url: https://web.amparex.com/en/software/opticians
+      label: unknown
+      checked: '2027-01-01'
+      note: Optician software; same vendor also serves hearing acoustics.
+    - product: prisma.augenoptik (prisma.desktop)
+      plan: Single-workstation system
+      price: 98
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per single-workstation system
+      billing_note: Excl. VAT; multi-workstation surcharge €30/month incl. 3 workplaces, extra workplaces
+        from €10/month, cash-register module €15/month, lens-order DFÜ €10/month per supplier; 1-year contract;
+        vendor prospectus price list (uploaded Dec 2023), figure repeated in Dec 2026 comparison
+      source_url: https://prisma-computer.de/uploads/2023/12/Infoprospekt-prisma.augenoptik.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German optician practice software. Figure from vendor prospectus price list uploaded Dec 2023
+        (stale; repeated in Dec 2026 comparison), hence unlabeled.
+    - product: Comcept
+      plan: Regular module-dependent rent (average)
+      price: 110
+      price_high: 150
+      currency: EUR
+      period: month
+      unit: per practice, module-dependent
+      billing_note: Excl. VAT (net); vendor-stated average regular software rent approx. €110-€150 net/month;
+        extra network licences €10 net/month each, setup/training €250 net one-off; free/promotional switch
+        rent for P&P-EASY switchers excluded
+      source_url: https://www.comcept.eu/wechsel-pp-easy
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German optician software; figure from vendor switch-offer page, not a standard pricing page/price
+        list.
+    - product: Optik-Office
+      plan: Complete solution (modules extra)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice
+      billing_note: 'Quote-only: vendor brochure (2018) touts favourable conditions but publishes no price;
+        DFÜ lens ordering/tracer control are paid add-on modules; VAT treatment not stated'
+      source_url: https://www.bkg-infotech.de/wp-content/uploads/2020/01/Broschuere-Optik_A4.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: German optician practice-management software (BKG Infotech).
     pain_signals:
     - text: 'German independent opticians (Augenoptiker) face market concentration by large chains plus
         succession problems: ZVA reporting says smaller owner-run shops come under pressure when no successor

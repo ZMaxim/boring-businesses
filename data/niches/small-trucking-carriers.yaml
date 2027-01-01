@@ -733,6 +733,60 @@ regions:
       label: unlabeled
     incumbent_software: Soloplan CarLo, WinSped, IMPARGO and Logistiqo transport-management systems (TMS/Speditionssoftware)
       in Germany, plus TIMOCOM as a freight-exchange platform
+    incumbent_pricing:
+    - product: Soloplan CarLo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.soloplan.com/transport-management-software/
+      label: unknown
+      checked: '2027-01-01'
+      note: No public prices; modular TMS sold as per-user licence plus modules/maintenance via customised
+        quote and project rollout. Mid-sized to large hauliers/forwarders.
+    - product: WinSped (LIS)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.lis.eu/software/loesungen/
+      label: unknown
+      checked: '2027-01-01'
+      note: No public price list; vendor states price depends on modules, workplaces and operating model (own
+        server or cloud), individual quote after presentation. Modular Speditionssoftware/TMS.
+    - product: IMPARGO
+      plan: Professional to Business
+      price: 34.9
+      price_high: 119.9
+      currency: EUR
+      period: month
+      unit: per business incl. 1 user (extra users EUR 19.90 Professional / EUR 29.90 Business per month)
+      billing_note: Prices per month with annual billing; monthly billing EUR 44.90 (Professional) / EUR 179.90
+        (Business); 3-5 driver apps included, extra driver apps EUR 12.90/month each; free Basic tier excluded;
+        VAT treatment not stated on vendor pricing page.
+      source_url: https://impargo.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: 'TMS for small trucking carriers/forwarders with route, toll and vehicle-cost calculation. TIMOCOM
+        excluded: freight-exchange platform, not back-office TMS software.'
+    - product: Logistiqo
+      plan: Administrator licence (mandatory, at least 1)
+      price: 180
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per administrator licence
+      billing_note: Monthly base price; 1-month or 12-month terms; additional user licences and add-ons (Android
+        app 10-user package, customer portal 10-user package, API access) EUR 100 each per month; VAT treatment
+        not stated on vendor subscribe page.
+      source_url: https://www.logistiqo.com/en/subscribe/
+      label: verified
+      checked: '2027-01-01'
+      note: Cloud TMS for carriers/forwarders; each internal user needs own licence.
     pain_signals:
     - flags:
       - paraphrase

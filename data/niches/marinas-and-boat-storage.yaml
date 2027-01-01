@@ -558,6 +558,20 @@ regions:
       label: unlabeled
     incumbent_software: German marina/harbour software (Hafenverwaltung) such as ITN Marina Management for
       berths, seasonal contracts, crane and winter storage; other marina tools are generic/international.
+    incumbent_pricing:
+    - product: ITN Marina Management
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.marina-management.eu/professional
+      label: unknown
+      checked: '2027-01-01'
+      note: German Hafenverwaltung for berths, seasonal contracts, crane and winter storage. Vendor page states
+        prices per module and plan on request; VAT treatment not stated. Aggregator from-price not used because
+        vendor says on request.
     pain_signals:
     - text: For Berlin and Brandenburg only, a water-tourism study (Wassertourismus) published on 16 January
         2025, based on a winter-2024 survey of providers including commercial marinas and sports-boat harbours

@@ -642,6 +642,22 @@ regions:
       label: unlabeled
     incumbent_software: 'eventbrain (German software for Eventlocations: enquiries, offers, occupancy calendar)
       plus generic hotel/banqueting systems for venue-hotels'
+    incumbent_pricing:
+    - product: eventbrain
+      plan: PRO to MAX
+      price: 99
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per venue/team (not per person); own Full-Account included
+      billing_note: Annual-payment prices net excl. VAT (PRO €99, MAX €249); monthly payment PRO €119, MAX
+        €299. Further Full-Accounts €19.90/month annual; Light-Accounts €1.99, first ten free. Genuinely free
+        FREE tier (€0, no time limit) also exists.
+      source_url: https://www.eventbrain.de/preise.html
+      label: verified
+      checked: '2027-01-01'
+      note: 'German software for event locations/venues: enquiries, offers, occupancy calendar and service-provider
+        coordination.'
     pain_signals:
     - text: 'Adjacent-category evidence only (German hotels and restaurants, Gastgewerbe, which include many
         wedding/event venues, not venues specifically): on 2 September 2025, DEHOGA reported its August 2025

@@ -540,6 +540,43 @@ regions:
       source_url: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_45_p002.html
       label: unknown
     incumbent_software: "beCPG (food-supplement formulation/labelling for EU markets), COSMO ERP Nutrition (German food-industry ERP with recipe/batch management) and Lemoniq.ai (supplement formulation/compliance software used by EU private-label manufacturers) serve supplement brands/manufacturers in Germany/EU."
+    incumbent_pricing:
+    - product: beCPG
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.becpg.net/plm-software/plm-platform/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor states prices on request, by users/environments; SaaS subscription or perpetual licence
+        plus services.
+    - product: COSMO ERP Nutrition (COSMO Nutrition2GO)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://docs.cosmoconsult.com/hu-hu/digital-service/partnering/pm-nutrition2go-essential.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Nutrition ERP add-on for Business Central. USD figure came from the vendor Hungarian partnering/docs
+        page, not a Germany-facing pricing page, so not recorded under DE (same cross-region class).
+    - product: Lemoniq.ai
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.lemoniq.ai/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing section shows $0/month for Professional/Business/Enterprise (placeholder, no usable
+        published price); treated as quote/no published price.
     pain_signals:
     - text: The manufacturers' working group in the food industry association says its real problems are
         illegal online trade and impermissible or misleading advertising, including by influencers, rather

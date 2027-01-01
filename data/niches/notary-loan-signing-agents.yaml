@@ -562,6 +562,22 @@ regions:
     incumbent_software: 'For the German substitute, Notare: RA-MICRO Kanzleisoftware with Notariat module
       (deed registers, GNotKG billing, eNoVA/XNP interfaces) and comparable law-firm/notary suites; no signing-agent
       software niche evidenced.'
+    incumbent_pricing:
+    - product: RA-MICRO
+      plan: Standard to Premium
+      price: 54
+      price_high: 64
+      currency: EUR
+      period: month
+      unit: per concurrent workstation
+      billing_note: Excl. VAT (net); Essentials Cloud €25/month plus hosting reported separately; free RA-MICRO
+        1 tier excluded; Notariat module-specific price not published in sources checked (additional modules
+        by agreement); third-party article citing official price list dated 2026-08-19
+      source_url: https://go.arbor.de/blog/was-kostet-ra-micro-lizenz-cloud-und-funktionen-im-ueberblick-2026
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'German substitute for the US signing-agent niche: generic law-firm software with Notariat module,
+        deed registers and GNotKG billing for Notare; no signing-agent software niche evidenced in Germany.'
     pain_signals:
     - text: 'Adjacent category: German lawyer-notaries (Anwaltsnotariat); there is no direct loan-signing-agent
         equivalent. beck-aktuell reported on 28 April 2025 that former lawyer-notary Dietrich Hülsemann argued

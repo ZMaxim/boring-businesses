@@ -584,6 +584,31 @@ regions:
       label: unknown
     incumbent_software: Insert BMS (Abfallsammlung, Tourenplanung) and tegos enwis) are German Entsorgungssoftware
       for waste collection, container management and route planning
+    incumbent_pricing:
+    - product: Insert BMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://insert-infotech.de/wp-content/uploads/2022/05/BMS-Kurzuebersicht-Softwaremodule.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Modular Betriebs-Management-System for waste collection; no published prices found, quote only.
+        VAT basis not published.
+    - product: tegos enwis / tegossuite
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://tegos-group.com/branchen/entsorger-gefahrlicher-abfalle-software/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; demo/sales quote (marketplace listing also says contact sales for a quote).
+        VAT basis not published.
     pain_signals:
     - text: German waste and recycling firms surveyed by BDE for 2021/2022 cited exploding energy costs,
         severe skilled-labour and driver shortages, and excessive bureaucracy with slow administrative digitalisation

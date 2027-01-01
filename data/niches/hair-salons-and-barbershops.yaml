@@ -632,6 +632,65 @@ regions:
       label: verified
     incumbent_software: Shore (German salon booking/POS with TSE), Planity (platform), Fresha (platform),
       Treatwell (platform), Salonized and studiolution for Friseursalons in Germany
+    incumbent_pricing:
+    - product: Shore
+      plan: Booking / POS to All-in-One
+      price: 49.9
+      price_high: 119.9
+      currency: EUR
+      period: month
+      unit: per salon/business package
+      billing_note: 'Annual payment monthly equivalents: Booking €49.90, Booking + Marketing €69.90, POS €49.90,
+        POS+ €69.90, All-in-One €119.90, excl. VAT; monthly payment €10/month higher per package; cloud TSE
+        €9/month extra, website/app add-ons extra'
+      source_url: https://www.shore.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: German salon booking/POS software with TSE; no marketplace commission.
+    - product: Planity Pro
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://info.planity.com/de-de/losung/kassensystem-friseur
+      label: unknown
+      checked: '2027-01-01'
+      note: Booking/POS platform for salons and barbershops in Germany (platform adjacency); vendor states
+        fixed monthly packages with no appointment commission but does not publish numeric German package
+        prices, routing to consultation; quote-only. Payment-terminal transaction fees excluded.
+    - product: Salonized
+      plan: Termine to Pro
+      price: 21
+      price_high: 59
+      currency: EUR
+      period: month
+      unit: per salon incl. 1 employee and 1 location; extra employee €5/month (Termine) or €7.50/month (Basic/Pro),
+        extra locations extra
+      billing_note: Termine €21, Basic €39, Pro €59 per month excl. VAT, 10% discount on annual billing; SMS
+        credits and add-ons extra; Treatwell marketplace commission excluded
+      source_url: https://timeplanner.online/en-de/compare/salonized-vs-timeplanner
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Dutch salon software used in Germany, Treatwell-owned; marketplace commission excluded. Numeric
+        prices from comparison citing Salonized German help centre (checked 2026-12-13); vendor pricing page
+        opened but plan prices not extractable there, so not labelled verified.
+    - product: studiolution
+      plan: Uschi & Klaus Flex to Uschi & Klaus
+      price: 14.95
+      price_high: 32.95
+      currency: EUR
+      period: month
+      unit: per salon incl. 1 employee; extra employees extra with flat rate from 8 employees
+      billing_note: Flex €14.95/month + €0.75 per €100 revenue incl. TSE; standard packages on annual billing
+        Uschi €22.95/month (€275.40/year) and Uschi & Klaus €32.95/month (€395.40/year), all net/excl. VAT;
+        TSE extra for standard POS package
+      source_url: https://www.studiolution.com/en/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'German salon/barbershop booking and POS software. Audit: demoted verified->unlabeled, price on
+        vendor product/homepage/docs page, not dedicated pricing page.'
     pain_signals:
     - text: German hairdressing operators, via their central association, say personnel, product, operating
         and energy costs plus a persistent skilled-worker shortage (Fachkräftemangel) squeeze margins, and

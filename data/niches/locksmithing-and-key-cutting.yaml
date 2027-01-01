@@ -594,6 +594,62 @@ regions:
     incumbent_software: Few Germany-targeted niche tools evidenced, e.g. TürPilot (emergency call-out protocol/invoicing
       for Schlüsseldienste); otherwise generic trades/field-service software (HERO, ToolTime, RO App-style
       job apps).
+    incumbent_pricing:
+    - product: TürPilot
+      plan: null
+      price: 2
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business base fee plus per-job charges (up to 25 logins included)
+      billing_note: 'Excl. VAT; formula pricing: €2.00/month base plus per-job charges rising ever more slowly
+        (vendor example: 18 jobs/month = €25.75/month excl. VAT); monthly cancellable; SMS extra'
+      source_url: https://tuerpilot.de/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Niche emergency locksmith (Schlüsseldienst) call-out protocol/invoicing tool; price from pricing
+        section of vendor homepage, not a dedicated pricing page, hence unlabeled.
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (1 standard licence included)
+      billing_note: Excl. VAT (zzgl. MwSt.); HERO OS €119/month; extra standard licence €69/user/month, app
+        licence €22/user/month; 24-month term/annual payment discounts for new DE customers from 04.05.2026
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades/field-service software, not locksmith-specific.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1, Team up to 5, Max up to 10 employees)
+      billing_note: Excl. VAT; annual payment, 12-month minimum term; Team €149/month; monthly payment €89/€169/€329;
+        new-customer promo (€63/€120/€241) excluded
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades/field-service software, not locksmith-specific.
+    - product: RO App
+      plan: All-in-One to Business Plus
+      price: 29
+      price_high: 129
+      currency: EUR
+      period: month
+      unit: per business (3 users/1 location on All-in-One, 9 users on Business Plus; extra users/locations
+        charged)
+      billing_note: Excl. VAT; annual billing saves up to 10%; Business €49/month; lower POS €9/CRM+POS €19
+        tiers lack work orders, Enterprise from €899/month
+      source_url: https://roapp.io/de/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic service-business/job app, not locksmith-specific; range covers work-order tiers relevant
+        to locksmiths.
     pain_signals:
     - text: Reputable German locksmiths complain that the unprotected Schlüsseldienst title and rip-off
         emergency providers (Abzocke, fake local listings) damage the whole trade's image, alongside staff

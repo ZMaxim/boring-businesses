@@ -566,6 +566,44 @@ regions:
     incumbent_software: 'German chimney-sweep district software (Schornsteinfeger-Software/Kehrbezirksverwaltung):
       KAMIN Futura (Hottgenroth) and digibase connect for the electronic sweep register (Kehrbuch), fire-place
       inspections (Feuerstättenschau) and billing; HERO is a generic trades alternative (generic).'
+    incumbent_pricing:
+    - product: KAMIN Futura (Hottgenroth)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.schornsteinfegerwelt.de/M/Aus-und-Weiterbildung/Seite.html,226738,199192
+      label: unknown
+      checked: '2027-01-01'
+      note: No published licence price found; sold via regional advice/quote, app included in Sammelsoftwarepflege.
+        Add-on Terminservice pricing excluded as not core software.
+    - product: digibase connect
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.digibase.com/de/app/digibase-connect/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price found on vendor product page; demo/consultation route.
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: zzgl. MwSt.; extra standard licence 69 EUR/user/month, app licence 22 EUR/user/month;
+        24-month term discounts apply
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades software (generic adjacency), not chimney-sweep-specific Kehrbezirk software. Select
+        69, OS 119, OS Plus 299 EUR/month.
     pain_signals:
     - text: 'Paraphrase: the Thuringia chimney-sweep guild reported unfilled sweeping districts and many
         colleagues approaching retirement, stressing the importance of recruiting and training successors

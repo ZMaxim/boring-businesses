@@ -584,6 +584,46 @@ regions:
       label: estimate
     incumbent_software: software.tattoo, Inkavilo and Tattoo Office (German-language tattoo-studio booking,
       consent, client-record and ink-batch documentation tools)
+    incumbent_pricing:
+    - product: software.tattoo
+      plan: Full access, no tiers
+      price: 49
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per studio
+      billing_note: Plus VAT; cancel monthly; hosting in Germany. Price from vendor homepage, not a dedicated
+        pricing page, hence unlabeled.
+      source_url: https://software.tattoo/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German-language tattoo-studio booking, consent, client-record and ink-batch documentation.
+    - product: Inkavilo
+      plan: Artist to Netzwerk
+      price: 19
+      price_high: 69
+      currency: EUR
+      period: month
+      unit: per account (Artist EUR 19, Studio EUR 39, Netzwerk EUR 69; not per person)
+      billing_note: Plus VAT; annual payment equals 10 monthly payments. Price from vendor homepage, not a
+        dedicated pricing page, hence unlabeled.
+      source_url: https://inkavilo.com/de/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Tattoo-studio booking/client management for artists, studios and networks.
+    - product: Tattoo Office
+      plan: Solo/studio, unlimited artists
+      price: 99
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per studio
+      billing_note: Plus VAT; no minimum term; 2,500 Office Bot credits/month included. Price from vendor
+        homepage, not a dedicated pricing page, hence unlabeled.
+      source_url: https://tattoo-office.de/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Tattoo-studio booking, consent and client documentation.
     pain_signals:
     - text: The Bundesverband Tattoo warned that EU REACH restrictions on tattoo inks left almost no compliant
         colours at introduction, were complex even for specialists, and risked pushing work into a shadow

@@ -668,6 +668,34 @@ regions:
       label: unknown
     incumbent_software: 'Rentware and Eventworx (German rental software for Eventausstatter/Partyverleih:
       availability, offers, delivery and invoicing)'
+    incumbent_pricing:
+    - product: Rentware
+      plan: From entry tariff (user- or revenue-based)
+      price: 49
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business; price by users or net revenue, unlimited items/locations
+      billing_note: Excl. VAT (net); vendor states average customer pays ~€180/month (not a plan ceiling);
+        free setup reported; monthly cancellation; no plan table on vendor pages checked
+      source_url: https://rentware.com/en/case-study/equipment/event-elements-and-utensils/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic rental booking/management software incl. party/event equipment, not event-only.
+    - product: Eventworx
+      plan: Starter package
+      price: 20
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Excl. VAT (net); Starter €20 net/month (€240 net/year), annual contract only; package
+        S from €40/month with annual payment, packages S-XXL €49 one-off setup; higher package prices did
+        not render on the opened pricing page (dynamic cards), so no verified ceiling
+      source_url: https://www.eventworx.biz/preise
+      label: verified
+      checked: '2027-01-01'
+      note: German event/party rental management software.
     pain_signals:
     - text: 'Adjacent (corporate events and trade fairs in the wider events industry (Veranstaltungswirtschaft),
         not party rental alone): the R.I.F.E.L. meta-study ''Kostenentwicklung Event/Messe 2025'', commissioned

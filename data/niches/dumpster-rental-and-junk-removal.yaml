@@ -559,6 +559,46 @@ regions:
     incumbent_software: Container/waste software (Entsorgungssoftware/Containerdienst-Software) in Germany
       includes ContainerGrid, WinFuhr Containerdienst and couplinkyourfleet ENTSORGER for dispatch, container
       management and driver apps; generic ERP/route tools are also used.
+    incumbent_pricing:
+    - product: ContainerGrid Operations Suite
+      plan: Operations Suite
+      price: 69
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: VAT treatment not stated on the pricing page; monthly billing, cancel anytime; 10% off
+        yearly billing, 15% off two-year prepayment.
+      source_url: https://containergrid.de/recycling-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'From EUR 69/user/month on the vendor page; field-app seats for drivers/yard staff EUR 49/seat/month,
+        add-ons from EUR 49/month. Prices as of October 2026 per vendor. Audit: demoted verified->unlabeled,
+        price on vendor product/homepage/docs page, not dedicated pricing page.'
+    - product: WinFuhr Containerdienst
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.fuhrpark-software.de/media/winfuhrcontainer_datenblatt_10-2024.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor datasheet describes container-service/waste software functions but publishes no software
+        price (quote-only).
+    - product: couplinkyourfleet ENTSORGER
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://tegos-group.com/solutions/add-ons/
+      label: unknown
+      checked: '2027-01-01'
+      note: Telematics/container-management solution listed as a tegossuite partner add-on; no numeric price
+        published (quote-only).
     pain_signals:
     - flags:
       - paraphrase

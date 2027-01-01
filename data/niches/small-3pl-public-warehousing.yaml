@@ -634,6 +634,55 @@ regions:
     incumbent_software: Warehouse management systems (Lagerverwaltungssoftware/WMS) used by German 3PLs
       include German providers such as COGLAS, CIM PROLAG World, Bitergo and Wegloc for smaller fulfilment
       operators, plus generic/enterprise WMS such as SAP EWM, Infor and Körber.
+    incumbent_pricing:
+    - product: COGLAS WEB WMS
+      plan: Entry
+      price: 490
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per system, from 1 user
+      billing_note: Scales with tenants/processes/integrations; VAT not stated
+      source_url: https://www.coglas.com/en/wms-for-3pl/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German WMS for 3PLs; price on vendor non-pricing (industry) page, hence unlabeled.
+    - product: Bitergo WMS
+      plan: Basic to Professional
+      price: 149
+      price_high: 229
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: VAT not stated in aggregator listing; free version for up to 3 users/3 years excluded
+      source_url: https://www.g2.com/products/bitergo-wms/reviews
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German cloud WMS for smaller fulfilment operators; aggregator source.
+    - product: Wegloc WMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://www.wegloc.com/wms-software/
+      label: unknown
+      checked: '2027-01-01'
+      note: German cloud WMS; monthly by modules/order volume, concrete offer after demo.
+    - product: CIM PROLAG World / PROLAG One
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://prolag-one.com/blog/prolag-one-news/cloud-wms-prolag-one-fraunhofer-validierung
+      label: unknown
+      checked: '2027-01-01'
+      note: German WMS; no published plan price found on opened page.
     pain_signals:
     - flags:
       - paraphrase

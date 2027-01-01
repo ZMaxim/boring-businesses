@@ -536,6 +536,75 @@ regions:
       source_url: https://de.wikipedia.org/wiki/Bundesverband_Holzpackmittel,_Paletten,_Exportverpackung
       label: unknown
     incumbent_software: "acadon timber.pallet (German pallet-industry ERP incl. repair/sorting), COSYS Lademittelverwaltung/Palettenkonto, Loopario (Dortmund load-carrier exchange), Rotion and LogSoft (pallet/RTP back-office for pooling operators and producers) serve pallet yards/operators in Germany/Europe."
+    incumbent_pricing:
+    - product: acadon timber.industrial (timber.pallet)
+      plan: ERP on Dynamics 365 Business Central
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per named user (device licences excepted)
+      billing_note: 'Quote-only: vendor states cloud licence is a monthly subscription incl. maintenance/basic
+        support/updates but publishes no amount; VAT treatment not stated'
+      source_url: https://acadon.net/erp-software/industrieverpackung/
+      label: unknown
+      checked: '2027-01-01'
+      note: ERP for industrial wooden packaging incl. pallet configuration/production; current vendor naming
+        is timber.industrial.
+    - product: COSYS Lademittelverwaltung / Behältermanagement
+      plan: Basisversion
+      price: 59.5
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per package incl. 1 app licence, 1 WebDesk user, cloud hosting
+      billing_note: From €59.50/month; Advanced/Premium individually quoted; VAT treatment not stated on product
+        page
+      source_url: https://www.cosys.de/tms-transport-management-system/behaeltermanagement
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Load-carrier/pallet account management for pallets, EPAL, lattice boxes and containers; price
+        from vendor product-page FAQ, not a dedicated pricing page.
+    - product: Loopario
+      plan: SaaS load-carrier management
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator
+      billing_note: 'Quote-only: no published software pricing found; IoT tracker costs (~€3-€4/tracker/month)
+        are hardware/tracking-service and excluded; VAT treatment not stated'
+      source_url: https://www.loopario.com/en/faq
+      label: unknown
+      checked: '2027-01-01'
+      note: German SaaS for reusable load-carrier/pallet management.
+    - product: Rotion
+      plan: Starter to Scale
+      price: 150
+      price_high: 799
+      currency: EUR
+      period: month
+      unit: per platform/fleet, never per user (Starter up to 2,500 assets/1 location; Scale up to 50,000
+        assets/50 locations)
+      billing_note: Annual-billing basis; Launch €399 annual / €499 monthly, Scale €799 annual / €999 monthly,
+        Starter from €150; Custom quoted; VAT treatment not stated on pricing page
+      source_url: https://www.rotion.eu/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Reusable transport packaging / pallet pooling and tracking platform.
+    - product: LogSoft (PackPlan / MyPackBook / PackCount)
+      plan: Pallet and RTP pooling software
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator
+      billing_note: 'Quote-only: no published pricing found (per Dec 2026 pallet-software comparison); VAT
+        treatment not stated'
+      source_url: https://logsoft-software.com/automotive/
+      label: unknown
+      checked: '2027-01-01'
+      note: Pallet/RTP pooling back-office software for poolers, LSPs and manufacturers.
     pain_signals:
     - text: HPE purchasing-price indices reported in trade press show pallet solid-wood prices still well
         above the prior year even as they eased month to month, keeping timber cost pressure on pallet makers.

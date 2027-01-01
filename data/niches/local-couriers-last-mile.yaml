@@ -535,6 +535,47 @@ regions:
     incumbent_software: 'Courier/dispatch software evidenced in Germany: Kurier-Software.com (Berlin) for
       courier/delivery services (Kurier- und Lieferdienste), Shipday and Urbantz last-mile dispatch; platform
       work for parcel networks is separate from back-office dispatch software'
+    incumbent_pricing:
+    - product: Kurier-Software.com
+      plan: Basic to 5001-10000 jobs/month tier
+      price: 50
+      price_high: 800
+      currency: EUR
+      period: month
+      unit: per business by monthly job volume (101-500 jobs €150, 501-1000 €200, 1001-2500 €250, 2501-5000
+        €450)
+      billing_note: VAT basis not stated by aggregator; unlimited drivers/clients per aggregator
+      source_url: https://softwarefinder.com/fleet-management-software/kurier-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Berlin courier/delivery dispatch software; prices from aggregator listing, vendor pricing page
+        not found.
+    - product: Shipday
+      plan: Professional to Business AI
+      price: 49
+      price_high: 399
+      currency: USD
+      period: month
+      unit: per business (300 orders included on Professional; per-extra-order overages apply)
+      billing_note: USD as published, not converted; VAT/tax basis not stated; Professional Lite $29, Branded
+        Elite $99, Business AI Lite $199, Enterprise from $3,499/month also listed; free Basic tier excluded
+      source_url: https://www.shipday.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page; pricing varies by country/account type (merchant vs delivery company views
+        on same page).
+    - product: Urbantz
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.urbantz.com
+      label: unknown
+      checked: '2027-01-01'
+      note: Per-delivery/collection consumption pricing with volume discounts; exact rates by sales quote,
+        no published rate card. VAT basis not published.
     pain_signals:
     - text: BdKEP warned that mostly small KEP firms work on very thin margins with little financial reserve,
         so sharply rising fuel costs and pre-financing them for about two months threatened liquidity and

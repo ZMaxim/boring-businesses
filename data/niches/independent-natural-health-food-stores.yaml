@@ -621,6 +621,32 @@ regions:
     incumbent_software: Bioladen point-of-sale and merchandise systems (Warenwirtschaft) such as getBUTIK
       and Jari Vision systems handle loose weighed goods, many small suppliers, seasonal articles and price
       changes for German organic shops (Bioläden/Reformhäuser).
+    incumbent_pricing:
+    - product: getBUTIK
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.getbutik.com/preise
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Swiss vendor; Bioladen POS/Warenwirtschaft with biopartner catalog integration. Vendor pricing
+        page is the Swiss market page (CHF only); no Germany-facing EUR price published, so Swiss price not
+        recorded under DE (cross-region class, #43/#44).'
+    - product: Jari Vision
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.jarivision.com/branchen/einzelhandel/bioladen/
+      label: unknown
+      checked: '2027-01-01'
+      note: Consultation-led POS/Warenwirtschaft bundled with professional hardware; software price not published
+        separately.
     pain_signals:
     - text: BioHandel reporting says organic specialist shops face rising costs and minimum-wage increases,
         with sales growth driven mainly by prices rather than volume and more closures than openings.

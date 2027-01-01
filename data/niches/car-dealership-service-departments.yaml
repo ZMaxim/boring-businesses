@@ -782,6 +782,77 @@ regions:
       integrating DMS such as CROSS, VaudisX and Ecaros); hellomateo (WhatsApp/messaging and service reminders
       for Autohäuser, connected to DMS); LDB Carla (AI phone/voice assistant for Kfz businesses and dealerships);
       incumbent DMS such as CROSS, VaudisX and Ecaros are the systems these tools integrate with
+    incumbent_pricing:
+    - product: AutoDyNation DyOcean
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.autodynation.de
+      label: unknown
+      checked: '2027-01-01'
+      note: AI after-sales/order-preparation automation for German dealerships; no published price found.
+    - product: hellomateo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://hellomateo.de/preise
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing page lists Premium/Business/Business Plus/Enterprise packages without prices; core
+        price by consultation. Add-ons reported elsewhere (appointment booking, AI telephony) not recorded
+        as product price.
+    - product: LDB Carla
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.ldb.de/en/cxbot-carla/
+      label: unknown
+      checked: '2027-01-01'
+      note: AI phone/voice assistant for Kfz businesses/dealerships; no published price found.
+    - product: CROSS DMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.dx.one.gmbh/dms-cross-module/
+      label: unknown
+      checked: '2027-01-01'
+      note: Incumbent dealer management system; price on request, no website prices found. Vendor product
+        page publishes no price (checked 2027-01-01); quote-only.
+    - product: VaudisX
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.t-systems.com/de/de/branchen/automotive/loesungen/mit-innovativen-loesungen-zum-digitalen-autohaus
+      label: unknown
+      checked: '2027-01-01'
+      note: Incumbent dealer management system; price by quote, no published price found. Vendor product page
+        publishes no price (checked 2027-01-01); quote-only.
+    - product: Ecaros
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.nextlane.com/product/ecaros/
+      label: unknown
+      checked: '2027-01-01'
+      note: Dealer management system; price on request, no prices on vendor product page.
     pain_signals:
     - text: Surveyed German dealerships and workshops report severe staff shortages, including service advisors
         (Serviceberater), forcing major effort to maintain service quality, delaying customer responses

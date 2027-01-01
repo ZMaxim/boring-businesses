@@ -621,6 +621,34 @@ regions:
       label: verified
     incumbent_software: Generic Handwerkersoftware marketed to Dachdecker includes HERO and STREIT; no Germany-specific
       roofing-only incumbent was evidenced in free public search.
+    incumbent_pricing:
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Excl. VAT; extra standard licence EUR 69/user/month, app licence EUR 22; 24-month term
+        discounts
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware marketed to this trade (adjacency, not trade-only). Vendor tariff list
+        opened.
+    - product: STREIT V.1
+      plan: Complete / rental licence
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://www.streit-software.de/handwerkersoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware with roofing specialisation (adjacency); price by licences/apps via
+        vendor form.
     pain_signals:
     - flags:
       - paraphrase

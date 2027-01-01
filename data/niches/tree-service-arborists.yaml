@@ -613,6 +613,89 @@ regions:
       source_url: https://www.baumpflegeportal.de/rund-ums-baumpflegeportal/
       label: unknown
     incumbent_software: "Arbokat/arbonet, BaumManager, INGRADA (Green GIS), TreeManager (freeworker), Taktora, arboraudit and CAIGOS Baum serve tree inspection/care (Baumkontrolle/Baumpflege) firms and arborists in Germany."
+    incumbent_pricing:
+    - product: Taktora
+      plan: Baumpflege/Baumkontrolle package, up to 2 staff to up to 100 staff
+      price: 29
+      price_high: 949
+      currency: EUR
+      period: month
+      unit: 'per business by staff count (up to 2: max EUR 29, up to 5: EUR 79, up to 10: EUR 139, up to 25:
+        EUR 279, up to 50: EUR 529, up to 100: EUR 949)'
+      billing_note: Net plus VAT; monthly cancellable; annual payment equals 10 monthly payments; free Grund
+        package for up to 2 staff excluded. Price from vendor brochure page, not a dedicated pricing page,
+        hence unlabeled.
+      source_url: https://taktora.app/broschuere/baumpflege-baumkontrolle
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Tree care/inspection (Baumpflege/Baumkontrolle) operations software for arborist firms.
+    - product: arbonet / Arbokat (INOVAGIS)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.arbonet-home.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Licence priced by number of managed trees via vendor pricing calculator (unlimited users, prices
+        excl. VAT); calculator values did not render in fetched page text, so no monetary price recorded.
+        Municipal/register orientation: tree inventory and FLL inspection platform, successor to Arbokat desktop
+        register.'
+    - product: BaumManager / INGRADA (Softplan)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.ingrada.de/ueberblick/baummanager.html
+      label: unknown
+      checked: '2027-01-01'
+      note: No price published on vendor product page; BaumManager app syncs to INGRADA GIS tree register
+        bought separately, quote-only. Municipal/register orientation.
+    - product: Green GIS Baumkataster
+      plan: Packages by tree count (government tariff range)
+      price: 249
+      price_high: 899
+      currency: EUR
+      period: year
+      unit: per register by tree count (approx. EUR 1 per tree/year in smallest package)
+      billing_note: Plus VAT (zzgl. MwSt.); government tariff EUR 249-899/year. Price from comparison site,
+        vendor pricing page not opened, hence unlabeled.
+      source_url: https://xrouten.de/blog/baumkataster-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Adjacency: web tree register (Baumkataster) oriented to municipalities/public owners rather than
+        arborist firms.'
+    - product: TreeManager (freeworker)
+      plan: Base licence
+      price: 3499
+      price_high: null
+      currency: EUR
+      period: one-time
+      unit: per base licence (additional licences separate)
+      billing_note: Net (excl. VAT) one-time base licence; additional licences priced separately. Price from
+        comparison site, vendor pricing page not opened, hence unlabeled.
+      source_url: https://xrouten.de/blog/baumkataster-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Adjacency: tree inspection/care register with office/mobile apps, oriented to municipalities;
+        interfaces to iSiMan/iSiWebGIS.'
+    - product: arboraudit
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://arboraudit.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'No price published on vendor site; monthly cancellable after 30-day free trial. Software for
+        Baumsachverständige: tree inspection data capture to PDF expert reports (Baumgutachten). CAIGOS Baum
+        omitted due to 6-entry cap.'
     pain_signals:
     - flags:
       - paraphrase

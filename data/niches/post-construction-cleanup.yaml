@@ -575,6 +575,50 @@ regions:
     incumbent_software: PlanD and Mendato (building-cleaning software for scheduling, time recording and
       invoicing, not specific to Bauendreinigung); generic Handwerkersoftware such as HERO is also marketed
       to cleaning firms.
+    incumbent_pricing:
+    - product: PlanD
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://pland.app/blog/pland-vs-mendato-2026-beide-softwarelosungen-im-vergleich
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: vendor states prices are given after a personal demo as individual offers based on
+        company requirements; no public price list. VAT basis not published. Building-cleaning software, not
+        specific to Bauendreinigung (post-construction cleanup).'
+    - product: Mendato
+      plan: Mini to Pro Plus
+      price: 99
+      price_high: 499
+      currency: EUR
+      period: month
+      unit: per business, by cleaner headcount (Mini up to 15 cleaners/1 backoffice user; Starter €199, 16-30/2;
+        Pro €299, 31-50/3; Pro Plus 51-100/5)
+      billing_note: Net prices excl. VAT; no setup fee. Enterprise (over 100 cleaners) is formula-priced (€69/backoffice
+        user/month, min. 6, plus €3/field user/month, min. 100, i.e. from €714/month, unbounded) and is excluded
+        from the fixed-package range.
+      source_url: https://www.mendato.com/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Building-cleaning software, not specific to Bauendreinigung (post-construction cleanup).
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence (Select €69, OS €119, OS Plus €299)
+      billing_note: 'Excl. VAT. Extra standard licence €69/user/month where available; app licence €22/user/month.
+        24-month new-customer term with annual payment: Select from €55.20, OS from €105.20, OS Plus from
+        €285.20 per month.'
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware (trades software) marketed to cleaning firms. Not specific to post-construction
+        cleanup.
     pain_signals:
     - text: 'Adjacent (building-cleaning trade (Gebäudereiniger-Handwerk) generally, not post-construction/final
         cleaning (Bauendreinigung) alone): the Bundesinnungsverband des Gebäudereiniger-Handwerks (BIV) reported

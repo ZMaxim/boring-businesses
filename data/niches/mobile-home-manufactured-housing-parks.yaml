@@ -542,6 +542,63 @@ regions:
       source_url: https://genesis.destatis.de/datenbank/online/statistic/454*/table/45412-0024
       label: unknown
     incumbent_software: "No standalone German mobile-home-park software found; campsite PMS such as Camping.care, CompuSoft, Grondia and CruiseCamp PRO handle Mobilheime, Dauercamper and long-term pitches within Campingplatz software."
+    incumbent_pricing:
+    - product: Camping.care
+      plan: Basic to Premium
+      price: 45
+      price_high: 100
+      currency: EUR
+      period: month
+      unit: per campsite plus per-pitch yearly fee
+      billing_note: Basic from EUR 45/month + EUR 9/pitch/year; Premium from EUR 100/month + EUR 20/pitch/year;
+        Enterprise custom; VAT treatment not stated on pricing page
+      source_url: https://camping.care/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacency: campsite PMS handling Mobilheime, Dauercamper and long-term pitches; no standalone
+        German mobile-home-park software found.'
+    - product: CompuSoft (CompuCamp)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://europeanpurpose.com/tool/compusoft
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Adjacency: campsite/resort PMS used in Germany incl. long-term pitches. No published price; pricing
+        on request / online meeting per review (vendor pricing page not found, review used as source). VAT
+        treatment not stated.'
+    - product: Grondia
+      plan: Essentials to Complete
+      price: 150
+      price_high: 700
+      currency: EUR
+      period: month
+      unit: per site, pitch limits by plan
+      billing_note: Billed yearly, excl. VAT; setup EUR 500-2,500 one-off per site; quarterly billing +15%;
+        24-month minimum term; Enterprise on request
+      source_url: https://grondia.com/it/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacency: campsite PMS with Dauercamper/seasonal contracts (such pitches count half). EUR pricing
+        as published on vendor pricing page (Italian-market English locale). Essentials EUR 150, Professional
+        EUR 350, Complete EUR 700/month.'
+    - product: CruiseCamp PRO
+      plan: Spot to Resort
+      price: 20
+      price_high: 100
+      currency: EUR
+      period: month
+      unit: by pitch/unit count (Spot up to 20, Camp 50, Park 200, Resort unlimited)
+      billing_note: Net plus statutory VAT; billed annually in advance only (EUR 240-1,200/year), monthly
+        figures are reference; 12-month minimum term
+      source_url: https://www.cruisecamp.app/de/agb
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Adjacency: campsite PMS supporting mobile homes among accommodation types. Prices from vendor
+        AGB price table, not a dedicated pricing page, hence unlabeled.'
     pain_signals:
     - text: 'Adjacent category: long-term camping with caravans or mobile homes on campsites (Dauercamping),
         the closest German equivalent. Guidance from the BVCD camping association (price data as of July 2025)

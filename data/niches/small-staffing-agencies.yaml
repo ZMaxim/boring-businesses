@@ -656,6 +656,44 @@ regions:
       label: unlabeled
     incumbent_software: zvoove (successor to Landwehr L1) is the German Zeitarbeit ERP incumbent for AÜG
       disposition, tariff payroll and deadline tracking; TIME JOB and Personal-DIALOG are DACH alternatives.
+    incumbent_pricing:
+    - product: zvoove One
+      plan: Basic / Professional / Professional Plus
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://zvoove.de/zeitarbeit/pakete-neukunden
+      label: unknown
+      checked: '2027-01-01'
+      note: Packages published without prices; quote after consultation. German Zeitarbeit ERP (successor
+        to Landwehr L1) for AÜG disposition, tariff payroll (ITSG-certified from Professional) and deadline
+        tracking. Third-party price estimates not used.
+    - product: TIME JOB (GEDAT)
+      plan: Classic / Flow
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.timejob.de
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; quote after workshop/demo, charged by active users. ERP for Personaldienstleister/Zeitarbeit
+        with AÜG, tariff and equal-pay logic.
+    - product: Personal-DIALOG (Data Dialog)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.datadialog.de/software-zeitarbeit/personal-dialog/id_
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; quote after online presentation. Zeitarbeit disposition/AÜG software with
+        optional PD-Lohn ITSG-certified payroll.
     pain_signals:
     - text: German staffing-sector representatives complain about sectoral bans and threatened further restrictions
         on Zeitarbeit (construction, meat processing, and debated parcel/care bans), arguing tariff-covered

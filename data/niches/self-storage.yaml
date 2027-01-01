@@ -545,6 +545,69 @@ regions:
       label: unlabeled
     incumbent_software: Self-storage management software (Selfstorage-Software) in Germany includes German-developed
       Selfstorage.team, plus international systems such as Kinnovis, Stora, Storeganise and 6Storage (generic/international).
+    incumbent_pricing:
+    - product: Selfstorage.team
+      plan: Basic
+      price: 50
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per facility, max 50 boxes
+      billing_note: Excl. VAT; Pro EUR 1.30/box/month from 51 boxes, Premium EUR 0.75/box/month from 71 boxes
+      source_url: https://selfstorage.team/en/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: German-developed self-storage management software.
+    - product: Storeganise
+      plan: Single plan (1 location, up to 100 units)
+      price: 90
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location/unit band
+      billing_note: Billed yearly (USD 100 monthly); scales by units/locations; VAT/tax not stated
+      source_url: https://storeganise.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: International system used in Germany (generic/international adjacency); USD as published, not
+        converted.
+    - product: Kinnovis
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://storebay.co.uk/compare/best-self-storage-software-uk
+      label: unknown
+      checked: '2027-01-01'
+      note: European self-storage software; quote by units/sites, no published price.
+    - product: Stora
+      plan: Essentials (50 units)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per facility by unit count
+      source_url: https://storebay.co.uk/compare/best-self-storage-software-uk
+      label: unknown
+      checked: '2027-01-01'
+      note: 'International system (generic/international adjacency); GBP as published via comparison, not
+        converted. Aggregator/comparison figure (126 GBP) not recorded: no Germany-facing vendor-published
+        price confirmed.'
+    - product: 6Storage
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://storebay.co.uk/compare/best-self-storage-software-uk
+      label: unknown
+      checked: '2027-01-01'
+      note: International system; current vendor pricing quote-only in comparison checked Dec 2026.
     pain_signals:
     - flags:
       - paraphrase

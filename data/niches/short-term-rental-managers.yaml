@@ -609,6 +609,45 @@ regions:
     incumbent_software: Channel managers/PMS for Ferienwohnungsverwaltung used in Germany include Berlin-based
       Smoobu, FewoManager and fewo.cloud, plus Beds24, Lodgify and Guesty (generic/international); Airbnb
       and Booking.com are platforms.
+    incumbent_pricing:
+    - product: Smoobu
+      plan: Professional Flex to Teams Pro+
+      price: 29
+      price_high: 55
+      currency: EUR
+      period: month
+      unit: per first property; extra property EUR 12/month
+      billing_note: Monthly list, excl. VAT (VAT at checkout); Flex plus 0.9% booking fee; yearly/two-year
+        discounts
+      source_url: https://www.smoobu.com/en/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Berlin-based channel manager/PMS for holiday rentals.
+    - product: FewoManager
+      plan: Vermieter Plus to Vermieter VIP
+      price: 24
+      price_high: 49
+      currency: EUR
+      period: month
+      unit: per first property; extra property EUR 7/month
+      billing_note: Excl. VAT, monthly billing; Starter EUR 0 plus 1.9% booking fee excluded as commission
+        model
+      source_url: https://fewomanager.de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: German holiday-rental management software.
+    - product: fewo.cloud
+      plan: Standard to Premium
+      price: 15
+      price_high: 29
+      currency: EUR
+      period: month
+      unit: per first unit; extra unit EUR 8/month
+      billing_note: Excl. VAT, annual/quarterly billing; channel manager in Premium
+      source_url: https://hackceleration.com/de/labs/vergleich/ferienhaus-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German holiday-rental PMS/channel manager; price via comparison site.
     pain_signals:
     - text: In a late-2026 position page (referencing a Bundesrat subsidiarity objection of 16 October 2026),
         the Deutscher Ferienhausverband (German Holiday Home Association), quoting its office head Michelle

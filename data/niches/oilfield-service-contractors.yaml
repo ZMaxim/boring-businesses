@@ -593,6 +593,35 @@ regions:
       source_url: https://www.bveg.de/die-branche/beitrag-zur-energieversorgung/bveg-jahresbericht-2025-erdgasproduktion-in-deutschland-steigt-wieder-leicht/
       label: unknown
     incumbent_software: "BOHRSICHER (drilling/well-service planning, made/hosted in Germany), Salesforce oilfield services software (German offering) and RigER (oilfield rental/operations, listed on GetApp Deutschland) serve oilfield service contractors in Germany/Europe."
+    incumbent_pricing:
+    - product: RigER PRO
+      plan: Flat rate
+      price: 50
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      billing_note: As published in USD, not converted; vendor states no setup fee, cancel anytime; VAT/tax
+        treatment not stated on pricing page
+      source_url: https://riger.pro/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Oilfield field-ticket, service and rental software; priced in USD despite German/European marketing.
+    - product: Salesforce Field Service
+      plan: Dispatcher/Technician to Field Service Max
+      price: 175
+      price_high: 650
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: Annual billing, annual contract, Enterprise Edition; requires at least one Service Cloud
+        licence; cheaper Frontline Workforce Management (€30) and Contractor Plus (€80/user or €32/login)
+        licences excluded as non-core dispatch; VAT treatment not stated on pricing page
+      source_url: https://www.salesforce.com/de/service/field-service-management/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic CRM/field-service platform marketed for oilfield/energy services, not oilfield-specific
+        software.
     pain_signals:
     - text: 'Adjacent (oil and gas producers, underground-storage operators and service companies in that
         industry, not oilfield-service contractors alone): in its statement dated 15 August 2025, the Bundesverband

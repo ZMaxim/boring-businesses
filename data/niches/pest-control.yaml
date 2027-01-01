@@ -682,6 +682,75 @@ regions:
       label: unknown
     incumbent_software: PestScan, Pestsoft, DEBUXX, TrapMap and PestDesk are marketed in Germany for pest-control
       monitoring, audit documentation (HACCP/IFS), tours and invoicing.
+    incumbent_pricing:
+    - product: PestScan
+      plan: Budget to InControl
+      price: 58
+      price_high: 199
+      currency: EUR
+      period: month
+      unit: per business (Budget/Professional 1 technician incl., InControl 2)
+      billing_note: Monthly payment; annual payment €638/€1,089/€2,189 per year; extra technician €40/month;
+        invoicing module €20/month on Professional, route optimisation €15/mobile user/month; VAT treatment
+        not confirmed in sources checked; Dec 2026 comparison checked vendor site 2026-12-11 (an older comparison
+        lists €55/€95/€195)
+      source_url: https://fieldcamp.ai/uk/alternatives/pestboss/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pest-control monitoring/documentation software (Dutch vendor, sold in Germany).
+    - product: TrapMap
+      plan: Light to Business
+      price: 19
+      price_high: 149
+      currency: EUR
+      period: month
+      unit: per business (Starter 150 boxes/10 objects, Professional 2,000 boxes/25 objects) plus technician
+        access
+      billing_note: Excl. VAT; prices apply from 2027 (free until end of 2026); technician access extra €25
+        Starter / €45 Professional / €89 Business per month
+      source_url: https://www.hackceleration.com/de/labs/vergleich/software-schaedlingsbekaempfer
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pest monitoring/documentation software for pest controllers and agriculture/QS control.
+    - product: PestDesk
+      plan: Monitoring to Full Suite
+      price: 189
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per business, flat regardless of team size
+      billing_note: Premium on request; monthly cancellation, first month free; VAT treatment not stated in
+        source checked
+      source_url: https://www.hackceleration.com/de/labs/vergleich/software-schaedlingsbekaempfer
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Documentation/reporting software from Linz for pest controllers in Austria/Germany; not the Indian
+        PestDesk product.
+    - product: Pestsoft
+      plan: Branch ERP (disposition, billing, reporting)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business
+      billing_note: 'Quote-only: price on request, no price list published, free initial consultation; VAT
+        treatment not stated'
+      source_url: https://www.nector.at/marktfuehrer-schaedlingsbekaempfung/
+      label: unknown
+      checked: '2027-01-01'
+      note: Austrian pest-control ERP with customers in Germany/Austria/Switzerland.
+    - product: DEBUXX
+      plan: All-in-one (order to invoice)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business
+      billing_note: 'Quote-only: price on request, appointment/demo booking; VAT treatment not stated'
+      source_url: https://www.debuxx.com/home
+      label: unknown
+      checked: '2027-01-01'
+      note: German pest-control and container-fumigation software from a pest-control business.
     pain_signals:
     - flags:
       - paraphrase
