@@ -697,6 +697,49 @@ regions:
     incumbent_software: German-language Tierpension/Hundetagesstätte booking tools such as Anolla (generic
       booking system) and RosaVet/Son Espace Pension pages for boarding/daycare reservations, kennel plans
       and invoicing; no dominant Germany-specific incumbent was evidenced
+    incumbent_pricing:
+    - product: Anolla
+      plan: Free base software plus paid usage-based features
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business, usage-based
+      billing_note: Base software genuinely €0; paid features activated as needed on usage-based pricing with
+        no published amounts, so no priced entry possible; VAT treatment not stated
+      source_url: https://anolla.com/de/tierhotelsoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic pet-service booking software (boarding, daycare, grooming), not Germany-specific.
+    - product: RosaVet
+      plan: Flat rate, all modules
+      price: 79
+      price_high: null
+      currency: USD
+      period: month
+      unit: per location, unlimited/included staff accounts
+      billing_note: As published in USD, not converted; prepaid year USD 805.80; boarding/daycare/sitting/grooming/retail
+        modules included at same price; VAT/tax treatment not stated
+      source_url: https://www.drrosiedvm.com/de/for-pet-businesses/boarding-daycare
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pet boarding/daycare/grooming software with German-language pages, not Germany-specific; price
+        from vendor product page, not a dedicated pricing page.
+    - product: Son Espace Pension
+      plan: Passion to Pro Unlimited
+      price: 14.99
+      price_high: 79.99
+      currency: EUR
+      period: month
+      unit: per business by simultaneous boarding animals (Passion up to 5, Pro 10 up to 10, Pro 25 €39.99
+        up to 25, Unlimited €79.99)
+      billing_note: Annual payment gives two months free; free Hobby tier (up to 2 animals) excluded; VAT
+        treatment not stated on page
+      source_url: https://sonespacesante.com/de/pension.html
+      label: unlabeled
+      checked: '2027-01-01'
+      note: French pet-boarding software with German-language pages and French e-invoicing/register context,
+        not Germany-specific; prices from vendor product page FAQ.
     pain_signals:
     - text: 'Boarding only, no grooming/daycare operator voice found: Barnim Aktuell, reporting the Landkreis
         Barnim veterinary office (Veterinäramt) on 21 August 2025, said pet boarding establishments (Tierpensionen)

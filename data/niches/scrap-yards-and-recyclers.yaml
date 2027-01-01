@@ -592,6 +592,31 @@ regions:
       label: unknown
     incumbent_software: tegos enwis) and Insert BMS are German Entsorgungssoftware used in recycling and
       waste operations for orders, weighing and material-flow documentation (generic to recycling, not scrap-yard-only)
+    incumbent_pricing:
+    - product: tegos enwis) / tegossuite
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://tegos-group.com/en/solutions/enwis/
+      label: unknown
+      checked: '2027-01-01'
+      note: German waste/recycling ERP (generic to recycling, not scrap-yard-only); demo/quote via vendor.
+    - product: Insert BMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://www.insert-infotech.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: German waste/disposal ERP (generic to recycling, not scrap-yard-only); no published price.
     pain_signals:
     - text: German steel-recycling firms via BDSV have pressed for simpler and faster environmental permitting,
         arguing that approval procedures for plant changes and capacity increases are a burden even where

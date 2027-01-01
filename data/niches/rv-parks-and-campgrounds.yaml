@@ -526,6 +526,44 @@ regions:
     incumbent_software: Campsite software (Campingplatz-Verwaltungssoftware) used in Germany includes Camping.care,
       CompuSoft, Grondia, MyCampSoft, Camping-Digital and CruiseCamp PRO, with portal links to PiNCAMP/ACSI/Booking.com
       (platforms).
+    incumbent_pricing:
+    - product: Camping.care
+      plan: Basic to Premium
+      price: 45
+      price_high: 100
+      currency: EUR
+      period: month
+      unit: per campsite plus per-pitch fee
+      billing_note: Plus EUR 9/pitch/year (Basic) or EUR 20 (Premium); VAT not stated on pricing page; Enterprise
+        custom
+      source_url: https://camping.care/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Campsite PMS used in Germany; Dutch vendor.
+    - product: Grondia
+      plan: Essentials to Complete
+      price: 150
+      price_high: 700
+      currency: EUR
+      period: month
+      unit: per package (site/pitch limits)
+      billing_note: Billed yearly, excl. VAT; setup EUR 500-2,500/site; Enterprise on request
+      source_url: https://grondia.com/de/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Campsite software for German-speaking market.
+    - product: CompuSoft (CompuCamp)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote only; no published price found
+      source_url: https://europeanpurpose.com/tool/compusoft
+      label: unknown
+      checked: '2027-01-01'
+      note: Campsite booking/access system used in northern Germany; no published price.
     pain_signals:
     - flags:
       - paraphrase

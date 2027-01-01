@@ -550,6 +550,35 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Magpie (German-language Hundekot-Entsorgung tour/invoicing software) and OptimoRoute (pet-waste route planning with German contact/sales presence) serve pet-waste removal operators in Germany."
+    incumbent_pricing:
+    - product: Magpie
+      plan: Pro to Team plan
+      price: 10
+      price_high: 39
+      currency: USD
+      period: month
+      unit: Pro per personal account; Team plan per team of up to 25 people
+      billing_note: Monthly prices as published on vendor pricing page; free tiers excluded. VAT/tax treatment
+        not stated on the page.
+      source_url: https://magpie.diy/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Broader business software with a German-language pet-waste (Hundekot-Entsorgung) use case for
+        tours/invoicing, not pet-waste-only.
+    - product: OptimoRoute
+      plan: Lite to Pro
+      price: 35.1
+      price_high: 44.1
+      currency: USD
+      period: month
+      unit: per driver planned in a month (Lite up to 700 orders planned at once; Pro up to 1,000)
+      billing_note: Annual-billing prices; monthly billing approx. $39 (Lite) / $49 (Pro) per driver. Custom
+        tier quote-only. VAT/tax treatment not stated. Vendor pricing page opened but plan-card figures did
+        not extract, so figures are from a third-party pricing guide, hence unlabeled.
+      source_url: https://fareye.com/resources/blogs/optimoroute-pricing
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic route-planning software used for pet-waste removal rounds, not pet-waste-specific.
     pain_signals:
     - text: No German operator complaint specific to pet waste removal was found in free public search;
         other regions' pain was not reused

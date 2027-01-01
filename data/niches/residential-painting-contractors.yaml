@@ -638,6 +638,59 @@ regions:
       label: verified
     incumbent_software: WinWorker is the established branch software for Malerbetriebe (especially with
       tenders); generic Handwerkersoftware such as HERO, ToolTime and Craftnote is also marketed to painters.
+    incumbent_pricing:
+    - product: WinWorker
+      plan: light
+      price: 59
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Net/excl. VAT, 12-month term; larger packages not published
+      source_url: https://handwerkerstack.de/alternativen/hawepro
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Branch software for painters/finishing trades; price via comparison site, not vendor pricing page.
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Excl. VAT; extra standard licence EUR 69/user/month, app licence EUR 22; 24-month term
+        discounts
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware marketed to this trade (adjacency, not trade-only). Vendor tariff list
+        opened.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (1/5/10 licences incl.)
+      billing_note: Regular annual-billing list; monthly billing higher, promo credits excluded; VAT not stated
+        on page extract
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware marketed to painters (adjacency).
+    - product: Craftnote
+      plan: Baustelle to Büro Plus
+      price: 14.9
+      price_high: 69.9
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: Excl. VAT, annual billing; Büro Plus promo EUR 49.90 excluded
+      source_url: https://www.softwarecompare.net/de/vergleich/software-malerbetriebe
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic Handwerkersoftware (adjacency); vendor pricing page extract showed no figures, so comparison
+        source used.
     pain_signals:
     - flags:
       - paraphrase

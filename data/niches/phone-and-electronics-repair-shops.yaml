@@ -566,6 +566,34 @@ regions:
       label: unlabeled
     incumbent_software: RepairCMS and TekPair (German-language repair-shop software for Handyreparatur tickets,
       IMEI, parts and invoicing); generic repair-workshop software, not phone-only
+    incumbent_pricing:
+    - product: RepairCMS
+      plan: Starter to Enterprise
+      price: 29
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Starter 1 user; Business €69/2 users; Team €99/3 users; Enterprise from €299, 3
+        users per location)
+      billing_note: 'Annual-billing prices excl. VAT. Monthly billing: €32 / €77 / €110 / from €329. Extra
+        Enterprise location €99/month annual (€110 monthly).'
+      source_url: https://repaircms.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic repair-workshop software (tickets, IMEI, parts, invoicing), not phone-only.
+    - product: TekPair
+      plan: Basic to Premium
+      price: 14.9
+      price_high: 34.9
+      currency: EUR
+      period: month
+      unit: per shop (Basic 1 user/250 clients; Pro €22.90, 3 users/1,000 clients; Premium unlimited users/clients,
+        multi-shop)
+      billing_note: VAT included; no commitment.
+      source_url: https://www.tekpair.tech/fr/tarifs.html
+      label: verified
+      checked: '2027-01-01'
+      note: German-language repair-shop software; generic repair-workshop system, not phone-only.
     pain_signals:
     - text: 'Adjacent (specialist electrical/electronics retailers and independent workshops (freie Werkstätten)
         covering product groups including smartphones and tablets, not phone-repair shops alone): in a press

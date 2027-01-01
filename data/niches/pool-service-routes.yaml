@@ -609,6 +609,78 @@ regions:
       source_url: https://media.koelnmesse.io/aquanale/redaktionell/aquanale/downloads/pdf/magazin/bsw_positionspapier_umwelteinfluss_priv_schwimmbecken_2023.pdf
       label: unknown
     incumbent_software: "PoolHealth (German-language pool service app), Klusaro (German pool-maintenance software page), Pool Service Hub (German language option), Shifton Field Service (German pool-service page) and PoolDial (Germany pool-service offering) serve pool service routes in Germany/Europe."
+    incumbent_pricing:
+    - product: PoolHealth
+      plan: Basic professional to Business basic
+      price: 49
+      price_high: 99
+      currency: EUR
+      period: month
+      unit: 'per business (Basic professional: 1 user, up to 30 pools/hot tubs; Business basic: up to 100
+        pools, 2 specialists and an office manager)'
+      billing_note: Monthly headline prices; annual payment €490/year (Basic professional) / €990/year (Business
+        basic, price on vendor service-companies page). Extra pool €1/month; add-ons €15/month each. VAT treatment
+        not stated. Prices from vendor product pages with pricing sections, not a dedicated pricing page,
+        hence unlabeled.
+      source_url: https://eu.pool-health.com/professionals/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pool-service software with German language option.
+    - product: Klusaro
+      plan: Solo to Business
+      price: 19
+      price_high: 179
+      currency: EUR
+      period: month
+      unit: per business, all modules included (Solo 1 user/1 worker; Team €59, up to 5 users/10 workers;
+        Business higher limits)
+      billing_note: VAT treatment not stated. Prices from vendor industry page with pricing section, not a
+        dedicated pricing page, hence unlabeled.
+      source_url: https://klusaro.com/de/branchen/aussendienstunternehmen/software-fuer-poolwartung/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic field-service software with a German pool-maintenance page, not pool-specific.
+    - product: Pool Service Hub
+      plan: Solo to Pro
+      price: 14.9
+      price_high: 29.9
+      currency: EUR
+      period: month
+      unit: per business (Solo for one technician; Pro for teams, up to 100 active pools per aggregator listing)
+      billing_note: Solo price from vendor trial page (30-day free trial, then €14.90/month); Pro €29.90/month
+        from vendor product page/aggregator. VAT treatment not stated. No dedicated vendor pricing page found,
+        hence unlabeled.
+      source_url: https://poolservicehub.app/en/free-30-day-trial
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pool maintenance software; German among app/report/email languages.
+    - product: Shifton Field Service
+      plan: Tasks base module
+      price: 5
+      price_high: null
+      currency: USD
+      period: month
+      unit: per employee
+      billing_note: Free for up to 2 employees while no paid module is on; from the 3rd employee, or once
+        a module is on, Tasks is $5/employee/month and each paid module (work location control, inventory,
+        invoicing, customer portal) is another $5/employee/month. Annual billing 20% off. VAT/tax treatment
+        not stated. Price from vendor product page, not a dedicated pricing page, hence unlabeled.
+      source_url: https://shifton.com/service/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic field-service software marketed for pool service, not pool-specific.
+    - product: PoolDial
+      plan: Per-pool plan
+      price: 2
+      price_high: null
+      currency: USD
+      period: month
+      unit: per serviced pool, $40 monthly minimum (20 pools), unlimited users
+      billing_note: Month-to-month; e.g. 50 pools = $100/month. VAT/tax treatment not stated.
+      source_url: https://www.pooldial.com/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Pool-service route software with a Germany offering.
     pain_signals:
     - text: 'Adjacent (private-pool builders, dealers and manufacturers in the pool/wellness industry (Schwimmbad-
         und Wellnessbranche), not recurring pool-service routes alone): Jürgen Koenig, president of the bsw,

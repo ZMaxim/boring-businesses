@@ -705,6 +705,49 @@ regions:
     incumbent_software: DATEV is the incumbent professional platform for Steuerberater-linked accounting
       in Germany; Lexware Office (formerly lexoffice) and sevDesk are the leading SME/cloud bookkeeping
       tools, with DATEV export/ELSTER and GoBD workflows.
+    incumbent_pricing:
+    - product: DATEV Unternehmen online
+      plan: Licence
+      price: 11.9
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per client/company
+      billing_note: Excl. VAT, 2027 price-list figure via third party; modules (e.g. Belege online) and tax-adviser
+        fees extra; ordered via DATEV member firm
+      source_url: https://xrechnungswerk.de/guides/xrechnung-software-kosten-vergleich.html
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Incumbent platform for Steuerberater-linked accounting in Germany; not a standalone bookkeeping
+        replacement.
+    - product: Lexware Office
+      plan: S to XL
+      price: 7.9
+      price_high: 32.9
+      currency: EUR
+      period: month
+      unit: per account
+      billing_note: Excl. VAT, monthly cancellable; introductory discount excluded; bookkeeping from L (EUR
+        21.90)
+      source_url: https://www.lexware.de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: 'SME/cloud bookkeeping with DATEV export/ELSTER (adjacency: used by firms'' clients as well as
+        firms).'
+    - product: sevDesk
+      plan: Rechnung to Buchhaltung Pro
+      price: 11.9
+      price_high: 34.9
+      currency: EUR
+      period: month
+      unit: per account
+      billing_note: Excl. VAT, monthly billing; promo prices excluded; free tier (3 invoices/month) excluded;
+        bookkeeping from EUR 25.90 plan
+      source_url: https://sevdesk.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: 'SME/cloud bookkeeping with DATEV export/ELSTER (adjacency: used by firms'' clients as well as
+        firms).'
     pain_signals:
     - text: German tax/accounting offices report severe skilled-staff shortages, with many vacancies for
         Steuerfachangestellte unfilled, while unsorted receipts and missing client documents pile work onto
