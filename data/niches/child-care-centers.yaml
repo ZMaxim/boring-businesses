@@ -799,6 +799,34 @@ regions:
       label: verified
     incumbent_software: コドモン (CoDMON), ルクミー (Lookmee by Unifa) and other Japanese childcare ICT systems
       for attendance, records, parent communication and billing
+    incumbent_pricing:
+    - product: CoDMON (コドモン)
+      plan: Basic (コドモンベーシック) by facility capacity
+      price: 3300
+      price_high: 8800
+      currency: JPY
+      period: month
+      unit: per facility
+      billing_note: Monthly, tax included; 3,300 for <=30 children, 5,500 for 31-60, 8,800 for 61-100; options
+        extra
+      source_url: https://formosa.ooo/media/2026/12/24/%e3%82%b3%e3%83%89%e3%83%a2%e3%83%b3-%e4%bf%9d%e8%82%b2ict/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Third-party summary citing official pricing page checked 2026-12-24; vendor service site opened
+        but pricing page not surfaced in text, so not verified. Pack/options higher, not in range.
+    - product: Lookmee (ルクミー) by Unifa
+      plan: Childcare ICT (from)
+      price: 5000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per facility
+      billing_note: Monthly from, tax excluded; nap-check sensors optional
+      source_url: https://article.aoibase.jp/articles/hoikuen-ai-agent-case
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Third-party guide citing official pages; vendor site opened, plan figures not in extracted text.
+        Upper end not evidenced, price_high null for from-price.
     pain_signals:
     - flags:
       - paraphrase

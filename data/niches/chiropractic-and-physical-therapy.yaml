@@ -726,6 +726,20 @@ regions:
       label: unknown
     incumbent_software: ワンモアハンド (One More Hand), ReCOMa, らいらいリザーブ (reservation/insurance-billing-linked
       systems for seitai/seikotsuin clinics)
+    incumbent_pricing:
+    - product: One More Hand (ワンモアハンド)
+      plan: Basic use fee
+      price: 9800
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per clinic
+      billing_note: Monthly, tax excluded; initial fee shown 49,800 currently free; options extra
+      source_url: https://pr.onemorehand.jp/price
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page opened, figure read there. ReCOMa and らいらいリザーブ not identifiable with pricing
+        in JP/EN search, omitted.
     pain_signals:
     - flags:
       - paraphrase

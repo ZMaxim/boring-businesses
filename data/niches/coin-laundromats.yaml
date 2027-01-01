@@ -679,6 +679,20 @@ regions:
     incumbent_software: WASHハウス remote-management system (camera monitoring, remote machine control, call
       centre, cashless app, maintenance/cleaning/collection workflows) and similar unmanned-store monitoring,
       cashless-payment and availability-notification systems
+    incumbent_pricing:
+    - product: WASHハウス remote-management system
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      billing_note: Quote/franchise-bundled; no standalone software price published
+      source_url: https://corporate.wash-house.jp/en/about/businessmodel.php
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page describes camera/remote-control/call-centre system as part of franchise bulk-management;
+        franchise fees excluded per rules, so no priced entry.
     pain_signals:
     - flags:
       - paraphrase

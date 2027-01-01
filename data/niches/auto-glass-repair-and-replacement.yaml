@@ -665,6 +665,22 @@ regions:
       source_url: https://www.jagu.jp/union/
       label: unknown
     incumbent_software: "cyzen"
+    incumbent_pricing:
+    - product: cyzen (cyzen pro)
+      plan: map–Business Premium
+      price: 1500
+      price_high: 4000
+      currency: JPY
+      period: month
+      unit: per ID
+      billing_note: Monthly-contract prices; 12-month contract ¥1,200–¥3,200/ID/mo; initial fee ¥100,000 tax-excluded;
+        tax treatment of monthly table not stated on page
+      source_url: https://www.cyzen.cloud/plan
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page read: map ¥1,500, Business Standard ¥3,000, Business Premium ¥4,000 per ID/month
+        (monthly contract); Enterprise quote-only. Free Entry Free plan (up to 5 IDs) excluded from range.
+        Generic field-work software, not auto-glass-specific.'
     pain_signals:
     - flags:
       - paraphrase

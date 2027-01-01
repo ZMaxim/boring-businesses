@@ -7,25 +7,22 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Incumbent software pricing, Germany.** What operators actually pay
+- **Incumbent software pricing, Japan.** What operators actually pay
   for the software they already use — product, plan, price, currency,
   billing period and source, per niche and region. The pricing schema is
   done; US pricing is in (113 niches, 357 entries), Canada pricing is in
   (115 niches, 382 entries), Brazil pricing is in (117 niches, 343
-  entries), Argentina pricing is in (103 niches, 245 entries), and
-  Germany pricing is in this pass: 112 niches gained structured pricing
-  (80 with at least one priced entry, 362 entries — 109 verified from
-  the vendor's own pricing page, 83 unlabeled from
-  aggregators/comparisons, 170 quote-only recorded as unknown;
-  currencies as published, mostly EUR, never converted). Quote-only
-  ("contact sales") pricing is recorded as such, never guessed. Japan
-  is next, the last region.
+  entries), Argentina pricing is in (103 niches, 245 entries), Germany
+  pricing is in (112 niches, 362 entries), and Japan pricing is in this
+  pass, the last region: 105 niches gained structured pricing (66 with
+  at least one priced entry, 278 entries — 52 verified from the
+  vendor's own pricing page, 66 unlabeled from
+  aggregators/comparisons, 160 quote-only recorded as unknown;
+  currencies as published, mostly JPY, never converted). Quote-only
+  ("contact sales") pricing is recorded as such, never guessed.
 
 ## Next
 
-- **Incumbent software pricing for Japan.** The same structured pass
-  as the US, Canada, Brazil, Argentina and Germany, in Japan's own
-  currency, never copied or converted from another region.
 - **Buyer verification for Canada, Brazil, Argentina, Germany and Japan.**
   The US pass verified who actually buys in 106 of 118 niches; the other
   regions get the same primary-source check.
@@ -67,7 +64,7 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - Operator pain signals for all regions (Canada, Brazil, Germany,
   Argentina, Japan and the US): real, sourced operator complaints, not
   generic market commentary.
-- Incumbent software pricing schema, plus US, Canada, Brazil, Argentina and Germany pricing
+- Incumbent software pricing schema, plus US, Canada, Brazil, Argentina, Germany and Japan pricing
   (see Now for the counts).
 - SEO basics for the site: sitemap, robots file and the Search Console
   verification file.

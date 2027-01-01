@@ -732,6 +732,74 @@ regions:
       label: unknown
     incumbent_software: hakamory, りんどう, ぼさん, すみれ and ソフテル霊園管理システム (plot, contract-holder, interred-person,
       management-fee billing/arrears and map management for cemeteries)
+    incumbent_pricing:
+    - product: hakamory
+      plan: null
+      price: 50
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per plot
+      billing_note: Tax treatment not stated in source; initial/data-migration fees extra
+      source_url: https://mitsu-moru.com/cemetery-management-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Aggregator/comparison page read: ¥50/plot/month. Vendor page confirms per-plot monthly billing
+        but publishes no figure, so not verified.'
+    - product: りんどう
+      plan: null
+      price: 50000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-excluded; initial fee ¥100,000–¥500,000 tax-excl.; map creation/customisation/data
+        migration extra; figures are guide estimates
+      source_url: https://www.sunishii.co.jp/doc/rindou-guide.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor guide pricing section read: monthly ¥50,000 tax excl., initial ¥100,000–¥500,000 tax excl.
+        Demoted verified→unlabeled in pre-PR audit 2027-01-01: source is a vendor guide PDF, not a vendor
+        pricing page; figures unchanged.'
+    - product: ぼさん
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.mitsubishielectric.co.jp/medigital/solution/bosan/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page publishes no current price and directs to enquiry; quote-only. A 2018 launch figure
+        was not used as current pricing.
+    - product: すみれ
+      plan: Basic
+      price: 440000
+      price_high: null
+      currency: JPY
+      period: one-time
+      unit: null
+      billing_note: Tax-included basic fee; no monthly licence fee; map/data entry/custom forms/maintenance
+        extra
+      source_url: https://mitsu-moru.com/cemetery-management-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Aggregator/comparison page read: basic fee ¥440,000 tax incl., no monthly licence fee. Vendor
+        pricing page not opened/found, so not verified.'
+    - product: ソフテル霊園管理システム
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.softel.co.jp/product/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page describes on-premise cemetery system but publishes no price; quote-only.
     pain_signals:
     - flags:
       - paraphrase

@@ -817,6 +817,32 @@ regions:
       label: unknown
     incumbent_software: Loogia (route/dispatch optimisation); コムトラックシステム (transport management including
       sea-container work)
+    incumbent_pricing:
+    - product: Loogia
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://loogia.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published monthly price; individual estimate by depots/vehicles per secondary sources. Conflicting
+        aggregator figures were not used.
+    - product: コムトラックシステム
+      plan: LIGHT EDITION to FULLPACKAGE EDITION
+      price: 11000
+      price_high: 52800
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax included (税込). Initial fee 0; monthly renewal, no usage charges; 1-month free trial.
+      source_url: https://www.ixol.co.jp/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing section opened; LIGHT 11,000, REPORT 33,000, FULLPACKAGE 52,800 JPY/month tax incl.
     pain_signals:
     - flags:
       - paraphrase

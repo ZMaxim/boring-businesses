@@ -727,6 +727,34 @@ regions:
       label: unknown
     incumbent_software: Japanese house-cleaning booking and job-management tools such as CleanBook and WORKURU,
       plus demand platforms くらしのマーケット and ユアマイスター.
+    incumbent_pricing:
+    - product: CleanBook
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://cleanbook.pro/
+      label: unknown
+      checked: '2027-01-01'
+      note: No Japan/JPY pricing evidenced and multiple unrelated same-name cleaning products exist; vendor
+        page found publishes no price and no JP offering. Unknown rather than importing a non-JP price.
+    - product: WORKURU (ワークル)
+      plan: Single plan
+      price: 5000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: up to 10 users
+      billing_note: Tax-excluded; ¥500/person/mo from 11th user; initial fee ¥0
+      source_url: https://workuru.app/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page read: ¥5,000/mo tax excl. for up to 10 admins/members, then ¥500/person; partner-company
+        accounts free. Generic field-staff placement/reporting software. Marketplace platforms くらしのマーケット/ユアマイスター
+        excluded as marketplace/transaction-fee models, not software subscriptions.'
     pain_signals:
     - text: 'Paraphrase: Japanese house-cleaning work is highly seasonal (year-end and moving season) with
         many part-time workers, and low entry barriers mean many small operators and franchisees compete
