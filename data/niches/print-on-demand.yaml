@@ -1,0 +1,824 @@
+slug: print-on-demand
+name: Print on demand
+aliases:
+- POD
+- print-on-demand sellers
+- merch on demand
+sector: Light manufacturing & print
+skills:
+- integrations
+- payments & billing
+subreddits:
+- name: r/printondemand
+  url: https://www.reddit.com/r/printondemand/
+  audience: operators
+  note: Print-on-demand sellers discuss platforms, designs, niches and fulfilment; beginner-heavy, global/English-language.
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: creative design/merch work sold on identity and humour, not an unglamorous trade
+    needed_not_wanted:
+      result: fail
+      reason: custom apparel and gifts are discretionary wants, not need-driven purchases
+    steady_demand:
+      result: fail
+      reason: demand follows designs, niches, trends and gift seasons rather than steady need
+    physical_local_recurring_or_compliance:
+      result: fail
+      reason: online and non-local; a third-party printer fulfils per order, no local recurring or compliance service
+        (distinct from print-and-sign shops, whose operator prints locally)
+    run_by_operators:
+      result: mild
+      reason: run by solo sellers/creators and small online brands rather than tradespeople; some established store
+        operators
+  verdict: Not boring
+  reason: Fails unglamorous, needed_not_wanted, steady_demand and physical_local_recurring_or_compliance; added
+    at requester request despite verdict
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no US count of print-on-demand seller-operators found; Printify says over 10M people selling/earning
+        with it globally (vendor page, opened 2027-01-01), with no US split, so it is not a US operator count'
+      source_url: https://printify.com/pricing/
+      label: unknown
+    incumbent_software: Printful, Printify and Gelato (fulfilment platforms/suppliers the seller connects to a storefront
+      such as Shopify or Etsy); the operator is the seller/store owner, not the printer
+    incumbent_pricing:
+    - product: Printful
+      plan: Free
+      price: 0
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.printful.com/pricing-updates
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page opened: Free $0.00/month; pay product/shipping per order.'
+      price_high: null
+    - product: Printful
+      plan: Growth
+      price: 24.99
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.printful.com/pricing-updates
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page opened: $24.99/month, up to 33% off products; free for a year once annual sales reach $12K.'
+      price_high: null
+    - product: Printify
+      plan: Free
+      price: 0
+      currency: USD
+      period: month
+      unit: per account (5 stores)
+      source_url: https://printify.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page opened.
+      price_high: null
+    - product: Printify
+      plan: Premium
+      price: 39
+      currency: USD
+      period: month
+      unit: per account (10 stores)
+      source_url: https://printify.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: from $39/month or $24.99/month billed yearly ($299/year); up to 20% off most products.'
+      billing_note: $299/year on yearly billing
+      price_high: null
+    - product: Gelato
+      plan: Free
+      price: 0
+      currency: USD
+      period: month
+      unit: per account (2 stores)
+      source_url: https://www.gelato.com/subscription-plans
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor subscription page opened; global USD pricing, joinable from any country per vendor FAQ.
+      price_high: null
+    - product: Gelato
+      plan: Gelato+
+      price: 29.99
+      currency: USD
+      period: month
+      unit: per account (unlimited stores)
+      source_url: https://www.gelato.com/subscription-plans
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page opened: $29.99/month billed monthly or $19.99/month billed annually; up to 33% off products;
+        global USD pricing.'
+      billing_note: $19.99/month billed annually
+      price_high: null
+    pain_signals:
+    - text: A synthesis ranking reasons to leave Printful across 31 sources read 2026-12-08 (22 low-rated Shopify
+        app reviews dated 2026-06-08 to 2026-12-08 plus 9 Printful pages) cites late/unresolved support most
+        often (10/31), then store-sync problems (9/31), print/sizing quality (8/31) and late or lost orders
+        (5/31); counts are of all 31 sources, not reviews alone (paraphrased; review synthesis, not a single
+        operator thread, and not US-specific).
+      urls:
+      - https://toptenalternative.com/printful/why-teams-leave
+      flags:
+      - paraphrase
+    buyer:
+      role: owner-operator
+      text: 'The seller/store owner buys the fulfilment subscription: Printify pricing is addressed to merchants
+        starting/scaling a print-on-demand business, per account with store limits (Printify).'
+      source_url: https://printify.com/pricing/
+      label: estimate
+    regulation:
+      level: light
+      note: No sector licence; general business/tax registration, consumer-protection and returns rules, sales-tax
+        collection via storefront/marketplace, and intellectual-property/trademark risk on designs.
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: T-shirts typically retail $25-$35 and hoodies $50-$70 in a December 2026 margin-statistics compilation
+          (global/USD guide figures, not US-specific, product-dependent)
+        source_url: https://ecombusinesshub.com/print-on-demand-profit-margin-pricing-statistics/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible US repeat-purchase frequency for POD customers found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: Gross margin (retail minus print and shipping) usually 35%-50% in a vendor (Airventory) margin guide
+          (checked 2027-01-01; worked example is a US seller); net margins after fees/ads are lower and are not recorded here
+        source_url: https://www.airventory.io/the-advantage/print-on-demand-profit-margin
+        label: estimate
+      startup_capex:
+        text: $0 platform startup on free plans with no upfront costs; production/shipping paid only after a customer
+          orders (Printify vendor page, opened 2027-01-01); storefront, samples, design and ads extra and not quantified
+        source_url: https://printify.com/pricing/
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible US working-capital figure found; per-order production is charged at sale but
+          ad/sample spend is unquantified in sources checked'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no typical US owner-earnings/SDE range found; individual store-sale listings are not a typical-operator
+          figure'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'Single-listing example only, not a benchmark and seller location not stated: one print-on-demand
+          apparel store (US-military-themed brand, ~80% POD-fulfilled and ~20% stocked inventory) listed on Empire
+          Flippers at $73,276, 2.0x net profit of $36,638 (listing page, checked 2027-01-01)'
+        source_url: https://empireflippers.com/listing/98418/
+        label: unlabeled
+      seasonality:
+        level: strong
+        note: 'Q4 holiday gift season is the peak: a 2026 POD strategy guide claims Q4 generates 40%-50% of annual
+          revenue for most successful sellers (guide claim, not audited)'
+        source_url: https://prinil.com/q4-holiday-pod-strategy-2026/
+    customer_acquisition:
+      discovery_channels:
+        text: 'Marketplaces and own storefronts: Printify integrates Shopify, Etsy, eBay and more (Printify vendor
+          pricing page)'
+        source_url: https://printify.com/pricing/
+        label: unlabeled
+      contract_length:
+        text: Free plan is $0/month; Premium can be cancelled any time before renewal and is non-refundable (Printify
+          vendor pricing page)
+        source_url: https://printify.com/pricing/
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced customer churn/retention rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Seller pays Printify production and shipping costs only after a customer orders (Printify vendor
+          pricing page)
+        source_url: https://printify.com/pricing/
+        label: unlabeled
+      collection_risk:
+        text: A vendor margin guide models a 5% discount/returns reserve as a variable, not a measured rate, and
+          notes change-of-mind returns are not covered by that vendor (Airventory)
+        source_url: https://www.airventory.io/the-advantage/print-on-demand-profit-margin
+        label: estimate
+  CA:
+    operators:
+      count: null
+      text: 'unknown: no Canada count of print-on-demand seller-operators found; global platform seller counts have
+        no Canada split in sources checked'
+      source_url: null
+      label: unknown
+    incumbent_software: Printify/Printful/Gelato (global fulfilment platforms, CAD billing where offered), Art of
+      Where (Montreal print-on-demand manufacturer), Shopify storefronts; operator is the seller
+    incumbent_pricing:
+    - product: Printify
+      plan: Premium
+      price: 49
+      currency: CAD
+      period: month
+      unit: per account
+      source_url: https://podvector.ai/articles/suppliers-and-fulfillment/supplier-costs-plans-and-price-changes/printify-premium-cost-or-pricing-subscription
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Aggregator citing Printify help center: CAD from 49/month, 409/year, plus provincial tax; vendor CAD
+        page not opened, so unlabeled.'
+      billing_note: 409 CAD/year
+      price_high: null
+    - product: Shopify
+      plan: Basic
+      price: 49
+      currency: CAD
+      period: month
+      unit: per store
+      source_url: https://oakemarketing.com/guides/shopify-fees-canada/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Third-party guide citing Shopify Canadian pricing checked December 2026: Basic $49 CAD/month billed
+        monthly, $37 billed yearly; aggregator, so unlabeled.'
+      billing_note: $37 CAD/month billed yearly
+      price_high: null
+    - product: Gelato
+      plan: Gelato+
+      price: 29.99
+      currency: USD
+      period: month
+      unit: per account
+      source_url: https://www.gelato.com/subscription-plans
+      label: verified
+      checked: '2027-01-01'
+      note: Global USD pricing on vendor subscription page (joinable from any country, product discounts may vary
+        per market); no CAD list found, recorded as published USD, not converted and not a Canada-specific price.
+      billing_note: $19.99/month billed annually
+      price_high: null
+    pain_signals:
+    - text: Canadian sellers are warned that cross-border fulfilment brings customs/delays for Canadian customers,
+        while Montreal-based Art of Where ships domestically (guide paraphrase; no operator complaint quoted).
+      urls:
+      - https://mofluid.com/blog/canadian-print-on-demand-companies/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: The Canadian seller/store owner buys the storefront subscription, priced per store in CAD (Shopify
+        Canada pricing via third-party guide); fulfilment subscriptions are separate entries above.
+      source_url: https://oakemarketing.com/guides/shopify-fees-canada/
+      label: estimate
+    regulation:
+      level: light
+      note: No sector licence; business registration, GST/HST and provincial tax, consumer/returns rules, customs
+        when fulfilment is cross-border, and design IP/trademark risk.
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: Most custom t-shirts retail C$25-C$35 in the Canadian market; blank tees from C$8 with Printify Premium
+          (Printify Canada vendor page, opened 2027-01-01)
+        source_url: https://printify.com/custom-t-shirts/canada/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible Canada figure found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no gross-margin source found; net figures not substituted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Free Printify account, no minimum order and no risky upfront investment in vendor's Canada account;
+          storefront/samples/ads extra (Printify Canada page, opened 2027-01-01)
+        source_url: https://printify.com/custom-t-shirts/canada/
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible Canada figure found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible Canada figure found'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Canada figure found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no Canada-specific seasonality source found'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Own Shopify storefronts and marketplaces, with Canadian fulfilment (e.g. Art of Where, Montreal) marketed
+          to avoid customs for Canadian customers (Canadian POD guide)
+        source_url: https://mofluid.com/blog/canadian-print-on-demand-companies/
+        label: unlabeled
+      contract_length:
+        text: Monthly storefront billing, or cheaper yearly billing committing to twelve months (Shopify Basic CAD
+          guide)
+        source_url: https://oakemarketing.com/guides/shopify-fees-canada/
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced Canada churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: no Canada-specific payment-terms source found; global platform terms are not copied across'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no Canada-specific collection-risk source found'
+        source_url: null
+        label: unknown
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no Brazil count of print-on-demand seller-operators found in sources checked'
+      source_url: null
+      label: unknown
+    incumbent_software: Montink, Reserva INK, Uma Penca and other Brazilian POD platforms (produção sob demanda)
+      plus global Printful for international sales; operator is the seller/brand owner
+    incumbent_pricing:
+    - product: Montink
+      plan: null
+      price: 149
+      currency: BRL
+      period: month
+      unit: per store
+      source_url: https://www.nuvemshop.com.br/loja-aplicativos-nuvem/montink
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Nuvemshop app listing opened: plans from R$126.60/month on annual billing or R$149/month monthly,
+        7-day trial, plan name not stated there; app-store listing, not vendor pricing page, so unlabeled.'
+      billing_note: R$126.60/month on annual billing
+      price_high: null
+    - product: Uma Penca
+      plan: null
+      price: 0
+      currency: BRL
+      period: month
+      unit: per store
+      source_url: https://studio.tempersonalizados.com.br/abra-sua-loja/guia/t-m-on-demand-x-outras-plataformas-de-print-on-demand
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Competitor comparison table (public pages read 2026-11-17): Uma Penca mensalidade R$0, plus 18% of
+        profit and a minimum R$1 donation per piece; comparison page, so unlabeled.'
+      price_high: null
+    - product: Reserva INK
+      plan: null
+      price: 39.9
+      currency: BRL
+      period: month
+      unit: per store
+      source_url: https://studio.tempersonalizados.com.br/abra-sua-loja/guia/t-m-on-demand-x-outras-plataformas-de-print-on-demand
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Competitor comparison table (public pages read 2026-11-17): Reserva INK R$39.90-R$799/month by plan
+        (R$39.90 plan capped at 20 items/month, credit card required to start); comparison page, so unlabeled.'
+      price_high: 799
+    pain_signals:
+    - text: Brazilian POD guide lists tight unit margins, dependence on the platform's production quality/delays
+        (seller takes the blame with the customer), longer delivery (production 3-7 business days plus transport)
+        and saturation in obvious niches (paraphrased guide, vendor-authored by a store platform; no operator quoted).
+      urls:
+      - https://www.stoqui.com.br/blog/print-on-demand-brasil
+      flags:
+      - paraphrase
+      - no-operator-complaint
+      - vendor-seeded
+    buyer:
+      role: owner-operator
+      text: The seller/brand owner (lojista) buys the POD platform plan and storefront; Brazilian platforms are
+        sold per store to sellers creating their own designs (Stoqui guide).
+      source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Brazil: MEI/company and tax registration (nota fiscal), consumer law (CDC) returns, LGPD for customer
+        data, marketplace/platform fees and design IP; no POD-specific licence.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: Suggested retail R$69-R$89 for a basic t-shirt and R$149-R$199 for a hoodie (moletão) in a Brazilian
+          POD guide's approximate table based on main Brazilian platforms, 2026
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible Brazil repeat-purchase frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: Gross margin (margem bruta) R$24-R$44 on a basic t-shirt (production R$35-R$45, suggested retail R$69-R$89)
+          in the same Brazilian guide table; net margin after ads/payment/returns stated 15%-30% and not recorded
+          as gross
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: estimate
+      startup_capex:
+        text: 'Near-zero initial investment: no stock purchase and most POD platforms charge no monthly fee in the
+          guide''s account, though Montink/Reserva INK do charge plans (see pricing); design tool and promotion
+          are the main costs (Stoqui guide)'
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible Brazil working-capital figure found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no Brazil owner-earnings figure found'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no Brazil sale-multiple figure found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: moderate
+        note: Commemorative/profession dates (datas comemorativas) create concentrated sales peaks for themed designs
+          (Stoqui guide)
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+    customer_acquisition:
+      discovery_channels:
+        text: Instagram/TikTok content, Pinterest, paid Meta/Google ads and content marketing are the named channels;
+          platform/marketplace storefronts also used (Stoqui guide)
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: unlabeled
+      contract_length:
+        text: Monthly or annual platform plan billing at Montink (plans from R$149/month monthly or R$126.60/month
+          annual, Nuvemshop app listing)
+        source_url: https://www.nuvemshop.com.br/loja-aplicativos-nuvem/montink
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced Brazil churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Seller keeps the margin between sale price and the platform production cost, and the platform produces
+          only after the sale in the guide model (Stoqui)
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: unlabeled
+      collection_risk:
+        text: Returns (devoluções) and payment fees reduce net margin in the guide; no chargeback rate stated (Stoqui)
+        source_url: https://www.stoqui.com.br/blog/print-on-demand-brasil
+        label: unlabeled
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no Argentina count of print-on-demand seller-operators found; a vendor blog says Flashcookie''s
+        Argentina closure left tens of thousands of artists without a platform (vendor claim, not a count)'
+      source_url: https://gudink.com/llms.txt
+      label: unknown
+    incumbent_software: Youpod and Gudink (Argentine POD platforms, pesos, Tiendanube integration); Flashcookie
+      discontinued in Argentina 2025-2026 per vendor guides; global Printful/Printify imply USD/imports
+    incumbent_pricing:
+    - product: Youpod
+      plan: null
+      price: 0
+      currency: ARS
+      period: month
+      unit: per store
+      source_url: https://www.youpod.ar/precios
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: no monthly fee ($0/mes); pay production price + shipping per order, ARS.'
+      price_high: null
+    - product: Gudink
+      plan: null
+      price: 0
+      currency: ARS
+      period: month
+      unit: per store
+      source_url: https://gudink.com/llms.txt
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor llms.txt opened: no monthly fee/minimums/initial investment, pay production + shipping only
+        when sold, ARS incl. IVA; llms.txt is not the vendor pricing page, so unlabeled.'
+      price_high: null
+    pain_signals:
+    - text: Argentine sellers lost their platform when Flashcookie discontinued operations in Argentina in 2025-2026
+        and had to migrate to local alternatives (paraphrased from vendor migration guides; no operator quoted).
+      urls:
+      - https://www.youpod.ar/blog/mejores-plataformas-print-on-demand-argentina-2026
+      flags:
+      - paraphrase
+      - no-operator-complaint
+      - vendor-seeded
+    buyer:
+      role: owner-operator
+      text: The Argentine seller/merchant (emprendedor/marca/creador) opens the store and defines margin; Youpod
+        is addressed to emprendedores, marcas y creadores (vendor homepage).
+      source_url: https://youpod.ar
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Argentina: monotributo/company and invoicing (facturación), consumer/returns rules, import/customs
+        and FX constraints if using foreign platforms, design IP; local platforms market peso pricing and local
+        production to avoid imports.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: Suggested retail ARS 32,000 for a classic t-shirt (Remera Clásica) and ARS 38,000 oversize on Youpod's
+          vendor pricing page (catalogue updated 2026-10-22), production cost ARS 13,000/15,000, shipping extra
+        source_url: https://www.youpod.ar/precios
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible Argentina repeat-purchase frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: Vendor example gross margin ARS 19,000 on the ARS 32,000 classic tee (suggested retail minus ARS 13,000
+          production, before shipping/fees/tax) on Youpod vendor pricing page (catalogue updated 2026-10-22);
+          single vendor example, not a range
+        source_url: https://www.youpod.ar/precios
+        label: estimate
+      startup_capex:
+        text: $0/month to start, no stock/initial investment; pay production + shipping per order (Youpod vendor
+          homepage opened)
+        source_url: https://youpod.ar
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible Argentina working-capital figure found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no Argentina owner-earnings figure found'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no Argentina sale-multiple figure found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no Argentina-specific seasonality source found'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Own Youpod store or Tiendanube storefront (Youpod vendor homepage)
+        source_url: https://youpod.ar
+        label: unlabeled
+      contract_length:
+        text: Free to start at $0/month on Youpod; pay production + shipping per order sold (Youpod vendor homepage)
+        source_url: https://youpod.ar
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced Argentina churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Seller defines their margin; Youpod charges production base cost + shipping per order sold (Youpod
+          vendor homepage)
+        source_url: https://youpod.ar
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no Argentina-specific collection-risk/chargeback source found'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no Germany count of print-on-demand seller-operators found in sources checked'
+      source_url: null
+      label: unknown
+    incumbent_software: Shirtigo, Shirtee Cloud, Spreadshirt/Spreadconnect (German/EU production) plus Printify,
+      Printful and Gelato for German Etsy/Shopify shops; operator is the seller
+    incumbent_pricing:
+    - product: Shirtigo
+      plan: Basic/Plus/Premium (no fee)
+      price: 0
+      currency: EUR
+      period: month
+      unit: per account
+      source_url: https://cockpit.shirtigo.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: tiers by sales/month, ''No fee'', pay per order; prices ex-VAT. Return
+        Pro add-on €12/month.'
+      price_high: null
+    - product: Spreadshop
+      plan: null
+      price: 0
+      currency: EUR
+      period: month
+      unit: per shop
+      source_url: https://wortfilter.de/marktplatzfinder/spreadshirt-de/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Third-party guide updated 2026-12-30: no Grundgebühr for marketplace or Spreadshop, payout monthly
+        from €10; aggregator, so unlabeled.'
+      price_high: null
+    - product: Printify
+      plan: Premium
+      price: 34.99
+      currency: EUR
+      period: month
+      unit: per account
+      source_url: https://podvector.ai/articles/suppliers-and-fulfillment/supplier-costs-plans-and-price-changes/printify-premium-cost-or-pricing-subscription
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Aggregator citing Printify help center: EUR from 34.99/month, 299/year; vendor EUR pricing page not
+        opened, so unlabeled.'
+      billing_note: 299 EUR/year
+      price_high: null
+    pain_signals:
+    - text: German Etsy POD guide warns the seller, not the print provider, is liable to the buyer for faulty/late
+        goods, must front replacement/refund, and faces customs/VAT and delivery-date visibility problems with non-EU
+        production (paraphrased guide; no operator quoted).
+      urls:
+      - https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: The German shop seller buys/connects the POD provider; guide is addressed to German Etsy shop operators
+        choosing among six providers (Marktplatz Business).
+      source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Germany/EU: Gewerbe/tax registration, VAT incl. reverse-charge on EU-foreign provider invoices, consumer
+        withdrawal/returns (personalised goods exception), packaging law, GPSR/product safety and design IP/trademark.'
+    recurring_revenue: 'no'
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: Example shirt retail €24.90-€31.40 (plus shipping) in worked German Etsy examples across providers;
+          €10-€13 typically remains before tax after production, shipping and Etsy fees in that guide (after-fee
+          remainder, not gross margin)
+        source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible Germany repeat-purchase frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no Germany gross-margin source found; the guide''s €10-€13 remainder is after marketplace
+          fees and before tax, not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: €0 provider fee to start with Shirtigo (no fee, pay only when an order is placed, vendor pricing page
+          opened); storefront/marketplace, samples and ads extra
+        source_url: https://cockpit.shirtigo.com/en/pricing
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible Germany working-capital figure found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no Germany owner-earnings figure found'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no Germany sale-multiple figure found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no Germany-specific seasonality source found; global Q4 evidence not copied across'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Etsy marketplace shops and own Shopify/WooCommerce stores connected to providers; native Etsy integration
+          is the norm for five of six providers in the German guide
+        source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
+        label: unlabeled
+      contract_length:
+        text: No fee / pay per order at Shirtigo in the source checked; no long contract evidenced there
+        source_url: https://cockpit.shirtigo.com/en/pricing
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced Germany churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Buyer pays seller via marketplace/store; seller pays provider production + shipping per order, wallet/collective
+          direct debit at Shirtigo (vendor pricing page)
+        source_url: https://cockpit.shirtigo.com/en/pricing
+        label: unlabeled
+      collection_risk:
+        text: Seller fronts refunds/replacements to buyer and reclaims from provider separately; provider claim
+          deadlines often 30 days from delivery in the German guide
+        source_url: https://marktplatz-business.de/etsy-wissen/print-on-demand-anbieter-vergleich/
+        label: unlabeled
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no Japan count of print-on-demand seller-operators/creators found in sources checked'
+      source_url: null
+      label: unknown
+    incumbent_software: SUZURI (Japanese POD marketplace/platform), BASE storefronts and other domestic goods platforms;
+      operator is the creator/seller, SUZURI factory produces and ships
+    incumbent_pricing:
+    - product: SUZURI
+      plan: null
+      price: 0
+      currency: JPY
+      period: month
+      unit: per creator account
+      source_url: https://suzuri.jp/creator-guide
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor creator guide (not a pricing page): no initial or monthly fees; profit (トリブン) added on top
+        of item cost; unlabeled under verified=vendor-pricing-page-only.'
+      price_high: null
+    - product: BASE
+      plan: Standard
+      price: 0
+      currency: JPY
+      period: month
+      unit: per store
+      source_url: https://aiworkservices.com/design/ai-goods-hanbai
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Third-party comparison: BASE standard plan initial/monthly ¥0 with transaction fees; aggregator, so
+        unlabeled.'
+      price_high: null
+    pain_signals:
+    - text: Japanese POD analysis notes per-item creator take is thin (SUZURI トリブン commonly a few hundred to ¥1,000)
+        and large earnings on domestic platforms alone are hard without volume/overseas channels (paraphrased analysis;
+        no operator complaint quoted).
+      urls:
+      - https://cosmoships.com/blog/ai-monetize-print-on-demand/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: The creator/seller sets the profit margin (トリブン) and sells; SUZURI creator guide is addressed to creators
+        registering designs (vendor page).
+      source_url: https://suzuri.jp/creator-guide
+      label: estimate
+    regulation:
+      level: light
+      note: 'Japan: sole-proprietor/tax filing on income, consumer/returns rules via platform terms, design copyright/trademark
+        risk; no POD-specific licence.'
+    recurring_revenue: 'no'
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: Example standard t-shirt retail ¥3,316 (item cost ¥2,816 + ¥500 creator profit/トリブン) in a Japanese
+          SUZURI explainer; many creators set トリブン ¥100-¥1,000
+        source_url: https://watasiino.com/contents/4714
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no defensible Japan repeat-purchase frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: Example gross take ¥500 on ¥3,316 retail (about 15%) at a ¥500 トリブン in the same explainer; creator-set,
+          product-dependent, before transfer fees
+        source_url: https://watasiino.com/contents/4714
+        label: estimate
+      startup_capex:
+        text: ¥0 initial and monthly fees on SUZURI; no inventory, factory produces only on order (vendor creator
+          guide opened)
+        source_url: https://suzuri.jp/creator-guide
+        label: estimate
+      working_capital:
+        text: 'unknown: no defensible Japan working-capital figure found'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no Japan owner-earnings figure found; per-item take examples are not owner earnings'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no Japan sale-multiple figure found'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no Japan-specific seasonality source found'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Platform-internal discovery on SUZURI marketplace/shop pages; creator uploads a design and sells from
+          one item (vendor creator guide)
+        source_url: https://suzuri.jp/creator-guide
+        label: unlabeled
+      contract_length:
+        text: Free registration, no initial/monthly fee or fixed term evidenced on SUZURI (vendor creator guide)
+        source_url: https://suzuri.jp/creator-guide
+        label: unlabeled
+      churn:
+        text: 'unknown: no sourced Japan churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Creator profit (トリブン) is paid to registered bank account at end of following month on application
+          (SUZURI vendor guide)
+        source_url: https://suzuri.jp/creator-guide
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no Japan-specific collection-risk source found'
+        source_url: null
+        label: unknown
