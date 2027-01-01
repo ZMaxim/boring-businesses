@@ -648,6 +648,61 @@ regions:
       label: unlabeled
     incumbent_software: gastronovi and orderbird PRO are established German restaurant POS/platforms (Kasse,
       kitchen display, reservations); Lightspeed and ready2order also compete.
+    incumbent_pricing:
+    - product: gastronovi
+      plan: Checkout system licence
+      price: 69
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per licence (first licence; 2nd-5th €59, from 6th €49)
+      billing_note: €690/year alternative for first licence; modules extra (e.g. cash journal €24, Cloud-TSE
+        €14, merchandise management €129, table reservation €99, self-ordering €69 per month, some success-based
+        variants); VAT basis not stated in price list
+      source_url: https://www.gastronovi.com/fileadmin/gastronovi/preise/preisuebersicht/2026-07-Preisliste-%C3%9Cbersicht-EN.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor price-list PDF (2026-07). Core checkout licence only; module stack raises total.
+    - product: orderbird PRO
+      plan: Package S to L
+      price: 99.9
+      price_high: 169.9
+      currency: EUR
+      period: month
+      unit: per business/package
+      billing_note: 'Excl. VAT; 12-month term; prices only with orderbird card payment booked (without: €119.90/€159.90/€199.90);
+        certified TSS included; add-ons excluded'
+      source_url: https://www.orderbird.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Package M €139.90/month.
+    - product: Lightspeed Restaurant
+      plan: Basic to Pro
+      price: 89
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per business (Basic 1 licence, Core 2, Pro 3; extra licence €49/month)
+      billing_note: Core €159/month; annual payment per third parties; VAT basis not stated on German price
+        page per comparisons (some cite net); TSE/hardware/payment fees extra
+      source_url: https://super44.ai/de/blog/lightspeed-kosten
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from third-party pages citing the German vendor price page (checked Oct-Dec 2026); vendor
+        pricing page not opened.
+    - product: ready2order
+      plan: Kassensystem-Abo
+      price: 35.9
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per till/business
+      billing_note: Excl. VAT; €430.80/year with annual prepayment; Gastro-Paket €23.90/month and TSE-Paket
+        €15.90/month extra (table-service stack €75.70/month excl. VAT)
+      source_url: https://ready2order.com/de/tse-kasse/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor TSE product page with price list, not a dedicated pricing page, hence unlabeled.
     pain_signals:
     - text: German hospitality operators in DEHOGA surveys rank rising personnel costs, food and drink costs,
         energy costs and growing bureaucracy among their biggest challenges, with many reporting sales and

@@ -569,6 +569,44 @@ regions:
       label: verified
     incumbent_software: GEOgraf (HHK/Trimble) geodetic CAD/GIS for ÖbVI and cadastral work, and rmDATA GeoDesigner/rmGEO
       surveying CAD/GIS used in Germany; generic AutoCAD/Civil 3D also present.
+    incumbent_pricing:
+    - product: GEOgraf
+      plan: Pro / Premium subscription editions
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://hhk.trimble.com/wp-content/uploads/2026/07/GEOgraf_Broschuere_2026.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: HHK/Trimble geodetic CAD/GIS; subscription editions described in vendor brochure with no prices.
+        VAT basis not published.
+    - product: rmDATA GeoDesigner / rmGEO
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.rmdatagroup.com/fileadmin/content/Produkte/rmDATA_GeoDesigner/GeoDesigner.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices found for GeoDesigner/rmGEO; quote only. A third-party figure for rmDATA GeoWeb
+        is a different product and not used. VAT basis not published.
+    - product: AutoCAD LT
+      plan: Annual subscription
+      price: 587
+      price_high: null
+      currency: EUR
+      period: year
+      unit: per user
+      billing_note: Excl. taxes/VAT (SRP excl. freight, handling, taxes); monthly subscription €73/month
+      source_url: https://www.autodesk.com/eu/products/autocad-lt/buy
+      label: verified
+      checked: '2027-01-01'
+      note: Generic CAD adjacency, not surveying-specific; full AutoCAD/Civil 3D also present in firms but
+        not priced here.
     pain_signals:
     - text: German surveying/engineering associations complain that experienced staff are being poached
         by public authorities while too few engineers are trained to replace retirees, leaving private offices

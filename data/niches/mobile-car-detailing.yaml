@@ -587,6 +587,52 @@ regions:
     incumbent_software: 'Booking/business software evidenced for German detailers (Autoaufbereiter), including
       mobile operators: BetriebOS, Kagenda and Kfz Booking Studio, with Butlerapp also listed for vehicle
       detailers (Kfz-Aufbereiter)'
+    incumbent_pricing:
+    - product: BetriebOS
+      plan: Lite to Max
+      price: 19.99
+      price_high: 69.99
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Final prices without VAT shown (Kleinunternehmer, section 19 UStG); Lite monthly no minimum
+        term, Pro EUR 49.99 / Max EUR 69.99 at annual payment (EUR 59.99/EUR 83.99 monthly); booking/payment/SMS
+        usage fees extra
+      source_url: https://www.betriebos.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic local-service business/booking software; vendor names Autoaufbereiter among target users,
+        incl. mobile detailers.
+    - product: Kagenda
+      plan: Solo to Studio+
+      price: 9.9
+      price_high: 89
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Monthly payment figures; annual-payment equivalents EUR 8-69/month; VAT not charged under
+        French small-business exemption, reverse charge may apply; extras e.g. extra colleague EUR 8/month
+      source_url: https://kagenda.com/en/legal/terms/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Booking software with a car-detailing offering (vehicle-size pricing, deposits, travel fee). Free
+        Discovery tier excluded. Prices from vendor terms price table, not a dedicated pricing page, hence
+        unlabeled.
+    - product: Butlerapp
+      plan: Klein to Mittel
+      price: 49
+      price_high: 89
+      currency: EUR
+      period: month
+      unit: per business
+      billing_note: Plus booking fee 3% (Klein) / 2% (Mittel) and one-off setup fee; VAT treatment not stated
+        in source; Gross from EUR 499/month individual offer not used as price_high
+      source_url: https://www.buchungskraft.de/blog/butlerapp-alternative/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Generic course/appointment booking adjacency, listed for Kfz-Aufbereiter in input. Figures from
+        comparison citing butlerapp.de/preise (Dec 2026); vendor pricing page not opened, hence unlabeled.
+        Kfz Booking Studio omitted: no identifiable vendor/pricing found.'
     pain_signals:
     - text: 'No German operator or association complaint was found; this is a vendor start-up guide. Salonetto''s
         guide to founding a vehicle-detailing business (Fahrzeugaufbereitung), updated 30 November 2026, says

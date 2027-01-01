@@ -516,6 +516,57 @@ regions:
     incumbent_software: 'Dispatch software evidenced for German taxi/Mietwagen/limousine operators: TARIS
       Dispatch (MPC Software), MyDispatch, TaxiAgentur and Munich-built DriveOps for chauffeur/limousine/transfer
       firms (Chauffeur-, Limousinen- und Transferunternehmen)'
+    incumbent_pricing:
+    - product: TARIS Dispatch
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.mpc-software.de/en/taris-dispatch
+      label: unknown
+      checked: '2027-01-01'
+      note: MPC Software publishes no prices; contact/presentation. VAT basis not published.
+    - product: MyDispatch
+      plan: Starter / Professional
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://my-dispatch.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: Plans described on vendor homepage with no prices; yearly subscription, demo on request. VAT basis
+        not published.
+    - product: TaxiAgentur
+      plan: null
+      price: 249
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business (from-price; depends on employees/vehicles)
+      billing_note: Plus 19% VAT; half-yearly or annual payment, 10% discount on annual payment; usage fees
+        (telephony/AI/SMS) extra
+      source_url: https://www.taxiagentur.de/en/preise.php
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page; exact price agreed individually.
+    - product: DriveOps
+      plan: All-inclusive
+      price: 35
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per business (150 bookings/month included, unlimited vehicles; extra 150 bookings €10)
+      billing_note: Excl. VAT (zzgl. MwSt.); or €390/year excl. VAT; monthly cancellable; telephony add-on
+        €19/month excluded
+      source_url: https://driveops.de
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Munich-built chauffeur/limousine/transfer dispatch; price from pricing section of vendor homepage,
+        not a dedicated pricing page, hence unlabeled.
     pain_signals:
     - text: Private-hire/platform representatives complained that the PBefG return-to-base duty (Rückkehrpflicht)
         for Mietwagen forces large volumes of empty kilometres and high costs for operators

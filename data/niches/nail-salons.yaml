@@ -639,6 +639,90 @@ regions:
       label: estimate
     incumbent_software: Shore for Kosmetikstudios/Nagelstudios, Planity (platform), Der Kosmetiker app for
       nail/lash/cosmetic studios, Salonized, Fresha (platform) and Booksy (platform) in Germany
+    incumbent_pricing:
+    - product: Shore
+      plan: Booking/POS to All-in-One
+      price: 49.9
+      price_high: 119.9
+      currency: EUR
+      period: month
+      unit: per business/location
+      billing_note: Annual payment; monthly payment €10/month more per plan (€59.90-€129.90); cloud TSE €9/month
+        extra; VAT treatment not stated on the opened English pricing page (German Shore/comparison material
+        states excl. VAT)
+      source_url: https://www.shore.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic salon/beauty booking, POS and marketing software incl. nail studios, not nail-only.
+    - product: Salonized
+      plan: Appointments (Termine) to Pro
+      price: 21
+      price_high: 59
+      currency: EUR
+      period: month
+      unit: per business incl. 1 employee/location; extra employee €5/month (Appointments) or €7.50/month
+        (Basic/Pro)
+      billing_note: Excl. VAT; 10% discount with annual payment; figures from German help centre as reported
+        Dec 2026, plan figures did not render on the opened German pricing page
+      source_url: https://timeplanner.online/en-de/compare/salonized-vs-timeplanner
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic salon software (Treatwell group) incl. nail studios, not nail-only.
+    - product: Der Kosmetiker
+      plan: Pro to Team
+      price: 14.99
+      price_high: 29.99
+      currency: EUR
+      period: month
+      unit: per studio (Pro up to 5 people, Team up to 20 people)
+      billing_note: Incl. statutory VAT per vendor terms; annual option Pro €149.99/year, Team €299.99/year;
+        no TSE cash register
+      source_url: https://der-kosmetiker.de/kosmetiker-app
+      label: unlabeled
+      checked: '2027-01-01'
+      note: App for cosmetic, lash, brow and nail studios; vendor product page, not a dedicated pricing page.
+    - product: Fresha
+      plan: Team to Independent
+      price: 8.95
+      price_high: 12.95
+      currency: EUR
+      period: month
+      unit: Team €8.95 per bookable team member; Independent €12.95 solo
+      billing_note: Excl. VAT; monthly subscription, no annual tariff found; no marketplace new-client fee
+        currently in Germany/Austria; payment/SMS add-ons extra; prices did not render on opened vendor pricing
+        page
+      source_url: https://www.convelly.com/de/blogs/compare/fresha-costs
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Booking marketplace/platform with salon software, generic beauty/wellness incl. nail studios;
+        range spans per-member team rate to solo rate, not a total business price.
+    - product: Booksy
+      plan: Booksy Biz (first person)
+      price: 35
+      price_high: null
+      currency: EUR
+      period: month
+      unit: first person; each additional team member €7/month
+      billing_note: Excl. taxes/VAT; monthly subscription, no contract term; marketplace listing included,
+        vendor states no commission/new-client booking fee
+      source_url: https://biz.booksy.com/de-de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Booking marketplace/platform with salon software, generic beauty incl. nail studios, not nail-only.
+    - product: Planity
+      plan: Kalender; Kalender + Kasse; Kalender + Kasse + Zahlungsterminal
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon
+      billing_note: 'Quote-only: vendor tariff page lists all three packages as ''Unverbindlich'' with free
+        consultation, no package price published; no commission; VAT treatment of the unpublished package
+        price not stated'
+      source_url: https://info.planity.com/de-de/tarife
+      label: unknown
+      checked: '2027-01-01'
+      note: Booking platform plus salon software for hair/beauty/nail/wellness, not nail-only.
     pain_signals:
     - text: In August 2025, after the federal cabinet approved a draft law against undeclared work (Schwarzarbeit)
         that classed barbershops and nail studios (Nagelstudios) as hotspots and added hairdressing and cosmetics

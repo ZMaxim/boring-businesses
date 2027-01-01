@@ -667,6 +667,50 @@ regions:
       label: unknown
     incumbent_software: Pabau for aesthetic/private practices, Doctolib (platform) for doctor practices,
       Shore (generic salon/practice booking and POS) used by aesthetic and Heilpraktiker practices in Germany
+    incumbent_pricing:
+    - product: Pabau
+      plan: Solo to Group
+      price: 104
+      price_high: 386
+      currency: USD
+      period: month
+      unit: by user band (Solo 1, Team 2-3, Medium 4-5, Group 6-15 users)
+      billing_note: VAT treatment not stated in source; Enterprise custom quote; add-ons/credits extra
+      source_url: https://pabau.com/blog/best-wellness-clinic-software/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aesthetic/private-practice and med-spa platform. USD as published in vendor blog (not pricing
+        page, hence unlabeled); no EUR price published there and German-market EUR figures elsewhere conflict,
+        so no conversion or EUR range claimed.
+    - product: Doctolib
+      plan: Doctor practices (package range)
+      price: 139
+      price_high: 475
+      currency: EUR
+      period: month
+      unit: per healthcare professional
+      billing_note: Incl. VAT, annual subscription; monthly options on request; therapy practices EUR 119-139
+        incl. VAT depending on specialty
+      source_url: https://info.doctolib.de/loesungen/digitale-rezeption/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Platform adjacency: doctor/therapy practice patient management and booking, used by aesthetic
+        doctor practices. Range from vendor non-pricing page FAQ, hence unlabeled; newer comparison figures
+        up to EUR 499 were not confirmed on the opened vendor page.'
+    - product: Shore
+      plan: Booking/POS to All-in-One
+      price: 49.9
+      price_high: 119.9
+      currency: EUR
+      period: month
+      unit: per location
+      billing_note: With annual payment (monthly payment EUR 59.90-129.90); Cloud TSE EUR 9/month extra, website/app
+        add-ons extra, hardware excluded; VAT treatment not stated on pricing page
+      source_url: https://www.shore.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic salon/practice booking + POS adjacency, used by aesthetic and Heilpraktiker practices.
+        Booking and POS each EUR 49.90, Booking+Marketing and POS+ each EUR 69.90, All-in-One EUR 119.90/month.
     pain_signals:
     - text: German aesthetic-plastic-surgery associations complain that unqualified or non-specialist providers
         and price-driven beauty chains are causing more faulty treatments, and they keep demanding a statutory

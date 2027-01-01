@@ -616,6 +616,60 @@ regions:
     incumbent_software: German parking systems (Parkraumbewirtschaftung) from DESIGNA (ELEMENTS/PARKETPLACE)
       and Scheidt & Bachmann Parking (entervo), plus SKIDATA and barrier-free providers such as Peter Park;
       payment apps such as EasyPark are platforms, not operator software.
+    incumbent_pricing:
+    - product: DESIGNA ELEMENTS / PARKETPLACE
+      plan: ELEMENTS START package plus add-on modules
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per car park/site
+      billing_note: 'Quote-only: no prices or plan tiers published, demo/configurator/quote only; quote may
+        bundle CONNECT hardware and service with software; VAT treatment not stated'
+      source_url: https://designa.com/de-de/parkraummanagement
+      label: unknown
+      checked: '2027-01-01'
+      note: German parking management software (tariffs, access, payment) with PARKETPLACE mobility-app layer;
+        EasyPark payment platform excluded as non-operator software.
+    - product: Scheidt & Bachmann Parking entervo
+      plan: entervo infinite (cloud) / entervo.core
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per car park/site
+      billing_note: 'Quote-only: no prices published; system typically bundled with vendor hardware/service;
+        VAT treatment not stated'
+      source_url: https://www.scheidt-bachmann.de/en/parking-solutions/faq-entervo-infinite
+      label: unknown
+      checked: '2027-01-01'
+      note: German parking operator platform, ticketless plate-recognition and multi-site management.
+    - product: SKIDATA
+      plan: Mobility Suite / MSaaS subscription
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per lane/site (subscription model)
+      billing_note: 'Quote-only: monthly fee per lane in the published subscription model but no amount published
+        for Germany; quotes typically bundle hardware, software and service; VAT treatment not stated'
+      source_url: https://www.skidata.com/de-de/loesungen/parken-mobilitaet/online-reservierungen-abos
+      label: unknown
+      checked: '2027-01-01'
+      note: Parking access/revenue software incl. online reservations, subscriptions and webshop.
+    - product: Peter Park
+      plan: Barrier-free plate-recognition parking system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per site (by spaces/conditions/scope)
+      billing_note: 'Quote-only: vendor FAQ states costs depend on number of spaces, site conditions and scope,
+        non-binding offer after consultation; quote may include hardware/service; VAT treatment not stated'
+      source_url: https://www.peter-park.de/en/ressourcen/faq
+      label: unknown
+      checked: '2027-01-01'
+      note: German barrier-free licence-plate-recognition parking management for operators.
     pain_signals:
     - flags:
       - paraphrase
