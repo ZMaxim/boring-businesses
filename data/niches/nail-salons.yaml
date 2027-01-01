@@ -850,10 +850,10 @@ regions:
       price_high: 46200
       currency: JPY
       period: month
-      unit: per reservation site/account
+      unit: null
       billing_note: Tax included; annual-billing monthly equivalents Blue ¥3,850, Silver ¥6,600, Gold ¥13,200,
         Enterprise ¥23,100, Suite ¥46,200; monthly billing ¥5,500-¥63,800; initial/support fees ¥0; free plan
-        excluded
+        excluded Higher-than-Suite plans by inquiry; ¥46,200 is Blue-Suite range top, not product ceiling.
       source_url: https://biz.reserva.be/price/
       label: verified
       checked: '2027-01-01'
@@ -877,12 +877,12 @@ regions:
       price_high: 66000
       currency: JPY
       period: month
-      unit: per account/business
+      unit: null
       billing_note: Tax included; Small ¥9,790, Team ¥19,690, Business ¥28,600, Enterprise ¥66,000/month as
         annual lump-sum monthly equivalents; other contract/payment forms higher (up to ¥77,000/month); initial
         fee ¥0; free plan excluded
       source_url: https://reserve-faq.stores.jp/hc/ja/articles/28718499766425
-      label: verified
+      label: unlabeled
       checked: '2027-01-01'
       note: Vendor FAQ pricing page opened. Payment fees and options excluded.
     pain_signals:
