@@ -841,6 +841,35 @@ regions:
       source_url: https://www.cao.go.jp/consumer/iinkai/2025/454/doc/20250228_shiryou2-1.pdf
       label: unknown
     incumbent_software: "センキャク, Shifton Field Service"
+    incumbent_pricing:
+    - product: センキャク
+      plan: quote-only (plans by organisation size)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company/account
+      billing_note: Vendor page states plans by organisation size with no published price; terms state fees
+        are as separately determined by the company
+      source_url: https://senkyaku.jp/industries/house-cleaning
+      label: unknown
+      checked: '2027-01-01'
+      note: Field-service/job, scheduling and invoicing app marketed to cleaning and similar trades; no JPY
+        price published on vendor page opened.
+    - product: Shifton Field Service
+      plan: Tasks base module to Tasks + 4 paid modules
+      price: 5
+      price_high: 25
+      currency: USD
+      period: month
+      unit: per employee
+      billing_note: USD as published, no JPY price published and no conversion; Tasks free up to 2 employees
+        (excluded), then $5/employee/month; each of 4 modules (work location control, inventory, invoicing,
+        customer portal) $5/employee/month, so $25 with all modules; annual billing 20% off
+      source_url: https://shifton.com/service/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor page opened publishing modular USD pricing; generic field-service platform, not pest-control-specific.
     pain_signals:
     - flags:
       - paraphrase

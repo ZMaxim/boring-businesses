@@ -692,6 +692,21 @@ regions:
       label: unknown
     incumbent_software: Repair Karte (smartphone/tablet repair intake, status, POS and inventory system
       used by Japanese repair shops)
+    incumbent_pricing:
+    - product: Repair Karte
+      plan: Standard–Pro
+      price: 2980
+      price_high: 5980
+      currency: JPY
+      period: month
+      unit: per shop
+      billing_note: Tax-excluded; tax-included ¥3,278/month; annual ¥29,800 tax-excluded (¥32,780 incl.);
+        up to 3 staff logins
+      source_url: https://repairkarte.com/#pricing
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor Japanese pricing section opened: Standard ¥2,980/month per shop tax-excluded. Free plan
+        excluded. Range merged in audit from per-plan entries (Standard ¥2,980, Pro ¥5,980).'
     pain_signals:
     - flags:
       - paraphrase

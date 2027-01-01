@@ -768,6 +768,24 @@ regions:
       label: unknown
     incumbent_software: Tomo (eyeglass-store customer/POS/inventory system), Formia 眼鏡店台帳 (eyeglass-store
       refraction, order and warranty ledger)
+    incumbent_pricing:
+    - product: Formia 眼鏡店台帳
+      plan: Basic to Pro (Formia platform)
+      price: 9800
+      price_high: 49800
+      currency: JPY
+      period: month
+      unit: per organisation
+      billing_note: Tax excluded; Basic ¥9,800/month (up to 5 users, 10 apps), Standard ¥19,800 (unlimited
+        users, 30 apps), Pro ¥49,800 (unlimited users/apps); Enterprise quote-only excluded from high end;
+        initial fee, contract term and implementation/build support quoted separately
+      source_url: https://kobesoft.co.jp/products/formia/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Formia is Kobe Soft's no-code business-app platform with industry templates; pricing is for the
+        platform used for the eyeglass-store ledger app, not a standalone eyeglass-only SKU. Tomo could not
+        be identified from public sources searched and was omitted rather than substituting another product's
+        price.
     pain_signals:
     - flags:
       - paraphrase

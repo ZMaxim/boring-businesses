@@ -815,6 +815,76 @@ regions:
       label: estimate
     incumbent_software: SALON BOARD (サロンボード), Reservia (リザービア), RESERVA, Square予約, STORES予約 and other salon
       reservation/POS systems
+    incumbent_pricing:
+    - product: SALON BOARD
+      plan: quote-only (bundled with Hot Pepper Beauty listing)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon/location
+      billing_note: No standalone software price published; aggregator reports use is free but requires a
+        Hot Pepper Beauty listing whose fee is quote-only
+      source_url: https://next-sfa.jp/journal/reservation-system/reservation-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor site salonboard.com opened with no standalone price. Marketplace/listing fee excluded,
+        not recorded as software pricing.
+    - product: Reservia (リザービア)
+      plan: 1-4 staff to unlimited staff
+      price: 15000
+      price_high: 21000
+      currency: JPY
+      period: month
+      unit: per salon, staff-tiered
+      billing_note: Tax excluded; ¥15,000/month for 1-4 staff, ¥18,000 for 5-9, ¥21,000 unlimited; initial
+        fee ¥100,000, options extra
+      source_url: https://next-sfa.jp/journal/reservation-system/reservation-system-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Price from aggregator comparison; vendor homepage rsvia.co.jp opened but did not publish the price,
+        so unlabeled.
+    - product: RESERVA
+      plan: Blue to Suite (annual billing, monthly equivalent)
+      price: 3850
+      price_high: 46200
+      currency: JPY
+      period: month
+      unit: per reservation site/account
+      billing_note: Tax included; annual-billing monthly equivalents Blue ¥3,850, Silver ¥6,600, Gold ¥13,200,
+        Enterprise ¥23,100, Suite ¥46,200; monthly billing ¥5,500-¥63,800; initial/support fees ¥0; free plan
+        excluded
+      source_url: https://biz.reserva.be/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page opened. Card transaction fees and paid options excluded from range.
+    - product: Square予約
+      plan: Plus to Premium
+      price: 3000
+      price_high: 8000
+      currency: JPY
+      period: month
+      unit: per location
+      billing_note: Plus ¥3,000/month, Premium ¥8,000/month per location; free plan excluded; tax treatment
+        not stated in extracted vendor pricing section
+      source_url: https://squareup.com/jp/ja/appointments
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor page opened. Payment-processing/transaction fees excluded.
+    - product: STORES予約
+      plan: Small to Enterprise (annual contract, lump-sum, monthly equivalent)
+      price: 9790
+      price_high: 66000
+      currency: JPY
+      period: month
+      unit: per account/business
+      billing_note: Tax included; Small ¥9,790, Team ¥19,690, Business ¥28,600, Enterprise ¥66,000/month as
+        annual lump-sum monthly equivalents; other contract/payment forms higher (up to ¥77,000/month); initial
+        fee ¥0; free plan excluded
+      source_url: https://reserve-faq.stores.jp/hc/ja/articles/28718499766425
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor FAQ pricing page opened. Payment fees and options excluded.
     pain_signals:
     - flags:
       - paraphrase

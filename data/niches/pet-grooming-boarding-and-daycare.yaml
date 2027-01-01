@@ -834,6 +834,48 @@ regions:
       label: verified
     incumbent_software: アニマルボード (Animal Board), Pet Reserve / EPARKペットライフ, Salon de Net for Pet, PetShopNote
       and similar pet-salon reservation and customer-record systems
+    incumbent_pricing:
+    - product: アニマルボード (Animal Board)
+      plan: quote-only paid plans (core service ¥0)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon/facility
+      billing_note: Vendor states initial fee, monthly fee and booking success fee are ¥0, with some paid
+        plans available but no paid-plan price published on page opened
+      source_url: https://animalboard.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: Free core pricing excluded from range; unspecified paid-plan pricing recorded as unknown. Listing/marketplace
+        economics excluded.
+    - product: Pet Reserve / EPARKペットライフ
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon/facility
+      billing_note: Listing fee and per-booking commission not published on official pages per comparison
+        opened; enquiry/materials request required
+      source_url: https://www.wantori.jp/guide/trimming-salon-booking-system-comparison
+      label: unknown
+      checked: '2027-01-01'
+      note: Booking/listing marketplace for trimming salons and pet hotels; marketplace/listing/commission
+        fees excluded and not published.
+    - product: Salon de Net for Pet
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per salon/store
+      billing_note: No price published on official site per guide opened; estimate after consultation
+      source_url: https://www3.b-merit.jp/magazine/salondenetguide/
+      label: unknown
+      checked: '2027-01-01'
+      note: Salon de Net is primarily a beauty-salon POS/customer-management system; no separately priced
+        pet variant found. POS/self-checkout hardware excluded.
     pain_signals:
     - flags:
       - paraphrase

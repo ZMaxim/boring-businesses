@@ -694,6 +694,47 @@ regions:
       source_url: https://www.jpa-pallet.or.jp/_files/ugd/c5b628_cc9af39a01b743e8b2001e2dfe2ee6ed.pdf
       label: unknown
     incumbent_software: "Logiarx, X-Rental Open Platform（XROP）, NAVINECT 循環資材管理DX"
+    incumbent_pricing:
+    - product: Logiarx
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company/site/contract
+      billing_note: No software price published on vendor page opened
+      source_url: https://www.jpr.co.jp/service/logiarx/
+      label: unknown
+      checked: '2027-01-01'
+      note: Cloud management of pallets/roll cages/containers via RFID/QR; readers, tags and other hardware
+        excluded.
+    - product: X-Rental Open Platform (XROP)
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per member company/customer contract
+      billing_note: No published software/platform price found in joint JPR/UPR press release opened
+      source_url: https://prtimes.jp/a/?c=33045&r=59&f=d33045-59-f8f218cb963d3e69da7286041ac59c8c.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Platform provides X-Web common IT, X-Support and X-Logi services through member companies; pallet
+        rental, transport, depot and other operational fees excluded.
+    - product: NAVINECT 循環資材管理DX
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company/site/contract
+      billing_note: No price on vendor product page opened; no monthly/initial fee found for this specific
+        product
+      source_url: https://navinect.jp/app/junkan-shinzai-DX/
+      label: unknown
+      checked: '2027-01-01'
+      note: QR/cloud management for pallets and folding containers. Prices for other NAVINECT products not
+        substituted.
     pain_signals:
     - flags:
       - paraphrase

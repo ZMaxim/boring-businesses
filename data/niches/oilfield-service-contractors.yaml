@@ -718,6 +718,33 @@ regions:
       source_url: https://www.japex.co.jp/en/company/organization/group/
       label: unknown
     incumbent_software: "DELFI, Petrel（SLB Japan）"
+    incumbent_pricing:
+    - product: DELFI (Delfi digital platform)
+      plan: quote-only (registration-gated)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per subscription/domain profile
+      billing_note: Domain profiles are subscription products but vendor commerce page states register to
+        view pricing; no public price visible without registration
+      source_url: https://commerce.slb.com/slb/en/USD/cloudsolutions
+      label: unknown
+      checked: '2027-01-01'
+      note: No JPY or other published price found without registration.
+    - product: Petrel
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per licence/subscription profile
+      billing_note: Available on-premise and through Delfi domain-profile subscriptions; no price published
+        on vendor product page opened
+      source_url: https://www.slb.com/products-and-Services/Delivering-Digital-at-Scale/Software/petrel-subsurface-software
+      label: unknown
+      checked: '2027-01-01'
+      note: Modules/profile scope affect price; no JPY price published.
     pain_signals:
     - text: 'No operator complaint found; adjacent (Japan''s domestic drilling contractors as a whole, who the source says also
         carry out oil and natural-gas exploration/development work alongside geothermal, CCS and volcano-observation drilling,
