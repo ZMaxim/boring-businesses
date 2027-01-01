@@ -578,6 +578,36 @@ regions:
     incumbent_software: Craftboxx markets planning/documentation software to Fliesenleger including recurring
       joint-renewal (Fugenerneuerung) series; generic Handwerkersoftware such as HERO also targets tilers.
       No restoration-only incumbent was evidenced.
+    incumbent_pricing:
+    - product: Craftboxx
+      plan: Planning/documentation for Fliesenleger
+      price: 15.99
+      price_high: 19.99
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: EUR 15.99/user/month with annual billing, EUR 19.99/user/month with monthly billing; VAT
+        treatment not stated on opened vendor page; no quotes/invoices module. Price from vendor trade page
+        FAQ, not a dedicated pricing page, hence unlabeled.
+      source_url: https://www.craftboxx.de/branchen/handwerkersoftware-fliesenleger
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Generic adjacency: trades planning/time/documentation software marketed to tilers (Fliesenleger)
+        incl. recurring joint-renewal (Fugenerneuerung) series; no grout-restoration-only incumbent evidenced.'
+    - product: HERO
+      plan: Select to OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence (Select EUR 69, OS EUR 119, OS Plus EUR 299)
+      billing_note: Plus VAT; extra standard licence EUR 69/user/month, app licence EUR 22/user/month; 24-month
+        term discount prices EUR 55.20/105.20/285.20 not used as range.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: 'Generic adjacency: general Handwerkersoftware that also targets tilers; no grout-restoration-only
+        incumbent evidenced.'
     pain_signals:
     - text: 'Adjacent-category evidence only (German tile-laying firms, Fliesenlegerbetriebe, not tile-and-grout
         restoration specifically): a 16 December 2026 PresseBox release by Provimedia GmbH, citing Zentralverband

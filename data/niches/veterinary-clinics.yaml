@@ -609,6 +609,72 @@ regions:
     incumbent_software: 'German veterinary practice software (Tierarztpraxis-Software): Vetera, easyVET
       (VetZ), vetpraxis.de, inBehandlung and debevet, with GOT fee-schedule billing, pharmacy and laboratory
       links.'
+    incumbent_pricing:
+    - product: Vetera
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.vetera.net/nutzungsbedingungen/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: German veterinary practice software; vendor publishes no prices, pricing by individual
+        offer after demo. VAT basis not published.'
+    - product: easyVET (VetZ)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://vetz.vet
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: German veterinary practice/clinic software; vendor publishes no prices, individual
+        offer after demo. VAT basis not published.'
+    - product: vetpraxis.de
+      plan: Flatrate (teams up to 5)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per practice, teams up to 5 people
+      source_url: https://europeanpurpose.com/tool/vetpraxis
+      label: unknown
+      checked: '2027-01-01'
+      note: Cloud veterinary practice software with GOT billing. A third-party review reported EUR 139/month
+        excl. VAT (teams up to 5), but another comparison listed pricing as unpublished and the vendor pricing
+        page was not opened, so no price recorded.
+    - product: inBehandlung
+      plan: SOLO to BUSINESS
+      price: 87.5
+      price_high: 186
+      currency: EUR
+      period: month
+      unit: per practice (SOLO 1 licence; TEAM 5, €110.50; BUSINESS 15, €168 on annual billing)
+      billing_note: Net excl. VAT on annual billing; monthly billing €97/€122/€186. Vendor BUSINESS page confirms
+        €168/€186.
+      source_url: https://europeanpurpose.com/tool/inbehandlung
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Web-based veterinary practice software with GOT billing. Range from a third-party review; vendor
+        product page opened is not its pricing page, hence unlabeled.
+    - product: debevet
+      plan: Praxis to Nutztierpraxis
+      price: 78
+      price_high: 168
+      currency: EUR
+      period: month
+      unit: per practice (Praxis 3 users; Klinik 8, €118; Nutztierpraxis 10, €168)
+      billing_note: Monthly cancellable; prices excl. VAT per vendor terms. Solo €48/month exists for animal
+        physiotherapists/naturopaths, excluded as not a veterinary-practice tier; TSE add-on €15/month.
+      source_url: https://europeanpurpose.com/tool/debevet
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Cloud veterinary practice software with GOT billing and HI-Tier reporting in top tier. Figures
+        from a third-party review of the vendor pricing page (not opened directly), hence unlabeled.
     pain_signals:
     - text: 'Paraphrase: practising-vet associations warned that fewer vets are setting up their own practices,
         practice numbers are falling in most chamber districts, and the GOT fee schedule must realistically

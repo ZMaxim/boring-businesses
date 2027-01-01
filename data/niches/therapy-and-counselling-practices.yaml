@@ -561,6 +561,76 @@ regions:
       label: unlabeled
     incumbent_software: 'German psychotherapy practice software (Praxissoftware Psychotherapie), KBV-certified
       for statutory billing: Elefant (HASOMED), PsyPrax, Epikur, SMARTY and PsychoDat.'
+    incumbent_pricing:
+    - product: Elefant (HASOMED)
+      plan: XS to M
+      price: 19.9
+      price_high: 256.8
+      currency: EUR
+      period: month
+      unit: per practice (XS EUR 19.90 without KV billing, S EUR 91.89, M EUR 256.80 incl. TI gateway)
+      billing_note: All prices plus 19% VAT per vendor price list (Abo 2026); no one-time costs on XS/S; M
+        includes TI gateway, card terminal EUR 99 one-time.
+      source_url: https://cdn.prod.website-files.com/69946db183ff48c4a9fa0df6/6a4251dfe57f823bcb0f05a1_Elefant_Preisliste_Abo_2026_06_23%202.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: KBV-certified psychotherapy practice software (Praxissoftware Psychotherapie).
+    - product: PsyPrax
+      plan: Privatpraxislizenz to KV-Praxislizenz
+      price: 20
+      price_high: 55
+      currency: EUR
+      period: month
+      unit: per practice
+      billing_note: Incl. VAT; extra BSNR EUR 25/month, extra Behandler/LANR EUR 15/month, Ausbildungslizenz
+        EUR 4.75/month excluded from range; TI gateway separate (EUR 499 one-time plus EUR 179/month, EUR
+        229 with IT security). Price from comparison citing psyprax.de, vendor pricing page not opened, hence
+        unlabeled.
+      source_url: https://pabau.com/de/blog/psyprax-kosten/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: KBV-certified psychotherapy practice software.
+    - product: Epikur e-therapie
+      plan: PRIVAT to ONLINE
+      price: 19.5
+      price_high: 59.5
+      currency: EUR
+      period: month
+      unit: per practice (PRIVAT EUR 19.50, BASIS EUR 34.50, PLUS EUR 43.50, ONLINE EUR 59.50)
+      billing_note: Plus VAT; plus one-time licence from EUR 90 (PRIVAT/PLUS), EUR 100 (BASIS), EUR 280 (ONLINE,
+        sometimes promo EUR 0). Price from comparison citing epikur.de shop, vendor pricing page not opened,
+        hence unlabeled.
+      source_url: https://pabau.com/de/blog/epikur-kosten/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: KBV-certified psychotherapy practice software (Mac/Windows/Linux).
+    - product: SMARTY
+      plan: 'Psychological psychotherapy: Privatliquidation single-place to server licence (5 clients)'
+      price: 144
+      price_high: 899
+      currency: EUR
+      period: year
+      unit: per practice (single-place private billing EUR 144/year, with KV billing EUR 419/year; server
+        licences EUR 499-899/year)
+      billing_note: All prices plus VAT per vendor price list; one-time fees EUR 99 (private), EUR 199 (KV
+        single-place), EUR 499 (server).
+      source_url: https://smarty-online.de/wp-content/uploads/Preisliste_Psychotherapie_online.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: Psychotherapy practice software with optional KV billing.
+    - product: PsychoDat (ergosoft)
+      plan: eco to neo
+      price: 17.34
+      price_high: 38.0
+      currency: EUR
+      period: month
+      unit: per practice
+      billing_note: Incl. VAT (inkl. MwSt.), from-prices; lite tier for private practices also exists. Price
+        from vendor homepage, not a dedicated pricing page, hence unlabeled.
+      source_url: https://ergosoft.info/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: KBV-certified psychotherapy practice software.
     pain_signals:
     - text: 'Paraphrase: the Federal Chamber of Psychotherapists (BPtK) protested a planned cut to psychotherapy
         fees as undermining practices, and separately warned that new reporting duties for free appointments

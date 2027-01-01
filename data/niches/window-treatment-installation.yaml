@@ -542,6 +542,36 @@ regions:
     incumbent_software: Sander & Doll Vito RTS is niche software for roller-shutter, door and sun-protection
       technicians (Rollladen- und Sonnenschutztechniker) with dimension-based costing and catalogue import;
       Craftboxx is generic cross-trade scheduling software also marketed to this trade.
+    incumbent_pricing:
+    - product: Sander & Doll Vito RTS
+      plan: Auftragsabwicklungs- und Kundenkorrespondenzpaket to Finance package
+      price: 880
+      price_high: 2900
+      currency: EUR
+      period: one-time
+      unit: per licence/package (base package €880; Finance module package €2,900)
+      billing_note: Alternatively 36-month 0% leasing at €24.44/month (base) or €80.56/month (Finance). VAT
+        treatment not stated on the page opened; further modules extra.
+      source_url: https://sander-doll.com/produkte/vito-rts
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Niche software for roller-shutter, door and sun-protection technicians with dimension-based costing
+        and catalogue import. Prices are on the vendor product page, not a pricing page/price list, hence
+        unlabeled.
+    - product: Craftboxx
+      plan: Annual to monthly subscription
+      price: 15.99
+      price_high: 19.99
+      currency: EUR
+      period: month
+      unit: per user/licence
+      billing_note: €15.99/user/month on annual billing, €19.99 on monthly billing; 14-day free trial. VAT
+        treatment not stated on the page opened (third-party review says net).
+      source_url: https://www.craftboxx.de/anwendungen/montageplanung
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic cross-trade scheduling/time-recording/documentation software also marketed to this trade,
+        not window-treatment-specific. Prices are on a vendor feature page, not its pricing page, hence unlabeled.
     pain_signals:
     - text: Association survey reporting says most surveyed sun-protection firms faced rising purchase prices
         while only a smaller share could raise their own selling prices, squeezing margins.

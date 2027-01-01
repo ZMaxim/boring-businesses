@@ -582,6 +582,46 @@ regions:
       label: unlabeled
     incumbent_software: Vending telemetry/payment platforms used in Germany include Nayax (NayaxVend/MoMa),
       Televend telemetry and IVM Micrologistics; cashless payment is bundled with telemetry.
+    incumbent_pricing:
+    - product: Nayax (NayaxVend/Nayax Core, MoMa)
+      plan: Service package
+      price: 14
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per terminal/machine
+      billing_note: German distributor page (Nov 2026 terms) also lists €75 one-time onboarding and per-transaction
+        fees of 2.3-2.5% plus small fixed fees; VAT treatment of the monthly fee not stated there. Hardware
+        excluded.
+      source_url: https://www.automaten-zitzmann.com/blogs/hilfe/nayax-einrichten
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Cashless payment bundled with telemetry/management suite; figure is from a German distributor,
+        not Nayax's own pricing page, hence unlabeled.
+    - product: Televend
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://televend.com/fr/blog/points-cles-avant-paiement-sans-especes/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: vending telemetry/payment platform; vendor publishes no price list (its blog gives
+        only a hypothetical €9/device example). VAT basis not published.'
+    - product: IVM Micrologistics (SaveLog)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: http://www.ivm-micrologistics.com
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only: industrial-vending/micrologistics software bundled with dispensing hardware; no published
+        software prices found. VAT basis not published. Adjacent to snack/drink vending routes.'
     pain_signals:
     - text: At the Bundesverband der Deutschen Vending-Automatenwirtschaft (BDV) members' meeting on 20 November
         2026, reported 23 November 2026, BDV chair Dennis Reinhardt said rising energy, personnel and logistics
