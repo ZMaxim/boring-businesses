@@ -258,6 +258,88 @@ regions:
         provider $20/mo, eServices bundle +$165/mo
       note: 'Canada rate USD 137-164/mo per vendor fees page (US rate 149-199 not used); aggregator reading vendor pricing Dec 2026. Currency USD as stated for the Canada rate.'
 
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: 'Paraphrase: Statistics Canada''s Survey of Oral Health Care Providers found 82.3% of Canadian
+        dental offices reported staffing/HR challenges in 2023, including difficulty recruiting skilled
+        employees and hygienists, plus rising labour costs.'
+      urls:
+      - https://www.statcan.gc.ca/o1/en/plus/8449-do-canadas-dental-offices-need-filling-more-resources-depends-province
+    buyer:
+      role: business-owner
+      text: "Dental practice owner in Canada: GetApp Canada lists ABELDent for Canadian practices with CAD pricing and reporting for practice owners and managers, implying practice-level purchase by the owner."
+      source_url: https://www.getapp.ca/software/2026475/abeldent
+      label: estimate
+    regulation:
+      level: heavy
+      note: Provincial dental regulatory colleges license dentists and govern scope, records, advertising,
+        infection control and professional corporations; hygienists/assistants have separate provincial
+        regulation. Federal Canadian Dental Care Plan participation adds billing/administrative requirements,
+        alongside provincial health-privacy law.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: C$180 to C$350 dental exam and cleaning for adult (BossCE, 2026); treatment tickets vary widely
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no sourced recall visit frequency found'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no region-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: C$500,000 to C$1,100,000 for two to three surgery private dental clinic (BossCE, 2026); includes
+          fit-out, equipment, software and initial capital
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: estimate
+      working_capital:
+        text: C$60,000 to C$120,000 working capital for three to six months (BossCE, 2026); planning range
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: estimate
+      owner_earnings:
+        text: C$15,000 to C$30,000 monthly dentist owner draw or salary in cost guide (BossCE, 2026); not
+          profit, varies by production
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: estimate
+      sale_multiple:
+        text: 100% to 150% of annual revenue typical sale price for Canadian dental practices (DentalTax,
+          2026); revenue multiple, not earnings multiple
+        source_url: https://dentaltax.ca/buying-vs-starting-dental-practice-financial-comparison/
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: 'unknown: no region-specific seasonality evidence found in sources reviewed'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Launch marketing and local outreach budgeted in startup guide (BossCE, 2026); channel mix not
+          stated
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: unlabeled
+      contract_length:
+        text: Per-visit fee for exam and cleaning (BossCE, 2026); treatment plan terms not stated
+        source_url: https://bossce.com/clinic-builder/cost-to-open-a-clinic-in-canada/
+        label: unlabeled
+      churn:
+        text: 'unknown: no region-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Insurance claims take two to four weeks to pay in startup guide (Gondaliya CPA, 2026); patient
+          copay timing not stated
+        source_url: https://gondaliyacpa.ca/how-to-start-a-dental-clinic-in-canada/
+        label: unlabeled
+      collection_risk:
+        text: Receivables delay from insurance claims noted in working-capital guidance (Gondaliya CPA, 2026);
+          bad-debt rate not quantified
+        source_url: https://gondaliyacpa.ca/how-to-start-a-dental-clinic-in-canada/
+        label: unlabeled
   BR:
     operators:
       count: 103726

@@ -197,6 +197,89 @@ regions:
         minimum not published on pricing page
       note: 'Aggregator reading vendor pricing Nov 15, 2026: One from $2.50, Connect $4.00, Multiply $5.00 per unit/mo billed yearly. Currency USD in vendor pricing page structured price data (''Price: 2.50 USD''); visible text prints bare $, no CAD pricing found.'
 
+    pain_signals:
+    - flags:
+      - paraphrase
+      - no-operator-complaint
+      text: The BC Law Institute's Manufactured Homes Project (initiated after a January 2026 call, page live
+        in 2026) states BC park owners face rising costs to maintain and update aging infrastructure with
+        limited means to recover expenses, and little control over homes needing removal for work or because
+        neglected/abandoned (paraphrased).
+      urls:
+      - https://www.bcli.org/manufactured-homes-project/
+    buyer:
+      role: unknown
+      text: "unknown: no Canada source naming the software buyer was found in the sources checked"
+      source_url: null
+      label: unknown
+    regulation:
+      level: heavy
+      note: 'Provincial tenancy regimes: BC Manufactured Home Park Tenancy Act caps pad-rent increases
+        (annual limit plus proportional levies/utilities, 3 months'' notice) and Ontario Residential Tenancies
+        Act covers mobile-home/land-lease sites with rent-increase, maintenance, termination and tribunal
+        rules; municipal zoning also restricts new/expanded parks'
+    recurring_revenue: 'yes'
+    software_saturation: few
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: CAD 432-700 per month home-site lot rent including listed services at a Kamloops, BC park (MHBO
+          park listing, accessed 2026); single park, rents vary by region
+        source_url: https://www.mhbo.com/mobile-home-park/46813-cherry-creek-estates-4796-trans-canada-hwy-west-kamloops-bc-v0k-2j0
+        label: unlabeled
+      purchase_frequency:
+        text: Monthly lot rent for the home site (MHBO park listing, accessed 2026); recurring monthly charge
+        source_url: https://www.mhbo.com/mobile-home-park/46813-cherry-creek-estates-4796-trans-canada-hwy-west-kamloops-bc-v0k-2j0
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: CAD 3,300,000 asking price for a 31-pad manufactured-home park in Peachland, BC (LoopNet Canada
+          listing, 2026); acquisition price, not development cost
+        source_url: https://www.loopnet.ca/Listing/Edgewater-Pines-Mobile-Home-Park/42961769/
+        label: unlabeled
+      working_capital:
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no Canada-specific sourced figure found for this metric'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced seasonality evidence found for this region and niche'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: Home listings in parks with buyer approval by park management (Zolo listing, 2026); resale channel
+          example
+        source_url: https://www.zolo.ca/maple-creek-real-estate/31-cypress-mobile-home-park
+        label: unlabeled
+      contract_length:
+        text: Month-to-month tenancies for all tenants at a 30-pad Surrey, BC park (LoopNet Canada listing,
+          2026); park-owned homes in that example
+        source_url: https://www.loopnet.ca/Listing/12662-112A-Ave-Surrey-BC/39931718/
+        label: unlabeled
+      churn:
+        text: 'unknown: no region-specific sourced evidence found for this metric'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Monthly lot rent, in the cited park including water, sewer and garbage collection (Zolo Calgary
+          listing, 2026); inclusions vary by park
+        source_url: https://www.zolo.ca/calgary-real-estate/6220-17-avenue-south-east/5
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no region-specific sourced evidence found for this metric'
+        source_url: null
+        label: unknown
   BR:
     operators:
       count: null

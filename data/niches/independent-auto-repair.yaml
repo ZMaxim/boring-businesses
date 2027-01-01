@@ -265,6 +265,83 @@ regions:
       billing_note: One Free plan, $0/mo, no setup fees; no paid plan published
       note: 'Vendor site: one free plan, no limits stated, $0/mo; structured data shows 0 USD. No paid plan published.'
 
+    pain_signals:
+    - flags:
+      - paraphrase
+      text: AIA Canada told a House of Commons finance committee in June 2026 that automakers control
+        diagnostic/repair data access for independent shops and cited about 6,800 automotive technician
+        vacancies across Canada; association testimony paraphrased
+      urls:
+      - http://openparliament.ca/committees/finance/45-1/43/daniel-gleeson-1/
+    buyer:
+      role: business-owner
+      text: "Independent auto repair shop owner in Canada: MechanicZen compares eight systems for Canadian independent shops with CAD pricing from vendors such as Protractor and AutoLeap, GST/HST/PST invoicing and Canadian parts suppliers."
+      source_url: https://www.mechaniczen.com/en/best-auto-repair-shop-software-canada/
+      label: estimate
+    regulation:
+      level: moderate
+      note: Provincial consumer-protection estimate/authorization and invoicing rules, technician apprenticeship/Red
+        Seal trade system, workplace safety/environmental rules; no clear national automotive right-to-repair
+        framework identified in AIA testimony
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: Routine repair visit CAD 150-600 for a typical mid-range vehicle, with shop labour CAD 85-150
+          per hour across Canada
+        source_url: https://onthemovecanada.com/living/banking/how-much-should-my-car-repair-cost/
+        label: estimate
+      purchase_frequency:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      gross_margin:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: Midas franchise investment in Canada CAD 250,000-500,000
+        source_url: https://franchise-opportunities.ca/franchise-news/midas-franchise-cost-in-canada/
+        label: estimate
+      working_capital:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no reliable region-specific seasonality source found'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: CAA Approved Auto Repair Services listings and peer-recommended independent mechanics
+        source_url: https://onthemovecanada.com/living/banking/how-much-should-my-car-repair-cost/
+        label: unlabeled
+      contract_length:
+        text: Per repair visit under a written estimate
+        source_url: https://onthemovecanada.com/living/banking/how-much-should-my-car-repair-cost/
+        label: unlabeled
+      churn:
+        text: 'unknown: no reliable region-specific source found for this metric'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: Written estimate caps final bill at ten percent above estimate in Ontario, with parts and labour
+          warranty
+        source_url: https://onthemovecanada.com/living/banking/how-much-should-my-car-repair-cost/
+        label: unlabeled
+      collection_risk:
+        text: 'unknown: no reliable Canada-specific collection risk source found for independent auto repair'
+        source_url: null
+        label: unknown
   BR:
     operators:
       count: 118000
