@@ -719,6 +719,69 @@ regions:
       label: verified
     incumbent_software: ウィーメックス Pharnes (Wemex), EMシステムズ ReceptyNEXT/MAPs for PHARMACY, ユニケ P-CUBE n, ネグジット総研
       調剤くん and other Japanese dispensing receipt-computer/electronic medication-history systems
+    incumbent_pricing:
+    - product: Pharnes (ウィーメックス PharnesV-MX)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://2ndlabo.com/article/417/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator lists initial and monthly fees as inquiry-only; no published price used.
+    - product: MAPs for PHARMACY (EMシステムズ)
+      plan: Basic (1 connection)
+      price: 20000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per connection
+      billing_note: Monthly; additional connection +5,000 JPY/month; initial licence 0 per aggregator; tax
+        treatment not stated No plan name in source; basic monthly fee.
+      source_url: https://2ndlabo.com/article/417/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator comparison opened; vendor pricing page not opened, so unlabeled. From-price, price_high
+        null.
+    - product: Recepty NEXT (EMシステムズ)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://2ndlabo.com/article/417/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator lists initial and monthly fees as inquiry-only.
+    - product: P-CUBE n (ユニケ)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://2ndlabo.com/article/417/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator lists initial and monthly fees as inquiry-only.
+    - product: 調剤くん (ネグジット総研)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://2ndlabo.com/article/417/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator lists initial and monthly fees as inquiry-only.
     pain_signals:
     - flags:
       - paraphrase

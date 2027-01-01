@@ -674,6 +674,33 @@ regions:
       label: unlabeled
     incumbent_software: よぶぞー (Yobuzo care-taxi booking/matching app), カイタク (Kaitaku care/welfare-taxi booking,
       sales and records app)
+    incumbent_pricing:
+    - product: よぶぞー
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per care-taxi operator/driver
+      billing_note: No published operator/driver software subscription price found in sources opened
+      source_url: https://itforce.co.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: Care-taxi booking/matching platform; matching/marketplace economics and ride fares excluded.
+    - product: カイタク
+      plan: Personal to Max (standard subscription)
+      price: 3980
+      price_high: 9980
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Personal ¥3,980/month (¥39,800/year), Team ¥6,980/month (¥69,800/year), Max ¥9,980/month
+        (¥99,800/year); first month free; discounted in-app-purchase variants also listed with unstated eligibility
+      source_url: https://apps.apple.com/jp/app/%E3%82%AB%E3%82%A4%E3%82%BF%E3%82%AF-%E4%BB%8B%E8%AD%B7%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC%E6%A5%AD%E5%8B%99%E7%AE%A1%E7%90%86/id6778282738?l=en-US
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Price from App Store listing, not vendor pricing page, so unlabeled. Standard range used; discounted
+        IAP variants noted.
     pain_signals:
     - flags:
       - paraphrase

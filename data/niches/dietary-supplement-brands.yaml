@@ -668,6 +668,33 @@ regions:
       source_url: https://www.jhnfa.org/r-39.pdf
       label: unknown
     incumbent_software: "QMSmart, MP-Connect for Pharma"
+    incumbent_pricing:
+    - product: QMSmart
+      plan: eQMS (from)
+      price: 100000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly from; tax treatment not stated in source; vendor site says initial 0 and price
+        by size/users via materials
+      source_url: https://www.mapion.co.jp/news/release/000000074.000113536-all/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor press-release syndication stating 月10万円～; vendor site opened but no figure there, so not
+        verified. Medical-device/pharma QMS, adjacent to supplement GMP.
+    - product: MP-Connect for Pharma
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per plant
+      billing_note: Quote-only; contact form, no price published
+      source_url: https://www.panasonic.com/jp/company/ppe/products/mp-connect-for-pharma.html
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor product page opened: GMP MES, no pricing figures.'
     pain_signals:
     - flags:
       - paraphrase

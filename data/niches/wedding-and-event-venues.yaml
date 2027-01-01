@@ -752,6 +752,70 @@ regions:
       source_url: https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/shouryokukatoushi/04-2.pdf
       label: unlabeled
     incumbent_software: "Phorbs, PreSol Bridal, SIRCLE, BVCloud, Maries"
+    incumbent_pricing:
+    - product: Phorbs
+      plan: Entry to Standard
+      price: 36000
+      price_high: 120000
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-excluded; Entry ¥36,000 (¥39,600 incl.), Light ¥84,000 (¥92,400 incl.), Standard ¥120,000
+        (¥132,000 incl.); initial fee extra, amount on enquiry; PhorbsBI and couple site options extra
+      source_url: https://analysys.co.jp/price
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: three monthly tiers ¥36,000-¥120,000 tax-excluded. Entry lacks ordering/invoicing;
+        online ordering only on Standard. Billing unit (per venue/users) not stated on pricing page.'
+    - product: PreSol Bridal
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://presol.co.jp/solution/bridal.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page opened publishes no price; comparison aggregator lists enquiry-only, so quote-only.
+    - product: SIRCLE
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.tricepied.co.jp/service/sircle
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page opened publishes no price; comparison aggregator lists enquiry-only, so quote-only.
+    - product: BVCloud
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.atlantis21.co.jp/bv
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor BV-series page opened publishes no price; comparison aggregator lists enquiry-only, so
+        quote-only.
+    - product: Maries
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.canon-its.co.jp/solution/industry/hotel/maries
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page opened publishes no price; comparison aggregator lists enquiry-only, so quote-only.
     pain_signals:
     - flags:
       - paraphrase

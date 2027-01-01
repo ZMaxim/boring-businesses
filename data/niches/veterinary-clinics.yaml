@@ -768,6 +768,95 @@ regions:
     incumbent_software: 'Japanese veterinary electronic medical record systems (動物病院向け電子カルテ): A''alda Vet360,
       iWan Cloud/Desktop, アニレセクラウド, Vetty, ミニイク and Ahmics, with pet-insurance claim (レセプト) and laboratory
       links.'
+    incumbent_pricing:
+    - product: A'alda Vet360
+      plan: Monthly plans (5 tiers, from)
+      price: 12000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per facility
+      billing_note: From-price; tax treatment not stated on pricing page; initial implementation support from
+        ¥350,000; 20GB included, then ¥600/month per extra 20GB; 1-year contract
+      source_url: https://aaldavet360.com/plans/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: monthly plans from ¥12,000, initial from ¥350,000 (aggregator''s
+        ¥250,000 initial is superseded). Caveat: cheapest Minimum/Minimum AI plans lack chart (カルテ) function;
+        chart included from Basic up, whose individual price is not published.'
+    - product: iWan Cloud
+      plan: From
+      price: 8000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per user
+      billing_note: From-price, tax-excluded (¥8,800 incl.); initial fee ¥0; 1 user = up to 2 simultaneous
+        terminals, counted by vets or terminals/2 whichever higher; per-user rate falls with users; lab-device
+        link option extra Per-user rate falls as users increase; ¥8,000 is top per-user rate.
+      source_url: https://i-wan.jp/cloud/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing section opened: iWan Cloud from ¥8,000/user/month tax-excluded, initial ¥0. Desktop
+        variant listed on same page at ¥6,050~/month tax-included plus separate FileMaker licence (hardware/licence
+        excluded); one entry per product, Cloud recorded.'
+    - product: アニレセクラウド
+      plan: Basic customer-management system (from)
+      price: 4290
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per clinic (by registered patient count)
+      billing_note: From-price, tax-included; initial and data-migration fees ¥0 (migration scope limited);
+        electronic-chart option from +¥1,100/month tax-included (combined from ¥5,390); lab links ¥3,850/month
+        each
+      source_url: https://www.anirece.com/price/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: basic system from ¥4,290/month tax-included, priced by registered
+        patient count reassessed annually; chart is a paid add-on from ¥1,100/month despite feature pages
+        calling it standard — confirm contracted scope.'
+    - product: Vetty
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://vetty.clinic/about
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page and comparison aggregator opened; neither publishes a price, so quote-only.
+        Unrelated overseas 'Vety/Vetty' products not used.
+    - product: ミニイク
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only; initial fee basically free (migration extra)
+      source_url: https://www.miniique.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor site/FAQ opened: monthly basic fee with options (online booking, lab links) varying by
+        configuration, estimate on enquiry; initial fee basically free, migration from other systems extra.
+        No monthly figure published.'
+    - product: Ahmics
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://lp.ahmics.com/kalte
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor LP opened: price by terminals/configuration/options/migration, estimate required. Vendor
+        example of ~¥7,300/terminal/month tax-excluded amortised over 5 years for 4 terminals (excl. options/migration)
+        is not a published subscription price, so recorded unknown; old 2019 licence campaign prices not used.'
     pain_signals:
     - text: 'Paraphrase: Japanese veterinary association commentary describes maldistribution of veterinarians
         by field and region, and the new national qualification for veterinary nurses (愛玩動物看護師) enabling

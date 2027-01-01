@@ -744,6 +744,84 @@ regions:
       label: unknown
     incumbent_software: i-Rent Plus, レンタル百貨, レンタル・マネージャー・クラウド, KAREN-CORE, アラジンオフィス, ZAIKA and similar rental
       systems tracking machine history, utilisation, repair, inspection deadlines, delivery/return and billing
+    incumbent_pricing:
+    - product: i-Rent Plus
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://lline-group.co.jp/magazine/rental-management-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price; enquiry-only per comparison source.
+    - product: レンタル百貨
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://lline-group.co.jp/magazine/rental-management-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price; enquiry-only per comparison source.
+    - product: レンタル・マネージャー・クラウド
+      plan: Standard package (1-2 licences)
+      price: 72000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax excluded. Additional licence 10,000 JPY/month each; setup/training from 400,000 JPY
+        and support 400,000 JPY/year extra per source. Tax-excluded stated for package/licence/support, not
+        setup/training.
+      source_url: https://www.ripla.co.jp/blog/system/rental-item-management-cost/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Secondary/blog source opened citing vendor pricing; vendor pricing page itself not opened, so
+        unlabeled.
+    - product: KAREN-CORE
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://karen-core.com/faq/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor FAQ: initial cost varies by customisation, running cost by functions/users; quote-only.
+        Old (2012-2016) published prices not used.'
+    - product: アラジンオフィス
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://catalog.monex.co.jp/article/?p=49159
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic sales/inventory package used by rental operators. Initial/monthly fees not published,
+        individual estimate per comparison source.
+    - product: ZAIKA
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://za-ika.com/terms/
+      label: unknown
+      checked: '2027-01-01'
+      note: Plans exist (trial/small/QR/RFID) but no published price found; enquiry-only per comparison source.
     pain_signals:
     - flags:
       - paraphrase

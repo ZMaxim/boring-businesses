@@ -754,6 +754,32 @@ regions:
       label: unlabeled
     incumbent_software: デリカート (Deli-Cart order system for bento/catering), Formia 仕出し・ケータリング台帳 (order, dispatch
       and hygiene-record app)
+    incumbent_pricing:
+    - product: デリカート (Deli-Cart)
+      plan: Light–Premium
+      price: 7900
+      price_high: 9900
+      currency: JPY
+      period: month
+      unit: per account/site
+      billing_note: Tax-excluded; initial fee ¥59,000–¥99,000; no order commission
+      source_url: https://deli-cart.net/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page read: Light ¥7,900, Standard ¥8,900, Premium ¥9,900/mo tax excl.'
+    - product: Formia 仕出し・ケータリング台帳
+      plan: Basic–Pro
+      price: 9800
+      price_high: 49800
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-excluded cloud monthly fee
+      source_url: https://kobesoft.co.jp/products/formia/catalog/catering/start/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page read: Basic ¥9,800 (up to 5 users), Standard ¥19,800, Pro ¥49,800/mo tax excl. for
+        the catering order/dispatch/hygiene-record app on Formia.'
     pain_signals:
     - flags:
       - paraphrase

@@ -719,6 +719,34 @@ regions:
     incumbent_software: Uni蔵, COOL! Manager, ロジザードZERO, AWMS, ci.Himalayas/R2, 蔵スター and similar warehouse-management
       systems with multi-owner inventory, storage/handling fee calculation, temperature-zone and lot/expiry
       management
+    incumbent_pricing:
+    - product: ロジザードZERO (Logizard ZERO)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per warehouse
+      billing_note: Quote-only; initial licence/support plus monthly usage/support, amounts via price-list
+        request
+      source_url: https://www.logizard-zero.com/services/usage-fee/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor pricing page opened: structure only, no figures. Aggregator figures conflicted and were
+        not used. Generic WMS also used in cold storage.'
+    - product: COOL!Manager
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per warehouse
+      billing_note: Quote-only; estimate after hearing/demo
+      source_url: https://www.d-info.co.jp/coolmanager
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor page opened: cold-storage consignment/storage-fee system, no price figures, estimate step
+        in flow.'
     pain_signals:
     - flags:
       - paraphrase

@@ -779,6 +779,23 @@ regions:
       source_url: https://www.ssf.or.jp/knowledge/sport_topics/20221012.html
       label: unknown
     incumbent_software: "Shifton Field Service"
+    incumbent_pricing:
+    - product: Shifton Field Service
+      plan: Tasks base module to Tasks + 4 paid modules
+      price: 5
+      price_high: 25
+      currency: USD
+      period: month
+      unit: per employee
+      billing_note: USD as published, no JPY price published and no conversion; Tasks free up to 2 employees
+        (excluded), then $5/employee/month; each of 4 modules (work location control, inventory, invoicing,
+        customer portal) $5/employee/month, so $25 with all modules; annual billing 20% off
+      source_url: https://shifton.com/service/ja/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor Japanese page opened prices modules at US$5/employee/month (annual billing 20% off); USD
+        as published recorded, no JPY price published and no conversion, consistent with pest-control/towing
+        entries. Free Tasks plan for up to 2 employees excluded.
     pain_signals:
     - flags:
       - paraphrase

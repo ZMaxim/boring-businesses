@@ -671,6 +671,48 @@ regions:
       source_url: https://www.mlit.go.jp/jidosha/content/001760211.pdf
       label: unknown
     incumbent_software: Loogia; ハコベル配車管理; MOVO Vista (dispatch/order matching)
+    incumbent_pricing:
+    - product: Loogia
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only/conflicting aggregator figures; no vendor list price
+      source_url: https://www.shopowner-support.net/attracting_customers/shipping_car/transport/delivery-management-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Aggregator/comparison page opened lists Loogia initial ¥150,000 and monthly from ¥200,000 (tax
+        excl.); vendor pricing page not opened, so unlabeled. Starting price only, upper bound not published.
+        Audit: demoted to unknown — aggregator figures conflict widely across batches (drayage/couriers recorded
+        unknown); ¥200,000/mo from-price not used.'
+    - product: ハコベル配車管理 (Hacobell)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.shopowner-support.net/attracting_customers/shipping_car/transport/delivery-management-system/
+      label: unknown
+      checked: '2027-01-01'
+      note: Comparison page opened lists Hacobell logistics DX / dispatch management as estimate-only (要見積り);
+        no published price, quote-only.
+    - product: MOVO Vista
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://hacobu.jp/blog/archives/9125
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page opened describes dispatch order/management service and directs to materials/consultation
+        for pricing structure; no published figure found, quote-only.
     pain_signals:
     - flags:
       - paraphrase

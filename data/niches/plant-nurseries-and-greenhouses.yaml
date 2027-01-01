@@ -672,6 +672,75 @@ regions:
       source_url: https://www.rinya.maff.go.jp/j/kanbatu/syubyou/attach/pdf/syubyou-72.pdf
       label: unknown
     incumbent_software: "みどりクラウド, Arsproutクラウド, エアロビート, ハウスナビ・アドバンス, プロファインダークラウド"
+    incumbent_pricing:
+    - product: みどりクラウド
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://midori-cloud.net/user/static/manual/form/midoricloud_form_restart_202309.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Pre-PR audit 2027-01-01: only price source is the vendor service-restart form Ver.202309-19 (Standard
+        ¥2,280/mo tax excl. per みどりボックス, 2nd box ¥1,980); no current vendor pricing page confirms it and the
+        service is still operating, so the dated figure was removed and the entry demoted to unknown.'
+    - product: Arsproutクラウド
+      plan: Cloud usage (from)
+      price: 550
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: From-price; communications from ¥550/month and initial/hardware costs excluded; tax treatment
+        not stated
+      source_url: https://smartagri-navi.pref.saitama.lg.jp/agri-vendor/4046/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Prefectural smart-agriculture directory opened (aggregator): cloud usage ¥550/month~, communications
+        ¥550/month~, annual maintenance ¥15,000, initial ¥150,000; costs vary by specification.'
+    - product: エアロビート
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published software price found
+      source_url: https://www.pref.hokkaido.lg.jp/ns/nsk/190128.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Directory opened lists only hardware-set price ¥2,250,000~ tax-included (units/sensors/management
+        PC), excluded as hardware; no separate software/cloud price published.
+    - product: ハウスナビ・アドバンス
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published software price found
+      source_url: https://www.pref.hokkaido.lg.jp/ns/nsk/190128.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Directory opened lists integrated control panel at ¥1,585,100 tax-included, excluded as hardware;
+        companion アイファームクラウド price not published in sources found.
+    - product: プロファインダークラウド
+      plan: Cloud (from)
+      price: 2750
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: From-price; measuring device and communications box hardware excluded; tax treatment not
+        stated in directory
+      source_url: https://www.pref.hokkaido.lg.jp/ns/nsk/190128.html
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Prefectural directory (2024-05 list) opened: cloud ¥2,750~/month, device ¥272,800/unit and communications
+        box ¥108,900/unit excluded as hardware.'
     pain_signals:
     - text: 'No operator complaint found; adjacent (greenhouse/facility-horticulture growers of flowers such as chrysanthemums
         and tomatoes, not plant nurseries specifically): JA Aichi Minami submitted an emergency request to Tahara City on 15

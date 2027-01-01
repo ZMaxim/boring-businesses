@@ -755,6 +755,78 @@ regions:
       source_url: https://www.mhlw.go.jp/toukei/saikin/hw/eisei/24/dl/kekka3.pdf
       label: verified
     incumbent_software: "Reserve.M, リピッテ, Square予約, RESERVA, リザービア"
+    incumbent_pricing:
+    - product: Reserve.M
+      plan: Standard–Business
+      price: 1980
+      price_high: 5980
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax included, web payment; Standard ¥1,980, Premium ¥3,980, Business ¥5,980/month; initial
+        fee ¥0; free Starter plan excluded.
+      source_url: https://lp.reserve-m.com/guide/hair-salon-reservation-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor guide page opened 2027-01-01 confirms Standard ¥1,980, Premium ¥3,980, Business ¥5,980/mo
+        tax included (web payment; figures checked 2026-12-22 on the page). Source is a vendor comparison
+        guide, not a pricing page, so unlabeled. App-store billing differs; free Starter plan excluded.
+    - product: リピッテ (リピッテBEAUTY)
+      plan: personal–store (2+ staff)
+      price: 1980
+      price_high: 7980
+      currency: JPY
+      period: month
+      unit: per salon
+      billing_note: 'Tax excluded; personal ¥1,980/month, store ¥7,980/month; initial fee ¥9,800 tax excluded;
+        options and LINE official-account costs extra. Initial-fee campaign: half for store use, free for
+        personal use via SNS share; list ¥9,800.'
+      source_url: https://repittebeauty.cnctor.jp/index.html
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor page opened. Personal plan allows one simultaneous booking; store plan for 2+ staff.
+    - product: Square予約
+      plan: Plus–Premium
+      price: 3000
+      price_high: 8000
+      currency: JPY
+      period: month
+      unit: per location
+      billing_note: Plus ¥3,000/month and Premium ¥8,000/month per location; tax treatment not stated; free
+        plan (1 location) excluded; payment/transaction fees excluded.
+      source_url: https://squareup.com/jp/ja/appointments
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor page read (canonicalised in audit from nail-salons batch). Payment-processing/transaction
+        fees excluded.
+    - product: RESERVA
+      plan: Blue–Suite (annual billing)
+      price: 3850
+      price_high: 46200
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax included annual-billing monthly equivalents Blue ¥3,850–Suite ¥46,200/month; monthly
+        billing ¥5,500–¥63,800/month; initial/support ¥0; free plan excluded; options and 4.9% online card
+        fee excluded. Higher-than-Suite plans by inquiry; ¥46,200 is Blue-Suite range top, not product ceiling.
+      source_url: https://biz.reserva.be/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page opened.
+    - product: リザービア
+      plan: 1–4 staff to unlimited staff
+      price: 15000
+      price_high: 21000
+      currency: JPY
+      period: month
+      unit: per store by staff count
+      billing_note: Tax excluded; 1–4 staff ¥15,000, 5–9 ¥18,000, unlimited ¥21,000/month; initial fee ¥100,000
+        tax excluded; options extra.
+      source_url: https://next-sfa.jp/journal/reservation-system/reservation-system-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator source opened. Vendor homepage opened carried no pricing table and no vendor pricing
+        page with these figures was found.
     pain_signals:
     - flags:
       - paraphrase

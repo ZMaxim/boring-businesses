@@ -753,6 +753,49 @@ regions:
       source_url: https://www.enecho.meti.go.jp/category/resources_and_fuel/distribution/hinnkakuhou/250730.html
       label: unknown
     incumbent_software: "DetailDesk, ポチコ, RESERVA"
+    incumbent_pricing:
+    - product: DetailDesk
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.detaildesk.io/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'No Japan/JPY pricing evidenced: the identifiable vendor page is US mobile-detailer software priced
+        in USD, and several unrelated same-name products exist. USD price not recorded as it is not published
+        for Japan; identity/JP price unknown.'
+    - product: ポチコ
+      plan: Single plan
+      price: 3300
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-included (¥3,000 tax-excluded); no initial fee
+      source_url: https://pochico.app/industries/%E8%BB%8A%E6%A4%9C%E3%83%BB%E8%BB%8A%E4%B8%A1%E7%82%B9%E6%A4%9C/%E6%B4%97%E8%BB%8A
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor car-wash page read: all features ¥3,300/mo tax incl., no initial/additional fees. Generic
+        LINE reservation software used for car washes.'
+    - product: RESERVA
+      plan: Blue–Suite (annual billing)
+      price: 3850
+      price_high: 46200
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-included; annual-billing monthly equivalent; monthly billing ¥5,500–¥63,800/mo; initial/support
+        ¥0 Higher-than-Suite plans by inquiry; ¥46,200 is Blue-Suite range top, not product ceiling.
+      source_url: https://biz.reserva.be/price/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing page read: Blue ¥3,850, Silver ¥6,600, Gold ¥13,200, Enterprise ¥23,100, Suite
+        ¥46,200 per month on annual billing (tax incl.). Free plan (¥0, 50 bookings/mo) excluded from range.
+        Generic reservation software.'
     pain_signals:
     - flags:
       - paraphrase

@@ -794,6 +794,72 @@ regions:
       label: unlabeled
     incumbent_software: スマレジ (SMAREGI), ユビレジ (Ubiregi), Airレジ (AirREGI) and other Japanese tablet POS, plus
       reservation systems such as 食べログノート and レストランボード
+    incumbent_pricing:
+    - product: スマレジ (SMAREGI)
+      plan: Premium–Food/Retail Business
+      price: 5500
+      price_high: 15400
+      currency: JPY
+      period: month
+      unit: per store
+      billing_note: Monthly, tax included; Premium 5,500, Premium Plus 8,800, Food/Retail 15,400; free Standard
+        excluded; Food+Retail combined 22,000 not in range
+      source_url: https://smaregi.jp/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page opened and read.
+    - product: ユビレジ (Ubiregi)
+      plan: Premium
+      price: 6900
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly from, tax excluded; annual billing 5% off; options extra
+      source_url: https://bizresearch.net/compare/cashless/posregi
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator citing official site opened; vendor pricing page not opened. From-price, price_high
+        null.
+    - product: Airレジ オーダー (AirREGI Order)
+      plan: Handy+Kitchen Monitor – Mobile Order in-store+Kitchen Monitor
+      price: 13200
+      price_high: 17600
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: 'Monthly, tax included; core AirREGI POS is free and excluded; takeout version free with
+        transaction fees excluded Promo disclosed: mobile-order fee ¥0 for 1 year for new signups (limited),
+        free equipment set; kitchen-printer initial ¥110,000 tax incl.'
+      source_url: https://bizresearch.net/compare/cashless/mobile-order
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator citing official pricing opened; vendor page not opened.
+    - product: 食べログノート
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Free base; transaction fees excluded.
+      source_url: https://biz.orioncode.jp/restaurant-reservation-cost/
+      label: unknown
+      checked: '2027-01-01'
+      note: Reservation ledger free; per-guest Tabelog fees are transaction/marketplace charges and excluded,
+        so no priced software entry.
+    - product: レストランボード
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Free base; paid options unpublished.
+      source_url: https://biz.orioncode.jp/restaurant-reservation-cost/
+      label: unknown
+      checked: '2027-01-01'
+      note: Basic ledger 0 JPY; paid option prices not confirmed on official page per aggregator, free excluded.
     pain_signals:
     - flags:
       - paraphrase

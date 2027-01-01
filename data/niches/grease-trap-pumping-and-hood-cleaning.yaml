@@ -676,6 +676,21 @@ regions:
       source_url: https://serenolink.jp/building-cleaning-insight-whitepaper-2026/
       label: unknown
     incumbent_software: "衛生設備清掃レポート"
+    incumbent_pricing:
+    - product: 衛生設備清掃レポート
+      plan: Pro
+      price: 1000
+      price_high: null
+      currency: JPY
+      period: one-time
+      unit: per purchase
+      billing_note: One-time purchase; no subscription; free basic version excluded
+      source_url: https://play.google.com/store/apps/details?id=com.kozawamoeki.eisei_setsubi_report
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'App-store listing opened: grease-trap/water-tank/drain cleaning report app, Pro ¥1,000 one-time,
+        free basic (up to 3 projects, watermark) excluded. Store listing is not vendor''s own pricing page,
+        so unlabeled.'
     pain_signals:
     - text: Restaurant customers struggle to compare grease-trap cleaners because prices, sludge-disposal
         conditions, work scope and service areas differ by operator and are often quote-only.

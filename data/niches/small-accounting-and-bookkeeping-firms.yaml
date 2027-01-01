@@ -838,6 +838,91 @@ regions:
       label: unlabeled
     incumbent_software: TKC, 弥生 (Yayoi), freee, マネーフォワード (Money Forward), JDL, ミロク情報サービス (MJS) and ICS accounting/tax
       systems, with adviser client-management consoles such as TKC OMS and freee顧問先管理
+    incumbent_pricing:
+    - product: freee会計
+      plan: Corporate Starter
+      price: 5480
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per company
+      billing_note: 'Plus usage-based charges; initial/cancellation fees stated as free; tax treatment not
+        stated in extracted table Audit correction: prices tax-excluded; ¥5,480 is annual-billing monthly
+        equivalent (¥65,760/year) + usage.'
+      source_url: https://www.freee.co.jp/accounting/small-medium/fr-i9q2mr8n/
+      label: verified
+      checked: '2027-01-01'
+      note: Client/corporate accounting plan, not adviser-console (freee顧問先管理) pricing; other corporate tiers
+        not extracted from vendor page, so no range claimed.
+    - product: マネーフォワード クラウド会計 (Money Forward)
+      plan: ひとり法人 / スモールビジネス / ビジネス (annual billing, monthly equivalent)
+      price: 2480
+      price_high: 6480
+      currency: JPY
+      period: month
+      unit: per company
+      billing_note: Tax excluded; annual equivalents 2480/4480/6480, monthly billing 3980/5980/7980; scheduled
+        rise from 2027-06-01 to annual equivalents 2980/5380/6980 and monthly 3980/6980/8980
+      source_url: https://biz.moneyforward.com/mfc-partner/wp-content/uploads/Notice-of-Price-Revision_202609.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor price-revision PDF (not a pricing page, hence unlabeled); current pre-revision prices as
+        of checked date. Same corporate plan set as the tax-preparation entry (ひとり法人/スモールビジネス/ビジネス), shown
+        here as monthly equivalents of annual billing; the tax entry shows the annual totals. Client/corporate
+        plans, not adviser-console pricing.
+    - product: 弥生会計 Next (Yayoi)
+      plan: エントリー / ベーシック / ベーシックプラス (annual contract)
+      price: 34800
+      price_high: 84000
+      currency: JPY
+      period: year
+      unit: per company
+      billing_note: Tax excluded; annual 34800/50400/84000 (monthly equivalents 2900/4200/7000); monthly contract
+        3480/5040/8400 per month; initial fee free; 3 accounting/billing users included, extra users 300/month
+        each
+      source_url: https://www.yayoi-kk.co.jp/kaikei/kaikei-next/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page; free trial excluded from range. Client/corporate plans.
+    - product: TKC (FXクラウドシリーズ / OMS)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://note.com/itobackoffice/n/nc8df120491eb
+      label: unknown
+      checked: '2027-01-01'
+      note: Price not published; used through TKC member accounting firms. TKC OMS adviser console pricing
+        likewise not published.
+    - product: ミロク情報サービス かんたんクラウド会計 (MJS)
+      plan: Basic / Plus (annual)
+      price: 21600
+      price_high: 30000
+      currency: JPY
+      period: year
+      unit: per company
+      billing_note: Tax excluded; annual 21600/30000, monthly 2160/3000; prices revised 2026-04-01; 3 accounts
+        included, extra account 240/month; phone support option 360/month
+      source_url: https://toremaga.com/services/kantan-cloud-kaikei/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator summary of MJS small-business cloud accounting; firm-side ACELINK NX-Pro pricing not
+        published.
+    - product: JDL IBEX会計net
+      plan: Basic (starting price)
+      price: 2480
+      price_high: null
+      currency: JPY
+      period: month
+      unit: flat rate
+      billing_note: Aggregator starting price; tax treatment not stated
+      source_url: https://www.capterra.com/p/10003616/JDL-IBEX-accounting-net/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator only; no vendor pricing page read. ICS omitted due to cap of 6 entries for this slug.
     pain_signals:
     - flags:
       - paraphrase

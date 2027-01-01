@@ -679,6 +679,36 @@ regions:
     incumbent_software: 'For the closest form, judicial-scrivener offices: サムポローニアライトCloud, kintone-based
       case management and registration-application software; no loan-signing-agent software exists because
       the occupation does not.'
+    incumbent_pricing:
+    - product: サムポローニアライトCloud
+      plan: Basic
+      price: 9800
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per ID/user
+      billing_note: Tax excluded; price may differ depending on usage ¥9,800/ID price for new users/newly
+        opening offices only.
+      source_url: https://www.mapion.co.jp/news/release/000000030.000040495-all/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Proxy category: Japan has no US-style loan-signing-agent occupation; this is judicial-scrivener
+        software. Price from syndicated vendor press release, not vendor pricing page, so unlabeled.'
+    - product: kintone
+      plan: Light to Wide
+      price: 1000
+      price_high: 3000
+      currency: JPY
+      period: month
+      unit: per user
+      billing_note: Tax excluded; Light ¥1,000/user/month (min 10 users), Standard ¥1,800 (min 10), Wide ¥3,000
+        (min 1,000 users); initial fee free; monthly or annual contracts
+      source_url: https://kintone.cybozu.co.jp/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic no-code/case-management platform, not judicial-scrivener-specific; Wide tier's 1,000-user
+        minimum is unrealistic for a small office but is the highest published paid tier. Judicial-scrivener
+        apps/templates, plug-ins, implementation and partner fees separate.
     pain_signals:
     - text: 'No operator complaint found; adjacent (judicial scriveners, the closest local form for registration/settlement
         document work; Japan has no US-style notary loan signing agent occupation, and this is not appointed notaries public):

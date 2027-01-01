@@ -657,6 +657,34 @@ regions:
       label: unlabeled
     incumbent_software: nap (なっぷ, campground search/booking platform with reservation management for campgrounds);
       RV-Park.jp (JRVA certified-site listing/booking)
+    incumbent_pricing:
+    - product: nap (なっぷ)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No fixed software fee published; booking commission excluded
+      source_url: https://optilync.jp/guides/campjo-glamping-yoyaku
+      label: unknown
+      checked: '2027-01-01'
+      note: Comparison guide (checked vs official sites 2026-12-07) states monthly fixed fee and initial fee
+        are free with 5-7% booking commission; marketplace/transaction commission and free fixed fee excluded,
+        so no software price recorded.
+    - product: RV-Park.jp
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No operator software price published
+      source_url: https://www.mapion.co.jp/news/release/000000073.000095655-all/
+      label: unknown
+      checked: '2027-01-01'
+      note: JRVA certified-site booking site, free for users; no operator software/listing subscription price
+        found. Consumer nightly site fees and certification/marketplace economics excluded.
     pain_signals:
     - text: Campground operators still juggle phone and online reservations, creating double-booking risk
         that booking-platform vendors pitch unified inventory management against.

@@ -743,6 +743,47 @@ regions:
       label: verified
     incumbent_software: AirHost ONE (channel manager/PMS for minpaku and small lodging); Temairazu (手間いらず,
       site controller/channel manager); Neppan (ねっぱん！, site controller for small facilities)
+    incumbent_pricing:
+    - product: AirHost ONE HMS
+      plan: Lite / Pro / Premium (volume tiers)
+      price: 1500
+      price_high: 3000
+      currency: JPY
+      period: month
+      unit: per room
+      billing_note: 'Volume-tiered: smallest tier 2000/2500/3000, middle 1750/2190/2630, largest shown 1500/1880/2250;
+        1-3 rooms billed as 3 rooms; 20+ rooms by consultation; options excluded; tax treatment not stated
+        in extracted HMS table'
+      source_url: https://airhost.jp/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page.
+    - product: 手間いらずmini (Temairazu mini)
+      plan: 1-4 / 5-9 / 10+ rooms
+      price: 9600
+      price_high: 16600
+      currency: JPY
+      period: month
+      unit: per facility
+      billing_note: Tax excluded; 9600 (1-4 rooms), 12600 (5-9), 16600 (10+); initial implementation 38000;
+        separate per-booking usage fee applies, amount not stated and not in range
+      source_url: https://www.temairazu.com/service/mini
+      label: verified
+      checked: '2027-01-01'
+      note: Small/minpaku product; main 手間いらず.NET2 described elsewhere as enquiry-only.
+    - product: ねっぱん！サイトコントローラー++ (Neppan)
+      plan: <=5 rooms / 6+ rooms
+      price: 6600
+      price_high: 10780
+      currency: JPY
+      period: month
+      unit: per facility
+      billing_note: Tax included; 6600 (<=5 rooms), 10780 (6+ rooms); initial setup 55000 tax included; no
+        per-booking usage fee; table stated from May 2025; options excluded
+      source_url: https://www.neppan.com/price-list/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page.
     pain_signals:
     - text: Operators manually reconciling reservations across booking sites, copy-pasting key instructions
         to guests, and losing cleaning coordination in chat threads are the recurring complaints system

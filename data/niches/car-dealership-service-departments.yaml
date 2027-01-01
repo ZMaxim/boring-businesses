@@ -945,6 +945,21 @@ regions:
       label: unknown
     incumbent_software: symphony整備請求 (evidenced for maintenance estimating/billing in Japan; dealer-manufacturer
       DMS not verified)
+    incumbent_pricing:
+    - product: symphony整備請求
+      plan: Basic
+      price: 8000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-excluded; initial fee ¥0; options ¥1,000–¥10,000/mo tax-excl., extra simultaneous
+        login ¥2,500/person/mo
+      source_url: https://www.kurumaerabi.co.jp/lp-quicar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page read: basic fee ¥8,000/mo tax-excluded including estimates/invoices, customer/vehicle
+        management, sales aggregation and in/out management.'
     pain_signals:
     - flags:
       - paraphrase

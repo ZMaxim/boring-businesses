@@ -716,6 +716,20 @@ regions:
       label: unknown
     incumbent_software: Vendy (SoftBank AI route/planogram optimisation for beverage makers and vending
       operators)
+    incumbent_pricing:
+    - product: Vendy
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://global.tm.softbank.jp/en/vendy/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor English product page opened describes AI route/planogram optimisation for beverage makers
+        and vending operators but publishes no price; no JPY figure found in JP/EN search, so quote-only.
     pain_signals:
     - flags:
       - paraphrase

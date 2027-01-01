@@ -781,6 +781,34 @@ regions:
     incumbent_software: SALON BOARD (サロンボード, Recruit's reservation, customer, shift and register system
       tied to Hot Pepper Beauty), Reservia (リザービア, multi-channel booking aggregation across Hot Pepper Beauty,
       minimo, Google, LINE and phone)
+    incumbent_pricing:
+    - product: SALON BOARD (サロンボード)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://next-sfa.jp/journal/reservation-system/reservation-system-comparison/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Aggregator/comparison page opened: system use free but Hot Pepper Beauty listing required with
+        listing fee on enquiry; marketplace/listing fee excluded and free system excluded, so unknown.'
+    - product: リザービア (Reservia)
+      plan: Staff 1–4 to unlimited
+      price: 15000
+      price_high: 21000
+      currency: JPY
+      period: month
+      unit: per store by staff count
+      billing_note: Tax-excluded; ¥15,000 (1–4 staff), ¥18,000 (5–9), ¥21,000 (unlimited); initial fee ¥100,000
+        tax-excluded; options extra
+      source_url: https://next-sfa.jp/journal/reservation-system/reservation-system-comparison/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator/comparison page opened lists ¥15,000–¥21,000/mo tax excl. by staff count; vendor pricing
+        page not opened, so unlabeled.
     pain_signals:
     - flags:
       - paraphrase

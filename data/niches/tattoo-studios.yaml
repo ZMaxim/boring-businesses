@@ -717,6 +717,20 @@ regions:
       label: unknown
     incumbent_software: Tattoo Japan Studio (customer records, design portfolio, handwritten treatment notes,
       scheduling, consent forms and payments for tattoo artists)
+    incumbent_pricing:
+    - product: Tattoo Japan Studio
+      plan: Starter/Individual Full/Studio
+      price: 2980
+      price_high: 9980
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax incl.; Starter ¥2,980, Individual Full ¥5,980, Studio ¥9,980 (owner+1 artist); additional
+        artists ¥4,980/person/month
+      source_url: https://tattoo-ja.com/en/commerce
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor pricing page (English).
     pain_signals:
     - flags:
       - paraphrase

@@ -816,6 +816,50 @@ regions:
     incumbent_software: hacomono is a widely used Japanese platform for fitness and studio operators covering
       online joining, reservations, monthly-fee payments and unmanned entry; STORES予約 and 会費ペイ serve smaller
       studios.
+    incumbent_pricing:
+    - product: hacomono
+      plan: Basic pack
+      price: 35000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per store
+      billing_note: Tax-excluded; initial fee ¥150,000; options extra >1,000 members/store counts as additional
+        store per 1,000.
+      source_url: https://files.microcms-assets.io/assets/aaef4df6d7b54c8e987aec373565a0c7/d8762d15d86642f088d57ab82a84ab9e/%E6%96%99%E9%87%91%E8%A1%A8_%E6%94%B9%E8%A8%82%E7%89%88%20.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Pricing-table PDF opened lists basic pack ¥35,000/store/mo tax excl. and ¥150,000 initial; host
+        is a file CDN not clearly vendor's own pricing page, so unlabeled. Payment/entry options and transaction
+        fees excluded from range.
+    - product: STORES予約 (STORES Reserve)
+      plan: Small–Enterprise
+      price: 9790
+      price_high: 66000
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax-included; annual lump-sum ¥9,790–¥66,000/mo equivalent, other billing up to ¥77,000/mo;
+        initial fee ¥0; free plan excluded
+      source_url: https://reserve-faq.stores.jp/hc/ja/articles/28718499766425
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Generic reservation software (not gym-specific) used by smaller studios. Vendor FAQ pricing page
+        opened: Small ¥9,790 to Enterprise ¥66,000/mo tax incl. annual lump-sum, up to ¥77,000 on other billing;
+        free plan excluded; payment transaction fees excluded.'
+    - product: 会費ペイ (Kaihipay)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://kintorememo.jp/column/gym-management-systems/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Comparison page: no initial/monthly fixed fee, charges are per-transaction system/payment fees;
+        transaction fees excluded, so no software subscription price recorded. Unknown.'
     pain_signals:
     - flags:
       - paraphrase

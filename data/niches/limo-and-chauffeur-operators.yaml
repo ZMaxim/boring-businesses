@@ -657,6 +657,70 @@ regions:
       source_url: https://gojob.go.goinc.jp/useful/taxi-basics/6wXLDmSSwnikUW3zMEEgfm
       label: unknown
     incumbent_software: "BIG TAXI, DS（電脳交通）, 新視令, Type-C, ポケットタクシー"
+    incumbent_pricing:
+    - product: BIG TAXI
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      note: No published dispatch-software price found; name also matches unrelated overseas taxi services
+        in search.
+    - product: DS (電脳交通)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://www.sankei.com/pressrelease/prtimes/RRDKIBJLDVP3DHYIL4CL6WFLEA/
+      label: unknown
+      checked: '2027-01-01'
+      note: Cloud taxi dispatch; no published price in sources found.
+    - product: 新視令
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price found.
+    - product: Type-C
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price found; generic name, vendor pricing not surfaced.
+    - product: ポケットタクシー2地方版
+      plan: Dispatch centre licence
+      price: 9800
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per dispatch-centre licence
+      billing_note: Monthly; plus driver app 300 JPY/vehicle/month and per-dispatch fee from 8 JPY excluded
+        as transaction; setup 60,000 Setup ¥60,000 conditionally free; per-dispatch fee conflict in source
+        (¥10 headline vs ¥8 fee table).
+      source_url: https://www.mapion.co.jp/news/release/000000002.000135788-all/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Press-release republication opened, not vendor pricing page, so unlabeled.
     pain_signals:
     - flags:
       - paraphrase

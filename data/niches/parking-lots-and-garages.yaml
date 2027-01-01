@@ -760,6 +760,47 @@ regions:
     incumbent_software: CarParking One (monthly-parking contracts/billing); ielove Parking (いえらぶParking,
       monthly-parking leasing and management); Amano parking management systems (アマノ, hourly parking entry/exit
       and payment equipment/systems)
+    incumbent_pricing:
+    - product: CarParking One
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operator/management company or parking facility
+      billing_note: No price published on vendor service overview opened or found in searches
+      source_url: https://azoom.jp/en/service
+      label: unknown
+      checked: '2027-01-01'
+      note: Monthly-parking management system for managers; marketplace/subleasing/rent-guarantee economics
+        separate and excluded.
+    - product: ielove Parking (いえらぶParking)
+      plan: quote-only (basic fee advertised from ¥0)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per management company/parking facility
+      billing_note: Vendor FAQ says initial and monthly basic fees can start from ¥0; no published paid software
+        price or commission rate found on page opened
+      source_url: https://ielove-park.co.jp/lp/ielove-parking/
+      label: unknown
+      checked: '2027-01-01'
+      note: Outsourced monthly-parking acquisition, contracts, support and arrears/guarantee service; ¥0 basic
+        pricing excluded from range and paid outsourcing/commission terms not published in opened source.
+    - product: Amano Parking Web
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per parking facility/operator contract
+      billing_note: No software price in vendor Parking Web catalog PDF opened
+      source_url: https://www.amano.co.jp/Parking/DL/Amano_ParkingWeb_catalog.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Amano parking equipment, installation and maintenance are hardware/project pricing and excluded;
+        cloud Parking Web software pricing not published in catalog opened.
     pain_signals:
     - text: The industry association notes coin-parking supply churns heavily and, without a notification
         system, even the industry struggles to grasp the actual number of sites and operators.

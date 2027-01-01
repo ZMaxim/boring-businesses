@@ -711,6 +711,20 @@ regions:
       label: verified
     incumbent_software: 'Japanese repair-shop software: Repair Karte (リペアカルテ) for intake tickets, estimates,
       progress notices and POS; manufacturer and retailer service networks run their own systems.'
+    incumbent_pricing:
+    - product: Repair Karte (リペアカルテ)
+      plan: Standard–Pro
+      price: 2980
+      price_high: 5980
+      currency: JPY
+      period: month
+      unit: per shop
+      billing_note: Tax-excluded; annual billing ¥29,800–¥59,800
+      source_url: https://repairkarte.com/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor pricing table read on vendor page: Standard ¥2,980/mo, Pro ¥5,980/mo (tax excl., ¥3,278/¥6,578
+        tax incl.). Free plan exists (¥0, up to 100 repairs/mo) and is excluded from range.'
     pain_signals:
     - text: 'Paraphrase: a Japanese repair-management vendor pitches against paper ledgers and spreadsheets,
         citing customers phoning to ask repair status and estimates awaiting approval.'

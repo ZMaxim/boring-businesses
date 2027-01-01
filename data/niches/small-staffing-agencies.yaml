@@ -782,6 +782,81 @@ regions:
       label: verified
     incumbent_software: スタッフナビゲーター, キャスティングナビ, Gスタッフ, CROSS STAFF, e-staffing, PORTERS, CastingONE and similar
       dispatch/placement management systems
+    incumbent_pricing:
+    - product: スタッフナビゲーター
+      plan: Monthly plan
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per licence
+      billing_note: 'Tax excl.; buyout/initial separate From-price per licence; initial fees: buyout-plan
+        vs monthly-plan ¥150,000 distinguished in audit.'
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL, prices based on official sites (viewed 2026-12-08 in places).
+    - product: キャスティングナビ
+      plan: null
+      price: 20000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per licence
+      billing_note: 'Tax excl. From-price per licence; initial fees: buyout-plan vs monthly-plan ¥150,000
+        distinguished in audit.'
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL.
+    - product: Gスタッフ
+      plan: null
+      price: 125000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax excl., from; initial ¥900,000+ noted
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL.
+    - product: CROSS STAFF
+      plan: null
+      price: 30000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax excl., from; initial ¥0
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL.
+    - product: e-staffing
+      plan: null
+      price: 1000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per contract / per staff
+      billing_note: Tax excl.
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL.
+    - product: PORTERS
+      plan: null
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per ID
+      billing_note: From; tax status not stated in table; initial ¥100,000 noted
+      source_url: https://boxil.jp/mag/a2544/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator BOXIL. CastingONE (quote-only in same table) omitted due to cap 6.
     pain_signals:
     - flags:
       - paraphrase

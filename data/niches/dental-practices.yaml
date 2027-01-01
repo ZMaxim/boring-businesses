@@ -737,6 +737,34 @@ regions:
       label: verified
     incumbent_software: モリタ DOC-5 (Morita), ノーザ WiseStaff (Northa), ミック palette (Mic), メドレー DENTIS (Medley)
       and other Japanese dental receipt-computer/electronic-chart systems
+    incumbent_pricing:
+    - product: DENTIS (デンティス) by Medley
+      plan: かかりつけアプリ to Enterprise
+      price: 4980
+      price_high: 45000
+      currency: JPY
+      period: month
+      unit: per clinic
+      billing_note: Monthly, tax excluded; initial 0 to 550,000 by plan; chart/receipt plans 40,000-45,000
+      source_url: https://www.issoh.co.jp/column/details/21381/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Third-party guide citing official pricing; vendor plan page opened but figures absent from extracted
+        text, so not verified.
+    - product: palette (ミック) MIC WEB SERVICE
+      plan: Platform + receipt standard to +1号/2号カルテ standard
+      price: 16280
+      price_high: 24750
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: 'Monthly, tax included; computed: mandatory platform 6,600 + receipt 9,680 = 16,280; plus
+        1号 and 2号 chart 4,235 each = 24,750; other modules extra'
+      source_url: https://www.mic.jp/micwebservice/service
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor price list opened, module figures read there; range is arithmetic sum of named modules,
+        initial/on-premise costs not included.
     pain_signals:
     - flags:
       - paraphrase

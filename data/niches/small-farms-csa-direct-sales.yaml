@@ -677,6 +677,74 @@ regions:
       source_url: https://no-lang.com/learn/farm-sixth-industry-branding
       label: unlabeled
     incumbent_software: "アグリノート, KSAS, Z-GIS, xarvio FIELD MANAGER, Agrion"
+    incumbent_pricing:
+    - product: アグリノート
+      plan: S/M/L paid plans (free excluded)
+      price: 11000
+      price_high: 33000
+      currency: JPY
+      period: year
+      unit: per organization
+      billing_note: Tax incl.; S ¥11,000 (100 fields), M ¥22,000 (400 fields), L ¥33,000 (unlimited fields)
+      source_url: https://www.agri-note.jp/wp-content/uploads/2024/10/AN_Pamphlet202410.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor pamphlet Oct 2024 (prices as of Sep 2024), not a current pricing page, so demoted verified→unlabeled
+        in pre-PR audit 2027-01-01; Dec 2026 sources citing the official plan page still show S ¥11,000 /
+        M ¥22,000 / L ¥33,000 per year tax incl., so the figures stand.
+    - product: KSAS
+      plan: Paid plan (>100 registered fields; ≤100 free, excluded)
+      price: 2200
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per organization
+      billing_note: Tax incl.
+      source_url: https://book.st-hakky.com/industry/smart-agriculture-service-comparison?book=smart-agriculture-investment-and-selection&ref=book_side_menu
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator source; vendor pricing page did not surface in searches.
+    - product: Z-GIS
+      plan: General member
+      price: 2640
+      price_high: null
+      currency: JPY
+      period: year
+      unit: per 100 fields
+      billing_note: Tax incl.; capped at ¥52,800/year at 2,000+ fields
+      source_url: https://z-gis.net/99/documents/ＪＡ全農営農管理システムＺ-ＧＩＳの料金改定について(ご連絡).pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor price-revision notice: from 2027-04-01 continuing members phased to ¥4,620/year per 100
+        fields in FY2027 and ¥6,600 from FY2028; new/revised list ¥6,600. Price shown is current at checked
+        date. Demoted verified→unlabeled in pre-PR audit 2027-01-01: source is a vendor price-revision notice
+        PDF, not a vendor pricing page; figures unchanged.'
+    - product: xarvio FIELD MANAGER
+      plan: Per-crop plans (up to 2 ha)
+      price: 13200
+      price_high: null
+      currency: JPY
+      period: year
+      unit: per crop up to 2 ha
+      billing_note: ¥13,200/year per crop up to 2 ha tax incl. for rice/soy/wheat/barley per cited page (2026-10-29);
+        +¥550-2,200/ha extra. Earlier wider range removed in audit as unsourced/stale.
+      source_url: https://noukara.com/tools/products
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator source; vendor JP pricing page not found.
+    - product: Agrion (Agrion農業日誌)
+      plan: Standard/Basic/Pro (free 1-field plan excluded)
+      price: 980
+      price_high: 2980
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax excl.; Standard ¥980 (100 fields), Basic ¥1,980 (200 fields), Pro ¥2,980 (unlimited
+        fields)
+      source_url: https://smartagri.jp/p/17043/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Aggregator source.
     pain_signals:
     - flags:
       - paraphrase

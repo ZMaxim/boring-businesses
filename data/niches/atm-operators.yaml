@@ -664,6 +664,46 @@ regions:
       source_url: https://www.fsa.go.jp/news/r7/ginkou/20250905/01.pdf
       label: unknown
     incumbent_software: "SocioFuture 共通ATMサービス（共通MPI）, OKI, 日立チャネルソリューションズ"
+    incumbent_pricing:
+    - product: SocioFuture 共通ATMサービス（共通MPI）
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.scft.co.jp/wp-content/uploads/2026/03/%E3%80%90SCFT%E3%80%91SBI%E5%85%B1%E9%80%9AATM_20231102.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor release says monthly fee by number of ATMs for ATM application/monitoring/operation, but
+        publishes no figure; quote-only. Hardware excluded.
+    - product: OKI
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.oki-oxt.jp/support/finance/index.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Named incumbent is primarily ATM hardware/support services; vendor page publishes no software
+        price. Hardware excluded; no published software price found, so unknown/quote-only.
+    - product: 日立チャネルソリューションズ
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.hitachi-omron-ts.co.jp/news/2024/202402-001.html
+      label: unknown
+      checked: '2027-01-01'
+      note: ATM managed service bundles hardware/system/maintenance; vendor site now redirects to OH Channel
+        Innovations (from 2026-10-01) and publishes no software price. Hardware excluded; quote-only.
     pain_signals:
     - flags:
       - paraphrase

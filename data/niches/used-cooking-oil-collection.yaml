@@ -640,6 +640,21 @@ regions:
       source_url: https://www.maff.go.jp/j/jas/kaigi/230210_gijiroku.html
       label: unknown
     incumbent_software: "EC-Rider B2B II"
+    incumbent_pricing:
+    - product: EC-Rider B2B II
+      plan: ASP service (from)
+      price: 170000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: From-price, tax-excluded; varies by products/customers/sales hierarchy/sites/infrastructure;
+        initial and customisation quoted separately; on-premise quote-only
+      source_url: https://ec-rider.net/detail/faq/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor FAQ pricing section opened: ASP type from ¥170,000/month tax-excluded. Generic B2B EC/order
+        platform, not used-oil-specific; transaction/payment fees excluded.'
     pain_signals:
     - text: Competition for used cooking oil from SAF, biodiesel, feed, chemical and export buyers is intensifying,
         so collectors must win on price, quality control and stable contracts while household oil remains

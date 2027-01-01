@@ -791,6 +791,20 @@ regions:
       label: unknown
     incumbent_software: ふくろう販売管理システム イベントレンタル版 (Fukuro sales-management system, event-rental edition for
       availability, returns and set items)
+    incumbent_pricing:
+    - product: ふくろう販売管理システム イベントレンタル版 (ふくろうレンタル)
+      plan: standard running cost
+      price: 16500
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax included; initial introduction cost ¥60,000; free trial available
+      source_url: https://digiwith.smrj.go.jp/cocoapp/app/fukurou_rental.php
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Price from SMRJ app directory listing, not vendor pricing page (vendor price page opened but price
+        table did not extract), so unlabeled.
     pain_signals:
     - text: No operator complaint found; Sanno Space & Rental Co., Ltd., a general rental operator (pooled across general rental,
         not party/event rental alone), said in its March 2024 rental-price revision notice, applying progressively from 1 April

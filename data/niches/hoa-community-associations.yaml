@@ -807,6 +807,36 @@ regions:
     incumbent_software: Management-company core systems such as 日本ハウズイング Hou-NeT for condominium management
       operations; associations themselves often rely on their manager's systems, paper and general tools,
       and no evidenced association-facing Japanese incumbent was found
+    incumbent_pricing:
+    - product: 日本ハウズイング Hou-NeT (ハウネット)
+      plan: internal core system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per management company
+      billing_note: Internal system built for Nihon Housing condominium-management operations; not evidenced
+        as sold standalone to associations, no published price
+      source_url: https://atmarkit.itmedia.co.jp/ait/spv/2102/02/news002.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Management-company system, not an association-facing purchasable incumbent.
+    - product: マンションみらいネット
+      plan: annual use
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per association/condominium
+      billing_note: Tax included; includes management-information storage, bulletin-board functions and digitisation/storage
+        of A3-or-smaller documents
+      source_url: https://www.mankan.or.jp/new_mirai-net/pdf/13-01a_mirai-net.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Association-facing condominium history/information system. Price from vendor PDF search snippet
+        (2025-09 edition); vendor site was under maintenance 2026-12-28 to 2027-01-04 when opened, so price
+        was not read on the opened page. Price removed in critical audit 2027-01-01: cited page under maintenance,
+        figure was snippet-only.'
     pain_signals:
     - flags:
       - paraphrase

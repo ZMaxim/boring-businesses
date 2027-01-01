@@ -631,6 +631,36 @@ regions:
       label: unknown
     incumbent_software: Shopify-based cosmetics e-commerce with subscription apps such as Huckleberry (定期購買)
       for repeat purchase (定期購入) models
+    incumbent_pricing:
+    - product: Shopify
+      plan: Basic to Advanced (monthly billing)
+      price: 4850
+      price_high: 58500
+      currency: JPY
+      period: month
+      unit: per store
+      billing_note: 'Monthly billing; annual-billing equivalents ¥3,650-¥44,000/month; Plus from ¥368,000/month
+        excluded as enterprise tier; card/transaction fees excluded Audit: source is third-party agency guide,
+        not vendor page.'
+      source_url: https://fancybox.co.jp/shopify-plan
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic e-commerce platform, not cosmetics-specific. Vendor pricing page opened confirmed Basic
+        ¥4,850/month (¥3,650 annual equivalent); Grow/Advanced high end read on opened comparison page, hence
+        unlabeled.
+    - product: Huckleberry Subscriptions (定期購買)
+      plan: STANDARD to ENTERPRISE
+      price: 49
+      price_high: 299
+      currency: USD
+      period: month
+      unit: per Shopify store
+      billing_note: Billed in USD every 30 days as published, no conversion; free test-mode plan excluded;
+        additional 1% transaction fee excluded from priced figure
+      source_url: https://www.letstalkshop.com/shopify-apps/app/huckleberry-subscription
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic Shopify subscription app used for repeat-purchase cosmetics, not cosmetics-specific.
     pain_signals:
     - flags:
       - paraphrase

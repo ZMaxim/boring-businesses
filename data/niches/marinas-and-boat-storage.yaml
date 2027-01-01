@@ -668,6 +668,22 @@ regions:
       label: unknown
     incumbent_software: Marine Compass shared-master system (マリンコンパス, moored-boat departure/arrival and
       position management for marinas and mooring facilities)
+    incumbent_pricing:
+    - product: Marine Compass shared-master system (マリンコンパス)
+      plan: mooring-facility account
+      price: 200000
+      price_high: null
+      currency: JPY
+      period: year
+      unit: per mooring facility/account
+      billing_note: From ¥200,000/year; tax treatment not stated in vendor PDF. Unit is per account; multiple
+        terminals require multiple accounts.
+      source_url: http://www.marinecompass.jp/doc/marinecompass_sharedmaster_v02.pdf
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor PDF opened. Manages moored-boat departure/arrival and position. Event account (¥20,000~/period)
+        and quote-based club account excluded as not marina mooring-facility pricing. Demoted verified→unlabeled
+        in pre-PR audit 2027-01-01: source is a vendor PDF, not a vendor pricing page; figures unchanged.'
     pain_signals:
     - text: 'No operator complaint found; paraphrase (regulator voice, no marina-operator complaint found): Japan''s Ministry
         of Land, Infrastructure, Transport and Tourism (MLIT), comparing FY2014 with FY2022, reports marina-type facility capacity

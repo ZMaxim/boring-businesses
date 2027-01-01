@@ -785,6 +785,47 @@ regions:
       label: verified
     incumbent_software: 'Japanese construction management software (施工管理アプリ): ANDPAD, SPIDERPLUS and ダンドリワーク
       for schedules, drawings, photos and subcontractor orders.'
+    incumbent_pricing:
+    - product: ANDPAD
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      billing_note: Initial fee + monthly fee + options; monthly/option fees vary by plan and require enquiry
+      source_url: https://andpad.jp/help/pricing
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction-management software, not HVAC/plumbing-specific; vendor lists 設備工事 among
+        target industries.
+    - product: SPIDERPLUS (SPIDER+)
+      plan: quote-only
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      billing_note: Initial and usage fees by consultation/individual estimate based on company size, IDs
+        and options
+      source_url: https://spider-plus.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction/site-management software; vendor explicitly targets 空調衛生設備業 as well as architecture,
+        electrical and plant work.
+    - product: ダンドリワーク
+      plan: from-price plan
+      price: 15000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly fee from ¥15,000; initial fee from ¥200,000; tax treatment not stated on opened
+        page; final plan by user count/options and estimate, no published ceiling
+      source_url: https://dandori-work.com/plan/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic construction-management software, not HVAC/plumbing-specific. From-price only, not a ceiling.
     pain_signals:
     - text: 'Paraphrase: Japanese construction software comparisons describe schedule changes, photo and
         drawing management across general contractors and specialist subcontractors as a core administrative

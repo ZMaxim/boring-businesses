@@ -700,6 +700,58 @@ regions:
       label: verified
     incumbent_software: Fukui Computer TREND-ONE, TREND-POINT and TREND-CORE (survey CAD, point-cloud and
       BIM/CIM workflows) and FIELD-POCKET field software
+    incumbent_pricing:
+    - product: TREND-ONE (Fukui Computer)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://const.fukuicompu.co.jp/sys_img/tp_of_detail/_DL_782.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Pre-PR audit 2027-01-01: only vendor price found is the 2022-08 press release for Ver.6 (survey
+        CAD from ¥450,000 tax excl.; same figure in 2021 Ver.5 release); no current vendor pricing page confirms
+        it, so the stale figure was removed and the entry demoted to unknown.'
+    - product: TREND-POINT (Fukui Computer)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://construction-dx.manual-of-takuchizosei.com/trend-point-core-one-fukui-computer/
+      label: unknown
+      checked: '2027-01-01'
+      note: Current price quote/config-dependent per secondary guide; historic 2020 standard-set 1,000,000
+        JPY not used as current.
+    - product: TREND-CORE (Fukui Computer)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://construction-dx.manual-of-takuchizosei.com/trend-point-core-one-fukui-computer/
+      label: unknown
+      checked: '2027-01-01'
+      note: Current price quote/config-dependent; historic 2017 base 600,000 JPY not used.
+    - product: FIELD-POCKET (Fukui Computer)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: null
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price found in JP/EN search.
     pain_signals:
     - flags:
       - paraphrase

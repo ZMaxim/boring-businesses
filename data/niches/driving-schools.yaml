@@ -748,6 +748,34 @@ regions:
       label: verified
     incumbent_software: RESERVA予約 (booking); MUSASI by Neumann (theory learning/effect measurement for driving
       schools)
+    incumbent_pricing:
+    - product: RESERVA予約
+      plan: Blue to Suite (annual billing, monthly equivalent)
+      price: 3850
+      price_high: 46200
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Tax included. Annual-billing monthly equivalents; month-to-month billing is 5,500-63,800
+        JPY/month. Initial/support fees 0. Higher-than-Suite plans by inquiry; ¥46,200 is Blue-Suite range
+        top, not product ceiling.
+      source_url: https://biz.reserva.be/price/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic booking software. Free plan exists (0 JPY, 50 bookings/month) and is excluded from range.
+        Vendor pricing page opened.
+    - product: MUSASI
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://www.neumann.jp/
+      label: unknown
+      checked: '2027-01-01'
+      note: B2B system contracted by driving schools; no published price found, quote-only.
     pain_signals:
     - flags:
       - paraphrase

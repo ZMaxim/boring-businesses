@@ -673,6 +673,33 @@ regions:
       label: verified
     incumbent_software: Mr. Aqua (ミスターアクア, septic maintenance scheduling, field work, billing and government
       reports); EP3/EcoMaster (浄化槽維持管理システム, office and field system for inspection/cleaning records)
+    incumbent_pricing:
+    - product: ミスターアクア (Mr. Aqua)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://www.gtec.co.jp/pkgs/aqua/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page describes scheduling, field work, billing and government reports; no software price.
+        Customer inspection-charge example on page is not software pricing.
+    - product: EP3/EcoMaster (浄化槽維持管理システム)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202302261197898486
+      label: unknown
+      checked: '2027-01-01'
+      note: EP3 evidenced as 2023 septic maintenance system; no price found. Predecessor EP2/ECOPRO2 price
+        table deliberately not transferred to EP3.
     pain_signals:
     - text: MOE noted the annual statutory inspection uptake rate was 43.1% at end-FY2018, with many owners
         not arranging inspections or maintenance, undermining treatment performance and operator route density.

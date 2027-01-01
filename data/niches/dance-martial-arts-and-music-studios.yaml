@@ -724,6 +724,20 @@ regions:
       label: unknown
     incumbent_software: 'コエテコマネージャー byGMO (Coeteco Manager, school management for music, dance/ballet and
       other lessons: bookings, make-up lessons, parent contact, monthly-fee payment)'
+    incumbent_pricing:
+    - product: コエテコマネージャー byGMO (Coeteco Manager)
+      plan: Starter to Basic
+      price: 100
+      price_high: 200
+      currency: JPY
+      period: month
+      unit: per student
+      billing_note: Monthly per student, tax excluded; minimum 3,000/mo Starter (<=30) / 5,000/mo Basic (<=25);
+        payment fees extra and excluded Starter ¥100 requires tuition-payment function.
+      source_url: https://reserve.coeteco.jp/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor page opened, figures read there; covers music and dance/ballet studios.
     pain_signals:
     - flags:
       - paraphrase

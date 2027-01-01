@@ -702,6 +702,32 @@ regions:
       source_url: https://jabra.or.jp/about/
       label: unknown
     incumbent_software: symphony整備請求 (maintenance estimating/billing)
+    incumbent_pricing:
+    - product: DREAM POWER
+      plan: Manufacturer monthly fee (from)
+      price: 6000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly from, tax excluded; initial fee extra
+      source_url: https://www.shopowner-support.net/attracting_customers/car/car-repair-shop/auto-maintenance-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic JP auto maintenance/body-shop system (整備・鈑金・車販), not symphony整備請求 which was not evidenced
+        as standalone priced product. Comparison article, not vendor page.
+    - product: Maintenance.c
+      plan: Cloud maintenance system (from)
+      price: 6700
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: Monthly from, tax excluded; initial 0, usage charges extra
+      source_url: https://www.shopowner-support.net/attracting_customers/car/car-repair-shop/auto-maintenance-system/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic JP auto maintenance estimating/billing system; comparison article, not vendor page.
     pain_signals:
     - flags:
       - paraphrase

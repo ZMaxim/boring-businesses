@@ -736,6 +736,49 @@ regions:
       source_url: https://zukan365.com/used-cars/
       label: unlabeled
     incumbent_software: MOTOR GATE (Goo-net dealer system); C-MATCH (Carsensor listing/inventory); symphony販売管理
+    incumbent_pricing:
+    - product: MOTOR GATE (Goo-net)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://cargate.co.jp/carsensor-goonet-comparison-dealer/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published fee table; listing/marketplace charges are quote-based and excluded.
+    - product: C-MATCH (Carsensor)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found.
+      source_url: https://cargate.co.jp/carsensor-goonet-comparison-dealer/
+      label: unknown
+      checked: '2027-01-01'
+      note: No amount on guidance page per comparison; listing/response charges are marketplace/transaction
+        and excluded.
+    - product: symphony販売管理
+      plan: Basic Pack (from)
+      price: 18000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: null
+      billing_note: 'Monthly from, tax excluded; varies with listed vehicles/listings; Yahoo! Pack from 28,000
+        per secondary source Audit: cited source does not state tax treatment or Yahoo! Pack figure; those
+        claims withdrawn.'
+      source_url: https://ctn-net.jp/useful/detail/5652/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Secondary source; vendor fee page not opened directly. Pre-PR audit 2027-01-01: Dec 2026 secondary
+        sources citing the vendor fee page confirm Basic Pack from ¥18,000/mo and Yahoo! Pack from ¥28,000/mo,
+        tax excluded, varying with listed vehicles/listings, so the figure stands as unlabeled. Bundle includes
+        listing exposure (車選びドットコム etc.), caveat. From-price, price_high null.'
     pain_signals:
     - flags:
       - paraphrase

@@ -730,6 +730,33 @@ regions:
       label: unknown
     incumbent_software: くらしのマーケット and ミツモア (marketplaces used to book mobile wash/coating; not operator
       back-office software)
+    incumbent_pricing:
+    - product: くらしのマーケット
+      plan: marketplace — excluded
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Excluded marketplace commission (20% tax-excluded, min ¥2,000/booking); optional ¥10,000/month
+        marketplace seller plan also excluded.
+      source_url: https://webhub-media.com/column/curama-service-shop-entry-guide/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator/explainer opened. Marketplace/transaction model, not operator back-office software.
+    - product: ミツモア
+      plan: marketplace — excluded
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Excluded: registration/monthly/listing ¥0; application and/or success fees (19.8%–38.5%
+        tax included by service) excluded.'
+      source_url: https://webhub-media.com/column/meetsmore-quote-entry-fee-guide/
+      label: unknown
+      checked: '2027-01-01'
+      note: Aggregator page opened. Marketplace/transaction fees excluded; no operator software subscription.
     pain_signals:
     - text: 'No operator complaint found; paraphrase (vendor/start-up-guide voice, no Japanese mobile-detailing operator complaint
         found): Money Forward''s mobile car-wash start-up guide, updated 20 December 2026, says the two main failure risks are

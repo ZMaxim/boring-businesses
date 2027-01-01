@@ -788,6 +788,35 @@ regions:
       source_url: https://serenolink.jp/construction-insight-whitepaper-2026/
       label: unknown
     incumbent_software: "センキャク, Formia 造園の作業予定・管理契約・日報台帳"
+    incumbent_pricing:
+    - product: センキャク
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/materials-only; pricing only in downloadable materials (料金プラン listed as document
+        contents), no amount published on vendor page
+      source_url: https://senkyaku.jp/lp/1
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page covers pruning/landscaping (剪定・造園) field-service management; no published price.
+    - product: Formia
+      plan: ベーシック/スタンダード/プロ (Enterprise quote excluded)
+      price: 9800
+      price_high: 49800
+      currency: JPY
+      period: month
+      unit: per organization
+      billing_note: 'Tax excl.; ベーシック ¥9,800 (≤5 users, 10 apps), スタンダード ¥19,800 (unlimited users, 30 apps),
+        プロ ¥49,800 (unlimited users/apps); initial/contract/build fees by enquiry Vendor page tax contradiction
+        flagged: main table tax-excluded, trial paragraph calls Standard tax-included.'
+      source_url: https://kobesoft.co.jp/products/formia/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Vendor pricing page; no-code business-app platform incl. landscaping work schedule/contract/daily-report
+        apps.
     pain_signals:
     - flags:
       - paraphrase

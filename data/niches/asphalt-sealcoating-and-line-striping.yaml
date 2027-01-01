@@ -663,6 +663,34 @@ regions:
       label: unknown
     incumbent_software: Generic Japanese construction management software (施工管理アプリ) such as ANDPAD and KANNA
       used by paving contractors; no sealcoating-specific product evidenced.
+    incumbent_pricing:
+    - product: ANDPAD
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://andpad.jp/help/pricing
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction-management software (not sealcoating-specific). Vendor pricing page states
+        initial + monthly + option fees vary by plan and to enquire; no published price, so quote-only.
+    - product: KANNA
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote-only / no published price found
+      source_url: https://lp.kanna4u.com/pricing/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic construction-management software (not sealcoating-specific). Vendor pricing page lists
+        Light/Basic/Enterprise with ¥0 initial fee but no monthly figure; estimate on request, so quote-only
+        for subscription price.
     pain_signals:
     - text: 'No operator complaint found; Umino, president of the Shizuoka association in the Chubu branch of the Japan road
         sign and marking industry association (and head of Chubu Road Tech), said in a 24 July 2025 profile that securing technicians
