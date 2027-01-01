@@ -480,64 +480,61 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: ARS 800,000-1,600,000 per month for racehorse pension/training in Argentina (December 2026);
+          editorial industry range with no independent survey, excluding purchase and extras such as veterinary/farrier/transport.
+        source_url: http://miamigoburrero.com/en/noticias/turf-argentino-hasta-cuando-alcanza-el-prestigio-3b203672c315
+      purchase_frequency:
+        label: unlabeled
+        text: Monthly pension billing (December 2026 range quoted per month).
+        source_url: http://miamigoburrero.com/en/noticias/turf-argentino-hasta-cuando-alcanza-el-prestigio-3b203672c315
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operators market facilities and services through their own online storefront (e.g. a 14-hectare
+          haras listing 28 covered boxes and training facilities, listed 2026).
+        source_url: https://haraslosviejosombues.mitiendanube.com/productos/nuestras-instalaciones1/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

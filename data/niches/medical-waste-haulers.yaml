@@ -479,64 +479,76 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Santa Fe province contract (SOMA): ARS 2,674/kg Sep-Dec 2025, ARS 2,834/kg Jan-Apr 2026, ARS
+          3,004/kg May-Aug 2026 for collection, transport, treatment and final disposal; General Pueyrredon
+          Jan 2026 reset: ARS 81,395.40 per 45L box, ARS 177,792 per 100L box, ARS 13,612.20 per sharps container.'
+        source_url: https://www.tcpsantafe.gob.ar/index.php?/esl/content/download/5301/20965/file/DECRETO
+          2561.26.pdf
+      purchase_frequency:
+        label: verified
+        text: 'Frequency is set by generator volume in tenders: e.g. Mar del Plata 2026 tender required strict
+          3x/week (Mon/Wed/Fri) for residences averaging 135 boxes/month, and fortnightly for a gerontology
+          centre averaging 4 boxes/month.'
+        source_url: https://appsb.mardelplata.gob.ar/Files/pag-web/LIC-PCAS/2026/10-26%20Cont.%20serv.%20patogenicos/PC%20231.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Institutional demand is procured by public tender/licitación (Santa Fe accelerated tender, Mar
+          del Plata Public Tender 42/2026); generators must be registered under hazardous/pathogenic waste
+          rules.
+        source_url: https://appsb.mardelplata.gob.ar/Files/pag-web/LIC-PCAS/2026/10-26%20Cont.%20serv.%20patogenicos/PC%20231.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Santa Fe award was 12 months with option to renew for an equal period (extended Sep 2025-Aug
+          2026, then 4-month continuity to 31 Dec 2026 pending new tender).
+        source_url: https://www.tcpsantafe.gob.ar/index.php?/esl/content/download/5301/20965/file/DECRETO
+          2561.26.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Mar del Plata 2026 tender: monthly invoicing, payment 60 days from invoice date (60 días F.F.C.).'
+        source_url: https://appsb.mardelplata.gob.ar/Files/pag-web/LIC-PCAS/2026/10-26%20Cont.%20serv.%20patogenicos/PC%20231.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Public-sector payment at 60 days (Mar del Plata tender) and price redetermination clauses (General
+          Pueyrredon +38.90% from Jan 2026) indicate working-capital/price-lag risk rather than a published
+          bad-debt rate.
+        source_url: https://sibom.slyt.gba.gob.ar/bulletins/14537/contents/2356242/download_annex?annex_id=61192
   DE:
     operators:
       count: null

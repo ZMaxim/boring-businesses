@@ -522,64 +522,70 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: ARS 517,000 for garden work with three machines in a December 2026 Argentine low-investment
+          business guide (no premises); vehicle, trailer and larger landscaping equipment are not included
+          in that figure.
+        source_url: https://franquisia.com/blog/ideas-de-negocios-con-poca-inversion-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'December 2026 labour reference ranges: monthly maintenance ARS 95,000-155,000 for a small garden,
+          ARS 130,000-155,000 medium and ARS 170,000-290,000 large; a one-off small-garden lawn cut ARS 26,000-85,000
+          and full landscaping projects ARS 310,000-3,800,000+. Source states these are reference ranges,
+          not quotes.'
+        source_url: https://todoresuelto.com/precios/jardineria
+      purchase_frequency:
+        label: verified
+        text: Recurring weekly, fortnightly or monthly maintenance plans for lawn cutting and garden upkeep,
+          alongside one-off pruning/clearance jobs (operator page current January 2027).
+        source_url: https://migueljardinero.netlify.app/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'High: the Argentine trade guide classifies gardener seasonality as high, with grass growth
+          driving monthly subscriptions and winter filled with pruning work (revised December 2026).'
+        source_url: https://servidos.ar/guias-oficios/jardinero
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Own website plus WhatsApp photo/video quoting with a free estimate (operator page current January
+          2027).
+        source_url: https://migueljardinero.netlify.app/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Ongoing weekly, fortnightly or monthly maintenance plans rather than a fixed published term;
+          one-off jobs are quoted separately (operator page current January 2027).
+        source_url: https://migueljardinero.netlify.app/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Quotes state cash/transfer and any deposit in writing; a deposit to buy materials is described
+          as customary on large jobs such as landscaping or turf installation (Argentine gardener guide, December
+          2026).
+        source_url: https://serviq.com.ar/presupuesto-de-jardineria
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 19898

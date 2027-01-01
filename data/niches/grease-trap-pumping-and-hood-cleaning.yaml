@@ -487,64 +487,73 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: Secondary tender aggregator lists an estimated ARS 1,200,000 for integral cleaning of a Buenos
+          Aires hospital central-kitchen extraction hood (Hospital Pirovano, published 24 Aug 2026); small
+          restaurant jobs are quoted per installation with no published tariff.
+        source_url: https://ariadne.latamcompra.com/tenderInfo/downloadAsPdf?isLimitedTenderView=&uuid=a16a9046-e6b2-4bf8-9997-691ef25cb6bb&showAllKey=&user=&favToken=
+      purchase_frequency:
+        label: verified
+        text: Buenos Aires City (AGC) requires hood/duct cleaning every 2, 3, 4 or 6 months depending on the
+          kitchen extinguishing system, with a mandatory digital certificate from a registered ELCCA firm.
+        source_url: https://buenosaires.gob.ar/gcaba_historico/noticias/agc-implementa-un-sistema-para-la-obtencion-del-certificado-de-limpieza-de
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: In CABA the merchant registers the hood installation in the AGC portal and selects a registered
+          ELCCA firm from the official registry; the firm then cleans and issues the digital certificate/QR.
+        source_url: https://buenosaires.gob.ar/gcaba_historico/noticias/agc-implementa-un-sistema-para-la-obtencion-del-certificado-de-limpieza-de
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: No published fixed term was found; CABA work is quoted per installation after reviewing hoods,
+          filters, duct runs, extractor access, grease load and documentation (Previnnova, consulted Oct 2026),
+          while certification recurs at the AGC interval.
+        source_url: https://www.previnnova.com.ar/limpieza-campanas-precio-presupuesto-caba
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

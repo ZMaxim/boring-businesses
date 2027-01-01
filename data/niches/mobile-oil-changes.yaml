@@ -464,64 +464,74 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'In-shop benchmark (mobile premium not separately priced in sources found): Córdoba lubricentro
+          prices for Dec 2026, oil + oil filter + air filter included, from ARS 60,800 cash for small cars
+          and ARS 92,200 cash for common models (Onix/Cronos/Gol Trend/Etios/Yaris/208 class); diesel pickups
+          from ARS 176,700 cash.'
+        source_url: https://www.neumaticospons.com.ar/blog/precio-cambio-de-aceite-y-filtros-cordoba
+      purchase_frequency:
+        label: unlabeled
+        text: 'Scheduled service interval guidance from Nissan Argentina: service once a year or every 10,000
+          km, whichever comes first (manufacturer guidance, not mobile oil-change frequency).'
+        source_url: https://www.nissan.com.ar/corporativo/noticias-eventos/mantenimiento_vehiculo.html
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin figure found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple figure found in Spanish or English
+          sources searched; no numeric proxy used.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Pre-summer-holiday travel preparation lifts preventive maintenance demand in Nov-Dec 2026 reporting
+          (oil + filter cited at ARS 90,000-160,000 within ARS 200,000-300,000 preventive budgets).
+        source_url: https://www.ambito.com/economia/service-del-auto-vs-escapada-la-costa-cuanto-cuesta-salir-la-ruta-n6351587
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: WhatsApp quote by make/model/year/engine and online appointment booking at the cited Córdoba
+          in-shop lubricentro (Dec 2026).
+        source_url: https://www.neumaticospons.com.ar/blog/precio-cambio-de-aceite-y-filtros-cordoba
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn evidence found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'At the cited Córdoba in-shop lubricentro: list price payable in 3 interest-free card instalments
+          or Plan Z, with a lower cash price for cash/transfer/debit (Dec 2026).'
+        source_url: https://www.neumaticospons.com.ar/blog/precio-cambio-de-aceite-y-filtros-cordoba
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
   DE:
     operators:
       count: null

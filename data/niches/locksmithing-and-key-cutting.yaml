@@ -522,64 +522,68 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: ARS 600,000-1,100,000 realistic initial investment in August 2026 for tools/equipment, rising
+          to ARS 1,500,000-3,000,000 for a complete workshop; car-key programming/coding equipment adds ARS
+          3,000,000 or more (Argentine trade guide revised December 2026).
+        source_url: https://servidos.ar/guias-oficios/cerrajero
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'CABA/GBA labour reference ranges, December 2026: ARS 27,000-65,500 for a daytime door opening,
+          ARS 33,000-76,500 to change a lock, ARS 43,500-98,500 to install a new lock and ARS 3,700-13,000
+          per standard key copy, materials extra and 30-50% out-of-hours surcharge.'
+        source_url: https://www.muovi.com.ar/blog/cuanto-cobra-un-cerrajero-argentina-2026/
+      purchase_frequency:
+        label: unlabeled
+        text: Key copying is daily small-ticket counter volume, scheduled home jobs form the body of income
+          and lockouts/break-ins are episodic emergencies (Argentine trade guide revised December 2026).
+        source_url: https://servidos.ar/guias-oficios/cerrajero
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: none
+        note: 'Low: the Argentine trade guide classifies locksmith seasonality as low, with demand driven
+          by emergencies and daily counter work rather than a season (revised December 2026).'
+        source_url: https://servidos.ar/guias-oficios/cerrajero
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: '24/7 phone/WhatsApp emergency dispatch from a CABA base: a CABA operator quotes from a WhatsApp
+          photo of the lock and location before sending a technician (operator page current January 2027).'
+        source_url: https://www.cerrajerialandolfo.com/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Per-intervention emergency or scheduled job with the estimated price confirmed before dispatch;
+          no term contract published (operator page current January 2027).
+        source_url: https://www.cerrajerialandolfo.com/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Paid on completion by cash, bank transfer, Mercado Pago or card, with receipts available for
+          consorcios, agencies and companies (operator page current January 2027).
+        source_url: https://www.cerrajerialandolfo.com/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

@@ -505,64 +505,75 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Intermediary/consignment model example (not an inventory dealer''s gross margin): commission
+          of 6% of the vehicle sale price, e.g. ARS 1,200,000 on an ARS 20,000,000 car before expenses, reported
+          in 2026 for the Vendo su Auto franchise network.'
+        source_url: https://www.cronista.com/negocios/negocio-de-autos-usados-como-funciona-la-franquicia-que-permite-ingresar-al-mercado-automotor-con-us-2900/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin figure found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple figure found in Spanish or English
+          sources searched; no numeric proxy used.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Used-vehicle transfers show a seasonal November dip: CCA reported 137,892 transfers in Nov
+          2026, down 15.3% vs October, with its secretary attributing the recurring November fall to fewer
+          business days and buyers postponing to December/year-change.'
+        source_url: https://eleconomista.com.ar/autos/las-ventas-usados-tambien-subieron-noviembre-n100085
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Online listings across multiple channels plus in-person viewings: the intermediary model covers
+          valuation, photography, publishing listings in different channels, handling enquiries and coordinating
+          visits through to transfer follow-up (reported 2026).'
+        source_url: https://www.cronista.com/negocios/negocio-de-autos-usados-como-funciona-la-franquicia-que-permite-ingresar-al-mercado-automotor-con-us-2900/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn evidence found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
   DE:
     operators:
       count: null

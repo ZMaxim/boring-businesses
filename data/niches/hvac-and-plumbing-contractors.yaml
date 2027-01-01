@@ -541,64 +541,71 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Plumbing side only: a basic professional plumber''s tool kit was estimated at over ARS 420,000
+          in December 2026 reporting (itemised wrenches, cutter, drill, thermofusion welder and toolbox);
+          no comparable dated ARS total was found for the HVAC tool kit, vehicle or licensing.'
+        source_url: https://andigital.com.ar/nota/137184/sobran-influencers-faltan-plomeros-cuanto-cuesta-el-kit-basico/
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'HVAC installation labour reference, September-December 2026 CAIM recommended ranges reported
+          in Argentina: ARS 200,000-220,000 for a 2,250 kcal/h split, ARS 250,000-270,000 for 3,000-4,500
+          kcal/h and ARS 270,000-290,000 for 6,000 kcal/h, materials excluded.'
+        source_url: https://www.clarin.com/informacion-general/cuesta-instalar-aire-acondicionado-precios-actualizados-2026_0_pMGUgPWHuK.html
+      purchase_frequency:
+        label: unlabeled
+        text: Split-system service/cleaning is an annual household need, while commercial refrigeration customers
+          buy preventive maintenance and monthly subscriptions; residential plumbing is repair-driven (Argentine
+          trade guide revised December 2026).
+        source_url: https://servidos.ar/guias-oficios/tecnico-aire-acondicionado
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'High for HVAC: the trade guide classifies air-conditioning seasonality as high, with summer
+          heat waves filling installers'' agendas for weeks, partly offset by annual service work (revised
+          December 2026).'
+        source_url: https://servidos.ar/guias-oficios/tecnico-aire-acondicionado
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Home-services platform discovery: customers describe the job, compare local professionals by
+          reviews, verifications and reference prices, and coordinate in the platform (platform page current
+          January 2027).'
+        source_url: https://www.fixy.solutions/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Residential work is per job; commercial refrigeration/food customers sign monthly preventive-maintenance
+          subscriptions because they cannot be without cooling (Argentine trade guide revised December 2026).
+        source_url: https://servidos.ar/guias-oficios/tecnico-aire-acondicionado
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Platform jobs are approved and paid in-app via Mercado Pago, with extras requiring customer
+          approval before charging (platform page current January 2027).
+        source_url: https://www.fixy.solutions/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 42332

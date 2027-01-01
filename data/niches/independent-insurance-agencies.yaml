@@ -630,64 +630,77 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Only the licensing entry cost was sourced: SSN annual registration (matrícula) for an individual
+          insurance producer (PAS) was ARS 25,000 for 2025, ARS 4,000 to maintain a voluntary suspension (Tiempo
+          de Seguros reporting the SSN circular, 2025). Full agency setup capex was not sourced.'
+        source_url: https://tiempodeseguros.com.ar/notas/la-ssn-establecio-el-importa-de-los-pagos-de-matriculas-2025
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Motor premium example, CABA quotes for 52 models in Dec 2026: third-party liability ARS 57,089-82,728/month,
+          third-party complete ARS 90,403-134,569/month, all-risk with 6% deductible ARS 151,855-350,202/month
+          (Ámbito, 17 Dec 2026).'
+        source_url: https://www.ambito.com/autos/cuanto-cuesta-asegurar-un-auto-argentina-y-como-impacta-tu-presupuesto-mensual-n6356341
+      purchase_frequency:
+        label: verified
+        text: Premiums are collected in monthly instalments (cuotas) and the producer's commission is earned
+          in proportion to each instalment the insurer actually collects (Portal PAS guide to Ley 22.400 art.
+          6, updated 21 Dec 2026).
+        source_url: https://portalpas.com/guias/comisiones-productor-de-seguros
+      gross_margin:
+        label: unlabeled
+        text: 'Producer commission (the agency''s gross take on premium) is freely negotiated except ART capped
+          at 5%: reported typical ranges 15-25% in motor, 20-40% first year in individual life, 10-20% in
+          group life; exact scales are private contracts (Figuro, 2026).'
+        source_url: https://www.figuro.la/blog-post/comisiones-agentes-seguros-latam
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Intermediated channel dominates: about 49,433 individual producers and 1,010 producer companies
+          place around 72% of total production per SSN figures, versus about 17% direct sales (Figuro, 2026).'
+        source_url: https://www.figuro.la/blog-post/comisiones-agentes-seguros-latam
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Commission is agreed with each insurer (Ley 22.400 art. 5), earned only when the insurer collects
+          the premium or each instalment, and paid by bank deposit with a settlement statement (Portal PAS,
+          updated 21 Dec 2026).
+        source_url: https://portalpas.com/guias/comisiones-productor-de-seguros
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: If the client does not pay, the producer earns no commission on that instalment; if the policy
+          is cancelled and premium refunded, commission is returned in the same proportion (chargeback) (Portal
+          PAS, updated 21 Dec 2026).
+        source_url: https://portalpas.com/guias/comisiones-productor-de-seguros
   DE:
     operators:
       count: 46546

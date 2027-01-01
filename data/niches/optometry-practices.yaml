@@ -537,64 +537,76 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry-practice startup capex in ARS (franchise
+          investment found was for an optics chain format without a dated ARS breakdown in opened pages) found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry-practice working-capital figure found in
+          opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Óptica Visual (Liniers, CABA) orientative May 2026 ranges for frame+lenses: basic ARS 80,000–150,000;
+          mid ARS 150,000–280,000; premium ARS 280,000–450,000; digital progressives ARS 450,000+. One shop''s
+          guide ranges, not a market average ticket'
+        source_url: https://www.opticaliniers.com.ar/blog/cuanto-gastar-en-anteojos/
+      purchase_frequency:
+        label: unlabeled
+        text: General medical suggestion reported Jul 2025 is to change glasses every one to two years (like
+          eye exams), varying by person/treatment; high prices push many to postpone replacement
+        source_url: https://www.primeraedicion.com.ar/nota/101027022/cambiar-los-lentes-es-cada-vez-mas-caro-los-precios-se-alejan-del-bolsillo-promedio/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry-practice gross-margin figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry-practice owner-earnings figure found in
+          opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry-practice sale multiple found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific optometry-practice seasonality evidence found in
+          opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry discovery-channel evidence with channel
+          shares found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry customer contract length found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry customer churn figure found in opened sources
+          (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Óptica Visual, Liniers (guide published April 2026, values as of May 2026): 3 interest-free
+          credit-card instalments on glasses (participating banks/cards to confirm), cash/debit/transfer,
+          and partial or full coverage possible through several obras sociales, with prepaga cover also possible
+          to check.'
+        source_url: https://www.opticaliniers.com.ar/blog/cuanto-gastar-en-anteojos/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific optometry collection-risk/bad-debt figure found in
+          opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
   DE:
     operators:
       count: 10700

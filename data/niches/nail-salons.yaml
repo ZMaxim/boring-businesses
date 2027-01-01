@@ -570,64 +570,71 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex in ARS was found; published figures
+          were in USD only and are not converted'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Balvanera (CABA) salon price list, current Dec 2026: semi-permanent manicure ARS 25,000, gel
+          capping ARS 35,000, soft-gel extensions ARS 40,000, sculpted gel/polygel ARS 45,000.'
+        source_url: https://www.salondeglendys.com/servicios/manicuria-unas
+      purchase_frequency:
+        label: verified
+        text: Same operator recommends checking polygel capping maintenance at about 20 days; semi-permanent
+          wear is also typically seen around 20 days on thin nails (Salón de Glendys, current Dec 2026).
+        source_url: https://www.salondeglendys.com/servicios/manicuria-unas
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Walk-in subject to availability or online booking; design photos can be sent by Instagram or
+          WhatsApp for a price indication before booking (Salón de Glendys, current Dec 2026).
+        source_url: https://www.salondeglendys.com/servicios/manicuria-unas
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Sold per single appointment, with or without a booking; no membership term is stated on the
+          operator page (current Dec 2026).
+        source_url: https://www.salondeglendys.com/servicios/manicuria-unas
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Cash, Mercado Pago and Visa accepted (Salón de Glendys, current Dec 2026).
+        source_url: https://www.salondeglendys.com/servicios/manicuria-unas
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Late-cancellation risk is managed with deposits: one Córdoba nail studio charges a 50% deposit
+          for cancellations/changes under 24 hours, with no exceptions (Odisea Nails booking terms, current
+          Dec 2026).'
+        source_url: https://agendapro.com/site/ar/odiseanails/59003
   DE:
     operators:
       count: 35000

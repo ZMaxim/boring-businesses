@@ -580,64 +580,75 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Operator Martín Miglietta''s Apr 2026 estimates: 50-cover bodegón in Rosario from ARS 40 million
+          (kitchen, furniture, opening); Buenos Aires restaurant ARS 300–400 million. Whether rent deposit/working
+          capital are included must be confirmed'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-restaurante-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: 'Dec 2026 guide: one month of a minimum 50-cover brigade with supplements plus average CABA
+          rent totals about ARS 12.7 million, and advises reserving several such months; initial merchandise
+          amount for an independent restaurant was not published'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-restaurante-argentina
+      typical_ticket:
+        label: unlabeled
+        text: 'Worked example, not an average ticket: a CABA customer ordering the best-selling dish plus
+          soda and coffee spent ARS 43,266 (IDECBA, Nov 2026, provisional); best-selling dish alone ARS 34,037'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-restaurante-argentina
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-restaurant per-customer visit-frequency
+          figure found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-restaurant gross-margin figure (food-cost
+          targets in opened sources are not gross margin) found in opened sources (ARS-dated where a figure
+          is required); no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Rosario owners reported profitability of 5–10% of sales at most in Jul 2026 (one owner 8%),
+          down from 10–15% previously; no ARS owner-earnings amount published
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-restaurante-argentina
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific independent-restaurant sale multiple found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Dec 2026–Mar 2027 operating guide: tourist areas can concentrate up to 45% of annual billing
+          in 90 summer days, while CABA/corporate areas see 25–40% dining-room falls in January; December
+          year-end dinners are peak ticket'
+        source_url: https://restaurantargentina.com/blog/temporada-verano-2027-fiestas-gastronomia-argentina/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Location plus delivery/digital channels: Dec 2026 guide points to publishing menus on WhatsApp,
+          Instagram and delivery apps, and direct WhatsApp delivery promotions in low season'
+        source_url: https://restaurantargentina.com/blog/temporada-verano-2027-fiestas-gastronomia-argentina/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-restaurant customer contract length found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-restaurant churn figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: For year-end/group bookings the guide recommends a 40–50% deposit ('seña') with menu/cover confirmation
+          72 hours ahead, paid by transfer/Mercado Pago (Dec 2026); walk-in terms not specified
+        source_url: https://restaurantargentina.com/blog/temporada-verano-2027-fiestas-gastronomia-argentina/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-restaurant collection-risk/bad-debt figure.'
+        source_url: null
   DE:
     operators:
       count: 67946

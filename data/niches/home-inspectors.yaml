@@ -478,64 +478,67 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: ARS 85,000-190,000 for a pre-purchase technical visit by an architect or maestro mayor de obras
+          in CABA/GBA in December 2026, depending on property size and whether a written report with repair-cost
+          estimates is included; full-report operators quote higher, so scope must be compared.
+        source_url: https://servidos.ar/blog/antes-de-comprar-casa-ph-argentina-que-revisar
+      purchase_frequency:
+        label: verified
+        text: 'Per property transaction: inspection is bought before purchase (or before taking possession)
+          and the report is delivered in 24/48 hours; rental condition reports are a separate per-move product
+          (operator page current January 2027).'
+        source_url: https://inspeccioninmuebles.com.ar/preguntas-frecuentes
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Own website and WhatsApp quoting by neighbourhood and property type, with the exact price given
+          in the same chat; the operator markets to buyers negotiating before signing (page current January
+          2027).
+        source_url: https://inspeccioninmuebles.com.ar/preguntas-frecuentes
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Single inspection engagement of 60-120 minutes plus a PDF report in 24/48 hours; booking about
+          72 hours ahead is recommended (operator page current January 2027).
+        source_url: https://inspeccioninmuebles.com.ar/preguntas-frecuentes
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 50% deposit and the remaining 50% on delivery of the PDF report at one AMBA inspection firm
+          (operator page current January 2027).
+        source_url: https://inspeccioninmuebles.com.ar/preguntas-frecuentes
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

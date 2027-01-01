@@ -622,64 +622,68 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex in ARS was found; published figures
+          were in USD only and are not converted'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: A 2026 Argentina gym-opening guide advises reserving the equivalent of six months of fixed costs
+          before opening; no ARS amount was published.
+        source_url: https://gymgestion.com/blog/como-abrir-gimnasio-argentina.html
+      typical_ticket:
+        label: verified
+        text: Typical membership ARS 52,000 per month for three classes per week in October 2026 pesos, with
+          half of gyms charging ARS 42,000-66,000; two classes ARS 49,000 and free pass ARS 55,000 (Crossfy
+          Argentina gym report 2026, packages sold August-October 2026).
+        source_url: https://www.crossfyapp.com/informe-gimnasios-argentina
+      purchase_frequency:
+        label: verified
+        text: Monthly membership (abono mensual), renewed each month (October 2026 price data).
+        source_url: https://www.crossfyapp.com/informe-gimnasios-argentina
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: moderate
+        note: September is the month with most members training and January the weakest, with 12% fewer active
+          members than September (Crossfy Argentina gym report 2026).
+        source_url: https://www.crossfyapp.com/informe-gimnasios-argentina
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Trial classes are a measured acquisition channel: 23% of people who book a trial class and
+          do not cancel fail to show up (Crossfy data, July-September 2026).'
+        source_url: https://www.crossfyapp.com/informe-gimnasios-argentina
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Monthly plans auto-renew each month on the sign-up date at a large Argentine chain; annual plans
+          are paid in card instalments (operator page, checked December 2026).
+        source_url: https://www.sportclub.com.ar/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Of every 100 new members, 56 are still training at month 3, 35 at month 6 and 22 at one year;
+          monthly continuity was 83.1% in August-October 2026 (Crossfy Argentina gym report 2026).
+        source_url: https://www.crossfyapp.com/informe-gimnasios-argentina
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: On monthly plans the charge for each period is made 7 days before the month of validity begins,
+          with the first charge at sign-up (operator page, checked December 2026).
+        source_url: https://www.sportclub.com.ar/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 9127
