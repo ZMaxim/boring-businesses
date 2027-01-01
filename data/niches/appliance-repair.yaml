@@ -473,6 +473,48 @@ regions:
       parts, appointments and ARCA invoicing) https://puntoout.com.ar/soluciones/servicio-tecnico-y-talleres;
       FASTaller — talleres de reparación genérico, incluye electrodomésticos (generic repair workshops,
       including appliances) https://www.reparando.com.ar/index.php'
+    incumbent_pricing:
+    - billing_note: Argentina rental from ARS 18,985/month (Desktop) and ARS 20,985/month (Web), support included;
+        definitive purchase also offered, price not stated on opened page
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Generic repair-shop system applicable to appliances (generic/adjacent, not appliance-specific):
+        work orders, stock, cash and ARCA e-invoicing; vendor explicitly lists electrodomésticos among equipment
+        types.'
+      period: month
+      plan: Alquiler Escritorio
+      price: 18985
+      price_high: 20985
+      product: SST 2.5 (TS Sistemas)
+      source_url: https://www.ts-sistemas.com.ar/tecnico/sistema-para-taller.html
+      unit: per business
+    - billing_note: Comercio ARS 29,900/month, Negocio (suggested for repair shops) ARS 54,900/month, Empresa
+        ARS 64,900/month; 20% less billed annually; free Personal plan excluded as lowest paid is Comercio
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Generic repair-shop/taller system (generic/adjacent, includes electrodomésticos): orders, parts,
+        appointments and ARCA invoicing.'
+      period: month
+      plan: Comercio
+      price: 29900
+      price_high: 64900
+      product: PuntoOut
+      source_url: https://puntoout.com.ar/soluciones/servicio-tecnico-y-talleres
+      unit: per business, by plan user/product limits
+    - checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Generic repair-workshop SaaS including appliances (generic/adjacent). Vendor page lists $15,000/month
+        Básico, $30,000/month Plus and $50,000/month Pro but does not state the currency, so no price recorded.
+      period: unknown
+      plan: Básico
+      price: null
+      price_high: null
+      product: FASTaller
+      source_url: https://www.reparando.com.ar/index.php
+      unit: per business, by plan
     pain_signals:
     - text: "Paraphrase: Rosario appliance-repair operators interviewed by La Capital in a report dated 2024-01-29 said scarce imported spare parts are the hardest part of the job: Andrés Volmaro (ACV Lavarropas) said fast repairs are difficult without parts access and a part can cost as much as a new machine, Pablo Messiez (Service Fisherton) had a fridge waiting over a month for a motor he could not obtain, and Messiez also said he quit being an official brand service because payment could take up to six months amid inflation. Scope is white-goods and mixed appliance service in Rosario."
       urls:

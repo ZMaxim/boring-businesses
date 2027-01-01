@@ -422,6 +422,63 @@ regions:
       on opened site: ruta por día/zona, fiado/cuenta corriente, envases en comodato, dispenser rental control,
       ARCA Factura C), plus Reparto by TrackMyVend, Repartia 360, Repartito and Aquaenvio found in search
       with route, QR collection and bidón-control features.'
+    incumbent_pricing:
+    - billing_note: $45.000 por mes; $40.500/mes paying 6 months ($243.000), $36.000/mes paying the year ($432.000);
+        first 30 days free, no card
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine sodería system: ruta por día/zona, fiado/cuenta corriente, envases en comodato, dispenser
+        rental control, ARCA Factura A/B/C.'
+      period: month
+      plan: Plan Nexo (único)
+      price: 45000
+      price_high: null
+      product: Nexo Repartos
+      source_url: https://nexorepartos.com.ar/
+      unit: per business (1 administrador + 1 repartidor; extra repartidores quoted per camión)
+    - billing_note: $44.900/mes precio final en pesos argentinos; annual payment $449.000 (2 meses bonificados);
+        14 días gratis sin tarjeta, garantía de 30 días
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine sodería software: clientes, reparto offline, cuenta corriente y control de envases.'
+      period: month
+      plan: Repartir y cobrar (único)
+      price: 44900
+      price_high: null
+      product: Repartito
+      source_url: https://repartito.com.ar/
+      unit: per sodería, clientes y repartidores ilimitados
+    - billing_note: Desde $15.999 finales por mes, precio final en pesos al dólar blue del día (estimado,
+        confirmado por WhatsApp); sin costo de alta ni permanencia, primera semana gratis, primeros 2 meses
+        bonificados al costo
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Soderías/distribuidoras de agua: repartos con GPS, envases y comodato, cobro QR Mercado Pago,
+        factura electrónica ARCA.'
+      period: month
+      plan: Según clientes y usuarios (calculadora)
+      price: 15999
+      price_high: null
+      product: Aquaenvio
+      source_url: https://aquaenvio.com/
+      unit: per business, from, by clientes/usuarios
+    - billing_note: 'Precios en ARS sin IVA: Starter $105.000/mes, Pro $195.000/mes, Scale $320.000/mes; primer
+        mes al 50%, sin permanencia mínima; Enterprise a consultar'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Sodería-specific SaaS for Argentina: rutas, control de bidones, cobro QR MercadoPago, portal
+        de clientes (Pro+).'
+      period: month
+      plan: Starter / Pro / Scale
+      price: 105000
+      price_high: 320000
+      product: Reparto by TrackMyVend
+      source_url: https://reparto.trackmyvend.com/ar/
+      unit: per sodería (Starter hasta 5 repartidores/300 clientes; Pro 10/700; Scale 20/clientes ilimitados)
     pain_signals:
     - flags:
       - paraphrase

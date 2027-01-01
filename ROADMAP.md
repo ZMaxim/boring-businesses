@@ -11,18 +11,19 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   for the software they already use — product, plan, price, currency,
   billing period and source, per niche and region. The pricing schema is
   done; US pricing is in (113 niches, 357 entries), Canada pricing is in
-  (115 niches, 382 entries), and Brazil pricing is in this pass: 117
-  niches gained structured pricing (64 with at least one priced entry,
-  343 entries — 83 verified from the vendor's own pricing page, 49
-  unlabeled from aggregators/comparisons, 211 quote-only recorded as
-  unknown; currencies as published, mostly BRL, never converted).
-  Quote-only ("contact sales") pricing is recorded as such, never
-  guessed. Argentina is next, then Germany and Japan.
+  (115 niches, 382 entries), Brazil pricing is in (117 niches, 343
+  entries), and Argentina pricing is in this pass: 103 niches gained
+  structured pricing (52 with at least one priced entry, 245 entries —
+  89 verified from the vendor's own pricing page, 11 unlabeled from
+  aggregators/comparisons, 145 quote-only or unpublished-currency
+  recorded as unknown; currencies as published, ARS and USD, never
+  converted). Quote-only ("contact sales") pricing is recorded as
+  such, never guessed. Germany is next, then Japan.
 
 ## Next
 
 - **Incumbent software pricing for Germany and Japan.** The same
-  structured pass as the US, Canada and Brazil, in each region's own
+  structured pass as the US, Canada, Brazil and Argentina, in each region's own
   currency, never copied or converted from another region.
 - **Buyer verification for Canada, Brazil, Argentina, Germany and Japan.**
   The US pass verified who actually buys in 106 of 118 niches; the other
@@ -43,7 +44,10 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   neutral catalog data, not a private overlay.
 - **Entry barriers as structured data.** Licensing requirements,
   gatekeepers, platform dependence, sales-cycle / time-to-first-customer
-  bands, and numeric startup-cost and working-capital filters, so
+  bands, numeric startup-cost and working-capital filters, demand
+  predictability, maintenance intensity, compounding/reinvestment
+  mechanism, and status/ego aversion (a competition proxy: businesses
+  people are embarrassed to run attract fewer entrants), so
   "why is nobody doing this?" becomes answerable from the data.
 - **Security check.** Verify the catalog and its skills never fetch or
   store anything personal from users. This gates the skills below.
@@ -62,7 +66,7 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - Operator pain signals for all regions (Canada, Brazil, Germany,
   Argentina, Japan and the US): real, sourced operator complaints, not
   generic market commentary.
-- Incumbent software pricing schema, plus US, Canada and Brazil pricing
+- Incumbent software pricing schema, plus US, Canada, Brazil and Argentina pricing
   (see Now for the counts).
 - SEO basics for the site: sitemap, robots file and the Search Console
   verification file.

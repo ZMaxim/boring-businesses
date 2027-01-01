@@ -440,6 +440,49 @@ regions:
       PAMI/IOMA (Argentine senior-residence software, PAMI/IOMA reports) https://www.gentrix.ar/; Inforint
       AM — residencias de adultos mayores, historia clínica, medicación y factura ARCA (senior residences,
       clinical history, medication and ARCA invoicing) https://www.inforintam.com.ar/'
+    incumbent_pricing:
+    - billing_note: 'Quote/pilot only: vendor site offers a trial version and contact for a first conversation;
+        no price published. Product in development with first residences co-designing.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Argentine senior-residence management: residents, beds, nursing, billing and collections.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: MUBA GCS
+      source_url: https://muba.app/
+      unit: null
+    - billing_note: Single plan per residence; amount adjusts by IPC (consumer price index). Multi-site proposal
+        on request. Beta with anchor partner, early commercialization open.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine senior-residence software: residents, medication, clinical history, tasks, PAMI/IOMA
+        reports; typically 30-200 places.'
+      period: month
+      plan: Todo Gentrix, en un solo plan
+      price: 120000
+      price_high: null
+      product: Gentrix
+      source_url: https://www.gentrix.ar/
+      unit: per residencia
+    - billing_note: 'Quote only: vendor FAQ describes a monthly subscription per residence composed of base
+        plus chosen modules, scaled by places (up to 50, 51-100, over 100), not per user, including support/updates;
+        budget sent on request with demo. No figure published.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Argentine senior-residence software: resident record, clinical history, medication, nursing records,
+        beds, visits, account status, ARCA invoicing.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Inforint AM
+      source_url: https://www.inforintam.com.ar/
+      unit: per residencia
     pain_signals:
     - text: Un hogar de Paraná reclamó a PAMI una recomposición arancelaria de emergencia del 50 % porque
         salarios y servicios absorben sus ingresos y acumula un déficit mensual, con cámaras del sector

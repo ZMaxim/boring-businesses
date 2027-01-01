@@ -441,6 +441,21 @@ regions:
     incumbent_software: Galop.ar (Argentine equestrian-club software with pensiones/pupilaje, boxes and
       monthly charges) was verified on its opened site; no other Argentine boarding-specific system was
       verified on an opened page.
+    incumbent_pricing:
+    - product: Galop.ar
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: one-time implementation + monthly fee, both quoted by club size (horses,
+        students, users); app/Google Wallet extra; no lock-in'
+      source_url: https://galop.ar/precios/
+      label: unknown
+      checked: '2027-01-01'
+      note: Equestrian-club software with pensiones/pupilaje, boxes and monthly charges; vendor pricing page
+        explicitly publishes no fixed tariff.
     pain_signals:
     - text: A vendor post recounting a visit to an Argentine campo hípico said members only learned of extra
         caballeriza (stable) charges on top of the monthly pensión at month-end, turning opaque stable billing

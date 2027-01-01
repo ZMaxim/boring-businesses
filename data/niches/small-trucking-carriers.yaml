@@ -595,6 +595,50 @@ regions:
       invoicing, electronic carta de porte/CTG, cheques, fleet, fleteros and accounting). Other Argentine
       systems found in search include CP CODE TMS, America GIS ERP and TMS Agro; a 2026 sector survey still
       found Excel and WhatsApp most used for daily operations.'
+    incumbent_pricing:
+    - product: VECTO
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote only: three plans (Propio/Fleteros/Integral) plus add-on modules; vendor says the
+        abono depends on own trucks administered and modules needed and is built with the client in a proposal.
+        No figure published.'
+      source_url: https://vecto.com.ar/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Argentine freight ERP/TMS: trips, ARCA electronic invoicing, electronic carta de porte/CTG, cheques,
+        fleet, fleteros and accounting.'
+    - product: America GIS ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote/demo only: vendor offers a demo with the carrier''s own trips; no ERP price published.
+        Its GPS tracking service is priced by vehicles/modules on quotation and is a service, excluded here.'
+      source_url: https://americagis.com.ar/erp-transporte-y-logistica.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine transport/logistics ERP/TMS (freight quoting, trip assignment, driver/carrier liquidation,
+        ARCA invoicing) integrated with America GIS GPS tracking.
+    - product: TMS Agro
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote/contact only: SaaS by subscription per vendor terms, but no price published; onboarding
+        is done with the client using real cartas de porte, no automatic trial.'
+      source_url: https://www.tms-agro.com.ar/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Argentine grain-transport management system: load orders, trips/CTG, own and third-party fleet,
+        invoicing/liquidations, current accounts and WhatsApp bot.'
     pain_signals:
     - flags:
       - paraphrase

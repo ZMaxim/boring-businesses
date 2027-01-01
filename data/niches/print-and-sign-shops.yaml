@@ -442,6 +442,35 @@ regions:
       and cartelería: presupuestos by unit/m² with price scales, órdenes de trabajo, producción por sectores,
       stock, caja and ARCA invoicing modules. Search also surfaced other Argentine print-shop systems (e.g.
       Commercy para imprentas), so several niche options exist.'
+    incumbent_pricing:
+    - product: MiTintero
+      plan: Base MiTintero (Administración)
+      price: 79000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat (unlimited users)
+      billing_note: Plus one-time implementation ARS 395,000; paid modules from +ARS 16,000/mo each (ARCA
+        invoicing module ARS 130,000 implementation + ARS 16,000/mo); prices in pesos
+      source_url: https://tinterogestion.com/
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine system for gráficas/imprentas/cartelería (quotes by unit/m2, work orders, production
+        sectors, stock, cash).
+    - product: Commercy
+      plan: Starter
+      price: 29
+      price_high: 199
+      currency: USD
+      period: month
+      unit: flat (1 location, 1 user, up to 100 products)
+      billing_note: Free plan exists; published USD, peso equivalent updates with dollar; Professional USD
+        79, Ultra USD 199
+      source_url: https://commercy.com.ar/sistema-para-imprentas
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine sistema para imprentas (catalogue, POS, ARCA); general commerce system with print-shop
+        positioning, less print-production-specific than MiTintero.
     pain_signals:
     - flags:
       - paraphrase

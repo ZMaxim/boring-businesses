@@ -521,6 +521,57 @@ regions:
       session packs, consentimientos, stock, commissions) https://kandu.com.ar/software-para-clinicas-esteticas
       ; EstetiApp, Luma Software, Docfav and AgendaPro also target Argentine estética/medicina estética
       centres in search results.'
+    incumbent_pricing:
+    - billing_note: Vendor page shows $98,600/month + IVA (extra agenda $31,000/month + IVA) but does not
+        state the currency, so demoted to unknown.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine medicina estética software; published figure $98,600/month + IVA with unpublished currency.
+      period: unknown
+      plan: Base
+      price: null
+      price_high: null
+      product: Kandu
+      source_url: https://kandu.com.ar/software-para-clinicas-esteticas
+      unit: 1 agenda
+    - billing_note: In pesos, IVA included; Centro ARS 79,800 and Premium ARS 119,800 per month; 14-day trial.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine estética/medicina estética centre management software.
+      period: month
+      plan: Solo
+      price: 59800
+      price_high: null
+      product: EstetiApp
+      source_url: https://www.estetiapp.com/
+      unit: flat
+    - billing_note: Prices in USD; 20% saving paying a year upfront; IVA treatment not stated.
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: Dermatology/medicina estética/cosmiatría software for Argentina.
+      period: month
+      plan: Cosmiatría
+      price: 27.5
+      price_high: null
+      product: Luma Software
+      source_url: https://www.lumasoftware.app/
+      unit: 1 cosmiatra + 1 admin
+    - billing_note: Single all-included plan; USD 15.83/month billed annually; extra professionals charged
+        separately; charged in USD.
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: Generic clinic-management software used by estética centres; adjacent.
+      period: month
+      plan: null
+      price: 19
+      price_high: null
+      product: Docfav
+      source_url: https://pro.docfav.com/es-ar/precios
+      unit: 1 professional
     pain_signals:
     - flags:
       - paraphrase

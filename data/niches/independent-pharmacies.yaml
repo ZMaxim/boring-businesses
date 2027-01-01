@@ -440,6 +440,41 @@ regions:
     incumbent_software: COFA SIAFAR (Sistema de Autorizaciones Farmacéuticas), SIRF and SIAF (sistemas de
       gestión para farmacias), evidenced on Argentine pages for insurer authorisations (validación de convenios),
       stock, ANMAT traceability (trazabilidad) and pharmacy administration
+    incumbent_pricing:
+    - product: COFA SIAFAR
+      plan: Sistema de Autorizaciones Farmacéuticas
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://portal.cofa.org.ar/2023/01/20/nuevo-servicio-farmaceutico-de-toma-de-presion-arterial-para-pacientes-del-pami/
+      label: unknown
+      checked: '2027-01-01'
+      note: Association/insurer-authorisation system for COFA-network pharmacies; no published software price
+        found. Adjacent/mandatory validation platform, not a general pharmacy POS.
+    - product: SIRF (Onix)
+      plan: Sistema Integral de Recursos para Farmacias
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.onixsa.com.ar/productos/sirf/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page offers a free demo and publishes no price; quote-only.
+    - product: SIAF
+      plan: Sistema para Farmacias
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.siaf.com.ar/productos/siaf-sistema-para-farmacias
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor product page publishes no price; contact/quote-only.
     pain_signals:
     - text: Argentina's four national pharmacy entities (COFA, FACAF, FEFARA and AFMSRA) warned in December
         2026 that pharmacies pay wholesalers (droguerías) in about 21 days but collect from health insurers

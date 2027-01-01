@@ -549,6 +549,46 @@ regions:
       y portal del cliente, adaptado a constancias CABA/APRA y registro ANMAT de productos https://www.rupipest.com/software-control-de-plagas/argentina
       ; Emplag y Persat son plataformas genéricas de servicios técnicos (generic field-service platforms,
       labelled as such) https://emplag.com/'
+    incumbent_pricing:
+    - product: Rupipest
+      plan: Lite
+      price: 15
+      price_high: 26
+      currency: USD
+      period: month
+      unit: per technician
+      billing_note: USD, taxes excluded; administrator US$20/month Lite (US$28 Standard), office users free;
+        one-time matrícula US$150 Lite/US$500 Standard, annual billing 20% off
+      source_url: https://www.rupipest.com/precios
+      label: verified
+      checked: '2027-01-01'
+      note: Pest-control-specific; Argentina page confirms same USD pricing. Range to Standard US$26/technician/month.
+    - product: Emplag
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price
+      source_url: https://emplag.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic field-service platform (labelled generic); price depends on users/modules, via WhatsApp/demo,
+        no published price.
+    - product: Persat
+      plan: Plan inicial (4 usuarios)
+      price: 230499
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per business (4 users included)
+      billing_note: Impuestos incluidos; vendor states USD 25/user/month underlying, Argentina initial 4-user
+        plan charged in pesos ARS 230,499/month
+      source_url: https://ia.persat-latam.com/ss-ar-vendedores
+      label: verified
+      checked: '2027-01-01'
+      note: Generic field-service/workforce platform, not pest-specific.
     pain_signals:
     - text: "Paraphrase: Raúl Domínguez and Luis Horny, board members of CAEMIP (Cámara de Empresas de Manejo Integrado de Plagas y Ambiente), told Rosario's municipal Health commission in July 2024 that two ordinances fundamental to their activity — on pest/vector control and on cleaning and disinfecting water tanks — had not been properly promulgated or regulated by the municipal executive and were stalled in an unknown circuit; both ordinances matter for public health, especially after the dengue outbreak, and the water-tank cleaning ordinance had acquired an urgent and current necessity. Scope is pest control plus the adjacent water-tank cleaning/disinfection work the chamber also covers."
       urls:

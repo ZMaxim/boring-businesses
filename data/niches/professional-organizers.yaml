@@ -395,6 +395,46 @@ regions:
       Reserva, Turnos Pro in search results) offer agenda, Instagram/WhatsApp booking links and reminders
       for independent professionals generally, not organizer workflows such as room inventories or donation/disposal
       tracking.'
+    incumbent_pricing:
+    - product: Nexo Reserva
+      plan: Inicial
+      price: 14900
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat (up to 50 bookings/mo)
+      billing_note: Profesional ARS 29,900, Multi-agenda ARS 49,900; 30-day free trial, no booking commission
+      source_url: https://nexoreserva.com.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'GENERIC/adjacent: Argentine online-booking/agenda tool for independent professionals; no organizer-specific
+        workflow (inventories, donation/disposal tracking).'
+    - product: Orgestia
+      plan: Bronce
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No price figure published in vendor pages found (Bronce/Plata/Oro plans, monthly, 14-day
+        trial); quote/contact
+      source_url: https://orgestia.com.ar/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'GENERIC/adjacent: Argentine booking/management for consultorios/businesses; not professional-organizer-specific.'
+    - product: Turnos Pro
+      plan: Pro Individual
+      price: 12000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat (1 professional)
+      billing_note: Free plan exists; Pro Clínica ARS 25,000/mo unlimited professionals; prices in Argentine
+        pesos, no booking commission
+      source_url: https://turnospro.app/precios
+      label: verified
+      checked: '2027-01-01'
+      note: 'GENERIC/adjacent: Argentine online-booking tool for professionals/clinics; not professional-organizer-specific.'
     pain_signals:
     - flags:
       - paraphrase

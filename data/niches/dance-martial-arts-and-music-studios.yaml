@@ -479,6 +479,46 @@ regions:
       page, explicitly including dance and martial-arts academies: groups/levels/fees, Mercado Pago, WhatsApp
       arrears notices, class reservations and access control). Search also found Tuto for dance schools
       and generic Ermes Dance.'
+    incumbent_pricing:
+    - billing_note: Quote-only ('A cotizar') after a free assessment
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine system explicitly for academias de danza y artes marciales (grupos, niveles, cuotas,
+        Mercado Pago, WhatsApp arrears, reservas, acceso); reservations-only turnos product starts at $65.000/month
+        on the same page, currency not stated there.
+      period: unknown
+      plan: Sistema para clubes y gimnasios
+      price: null
+      price_high: null
+      product: Artics
+      source_url: https://www.artics.com.ar/sistema-de-gestion-para-clubes-y-gimnasios/
+      unit: by members and modules
+    - checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Vendor page lists Pro $150.000/month and Pro + IA $250.000/month but does not state the currency,
+        so no price recorded. Argentine institute/academy system used by dance schools (cuotas, asistencia,
+        Mercado Pago, ARCA invoicing on Pro + IA).
+      period: unknown
+      plan: Pro
+      price: null
+      price_high: null
+      product: Tuto
+      source_url: https://tuto.com.ar/
+      unit: flat, unlimited students/users/branches
+    - checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Vendor pricing page publishes EUR only (99 EUR/month, IVA incluido, single all-inclusive plan),
+        not ARS/USD, so no price recorded. Generic/foreign dance-school software, not Argentina-specific.
+      period: unknown
+      plan: Único
+      price: null
+      price_high: null
+      product: Ermes Dance
+      source_url: https://ermes.dance/precios
+      unit: flat, unlimited students
     pain_signals:
     - flags:
       - paraphrase

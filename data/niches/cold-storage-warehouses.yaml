@@ -472,6 +472,34 @@ regions:
       100+ depósitos claimed) and operators such as Grupo Frioneto describe WMS pallet tracking with real-time
       temperature sensors/alarms and auditable SENASA records. Generic WMS/ERP options also exist, labelled
       adjacent.'
+    incumbent_pricing:
+    - billing_note: 'Quote-only: Esencial/Profesional/Empresa plans all ''Solicitar cotización'' after an
+        operations assessment'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine cold-chain/frigorífico WMS (multi-temperatura, FEFO, lot traceability, multi-owner billing);
+        vendor states it does not publish prices.
+      period: unknown
+      plan: Esencial
+      price: null
+      price_high: null
+      product: Dettron WMS
+      source_url: https://www.dettron.com/planes
+      unit: flat, unlimited concurrent users
+    - billing_note: 'Quote-only: one-time implementation plus monthly licence, both ''A consultar'''
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Adjacent generic Argentine WMS; FEFO/lot-expiry rules cover alimentos and cadena de frío, but
+        it is not cold-storage-specific.
+      period: unknown
+      plan: Starter
+      price: null
+      price_high: null
+      product: GridHub WMS
+      source_url: https://gridhub.com.ar/
+      unit: per warehouse operation
     pain_signals:
     - flags:
       - paraphrase

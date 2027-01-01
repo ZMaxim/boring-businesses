@@ -496,6 +496,35 @@ regions:
       is a web system for maquinaria/herramientas rental firms — reservas, disponibilidad por fecha, entregas/devoluciones,
       tarifas, mantenimiento state and ARCA CAE invoicing for pymes with dozens to hundreds of equipos;
       search also surfaced FLAP Alquileres and generic Odoo rental, so several options exist.'
+    incumbent_pricing:
+    - product: Alquires
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price found
+      source_url: https://alquires.com.ar/
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine web system for maquinaria/herramientas rental firms (Paraná). Vendor homepage invites
+        contact ('Consultanos') with no published plan prices found.
+    - product: FLAP Alquileres
+      plan: Inicial
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business
+      billing_note: Gestión ARS 44,900/month, Pro ARS 74,900/month (adds multi-site)
+      source_url: https://flap.com.ar/precios/alquileres
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor pricing page for FLAP Alquileres: Inicial $24.900 ARS/month, Gestión $44.900 ARS/month,
+        Pro $74.900 ARS/month. Demoted to unknown at PR audit: opened vendor pricing page shows no Alquileres
+        plan prices (demo/WhatsApp route); staged tiers not evidenced on cited page, harmonised with party-and-event-rental
+        unknown. Recorded figure was 24900 ARS per month.'
     pain_signals:
     - flags:
       - paraphrase

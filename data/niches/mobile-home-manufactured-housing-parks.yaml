@@ -406,6 +406,47 @@ regions:
     incumbent_software: 'No Argentine mobile-home-park-specific system was verified. Generic, labelled generic:
       NextGestion (Argentine, verified on its opened site for consorcios, countries/barrios cerrados and
       alquileres: expensas by lot, access control, amenities reservations, owner/tenant accounts) https://nextgestion.ar/'
+    incumbent_pricing:
+    - billing_note: Demo/quote only; no price published on vendor site.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic: Argentine consorcios/countries/barrios cerrados and rentals software; no mobile-home-park-specific
+        system verified.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: NextGestion
+      source_url: https://nextgestion.ar/
+      unit: null
+    - billing_note: ARS 1,950 per functional unit per month, taxes excluded; payroll module ARS 14,500 per
+        employee per month.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic consorcio/expensas software; adjacent to park lot-fee administration.
+      period: month
+      plan: null
+      price: 1950
+      price_high: null
+      product: ExpensasFlow
+      source_url: https://expensasflow.com.ar/
+      unit: functional unit
+    - billing_note: Vendor page shows $39,900/month for up to 50 units (added to a FORUX base plan from $59,900/month)
+        but does not state the currency, so demoted to unknown.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Generic consorcio/barrio administration software; published figure $39,900/month with unpublished
+        currency.
+      period: unknown
+      plan: Hasta 50 unidades
+      price: null
+      price_high: null
+      product: FORUX Consorcios
+      source_url: https://www.forux.com.ar/administracion-de-consorcios
+      unit: up to 50 units
     pain_signals:
     - flags:
       - paraphrase

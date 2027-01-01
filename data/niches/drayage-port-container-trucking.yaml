@@ -539,6 +539,49 @@ regions:
       targets firms moving contenedores: viajes, costos, anticipos, liquidaciones a fleteros) verified on
       its opened site; America GIS ERP/transporte and Enter TM were found in Spanish search as general freight
       systems, not drayage-specific.'
+    incumbent_pricing:
+    - product: Transoft TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price found
+      source_url: https://www.transoft.com.ar/tms/
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine transport TMS (cargas generales incl. contenedores per incumbent text). Vendor site
+        offers a plan tailored to each company / personalised meeting; no published plan prices found. Mexican
+        Transoft.mx MXN pricing seen in search is a different market/product and was not copied.
+    - product: America GIS ERP/transporte
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price found
+      source_url: https://americagis.com.ar/blog/erp-transporte-y-logistica.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Adjacent/general freight ERP-TMS, not drayage-specific. Vendor page pushes demo/quote with no
+        ERP price; published GPS kit/device and tracking fees on vendor store are hardware/tracking, excluded
+        as non-software for this ERP entry.
+    - product: Enter TM
+      plan: Pro package add-on (Enter ERP Argentina)
+      price: 79.9
+      price_high: null
+      currency: USD
+      period: month
+      unit: per company
+      billing_note: List US$79.90/company/month (discounted US$63.90 shown). Add-on only on Pro package (US$47.90/user/month
+        base, taxes excluded); included in quote-only Elegance. Not available on Mini/Lite.
+      source_url: https://www.entererp.com/es-ar/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Adjacent/general transport-management module (transport planning, carrier tenders, freight audit),
+        not drayage/port-specific. Argentina pricing page opened; prices published in US$.
     pain_signals:
     - text: "On 24 April 2023 SIUNFLETRA, which says it represents freight-vehicle owners including a port branch, called a 24-hour stoppage at Buenos Aires province ports including Buenos Aires, Dock Sud, Zárate and Campana, complaining that negotiated rates were too low, unfair competition was not controlled, and lack of profitability prevented operators meeting legal requirements; its secretary general Mario Pereyra demanded rates covering operating costs. Scope caveat: port/general freight owners, not container drayage specifically."
       urls:

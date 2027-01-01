@@ -505,6 +505,63 @@ regions:
       Jobint group, direct Bumeran/ZonaJobs connection), Pandapé (Computrabajo''s ATS), Selenios (AI screening/WhatsApp),
       Zoho Recruit and spreadsheets at low volume, with Bumeran/ZonaJobs/Computrabajo/LinkedIn as the candidate
       portals. Payroll/eventual-staff administration sits in separate HR/payroll systems, labelled adjacent.'
+    incumbent_pricing:
+    - product: Hiring Room
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote/demo only: vendor site offers a demo/free trial and publishes no price; aggregator
+        guides likewise report pricing by quotation (vacancies/users).'
+      source_url: https://hiringroom.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine ATS (Jobint group) with direct Bumeran/ZonaJobs connection. Candidate portals themselves
+        (Bumeran/ZonaJobs/Computrabajo/LinkedIn) are job boards, not staffing software, and are excluded.
+    - product: Pandapé
+      plan: Essential
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote only: vendor planes page lists Essential/Pro/Premium/One by company size, vacancy
+        volume and automation level, with no figures published.'
+      source_url: https://www.pandape.com/planes/
+      label: unknown
+      checked: '2027-01-01'
+      note: Computrabajo's ATS, with Computrabajo integration, talent-base access and multiposting.
+    - product: Selenios
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote only: vendor states it publishes no price list, has no free plan, and pricing depends
+        on company size and volume.'
+      source_url: https://www.selenios.com/es/blog/cuanto-cuesta-un-ats-con-ia
+      label: unknown
+      checked: '2027-01-01'
+      note: AI-screening ATS with WhatsApp/voice interviews and ranking, aimed at LATAM high-volume recruiting.
+    - product: Zoho Recruit
+      plan: Staffing Agency Standard
+      price: 25
+      price_high: 75
+      currency: USD
+      period: month
+      unit: per recruiter
+      billing_note: 'Annual billing: Standard USD 25, Professional USD 50, Enterprise USD 75 per recruiter/month
+        (monthly billing USD 30/60/90); free plan with 1 active job. Figures from aggregator review of vendor
+        pricing page dated 2026-12-21; vendor page excerpt confirmed USD per-recruiter plans but figures were
+        not readable there, hence unlabeled.'
+      source_url: https://qonir.com/es/blog/software-filtrado-cv
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Global ATS with a dedicated Staffing Agency edition (100/250/750 active jobs by plan); used by
+        Argentine agencies at low volume alongside spreadsheets.
     pain_signals:
     - flags:
       - paraphrase

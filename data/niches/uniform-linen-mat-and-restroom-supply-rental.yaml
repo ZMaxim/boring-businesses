@@ -455,6 +455,50 @@ regions:
       caja, ARCA invoicing, WhatsApp notices, verified on its opened site) and RFID garment-traceability
       solutions for lavanderías found in search were evidenced; no uniform-rental-specific Argentine system
       was verified, so route/contract tools are generic (labelled generic).'
+    incumbent_pricing:
+    - billing_note: AR$ 20.000/mes hasta 150 pedidos, AR$ 40.000 hasta 500, AR$ 60.000 más de 500; same features
+        all tiers, tier settled at month-end; no installation cost
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine (Rosario) laundry/dry-cleaning management: orders, clients, caja, ARCA invoicing, WhatsApp
+        notices. Adjacent to uniform/linen rental; no uniform-rental-specific Argentine system was verified.'
+      period: month
+      plan: Por volumen de pedidos (hasta 150 / hasta 500 / más de 500 pedidos por mes)
+      price: 20000
+      price_high: 60000
+      product: LavaSoft by Vitrum
+      source_url: https://lavasoft.vitrumsoft.com/
+      unit: per laundry, by monthly order tier
+    - billing_note: Desde $18.985 por mes en Argentina (desde USD 15/mes en otros países); outright purchase
+        is quote-only (Contáctenos)
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine tintorería/lavandería software: clients, work orders, garment inventory, caja. Adjacent
+        to uniform/linen rental, not rental-contract specific.'
+      period: month
+      plan: Alquiler o Renta (Argentina)
+      price: 18985
+      price_high: null
+      product: Sistema Tintorería 1.5 (TS Sistemas)
+      source_url: https://www.ts-sistemas.com.ar/tintoreria/
+      unit: per business, from
+    - billing_note: 'Quote-only: Pedir cotización / Hablar con ventas on every plan; software, readers and
+        commissioning in one contract'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Garment RFID traceability for industrial/hospital laundries (dispatch/return reconciliation, losses
+        per client) — the closest verified tool to uniform/linen rental control; hardware bundled in the quote,
+        no software-only price published.
+      period: unknown
+      plan: Standard / Pro / Enterprise
+      price: null
+      price_high: null
+      product: RFID Solutions (trazabilidad RFID UHF para lavanderías)
+      source_url: https://rfidsolutions.app/
+      unit: per plant, by users/tags (Standard hasta 5 usuarios/5.000 tags; Pro 15/25.000; Enterprise 30/100.000)
     pain_signals:
     - text: "Paraphrase (adjacent scope: industrial/hospital laundry and workwear, not mat/restroom-supply rental): in a complaint ratified in 2021 and dismissed by Argentina's competition authority in August 2024, the Confederación General Económica and Edgardo Monza of SETEX, a workwear/uniform maker, alleged that industrial laundries linked to the Federación de Cámaras de Lavaderos de Ropa (FEDELARA), which signs the CCT 526/08 laundry agreement, concentrated hospital-laundry tenders, shaped tender specifications (including a 1,200 m2 licensed-plant requirement that knocked SETEX out despite operating capacity), raised rivals' wage costs and bid at predatory prices, while operating costs such as wholesale gas and industrial equipment are dollarised; the authority found no competition problem and archived the case."
       urls:

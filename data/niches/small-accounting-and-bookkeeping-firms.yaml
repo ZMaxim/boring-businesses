@@ -536,6 +536,80 @@ regions:
       Argentine ERP for contabilidad/impuestos/sueldos), Bejerman ERP (Thomson Reuters, aimed at pymes and
       estudios contables), Xubio and Colppy (cloud accounting/facturación for pymes and estudios), plus
       SAP Business One at the larger end. ARCA e-invoicing/tax integration is a core feature across them.'
+    incumbent_pricing:
+    - billing_note: Monthly subscription + IVA, excluding IIBB perception if applicable; minimum term 6 months.
+        Licencia Básica 731000, Licencia Pro 912000 ARS/month + IVA. Installable Tango Gestión licence itself
+        is quote-only by modules/workstations.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Axoft Argentine ERP (contabilidad/impuestos/sueldos) hosted on virtual server; Microsoft 365 licence
+        contracted separately by user.
+      period: month
+      plan: Licencia Básica
+      price: 731000
+      price_high: 912000
+      product: Tango Gestión (Tango Nube)
+      source_url: https://www.tangonube.com/
+      unit: per hosted licence (Básica 2 workstations, Pro 5; up to 5 companies)
+    - billing_note: 'Quote only: Thomson Reuters states Bejerman ERP does not publish amounts; quote depends
+        on plan (Básico/Intermedio/Avanzado/Experto), simultaneous users, modules and implementation type.
+        Service contract agreed in Argentine pesos.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Thomson Reuters Argentine ERP aimed at pymes (50-200 employees) and estudios contables; on-premise
+        or online subscription.
+      period: unknown
+      plan: Básico
+      price: null
+      price_high: null
+      product: Bejerman ERP
+      source_url: https://www.thomsonreuters.com.ar/es/c/software-de-gestion-bejerman-erp.html
+      unit: null
+    - billing_note: 'Estudio plans by bank debit + IVA/month: Básico 52600, Estándar 107600, Pro 176700, Ilimitado
+        288200 ARS. Básico shown with 50% off promotion for three months (26300); other payment methods higher
+        (Básico 68500, Ilimitado 371700 ARS/month + IVA). Free Estudio plan also exists (1 managed client).'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine cloud accounting/facturación for pymes and estudios contables, ARCA integration.
+      period: month
+      plan: Estudio Básico
+      price: 52600
+      price_high: 288200
+      product: Xubio
+      source_url: https://xubio.com/ar/precios-contadores
+      unit: per estudio account, scaled by managed clients
+    - billing_note: 'Estudio grid reported + IVA/month: Essential 96900, Platinum 142900, Full 196900, Enterprise
+        234500 ARS (300-7000 comprobantes/month). Pyme grid higher (Essential 138500 to Enterprise 334900
+        ARS/month + IVA). Figures from aggregator review of vendor pricing page dated 2026-12-22; vendor page
+        itself not opened, hence unlabeled.'
+      checked: '2027-01-01'
+      currency: ARS
+      label: unlabeled
+      note: Argentine cloud accounting/facturación for pymes and estudios contables, ARCA integration.
+      period: month
+      plan: Essential (estudios contables)
+      price: 96900
+      price_high: 234500
+      product: Colppy
+      source_url: https://www.lapyme.com.ar/comparativas/lapyme-vs-colppy
+      unit: per estudio account, scaled by comprobantes/month
+    - billing_note: Quote only in Argentina via certified partner by licence type, users, modules, deployment
+        and implementation; SAP publishes no Argentine price list. Foreign/partner USD reference figures found
+        in aggregator guides were excluded as non-Argentine published pricing.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic/adjacent at larger end: international ERP used by larger Argentine pymes, not accounting-firm-specific.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: SAP Business One
+      source_url: https://catalizadora.ai/blog/cuanto-cuesta-implementar-sap-b1-en-pyme-argentina
+      unit: per user
     pain_signals:
     - flags:
       - paraphrase

@@ -446,6 +446,47 @@ regions:
       label: unlabeled
     incumbent_software: Quinube, SimpleBar and OMBU FoodTruck POS (punto de venta para food trucks), evidenced
       on Argentine vendor pages aimed at food trucks and small food businesses (negocios gastronómicos)
+    incumbent_pricing:
+    - billing_note: No published price found on vendor (Tacu Sistemas) page; contact for diagnosis/quote.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine gastronomic management software (restaurants/bars/food businesses); adjacent to food
+        trucks rather than food-truck-specific.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Quinube
+      source_url: https://www.edific.ar/turnos/index.html
+      unit: null
+    - billing_note: Básico $14.900/mes aimed at cafeterías and food trucks; Plan Único $17.000/mes (limited-time
+        offer per vendor); Multi-sucursal quote-only. Vendor FAQ states the price in Argentine pesos.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine gastronomic POS/management explicitly marketed to food trucks.
+      period: month
+      plan: Básico
+      price: 14900
+      price_high: 17000
+      product: SimpleBar
+      source_url: https://simplebar.net/
+      unit: per location (1 sucursal on Básico)
+    - billing_note: Vendor product page describes a permanent one-time licence with no monthly fee but publishes
+        no figure and asks users to consult on scope/activation/support.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Food-truck-specific Argentine POS. A vendor Instagram post (Oct 2026) mentioned a one-time USD
+        299 payment, but no figure is published on the vendor pricing/product page, so price is recorded unknown.
+      period: unknown
+      plan: Licencia permanente
+      price: null
+      price_high: null
+      product: OMBU FoodTruck POS
+      source_url: https://www.multiideasweb.com/multiideasweb/ombu-foodtruck-pos/
+      unit: null
     pain_signals:
     - text: In Buenos Aires City, food-truck operators (rodados gastronómicos) were reported in 2020 to
         hold permits for closed public/private events but not for trading on the public street (vía pública),

@@ -461,6 +461,36 @@ regions:
     incumbent_software: Foschia web control and telemetry (control web y telemetría) and Vendify VendingOS
       remote stock/sales monitoring (gestión remota de stock y ventas), evidenced on Argentine vending vendor/operator
       pages
+    incumbent_pricing:
+    - billing_note: Vendor page states prices in USD per month plus IVA, no free plan, and that expansions
+        (webshop, expiry control, remote actuation) and API are quoted separately, but publishes no figure
+        for the base abono on the opened page
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine vending manufacturer; web control/telemetry, stock and expiry control. Machine prices
+        on the page (e.g. USD 5.090 + IVA) are hardware and excluded.
+      period: unknown
+      plan: Abono mensual del software
+      price: null
+      price_high: null
+      product: Foschia Vending (Servicios Web / telemetría)
+      source_url: https://expendedoras-automaticas.com.ar/tienda/expendedoras/expendedora-girard/
+      unit: per machine/operator (not stated)
+    - billing_note: 'Quote-only: VendingOS remote stock/sales management is bundled with Vendify IoT machines;
+        final configuration confirmed in the proforma, no software price published'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine smart vending machines with QR MercadoPago payment and VendingOS remote management;
+        no standalone software pricing found.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Vendify VendingOS
+      source_url: https://www.vendify.com.ar/assets/ficha-tecnica-vendify.pdf
+      unit: per machine
     pain_signals:
     - text: An Argentine vending operator in the Cámara de Expendedores complained that marginal operators
         (operadores marginales) set up without social-security cover or registered employees (empleados

@@ -486,6 +486,33 @@ regions:
       opened page likewise targets plomería, aires acondicionados (air conditioning) and technical services
       with AFIP/MercadoPago invoicing. Marketplaces Muovi/HomeSolution/Clickie also route jobs, per Muovi''s
       opened comparison.'
+    incumbent_pricing:
+    - product: Staberman
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: vendor explicitly does not publish prices; scoped proposal after a call'
+      source_url: https://staberman.com.ar/software-para-empresas-de-servicios-del-hogar/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic home-services software (plomería, gas, limpieza, mantenimiento) customised per firm; vendor
+        states it does not publish prices, proposal after a call.
+    - product: Emplag
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: price by users/modules, on request'
+      source_url: https://emplag.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic technical-services management (agenda, rutas, presupuestos, cobros, ARCA invoicing); price
+        depends on users/modules, given by WhatsApp/demo.
     pain_signals:
     - text: The Cámara Argentina de Instalaciones para Fluidos (CAIF, Argentine fluid-installations chamber)
         warned there are almost no young people entering plumbing and the deficit already affects construction;

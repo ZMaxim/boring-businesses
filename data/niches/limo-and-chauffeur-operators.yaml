@@ -409,6 +409,19 @@ regions:
     incumbent_software: Colaby, an Argentine SaaS platform for taxi and remís dispatch centres (centrales
       de taxis y remises) with its own app for passengers and drivers, dispatch and assignment of vehicles,
       GPS, WhatsApp and corporate accounts with monthly settlement https://www.colaby.com.ar/software-taxis-remises-argentina
+    incumbent_pricing:
+    - product: Colaby
+      plan: Taxi/remís dispatch platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle capacity
+      source_url: https://www.colaby.com.ar/que-es-sistema-despacho-taxi
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor states subscription is by vehicle capacity (packs of 5, starting at 5 vehicles) and proposal
+        is quoted without publishing prices.
     pain_signals:
     - text: ATAR, CAAR and Farem denounced in 2025 illegal competition from apps that use unregistered private
         cars and unlicensed drivers, aggravated by the increase in fuel and inputs and high interest rates

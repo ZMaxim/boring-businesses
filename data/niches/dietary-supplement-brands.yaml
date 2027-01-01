@@ -433,6 +433,21 @@ regions:
     incumbent_software: No supplement-brand-specific Argentine software was verified on an opened page;
       brands sell through generic e-commerce/marketplace and ERP channels (Mercado Libre, Instagram, farmacias,
       gimnasios and supermercados are the channels named in the opened coverage), labelled generic.
+    incumbent_pricing:
+    - billing_note: 29.999 ARS/month monthly billing (22.499 ARS/month billed annually); Impulso 84.999 ARS/month;
+        transaction costs excluded
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic e-commerce platform, not supplement-specific; no supplement-brand-specific Argentine software
+        was verified. Free Inicial tier excluded; marketplace/transaction fees excluded.
+      period: month
+      plan: Esencial
+      price: 29999
+      price_high: null
+      product: Tiendanube
+      source_url: https://www.tiendanube.com/planes-y-precios
+      unit: per store
     pain_signals:
     - flags:
       - paraphrase

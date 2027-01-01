@@ -450,6 +450,33 @@ regions:
       service rules, cabin calendar, driver route/photos, contracts/invoices, verified on its opened /ar
       page) and Vectus (baños químicos management, found in search, operating in Uruguay) were evidenced;
       generic rental/route tools are labelled generic.'
+    incumbent_pricing:
+    - product: TrackBin
+      plan: Plan único
+      price: 89900
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat (unlimited cabins, users and drivers)
+      billing_note: Or ARS 899,000/year (2 months free); plus taxes per country via Paddle; 14-day free trial
+      source_url: https://www.trackbinapp.com/ar/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine-priced software for sanitarios portátiles (weekly/fortnightly service rules, cabin calendar,
+        driver routes/photos).
+    - product: Vectus
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo-only; first month free, no published price
+      source_url: https://www.vectusolutions.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Baños químicos management (routing, signed remitos, fleet, collections); vendor says operating
+        today in Uruguay, no Argentine pricing evidence.
     pain_signals:
     - text: "Paraphrase: Diario Resumen reported on 2023-11-21 that the owner of a Villa Rosa (Pilar) firm that manufactures, sells and rents portable chemical toilets reported to police that supposed businessmen using false data and documents had rented 95 portable toilets and three mobile offices on 6-7 November, allegedly for a land subdivision, then offered them for resale on social media; police recovered 85 toilets and two offices from sites in Greater Buenos Aires and Río Negro. The pain is rental-fleet theft/fraud through fake customers."
       urls:

@@ -527,6 +527,20 @@ regions:
     incumbent_software: VeoTime, plataforma argentina de control horario y gestión operativa para empresas
       de limpieza verificada en su página abierta (fichaje geolocalizado/offline, turnos y coberturas, horas
       por cliente, preliquidación; declara +500 empresas implementadas y clientes de limpieza) https://www.veotime.com.ar/rubros/limpieza
+    incumbent_pricing:
+    - product: VeoTime
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: no price published on vendor cleaning page; contact sales'
+      source_url: https://www.veotime.com.ar/rubros/limpieza
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine cleaning-company workforce platform (geolocated/offline clock-in, shifts/coverage, hours
+        per client, pre-payroll); generic workforce tool with cleaning-specific positioning.
     pain_signals:
     - flags:
       - paraphrase

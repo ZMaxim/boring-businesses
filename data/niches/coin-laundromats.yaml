@@ -444,6 +444,35 @@ regions:
       automated opening/closing and supply alerts, sold as part of the franchise (monthly royalty includes
       the system). No independent Argentine coin-laundry POS/management package for unaffiliated operators
       was verified; generic POS/accounting is labelled generic.'
+    incumbent_pricing:
+    - billing_note: AR$ 20.000/month up to 150 pedidos, 40.000 up to 500, 60.000 above 500; no installation
+        cost
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Adjacent: attended lavandería/tintorería management (pedidos, caja, ARCA invoicing), not coin/self-service
+        access or payment control. Franchise-bundled Laverap Smart system excluded as franchise.'
+      period: month
+      plan: Hasta 150 pedidos
+      price: 20000
+      price_high: 60000
+      product: LavaSoft
+      source_url: https://lavasoft.vitrumsoft.com/
+      unit: per location, by monthly order volume
+    - billing_note: From $18.985/month in Argentina (USD 15/month in other countries); outright purchase is
+        quote-only
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Adjacent: attended tintorería/lavandería software (órdenes, tickets, caja), not coin/self-service
+        access or payment control.'
+      period: month
+      plan: Alquiler o Renta
+      price: 18985
+      price_high: null
+      product: Sistema Tintorería 1.5
+      source_url: https://www.ts-sistemas.com.ar/tintoreria/
+      unit: flat
     pain_signals:
     - flags:
       - paraphrase

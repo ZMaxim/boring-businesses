@@ -479,6 +479,34 @@ regions:
       (extinguishers) with a digital tarjeta (card) per unit, checklists/photos, recurring contracts and
       PDF reports; Emplag's opened page also lists mantenimiento de extintores (extinguisher maintenance)
       among technical services. No NFPA-style Argentine inspection platform was verified.
+    incumbent_pricing:
+    - billing_note: 'Quote-only for Argentina: vendor invites a WhatsApp proposal in ARS by crew count; no
+        Argentine figure published.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Generic field-service (FSM) software with an extinguisher/matafuegos module, not fire-inspection-specific.
+        Prices published for other countries were not copied.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: SIF Agent
+      source_url: https://www.sifagent.co/ar
+      unit: null
+    - billing_note: 'Quote-only: vendor FAQ says price depends on users and modules; request via WhatsApp/demo.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Generic Argentine technical-services management software; extinguisher maintenance is one listed
+        trade, not a fire-specific platform.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Emplag
+      source_url: https://emplag.com/
+      unit: null
     pain_signals:
     - text: An Argentine vendor guide on Decreto 351/79 says frequent failures are paper tarjetas (per-extinguisher
         cards) that get lost, one-off extinguisher calculations never revisited after a warehouse grows,
