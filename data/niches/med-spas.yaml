@@ -669,19 +669,18 @@ regions:
       Shore (generic salon/practice booking and POS) used by aesthetic and Heilpraktiker practices in Germany
     incumbent_pricing:
     - product: Pabau
-      plan: Solo to Group
-      price: 104
-      price_high: 386
-      currency: USD
-      period: month
-      unit: by user band (Solo 1, Team 2-3, Medium 4-5, Group 6-15 users)
-      billing_note: VAT treatment not stated in source; Enterprise custom quote; add-ons/credits extra
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
       source_url: https://pabau.com/blog/best-wellness-clinic-software/
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
-      note: Aesthetic/private-practice and med-spa platform. USD as published in vendor blog (not pricing
-        page, hence unlabeled); no EUR price published there and German-market EUR figures elsewhere conflict,
-        so no conversion or EUR range claimed.
+      note: Aesthetic/private-practice and med-spa platform. USD figures came from a global vendor blog, not
+        a pricing page, and German-market EUR figures elsewhere conflict; no Germany-facing vendor-published
+        price confirmed, so not recorded.
     - product: Doctolib
       plan: Doctor practices (package range)
       price: 139

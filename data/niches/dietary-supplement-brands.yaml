@@ -554,20 +554,17 @@ regions:
       note: Vendor states prices on request, by users/environments; SaaS subscription or perpetual licence
         plus services.
     - product: COSMO ERP Nutrition (COSMO Nutrition2GO)
-      plan: Nutrition2GO subscription
-      price: 35
+      plan: null
+      price: null
       price_high: null
-      currency: USD
-      period: month
-      unit: per user
-      billing_note: 12-month contract commitment; requires Microsoft Dynamics 365 Business Central Premium;
-        implementation flat rate excluded
+      currency: null
+      period: unknown
+      unit: null
       source_url: https://docs.cosmoconsult.com/hu-hu/digital-service/partnering/pm-nutrition2go-essential.html
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
-      note: 'Vendor partnering page publishes 35 USD/user/month (not EUR, recorded as published); Business
-        Central licence itself not included. Audit: demoted verified->unlabeled, price on vendor product/homepage/docs
-        page, not dedicated pricing page.'
+      note: Nutrition ERP add-on for Business Central. USD figure came from the vendor Hungarian partnering/docs
+        page, not a Germany-facing pricing page, so not recorded under DE (same cross-region class).
     - product: Lemoniq.ai
       plan: null
       price: null

@@ -614,16 +614,17 @@ regions:
       plan: Starter to Pro
       price: 39
       price_high: 129
-      currency: CHF
+      currency: EUR
       period: month
       unit: per store (Starter 1 station, Advanced 2, Pro 3)
-      billing_note: Prices exclude VAT, billed monthly after trial, as reported; hardware not included.
-      source_url: https://www.techbloat.com/software/lagutta/
-      label: unlabeled
+      billing_note: EUR prices exclude VAT, billed monthly after 30-day trial; additional store EUR 35-80/month
+        by plan; Germany Cloud-TSE (KassenSichV) EUR 12/month billed annually extra; hardware not included.
+      source_url: https://www.lagutta.com/pricing/
+      label: verified
       checked: '2027-01-01'
-      note: Swiss vendor (Schwerzenbach); vendor homepage shows no pricing, figures from an aggregator citing
-        the vendor's pages (Starter CHF 39, Advanced CHF 55, Pro CHF 129), so unlabeled. CHF as published;
-        not converted to EUR.
+      note: Textile-care POS (dry cleaners/laundries/tailors). Vendor pricing page publishes EUR Starter 39
+        / Advanced 55 / Pro 129 per month alongside CHF, with a Germany KassenSichV Cloud-TSE add-on, so EUR
+        range recorded as the Germany-facing price; earlier CHF aggregator figure replaced.
     pain_signals:
     - text: German laundry and textile-cleaning (Textilreinigung) operators say energy is a large share
         of costs, electricity and total energy costs have risen sharply since the start of the decade, and

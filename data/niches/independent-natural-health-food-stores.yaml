@@ -623,20 +623,18 @@ regions:
       changes for German organic shops (Bioläden/Reformhäuser).
     incumbent_pricing:
     - product: getBUTIK
-      plan: Starter to Advanced
-      price: 68
-      price_high: 218
-      currency: CHF
-      period: month
-      unit: per store (Starter 3 users, Premium 5, Advanced 10)
-      billing_note: Starter CHF 68, Premium CHF 128, Advanced CHF 218 per month as published; no transaction
-        fee, no initial costs, support included. VAT treatment not stated on the pricing page. Prices in CHF,
-        not converted.
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
       source_url: https://www.getbutik.com/preise
-      label: verified
+      label: unknown
       checked: '2027-01-01'
-      note: Swiss vendor; Bioladen POS/Warenwirtschaft with biopartner catalog integration — Swiss adjacency
-        for German organic stores.
+      note: 'Swiss vendor; Bioladen POS/Warenwirtschaft with biopartner catalog integration. Vendor pricing
+        page is the Swiss market page (CHF only); no Germany-facing EUR price published, so Swiss price not
+        recorded under DE (cross-region class, #43/#44).'
     - product: Jari Vision
       plan: null
       price: null

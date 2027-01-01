@@ -566,19 +566,18 @@ regions:
       note: Broader business software with a German-language pet-waste (Hundekot-Entsorgung) use case for
         tours/invoicing, not pet-waste-only.
     - product: OptimoRoute
-      plan: Lite to Pro
-      price: 35.1
-      price_high: 44.1
-      currency: USD
-      period: month
-      unit: per driver planned in a month (Lite up to 700 orders planned at once; Pro up to 1,000)
-      billing_note: Annual-billing prices; monthly billing approx. $39 (Lite) / $49 (Pro) per driver. Custom
-        tier quote-only. VAT/tax treatment not stated. Vendor pricing page opened but plan-card figures did
-        not extract, so figures are from a third-party pricing guide, hence unlabeled.
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
       source_url: https://fareye.com/resources/blogs/optimoroute-pricing
-      label: unlabeled
+      label: unknown
       checked: '2027-01-01'
-      note: Generic route-planning software used for pet-waste removal rounds, not pet-waste-specific.
+      note: Generic route-planning software used for pet-waste removal rounds, not pet-waste-specific. USD
+        figures came from a competitor blog, not a Germany-facing vendor-published price, so not recorded
+        (same rule as CaterSmart/Logivo/Stora).
     pain_signals:
     - text: No German operator complaint specific to pet waste removal was found in free public search;
         other regions' pain was not reused
