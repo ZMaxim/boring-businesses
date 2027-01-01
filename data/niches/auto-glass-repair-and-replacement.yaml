@@ -230,15 +230,14 @@ regions:
       currency: USD
       period: month
       unit: per account, shops/users vary by plan
-      source_url: https://www.cysoro.com/blog/best-auto-glass-software/
-      label: unlabeled
+      source_url: https://www.autoglass-crm.com/pricing
+      label: verified
       checked: '2027-01-01'
       billing_note: Billed monthly; annual billing priced as 10 months for 12; extra seat $5/mo, extra shop
         $30/mo
-      note: 'Aggregator-sourced (checked Dec 2026): Starter $79, Professional $199 (3 shops, 15 users), Scale
-        $399/mo; vendor site (autoglass-crm.com, US & Canada multi-shop) showed no pricing page in fetched
-        text, hence unlabeled. Not AutoGlassCRM/Everything AutoGlass (autoglasscrm.com), a different product
-        with Canada per-user pricing.'
+      note: 'Vendor pricing page: Starter $79, Professional $199 (3 shops, 15 users), Scale $399/mo, and
+        "All prices in USD"; US & Canada multi-shop. Not AutoGlassCRM/Everything AutoGlass
+        (autoglasscrm.com), a different product with Canada per-user pricing.'
     pain_signals:
     - flags:
       - paraphrase

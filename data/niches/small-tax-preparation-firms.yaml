@@ -217,19 +217,18 @@ regions:
         Tax Suite CA$2,800, Suite+TaxFolder CA$3,102 (1 user).
     - product: Taxprep
       plan: T1 Essentials (from)
-      price: 790
+      price: null
       price_high: null
-      currency: CAD
-      period: year
+      currency: null
+      period: unknown
       unit: per package, unlimited returns
-      source_url: https://taxporch.com/compare/professional-tax-software-pricing
-      label: unlabeled
+      source_url: https://go.wolterskluwer.ca/taxprep-personal-request/
+      label: unknown
       checked: '2027-01-01'
-      billing_note: T1 from $790; T2 from $1,409 (Essentials; Advanced $2,255); T1+T2 from $2,073; Federal
-        Suite from $2,984; desktop Taxprep and Pro package quote-only
-      note: 'Aggregator-sourced from Wolters Kluwer''s Canadian eStore (checked 2026-11-23): the store does
-        not print billing period or currency, so CAD/annual is assumed for the Canadian store and flagged,
-        not verified. Vendor store URL not confirmed.'
+      billing_note: Quote-only; vendor site routes Taxprep pricing to a request form
+      note: 'Aggregator reading of Wolters Kluwer''s Canadian eStore listed T1 from $790 (T2 from $1,409,
+        T1+T2 from $2,073) with no billing period or currency printed, so CAD/annual cannot be recorded;
+        vendor site says request pricing. Figure not used.'
     - product: TurboTax Canada
       plan: Do It Yourself Deluxe (lowest paid; Free for simple returns)
       price: 21

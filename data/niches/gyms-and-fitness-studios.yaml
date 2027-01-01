@@ -239,9 +239,9 @@ regions:
       checked: '2027-01-01'
       billing_note: 'Month-to-month list: Essentials $199, Accelerate $299, Ultimate $499; branded app $79/mo;
         card processing as low as 2.7% + 30c reported'
-      note: 'Aggregator read vendor pricing/blog Dec 22 2026: list prices $199/$299/$499 shown as $ with no
-        currency named, so currency is null. Demo/promo rates ($99 Essentials etc.) excluded; regular list
-        recorded.'
+      note: 'Aggregator read vendor pricing/blog Dec 22 2026: list prices $199/$299/$499; vendor-page
+        structured data prices Wodify in USD, so USD is recorded. Demo/promo rates ($99 Essentials etc.)
+        excluded; regular list recorded.'
     - product: PushPress
       plan: Core Free to Core Max
       price: 0
