@@ -7,17 +7,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Buyer verification for Japan.**
-  The US pass verified who actually buys in 106 of 118 niches, Canada
-  in 38 of 122, Brazil in 17 of 122, Argentina in 6 of 122 and Germany
-  in 32 of 122; Japan gets the same primary-source check.
-
-## Next
-
 - **Argentina and Germany economics + customer-acquisition backfills.**
   Both regions shipped before our rule that a new region must include
   per-niche economics (in local currency) and customer acquisition, so
   those fields are still mostly unknown there.
+
+## Next
+
 - **Skills, in one task and one pull request.** Add-region (document the
   region-scanning workflow so adding a region is repeatable by
   contributors), beginner profile-interview and market-entry starter
@@ -66,8 +62,9 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - US buyer verification (106/118 verified), Canada buyer verification
   (38/122 verified), Brazil buyer verification (17/122 verified) and
   Argentina buyer verification (6/122 verified) and Germany buyer
-  verification (31/122 verified; every promoted source opened and
-  audited, weak snippet-based promotes demoted to estimate).
+  verification (31/122 verified) and Japan buyer verification
+  (66/122 verified; every promoted source opened and audited, weak
+  snippet-based promotes demoted to estimate).
 - Searchable site: <https://zmaxim.github.io/boring-businesses/>
 
 ## How to request something
