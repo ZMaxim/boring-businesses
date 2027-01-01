@@ -322,6 +322,50 @@ regions:
       label: unlabeled
     incumbent_software: VeltaCar, Jump Car and Plataforma CERA — Brazilian lava-rápido/estética automotiva
       systems with queues, scheduling, service orders, commissions and WhatsApp reminders.
+    incumbent_pricing:
+    - product: VeltaCar
+      plan: Básico to Completo Turbo
+      price: 89.9
+      price_high: 247
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://veltacar.com.br/blog/quanto-custa-abrir-uma-estetica-automotiva-blocos-de-custo-e-cenarios
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Top figure is Completo Turbo on annual contract (R$2,964/year); no setup fee or lock-in
+        stated
+      note: Figures read off vendor's own blog article (plans from R$89.90/month; Completo Turbo R$247/month
+        annual), not a vendor pricing page, so unlabeled. Monthly list price for Turbo not stated there.
+    - product: Jump Car
+      plan: Básico to Premium
+      price: 69
+      price_high: 99
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-estetica-automotiva
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: 'Annual equivalents reported: Básico 12x R$49/month, Premium 12x R$69/month; semestral
+        6x R$59'
+      note: Aggregator (prices read 22/12/2026) Básico R$69 / Premium R$99 monthly, corroborated by vendor
+        Google Play listing and sister Jump Park pricing page. Vendor planos page opened but plan cards did
+        not extract (only NFS-e overage fee table, a service fee, excluded).
+    - product: Plataforma CERA
+      plan: CERA Light to CERA Turbo
+      price: 149.9
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://plataformacera.com.br/sistema-insulfilm-ppf/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Annual plan: 12x R$99.77/month (Light) to 12x R$199.73/month (Turbo); free account to
+        start'
+      note: 'Vendor page opened: Light R$149.90/month, Turbo R$299/month, with lower annual-plan monthly equivalents
+        in FAQ.'
     pain_signals:
     - text: "Vendor-seeded paraphrase: Ambientano, an environmental consultancy selling separator design and licensing help, revised its lava-rápido guide on 2026-08-17 to say Brazilian car washes need an oil-water separator (caixa separadora) as a condition of environmental licensing in states such as São Paulo and Rio de Janeiro, with total installed cost estimated at R$6,000-R$40,000 depending on size, documented cleaning at least every six months (quarterly at high volume), hazardous-waste disposal records, and fines it put at up to R$50,000 plus possible partial or total interdiction for operating without one. No Brazilian car-wash operator or association complaint was quoted."
       urls:

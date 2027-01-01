@@ -342,6 +342,32 @@ regions:
       are the records platforms of large providers, e.g. Access Brasil's All Store portal and AccessSimpleFlow
       (gestão de documentos) for inventory, retrieval and destruction certificates (certificado de destruição).
       Generic route/CRM/accounting tools are labelled generic.
+    incumbent_pricing:
+    - product: Access Brasil All Store
+      plan: Records portal (inventory/retrieval/destruction certificates)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per client contract
+      source_url: https://accesscorp.com.br/solucoes/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Bundled with records-management services, quote-based
+      note: No standalone public software price; portal is part of Access document-management services. Service
+        fees not priced as software.
+    - product: AccessSimpleFlow
+      plan: Document workflow automation
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per client contract
+      source_url: https://accesscorp.com.br/solucoes/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based / bundled with BPO services
+      note: Vendor solutions page describes modular platform with specialist contact and no prices.
     pain_signals:
     - text: "Vendor-seeded paraphrase: Granza, a Brazilian corporate-waste vendor, wrote on 2026-11-08 that LGPD-compliant destruction of sensitive paper and media requires a documented chain of custody rather than ordinary recycling: tracked dedicated collection with numbered seals and signed receipt, a restricted-access certified destruction site with monitored/recorded destruction, and a per-batch final-destination certificate identifying lot, date, method and technical lead, plus certificate portals, monthly volume reports and audit support; it warns generic certificates and unlicensed transporters leave the generator exposed in ANPD or client audits. This is a vendor guide aimed at document-owning customers, with no Brazilian shredding operator or association complaint quoted."
       urls:

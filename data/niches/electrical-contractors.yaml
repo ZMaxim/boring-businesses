@@ -344,6 +344,21 @@ regions:
     incumbent_software: Field Control, a Brazilian field-service management system with a dedicated electrical-installation
       segment page (ordens de serviço digitais, orçamentos, geolocalização de equipes, relatórios) for empresas
       de instalações elétricas.
+    incumbent_pricing:
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by number of technicians (vendor FAQ)
+      source_url: https://fieldcontrol.com.br/segmentos/instalacoes-eletricas.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; vendor publishes no price
+      note: 'Aggregator figures conflict (Capterra-derived ~R$295/user/month vs Omie Store Basic R$525/month
+        for 4 licences + R$89/additional), so no aggregator price was recorded. Generic field-service platform
+        (adjacency noted): no niche-specific Brazilian software evidenced for this niche.'
     pain_signals:
     - text: 'Paraphrase: CBIC (Câmara Brasileira da Indústria da Construção) data reported in August 2026
         say 94% of Brazilian construction firms face labour shortages and more than three in four have had

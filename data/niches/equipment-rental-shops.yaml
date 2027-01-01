@@ -355,6 +355,48 @@ regions:
     incumbent_software: Brazil rental-specific systems include Eloca ERP, EZLOC and Edomina for contratos
       de locação, asset availability, entregas/recolhimentos, manutenção, faturamento recorrente and inadimplência;
       generic ERP/planilhas remain common in small locadoras and are labelled generic.
+    incumbent_pricing:
+    - product: Eloca ERP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://eloca.com.br/solucoes/erp
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor ERP page offers demo/specialist/WhatsApp contact; aggregator comparison also lists price
+        by contact.
+    - product: EZLOC
+      plan: Plano único (EZLOC completo)
+      price: 99.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: company (all features, no per-user charge stated)
+      source_url: https://ezlocacao.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Single plan, everything included, no lock-in; 30 days free, no card; Pix R$99.90 or recurring
+        card R$103.49/month with card fee; white-label franchise version quote-only
+      note: 'Vendor page: ''plano único de R$ 99,90 por mês'' for tool/skip/generator rental shops.'
+    - product: Edomina
+      plan: Initium to Imperium (Evolution R$199, Progressus R$349)
+      price: 99
+      price_high: 499
+      currency: BRL
+      period: month
+      unit: Initium up to 3 users/no invoice issuing; Evolution up to 10 users/150 invoices; Progressus up
+        to 30 users/300 invoices; Imperium unlimited users/invoices
+      source_url: https://www.locafacilsistema.com.br/blog/sistemas-para-locadora-de-equipamentos-comparativo
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Aggregator-reported monthly list prices; 14-day free trial per vendor
+      note: Vendor page (locacoes.edomina.com.br) mentions plans/trial but publishes no figures. Aggregator
+        (consulted 08/12/2026) lists 99/199/349/499; G2 excerpt conflicted (99.99/199.99/333/450), so treat
+        as approximate.
     pain_signals:
     - text: 'Brazilian rental-ERP coverage paraphrased: disconnected contracts and spreadsheets lead to
         lost contracts, uncontrolled inadimplência, difficulty locating equipment/status, manual cobrança/notas

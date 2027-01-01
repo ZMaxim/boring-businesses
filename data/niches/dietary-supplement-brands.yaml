@@ -295,6 +295,47 @@ regions:
       (labelled generic): supplement brands also run generic ERP, marketplace and DTC stacks, evidenced
       by WM10''s supplement-retail ERP, but that is retail rather than brand manufacturing. Sources: https://teknisa.com/en/food-manufacturing-erp/nutraceutical-manufacturing
       ; https://sensio.com.br/blog/erp-para-industria-de-alimentos/ ; https://wm10.com.br/erp-para-suplementos'
+    incumbent_pricing:
+    - product: Teknisa
+      plan: Nutraceutical manufacturing ERP modules
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per plant/project
+      source_url: https://teknisa.com/sistema-para-industria/nutraceuticos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Diagnostic/project-based quote
+      note: Vendor page sells a one-week in-plant diagnostic then dedicated implementation; no public plan
+        prices.
+    - product: Sensio ERP
+      plan: Food-industry ERP
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per company
+      source_url: https://sensio.com.br/blog/erp-para-industria-de-alimentos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote after trial/demo
+      note: Vendor page pushes personalised demo; no public pricing found (14-day trial reported by profile
+        sources).
+    - product: WM10 ERP
+      plan: PDV 1 to PDV 3
+      price: 199
+      price_high: 647
+      currency: BRL
+      period: month
+      unit: per store
+      source_url: https://wm10.com.br/erp-para-redes-e-franquias
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Sob Medida custom above PDV 3; implementation/migration free on annual contracts; extra
+        TEF points charged per point
+      note: 'Vendor plans section opened: PDV 1 R$199, PDV 2 R$347, PDV 3 R$647/month; same plan table appears
+        on vendor supplement-retail page. Note: supplement-retail ERP, not brand manufacturing.'
     pain_signals:
     - text: ANVISA notification (notificação) is not prior approval, so the brand owner remains liable for
         composition and labelling errors even when a contract manufacturer makes the product, and sale must

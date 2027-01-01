@@ -363,6 +363,20 @@ regions:
     incumbent_software: Generic-but-evidenced WMS (warehouse management) such as Delage WMS for temperatura
       controlada, integrated with temperature monitoring/IoT sensors and supervisory systems; large operators
       also use SAP-class ERP/WMS labelled generic, with no single Brazil cold-storage-only platform evidenced.
+    incumbent_pricing:
+    - product: Delage WMS (Delage Rx)
+      plan: WMS for temperature-controlled operations
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per operation/site
+      source_url: https://delage.com.br/proposta-wms-farma/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote-based, specialist contact
+      note: Vendor page is a specialist-contact/proposal page with no prices; aggregators also list starting
+        price not provided. SAP-class generic ERP/WMS dropped as generic, not a named BR cold-storage product.
     pain_signals:
     - text: 'Brazilian cold-chain vendor coverage paraphrased: keeping specific temperatures creates infrastructure,
         regulatory and cost challenges, especially energia elétrica, equipment, monitoring, manutenção and

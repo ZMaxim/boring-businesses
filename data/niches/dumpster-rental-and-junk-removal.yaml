@@ -324,6 +324,50 @@ regions:
       environmental-licence tracking (licença ambiental do descarte) and receivables; EZLOC and controleAzul
       target skip/equipment rental (locação de caçambas/tele entulho) with skip maps and Pix/boleto billing.
       Generic fleet/accounting tools are labelled generic.
+    incumbent_pricing:
+    - product: Kacamba
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: month
+      unit: null
+      source_url: https://kacamba.app.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: price ''sob medida'' in proposal by size/needs; monthly subscription by boleto/Pix/card,
+        cancel anytime'
+      note: Vendor FAQ/terms state pricing is tailored in a proposal; no figure published.
+    - product: EZLOC
+      plan: Plano único (EZLOC completo)
+      price: 99.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: company (all features, no per-user charge stated)
+      source_url: https://ezlocacao.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Single plan, everything included, no lock-in; 30 days free, no card; Pix R$99.90 or recurring
+        card R$103.49/month with card fee; white-label franchise version quote-only
+      note: 'Vendor page: ''plano único de R$ 99,90 por mês'', ''Um plano só. Tudo incluso.'''
+    - product: controleAzul
+      plan: Tele Entulho e Caçambas
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://app.controleazul.com.br/sistema-para-tele-entulho
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Period/plan terms not stated in readable page text; price taken from vendor page structured
+        data
+      note: 'Vendor page structured data: Price 249.90 BRL for controleAzul Tele Entulho e Caçambas. Visible
+        text did not state monthly period, so period left null — parent may downgrade label if structured-data-only
+        pricing is not accepted as verified. Not Conta Azul (different product); its MEI/checklist prices
+        were not used. Audit demotion: figure R$249.9 had no stated period/source insufficient for verified;
+        recorded unknown.'
     pain_signals:
     - text: Abrecon's coordinator warned in 2026 that stationary-skip rental (locação de caçamba estacionária)
         prices often do not cover fuel, truck maintenance, pickup and paid disposal at licensed sites (destinação

@@ -323,6 +323,34 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Generic Brazilian field-service software marketed to encanadores/hidráulica (generic, not backflow-specific): Serviços em Ordem and Aplik Técnico (ordem de serviço, preventive-maintenance reminders, Pix/boleto billing)"
+    incumbent_pricing:
+    - product: Serviços em Ordem
+      plan: Plano completo
+      price: 69.9
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business
+      source_url: https://www.servicoemordem.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual option R$754.92/year (R$62.91/month equivalent); 7-day free trial
+      note: 'Vendor homepage opened: complete plan R$69.90/month after trial. Generic field-service software
+        used by plumbers/hydraulics, not backflow-specific.'
+    - product: Aplik Técnico
+      plan: Solo / Equipe / Empresa
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: Solo 1 technician; Equipe up to 5; Empresa up to 15
+      source_url: https://www.aplikdigital.com.br/aplik-servicos.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No lock-in stated
+      note: Vendor page opened lists 79/month (Solo), 149/month (Equipe), 297/month (Empresa) but with no
+        explicit currency symbol anywhere in page text, so demoted to unknown per currency rule; figures presumably
+        BRL but not labelled. Generic field-service software.
     pain_signals:
     - text: No Brazilian operator complaint specific to backflow testing was found in free public search;
         US/Canada pain was not reused

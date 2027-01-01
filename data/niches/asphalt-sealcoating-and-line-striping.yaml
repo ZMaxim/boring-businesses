@@ -307,6 +307,20 @@ regions:
       source_url: https://concla.ibge.gov.br/busca-online-cnae.html?view=classe&tipo=cnae&versao=10&classe=42111&chave=4330404
       label: unknown
     incumbent_software: "Generic Brazilian road-maintenance software (generic, not sealcoating-specific): Exati (Curitiba; asphalt paving/resurfacing, signage and field-team work orders)"
+    incumbent_pricing:
+    - product: Exati
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://exati.com/en/road-maintenance
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Generic road-maintenance platform (Curitiba); vendor page pushes 'Schedule a demo' with no pricing.
+        Aggregator listings also show no plans/pricing info.
     pain_signals:
     - text: "Vendor-seeded paraphrase: Effecti, a Brazilian bidding platform, wrote on 2026-12-21 that road-marking contractors are paid by measured square metre, so margin depends on area actually painted, material thickness and retroreflectance achieved, minus hours lost to rain, traffic and removing old paint; application requires 10-40°C, humidity up to 90% and dry pavement, bids also carry traffic-safety setup, material test reports, capability certificates and possible free rework under warranty if markings wear early from execution or material failure. No Brazilian operator or association complaint was quoted."
       urls:

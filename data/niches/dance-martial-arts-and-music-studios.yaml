@@ -354,6 +354,34 @@ regions:
       Next Fit — Brazilian management system for martial-arts academies (jiu-jitsu, muay thai, judô, capoeira
       and others; gradings and automatic Pix/boleto/card charging). No music-school-specific system was
       evidenced in this pass.
+    incumbent_pricing:
+    - product: Tecnofit
+      plan: Starter (50 students) to Pro (up to 500 students)
+      price: 149
+      price_high: 1099
+      currency: BRL
+      period: month
+      unit: per studio/gym, by active-student band
+      source_url: https://www.tecnofit.com.br/blog/preco-de-sistema-de-academia/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Mandatory implementation fee extra, amount in proposal
+      note: 'Vendor blog (not pricing page) opened: Starter R$149/month for 50 students, Pro about R$840/month
+        for up to 500 students, plus implementation. Dec 2026 aggregators reading the pricing simulator reported
+        higher top (Pro R$1,099 at 500), so top is approximate/conflicting.'
+    - product: Next Fit
+      plan: By active-student band
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per academy/studio
+      source_url: https://cajunoar.com.br/blog/quanto-custa-o-nextfit
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote after demo; monthly/annual value in contract
+      note: No price on vendor site/help centre as of Dec 2026 checks; value comes from sales proposal, charged
+        by student band (30-day average).
     pain_signals:
     - text: 'Paraphrase (vendor guide for martial-arts academies): late payments, declined cards and awkward
         collection conversations drain the energy owners should spend teaching and growing the academy,

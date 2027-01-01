@@ -376,6 +376,33 @@ regions:
     incumbent_software: No Brazil niche-specific fencing software evidenced; generic Brazilian field-service
       tools Field Control and Auvo (orçamentos, ordens de serviço, roteiros) are the evidenced incumbents
       for installation crews, labelled generic here.
+    incumbent_pricing:
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by number of technicians (vendor FAQ)
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; vendor publishes no price
+      note: Generic field-service software; no fence-specific incumbent evidenced. Aggregator figures conflict,
+        so none recorded.
+    - product: Auvo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by technicians/users and modules
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: proposal after demo'
+      note: Generic field-service software; vendor blog states price depends on technicians/users and modules,
+        with no figure.
     pain_signals:
     - text: 'Vendor-seeded paraphrase: a Brazilian serralheria-systems vendor describes gates returning
         from site because a driveway slope noted only in a WhatsApp photo was never taken to the workshop

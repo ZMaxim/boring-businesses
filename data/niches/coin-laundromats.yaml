@@ -322,6 +322,33 @@ regions:
     incumbent_software: Brazil-specific autosserviço platforms include Linvo Lav (reported in about 2,400
       units, roughly one in four autonomous laundries) and LavtecPro, plus franchise systems from Lavateria,
       Lavanderia 60 Minutos, Lavô and OMO Lavanderia controlling machines, Pix/card payment and dosagem.
+    incumbent_pricing:
+    - product: Linvo Lav
+      plan: Controle / Atendimento + / Marketing +
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store / by number of machines
+      source_url: https://linvo.com.br/en/laundromat-software/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Monthly plans, values presented in demo
+      note: Vendor plans page lists tiers and 'talk to specialist' with no prices. Franchise systems (Lavateria,
+        Lavanderia 60 Minutos, Lavô, OMO Lavanderia) dropped as non-standalone-software/franchise arrangements,
+        not priced entries.
+    - product: LavtecPro
+      plan: Remote administration system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per store
+      source_url: https://www.lavtecpro.com/pt
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/contact-based
+      note: Vendor site describes system, POS/doser control and support with no public plan prices found.
     pain_signals:
     - text: 'Brazilian operator coverage paraphrased: unattended stores still need cleaning, product replenishment,
         preventive/corrective manutenção and customer support, while water/energy, rent, payment fees and

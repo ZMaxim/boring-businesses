@@ -298,6 +298,47 @@ regions:
     incumbent_software: Hammer System (specialist funilaria e pintura estimating), Mestre Oficina (with
       body/paint and insurer-claim features) and Geranet Sistemas funilaria e pintura system, evidenced
       for Brazilian body shops.
+    incumbent_pricing:
+    - product: Hammer System
+      plan: Orçamento and higher modules (1-3 users reported)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop
+      source_url: https://a2agency.com.br/blog/sistema-para-funilaria-e-pintura/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Pay-after-use model reported; monthly value not on page
+      note: 'Dec 2026 comparison of vendor pricing page: monthly fee without value on page, setup/training
+        reported R$0-1,200 by plan, 30-day free trial on Orçamento plan. Setup figure not used as software
+        price.'
+    - product: Mestre Oficina
+      plan: Essencial to Completo
+      price: 79
+      price_high: 349
+      currency: BRL
+      period: month
+      unit: per shop
+      source_url: https://mestreoficina.com.br/precos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing cheaper (Essencial R$790/year to Completo R$3,490/year); Enterprise/Rede
+        by proposal; 7-day free trial
+      note: 'Vendor pricing page opened: Essencial R$79, Profissional R$179, Completo R$349/month.'
+    - product: Geranet Sistemas
+      plan: Funilaria e pintura system
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per shop
+      source_url: https://geranetsistemas.com.br/sistema-loja-de-baterias/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/contact-based
+      note: No public pricing or dedicated funilaria pricing page found; vendor sells segment systems via
+        site chat/contact. Source is a vendor segment page showing contact-led sales model.
     pain_signals:
     - flags:
       - paraphrase

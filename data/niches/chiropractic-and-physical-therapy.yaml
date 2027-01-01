@@ -318,6 +318,36 @@ regions:
     incumbent_software: Brazilian clinic systems evidenced for physiotherapy/health clinics include Feegow
       and Afya iClinic (agenda, prontuário eletrônico, financeiro e faturamento TISS); no chiropractic-only
       incumbent was evidenced.
+    incumbent_pricing:
+    - product: Feegow (Feegow Clinic)
+      plan: Pro to VIP (clinic plans)
+      price: 399
+      price_high: 499
+      currency: BRL
+      period: month
+      unit: per clinic, 2 professionals included
+      source_url: https://www.zigg.com.br/downloads/feegow/online/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Plus taxes; Personalizado quote for 10+ professionals; Doctoralia Practice per professional
+        at launch price (figure not in opened source)
+      note: Aggregator reading of vendor pricing page, Dec 2026. Older aggregator readings showed Starter/Plus/VIP
+        per professional (R$129-249 incl. taxes); plan structure appears changed, so only Pro-VIP clinic range
+        used.
+    - product: Afya iClinic
+      plan: Starter to Premium
+      price: 99
+      price_high: 299
+      currency: BRL
+      period: month
+      unit: per health professional
+      source_url: https://www.iclinic.com.br/funcionalidades/inteligencia-artificial
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Add-ons extra (WhatsApp messaging from R$29.90/month, digital signature R$163.90/year);
+        5+ professionals custom quote
+      note: 'Vendor page opened with plans/prices section: Starter R$99, Plus R$129, Pro R$169, Premium R$299
+        per professional/month.'
     pain_signals:
     - text: A Brazilian physiotherapy-software vendor says insurer claim denials (glosas de convênio) from
         authorisation, form and clinical-record errors multiply across many sessions per patient and can

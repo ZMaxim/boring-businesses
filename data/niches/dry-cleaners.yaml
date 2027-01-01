@@ -321,6 +321,32 @@ regions:
     incumbent_software: Brazilian laundry-specific systems evidenced include Sislav for self-service laundries
       (lavanderias self-service) and Cleanifly for industrial laundries (lavanderias industriais); no dry-cleaner-only
       incumbent was evidenced.
+    incumbent_pricing:
+    - product: Sislav
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sislav.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Consultant contact/form only; no published price found
+      note: Self-service laundry system; totems/POS are hardware/payment components and were not priced (non-software).
+    - product: Cleanifly
+      plan: Essential/Professional/Enterprise by volume (up to 20 t/month, 20-200 t, above 200 t/multi-site)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: monthly tonnage / operation size
+      source_url: https://www.cleanifly.com/en/pricing
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: 'Quote only: no price table; priced in demo by monthly tonnage, proposal by email; implementation
+        fee separate except Essential self-setup; 12-month minimum'
+      note: Industrial laundry system; vendor pricing page explicitly publishes no figures.
     pain_signals:
     - text: "Paraphrase: Lavtech reported in late October 2026 (official sources consulted 2026-10-30) that the end of Brazil's 6x1 schedule under Constitutional Amendment 141/2026, cutting maximum hours from 44 toward 42 then 40 per week with two paid weekly rest days and no salary cut, forces laundries to reorganise shifts and Saturday opening while already struggling to find staff; Sindilav president Everth Alves Bonavolontá linked hiring difficulty to pay and said the sector must recover its attractiveness and create conditions to remunerate better, and laundry operator/consultant Rui Torres said firms must absorb the extra cost or try to pass it into prices in a competitive market, with small laundries also facing high equipment-investment and capital costs for automation."
       urls:
