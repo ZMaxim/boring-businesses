@@ -426,6 +426,49 @@ regions:
       Mi Consultorio — agenda, historia clínica y factura ARCA para psicólogos y otros profesionales, genérico
       de consultorio (scheduling, clinical history and ARCA invoicing for psychologists and other professionals,
       generic practice tool) https://miconsultorioenlinea.com.ar/'
+    incumbent_pricing:
+    - product: Klia
+      plan: Esencial
+      price: 15000
+      price_high: 48000
+      currency: ARS
+      period: month
+      unit: per professional
+      billing_note: 'Monthly plans in pesos: Esencial 15000, Profesional 28000, Premium 48000 ARS/month; 21-day
+        free trial without card; annual billing pays 10 months for 12.'
+      source_url: https://www.klia.com.ar/psicologos
+      label: verified
+      checked: '2027-01-01'
+      note: 'Software for psychologists in Argentina: historia clínica, agenda, informes para obras sociales
+        and cobros.'
+    - product: PsicoPass
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No published price found in Spanish search; pricing unknown.
+      source_url: https://www.psicopass.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Management for mental-health practices in Argentina, per incumbent research; vendor pricing page
+        not verified in this pass, hence unlabeled.
+    - product: Mi Consultorio
+      plan: Esencial
+      price: 19900
+      price_high: 54900
+      currency: ARS
+      period: month
+      unit: per professional
+      billing_note: 'Final prices in Argentine pesos, charged monthly by card: Esencial 19900, Completo 36900,
+        Completo + IA 54900 ARS/month; 14-day free trial without card; prices update quarterly with 30 days''
+        notice.'
+      source_url: https://miconsultorioenlinea.com.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Generic practice tool for psychologists and other health professionals: agenda, historia clínica,
+        cobros and ARCA invoicing, with WhatsApp reminders.'
     pain_signals:
     - text: El Colegio de Psicólogos bonaerense Distrito XI denunció atrasos de meses en honorarios de IOMA,
         falta de ajustes e irregularidades en liquidaciones, con reducción de la cartilla disponible (the

@@ -446,6 +446,22 @@ regions:
       catalogue, ARCA invoicing) verified on its opened site; INASE also runs an online management system
       for viveros citrícolas (citrus nurseries) for lot registration/certification, and INTA''s Guarán cost
       tool for small viveristas was found in search.'
+    incumbent_pricing:
+    - product: Commercy
+      plan: Starter
+      price: 29
+      price_high: 199
+      currency: USD
+      period: month
+      unit: flat (1 location, 1 user, up to 100 products)
+      billing_note: Free plan exists (no e-invoicing); published USD, peso equivalent updates with dollar
+        (ARS 53,840/mo shown on viveros page at check); Professional USD 79, Ultra USD 199
+      source_url: https://commercy.com.ar/sistema-para-viveros
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine sistema para viveros (stock by species/pot size, POS, online catalogue, ARCA). INASE
+        citrus-nursery registry and INTA Guarán cost tool excluded as government/registry tools, not commercial
+        incumbent pricing.
     pain_signals:
     - text: "In 2020 (cited page undated; year corroborated externally), during COVID quarantine, Argentine flower and plant growers and nursery retailers said closed wholesale markets and shops left about 2,000 producers unable to sell and forced to discard harvests; the heads of the Asociación Argentina de Floricultores y Viveristas and the Cámara de Viveristas y Afines de San Pedro pressed officials to reopen or ease plant and flower sales, while the Cooperativa Argentina de Floricultores said all cut-flower production was being thrown away. Scope caveat: pandemic-era floriculture/nursery complaint, not evidence of current greenhouse operating costs."
       urls:

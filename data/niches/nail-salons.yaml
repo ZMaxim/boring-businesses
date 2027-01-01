@@ -494,6 +494,59 @@ regions:
       Gendu, Fresha (online booking, WhatsApp reminders, señas/deposits via Mercado Pago, till) https://trico-sense.com/blog/mejores-sistemas-de-gestion-para-peluquerias-y-barberias/
       ; Umara runs its own franchise turnos app. No nail-specific Argentine system was verified on an opened
       page (generic, labelled as such).
+    incumbent_pricing:
+    - product: AgendaPro
+      plan: Individual
+      price: 9900
+      price_high: 129900
+      currency: ARS
+      period: month
+      unit: per professional (1 included; Básico/Premium include 2)
+      billing_note: IVA incluido; annual billing 15% less; prices for new accounts
+      source_url: https://agendapro.com/ar/planes
+      label: verified
+      checked: '2027-01-01'
+      note: Generic beauty/health booking system, not nail-specific. Range to Pro IA ARS 129,900/month.
+    - product: Turnito
+      plan: Plus
+      price: 12700
+      price_high: 44500
+      currency: ARS
+      period: month
+      unit: per business (up to 5 agendas)
+      billing_note: Published ARS 10,500/month + IVA = ARS 12,700 final; 3.5% commission on online collections
+      source_url: https://turnito.app/ar/planes/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic booking system used by nail studios, not nail-specific. Free plan exists; range to Pro
+        ARS 44,500/month final.
+    - product: Gendu
+      plan: Comercial
+      price: 9100
+      price_high: 42100
+      currency: ARS
+      period: month
+      unit: per business (1 agenda; higher plans more agendas)
+      billing_note: Pesos argentinos; IVA treatment not stated; automatic WhatsApp packs extra
+      source_url: https://www.gendu.com.ar/planes
+      label: verified
+      checked: '2027-01-01'
+      note: Generic booking system, not nail-specific. Free Básico plan exists; range to Master ARS 42,100/month.
+    - product: Fresha
+      plan: Independiente
+      price: 8000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per professional
+      billing_note: Independiente ARS 8,000/month per professional; Equipo ARS 5,300/month per member; taxes
+        excluded; Empresa quote-only. Figures from third-party comparisons citing vendor pricing page (vendor
+        page geo-priced, figures not extracted), so unlabeled.
+      source_url: https://citalu.app/alternativas/fresha/precios
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic beauty/wellness platform, not nail-specific. Vendor pricing page opened but plan prices
+        were not in extracted text, so aggregator figure is unlabeled.
     pain_signals:
     - flags:
       - paraphrase

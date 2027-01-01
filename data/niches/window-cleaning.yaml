@@ -426,6 +426,36 @@ regions:
       only: FGNTech (Argentina) shows a custom web system built for one empresa de limpieza — cotizaciones,
       contratos, turnos, fichaje con ubicación, sueldos and client portal — i.e. bespoke cleaning-company
       software, not a packaged window-cleaning product.'
+    incumbent_pricing:
+    - billing_note: Vendor page publishes $10/mes para una cuadrilla o $39/mes para hasta tres cuadrillas
+        but does not state the currency, so no price recorded; 14 días gratis sin tarjeta
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Window-cleaning-specific software in Spanish (agenda/rutas, presupuestos interior/exterior, cobros
+        Stripe/Zelle/Venmo — US-oriented payments); no Argentine window-cleaning-specific system was verified.
+      period: unknown
+      plan: 1 cuadrilla / hasta 3 cuadrillas
+      price: null
+      price_high: null
+      product: FieldRamp
+      source_url: https://fieldramp.com/es/window-cleaning-software
+      unit: per business, by cuadrillas
+    - billing_note: 'Quote-only: price depends on how many people use it and chosen modules; vendor asks to
+        write via WhatsApp or request a demo for the price'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic Argentine technical-services platform (labelled generic): visitas recurrentes, rutas,
+        cobros y factura ARCA — adjacent tool for cleaning crews; no window-cleaning-specific Argentine product
+        verified.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Emplag
+      source_url: https://emplag.com/
+      unit: per business, by users/modules
     pain_signals:
     - text: "Paraphrase: SER BAHÍA, a Bahía Blanca height-work provider writing for building consortia on 2026-12-08, said facade/window cleaning above two metres cannot be priced on glass area alone: operators must document tax registration, height-rated civil-liability insurance, ART/personal-accident cover, any municipal licence and a signed work protocol/risk analysis, inspect roof anchors and access in advance, cordon the drop zone, coordinate building hours, and suspend work for strong wind, rain or poor visibility; vague per-square-metre quotes end in extras. This is vendor guidance to customers, with no Argentine window-cleaning operator or association complaint quoted."
       urls:

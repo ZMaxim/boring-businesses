@@ -539,6 +539,74 @@ regions:
       Risk AI, Portal PAS and AseguraSimple all target Argentine PAS/brokers with multi-insurer quoting,
       policy/renewal/collections management and SSN Rúbrica support, evidenced in Spanish search results;
       Woker page: https://woker.ar'
+    incumbent_pricing:
+    - product: Woker
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      billing_note: 'Quote-only: monthly per active user, amount via commercial contact/demo'
+      source_url: https://woker.ar
+      label: unknown
+      checked: '2027-01-01'
+      note: Multicotizador/gestor de cartera for PAS/brokers (20+ insurers, emisión, cobranzas); subscription
+        monthly per user but amount not published.
+    - product: PASAP
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: No published subscription price; access via registration as PAS with insurer commercial
+        conditions/commissions
+      source_url: https://www.pasap.com.ar
+      label: unknown
+      checked: '2027-01-01'
+      note: PAS platform/app to quote, issue and manage policies across insurers; registered itself as a PAS
+        (intermediation model), no subscription price published.
+    - product: Risk AI
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: prices quoted by network size; free plan available'
+      source_url: https://riskai.com.ar/organizadores/
+      label: unknown
+      checked: '2027-01-01'
+      note: Management software for PAS/brokers/organizers (pólizas, cobranza, siniestros, SSN Rúbrica); plans
+        Productor/Broker/Corporativo all 'consultar precio', free plan exists.
+    - product: Portal PAS
+      plan: null
+      price: 35000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat, unlimited team users
+      billing_note: Fixed monthly amount, all modules included; 14 days free, no card
+      source_url: https://portalpas.com/crm-para-productores-de-seguros
+      label: verified
+      checked: '2027-01-01'
+      note: 'CRM/cartera for Argentine PAS: renovaciones, cobros, propuestas comparativas, SSN Rúbrica.'
+    - product: AseguraSimple
+      plan: Básico
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per account, by insureds/users tier
+      billing_note: Profesional 14.990 (300 asegurados, 3 usuarios), Agencia 24.990 ARS/month (ilimitados,
+        10 usuarios); 14-day free trial; no lock-in
+      source_url: https://www.asegurasimple.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'PAS management system: cartera, cobranzas, AI PDF policy reading quotas by plan. Demoted to unknown
+        at PR audit: vendor homepage shows $ figures with no currency; terms state tariff fixed nominally
+        in USD paid in ARS at MEP/CCL, so verified ARS not supported. Recorded figure was 9990 ARS per month.'
     pain_signals:
     - flags:
       - paraphrase

@@ -489,6 +489,85 @@ regions:
       AdminProp, KM44, Consorcix, ExpensasFlow, Redconar, Consorcios en Red, e-Consorcio, Urbian) covering
       liquidación de expensas, cobranza online, conciliación, encargado sueldos (SUTERyH/F.931), WhatsApp/AI
       resident attention and votaciones, mostly priced per unidad funcional per month.
+    incumbent_pricing:
+    - product: PropietarIA
+      plan: Esencial
+      price: 1350
+      price_high: 3000
+      currency: ARS
+      period: month
+      unit: per unidad funcional
+      billing_note: IVA incluido; Profesional 2.500, Premium 3.000 ARS/UF/month; annual payment 2 months free;
+        30-day Premium trial
+      source_url: https://propietaria.com.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine consorcio administration SaaS (liquidación de expensas, cobranza, sueldos del encargado
+        in Premium).
+    - product: CONSO
+      plan: null
+      price: 2950
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per unidad funcional
+      billing_note: All-inclusive single price; 30 days free, no card, no setup fee or lock-in; may update
+        by IPC
+      source_url: https://conso.com.ar/precios
+      label: verified
+      checked: '2027-01-01'
+      note: Consorcio administration with AI copilot, SUTERH payroll and bank reconciliation included.
+    - product: KM44 Consorcios
+      plan: Plan Pro
+      price: 1540
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per unidad funcional
+      billing_note: All functions included, no limit on consorcios/users; 30-day trial up to 16 UF
+      source_url: https://km44consorcios.com.ar/sistema-para-administradores-de-consorcios/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Multi-building consorcio system: expensas, cobranzas, conciliación, sueldos SUTERH/F.931.'
+    - product: ExpensasFlow
+      plan: null
+      price: 1950
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per unidad funcional
+      billing_note: Sin impuestos; payroll module 14.500 ARS per employee/month; no setup fee or minimum term
+      source_url: https://expensasflow.com.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Consorcio administration: liquidación, cobranzas, sueldos SUTERH/ARCA, assemblies and portals.'
+    - product: Redconar
+      plan: Redconar Consorcios
+      price: 1673
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per unidad funcional
+      billing_note: Precio final, vigente a noviembre de 2026; 50% off first 3 months; cocheras 50% of a UF;
+        payroll liquidation +16.324 ARS per consorcio/month
+      source_url: https://redconar.net/consorcios.html
+      label: verified
+      checked: '2027-01-01'
+      note: Consorcio/barrio administration with WhatsApp resident attention; payroll done by vendor team
+        as add-on.
+    - product: ConsorcioAbierto
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per unidad funcional (basis not published)
+      billing_note: 'Quote-only: personalised proposal by portfolio size; no published per-UF price'
+      source_url: https://www.consorcioabierto.com/preguntas-frecuentes/
+      label: unknown
+      checked: '2027-01-01'
+      note: Major Argentine consorcio platform; vendor FAQ says cost is set per administration by consorcios/UF
+        with a personalised proposal, free until first expensas liquidation.
     pain_signals:
     - flags:
       - paraphrase

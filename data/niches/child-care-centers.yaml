@@ -512,6 +512,48 @@ regions:
       verified on its opened page: child records, medical/allergy/pickup authorisations, attendance, daily
       reports, family communication, fees/billing/arrears). Other systems found in search include Basmart
       and My Nursery Manager for Argentina/LatAm.'
+    incumbent_pricing:
+    - billing_note: IVA incluido; alta bonificada; tiers ARS 98.000 (50 alumnos), 148.000 (100), 198.000 (200)
+        per month
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine SaaS by Polinux for jardines maternales/de infantes; custom plans above 200 alumnos
+        are quote-only.
+      period: month
+      plan: Inicial (hasta 50 alumnos)
+      price: 98000
+      price_high: 198000
+      product: Gestión Inicial
+      source_url: https://gestioninicial.com.ar/
+      unit: per institution, by enrolment tier
+    - billing_note: 'Quote-only: one-time custom development plus monthly fee per location, both a cotizar'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Custom-built system for jardines/institutos (Córdoba); no fixed plans or published prices.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Basmart
+      source_url: https://basmart.org/sistema-de-gestion/educacion
+      unit: per location
+    - billing_note: null
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Vendor pricing page publishes EUR only (33,00 EUR/month up to 50 alumnos, 48,75 EUR up to 100,
+        +IVA; annual = 10 months), not ARS/USD, so no price recorded; its LatAm page claims dollar pricing
+        for Latinoamérica but the linked tarifas page shows no USD figure. Spanish vendor serving Argentine
+        jardines.
+      period: unknown
+      plan: Hasta 50 alumnos
+      price: null
+      price_high: null
+      product: My Nursery Manager
+      source_url: https://www.mynurserymanager.com/tarifas/
+      unit: per centre, by enrolment tier
     pain_signals:
     - flags:
       - paraphrase

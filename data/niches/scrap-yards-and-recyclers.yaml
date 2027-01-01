@@ -481,6 +481,23 @@ regions:
     incumbent_software: No Argentine scrap-yard-specific software was verified on an opened page; evidenced
       tools are generic stock/POS/ARCA-invoicing systems (labelled generic) and, for municipal/cooperative
       recycling traceability, platforms such as Reaquila found in search.
+    incumbent_pricing:
+    - billing_note: Quote only for software/platform use; published figures on vendor site are for its scheduled
+        waste-collection service (implementation + monthly service fee by volume/frequency), which is a service,
+        not software pricing, and is excluded.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Adjacent only: Argentine recycling traceability/marketplace platform for municipal/cooperative
+        and corporate collection, not scrap-yard management software. No Argentine scrap-yard-specific software
+        verified; evidenced tools are generic stock/POS/ARCA-invoicing systems.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Reaquila
+      source_url: https://www.reaquila.com/reaquila/empresas/
+      unit: null
     pain_signals:
     - flags:
       - paraphrase

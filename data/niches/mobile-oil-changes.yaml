@@ -417,6 +417,32 @@ regions:
     incumbent_software: OneCar, a generic Argentine system for workshops and lube shops (lubricentros) —
       not specific to mobile service — with appointments, work orders, next-service reminders by time and
       mileage and ARCA electronic invoicing https://onecar.com.ar/
+    incumbent_pricing:
+    - billing_note: No price published on vendor site; quote/demo only.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Generic Argentine workshop/lubricentro CRM-ERP; adjacent (fixed-site, not mobile-service-specific).
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: OneCar
+      source_url: https://onecar.com.ar/
+      unit: null
+    - billing_note: US$60/month or US$600/year per lubricentro, paid in pesos at Banco Nación dollar sale
+        rate; 15-day trial. Price from vendor terms page.
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: Argentine lubricentro software; adjacent (fixed-site, not mobile oil-change-specific).
+      period: month
+      plan: null
+      price: 60
+      price_high: null
+      product: LubricenterIA
+      source_url: https://lubricenteria.com/terminos
+      unit: lubricentro
     pain_signals:
     - text: "In August 2026 Guillermo Urretavizcaya, owner of Lubricentro Spinetto in Santa Rosa, said YPF motor-oil prices had risen about 4% recently after a 6-7% rise roughly six weeks earlier with no clear supplier explanation despite fluctuating crude prices, while customers leaned on card promotions and the shop's 15% cash discount. Scope caveat: adjacent category — a fixed lubricentro, not a mobile oil-change operator; evidence is the video's audio only."
       urls:

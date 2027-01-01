@@ -467,6 +467,34 @@ regions:
     incumbent_software: 'No tattoo-specific Argentine system was verified on an opened page. Generic (labelled
       generic): Argentine beauty/service booking systems such as AgendaPro and Turnito (online booking,
       WhatsApp reminders, señas) are the evidenced incumbents for appointment businesses https://trico-sense.com/blog/mejores-sistemas-de-gestion-para-peluquerias-y-barberias/'
+    incumbent_pricing:
+    - product: AgendaPro
+      plan: Individual
+      price: 9900
+      price_high: 129900
+      currency: ARS
+      period: month
+      unit: per business (Individual 1 professional; Básico/Premium 2 included, extras per professional)
+      billing_note: 'Argentina plans, IVA incluido: Individual 9900 (), Básico 19900, Premium 39900, Pro IA
+        129900 ARS/month; new-account pricing, annual billing saves 15%.'
+      source_url: https://agendapro.com/ar/planes
+      label: verified
+      checked: '2027-01-01'
+      note: Generic beauty/health booking and management platform (online booking, WhatsApp reminders, señas);
+        no tattoo-specific Argentine system verified.
+    - product: Turnito
+      plan: Plus
+      price: 12700
+      price_high: 44500
+      currency: ARS
+      period: month
+      unit: per business
+      billing_note: 'Final prices with IVA: Plus 12700/month (10500 + IVA), Advance 25900, Pro 44500 ARS/month;
+        free plan available; online-payment commission 5% down to 0% by plan.'
+      source_url: https://turnito.app/ar/planes/
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine generic appointment platform used by beauty/service businesses; not tattoo-specific.
     pain_signals:
     - flags:
       - paraphrase

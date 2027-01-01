@@ -507,6 +507,21 @@ regions:
     incumbent_software: 'SIRIA Parking (Argentine, verified on its opened site: plate entry, barcode ticket,
       time-based charging, monthly abonados, shift cash-up and optional ARCA electronic invoicing for playas/cocheras)
       https://siriaos.app/sistemas/parking'
+    incumbent_pricing:
+    - product: SIRIA Parking
+      plan: Plus
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Published figure recorded in note; currency not stated on vendor page, so price recorded
+        as unknown.
+      source_url: https://siriaos.app/sistemas/parking
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Demoted to unknown: vendor page publishes $46,000/month precio final for Plus (Pro $82,999, Max
+        $126,000; annual 20% less) but does not state currency, so no ARS/USD price recorded.'
     pain_signals:
     - flags:
       - paraphrase

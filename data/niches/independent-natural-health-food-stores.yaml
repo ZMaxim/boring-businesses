@@ -461,6 +461,74 @@ regions:
       peso/fraccionado, lotes con vencimiento, tienda online and ARCA invoicing. Search surfaced several
       more Argentine dietética systems (AIKen, Líder Gestión/Wynges, Qaja R, FlySolutions), indicating a
       crowded niche-software field.'
+    incumbent_pricing:
+    - product: Commercy
+      plan: Starter
+      price: 29
+      price_high: 199
+      currency: USD
+      period: month
+      unit: per account, by locales/users tier
+      billing_note: Published in USD, charged in pesos at the day's rate (Starter shown 53.860 ARS); Professional
+        79, Ultra 199 USD/month; free plan without ARCA invoicing; no sales commission
+      source_url: https://commercy.com.ar/sistema-para-dieteticas
+      label: verified
+      checked: '2027-01-01'
+      note: 'Dietética-specific system: venta por peso/fraccionado, lotes con vencimiento from Professional,
+        tienda online, ARCA invoicing.'
+    - product: AIKen
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: no published price; trial/demo'
+      source_url: https://aiken.ar/productos/dieteticas/
+      label: unknown
+      checked: '2027-01-01'
+      note: Dietética system (venta por peso, mostrador, tienda online), modular; 14-day trial, no published
+        price found.
+    - product: Líder Gestión (Wynges)
+      plan: Plan Clásico + módulos dietética (1 local)
+      price: 1629000
+      price_high: null
+      currency: ARS
+      period: one-time
+      unit: perpetual licence, 2 computadoras y 1 local
+      billing_note: 6 cuotas de 271.500 ARS + IVA; licencia perpetua sin abono mensual obligatorio; mesa de
+        ayuda/soporte aparte (primer mes obligatorio según página general)
+      source_url: https://wynges.com/software-para-dieteticas/
+      label: verified
+      checked: '2027-01-01'
+      note: 'ERP for dietéticas: venta a granel con balanza integrada, fraccionados, ARCA invoicing; reference
+        initial value for 1 local.'
+    - product: Qaja R
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: free start; no published paid price found'
+      source_url: https://www.qajar.app/sistema-para-dietetica
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Dietética POS: stock en kilos con decimales, balanza, vencimientos, tienda online, ARCA; free
+        start, no published paid price found.'
+    - product: FlySolutions
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: one-time perpetual licence (up to 20 PCs), price on request'
+      source_url: https://www.flysolutions.com.ar/site/dieteticas_desktop.htm
+      label: unknown
+      checked: '2027-01-01'
+      note: Desktop dietética management system, perpetual licence up to 20 serials, no monthly fees; licence
+        price not published on page.
     pain_signals:
     - flags:
       - paraphrase

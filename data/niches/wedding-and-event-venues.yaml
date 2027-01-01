@@ -508,6 +508,49 @@ regions:
     incumbent_software: 'Brinden (venue-management software for Argentina/LatAm verified on its opened homepage:
       agenda with double-booking alerts, quotes, deposits/installments, clients, reservation contracts,
       suppliers/inventory, per-cover pricing and pesos/dollars). Search also found Bisec and GestorSalon.'
+    incumbent_pricing:
+    - billing_note: $30.000/mes en pesos argentinos vía Mercado Pago, o $300.000/año pagando anual (2 meses
+        gratis); 14 días gratis sin tarjeta
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Venue-management software for Argentina/LatAm: agenda con alertas de doble reserva, presupuestos,
+        señas/cuotas, contratos, proveedores/inventario, precio por cubierto, pesos y dólares.'
+      period: month
+      plan: Plan Brinden (único, todo incluido)
+      price: 30000
+      price_high: null
+      product: Brinden
+      source_url: https://brinden.com/
+      unit: per venue (sucursales pagan la mitad, $15.000/mes)
+    - billing_note: 'Monthly billing: Esencial USD 49/mes, Profesional USD 99/mes, Expansión USD 129/mes;
+        December promo annual billing USD 29,40/49,50/64,50 per month respectively'
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: 'Argentine event-venue software (born in a Traslasierra salón): reservas, presupuestos, señas/cuotas,
+        contratos; POS/cocina y facturación AFIP from Profesional.'
+      period: month
+      plan: Esencial / Profesional / Expansión
+      price: 49
+      price_high: 129
+      product: GestorSalon
+      source_url: https://www.gestorsalon.com/gestor/pricing
+      unit: per venue (Esencial hasta 3 usuarios; Profesional/Expansión usuarios ilimitados)
+    - billing_note: Desde USD 35,99/mes, reservas ilimitadas; free plan USD 0 (10 reservas, 10 cotizaciones,
+        3 usuarios, 3 sucursales); paid plans in USD also for Argentina
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: 'Salones de eventos/catering/banquetes: reservas, cotizaciones, contratos y pagos; Argentina page
+        confirms USD paid plans, event amounts loaded in pesos, no fiscal invoicing.'
+      period: month
+      plan: Premium
+      price: 35.99
+      price_high: null
+      product: Bisec
+      source_url: https://www.mibisec.com/
+      unit: per venue, from, by usuarios y salones
     pain_signals:
     - text: "In August 2026 Ernesto Cortínez, president of the Cámara de Salones de Eventos de San Juan (CASE), said venue activity had fallen about 40%, parties over 100 guests had nearly disappeared, families and institutions cut add-on services, and owners were trimming margins, offering card payment plans and raising prices below inflation to avoid closing. Scope caveat: San Juan province venues (the chamber says it groups about 80% of provincial establishments), reported alongside similar accounts from the national venue federation FADIDE."
       urls:

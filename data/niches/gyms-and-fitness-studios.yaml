@@ -557,6 +557,49 @@ regions:
       débitos automáticos, reservas, control de acceso and ARCA invoicing, claiming 800+ sports centres
       in Latin America. Search surfaced several more Argentine/LatAm gym systems (GymGestión, Artics, Gestión
       Deportiva, custom CP CODE), so the category is crowded.'
+    incumbent_pricing:
+    - billing_note: 'Quote-only: Básico/Plus/Empresa plans listed without prices; quoted per member count
+        via an adviser.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine gym-management software (socios, vencimientos, débitos automáticos, reservas, acceso,
+        ARCA invoicing).
+      period: unknown
+      plan: Básico
+      price: null
+      price_high: null
+      product: SocioPLUS
+      source_url: https://socioplus.com.ar/
+      unit: null
+    - billing_note: Starter US$25/mes, Pro US$49/mes, Premium US$89/mes; billed in USD by card, Argentine
+        FX surcharges/taxes may apply on top.
+      checked: '2027-01-01'
+      currency: USD
+      label: verified
+      note: LatAm gym-management software with an Argentina offering and Mercado Pago member billing; vendor
+        team is Uruguayan.
+      period: month
+      plan: Starter
+      price: 25
+      price_high: 89
+      product: GymGestión
+      source_url: https://gymgestion.com/
+      unit: per gym (Starter up to 150 socios; Pro/Premium unlimited)
+    - billing_note: Quote-only for the full club/gym system (by socios and módulos); vendor publishes only
+        its reservations-only option from $65.000/mes.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine custom-software firm's gym/club system; adjacent reservations product is priced, the
+        gym system itself is not.
+      period: unknown
+      plan: Club o gimnasio
+      price: null
+      price_high: null
+      product: Artics (sistema para clubes y gimnasios)
+      source_url: https://www.artics.com.ar/sistema-de-gestion-para-clubes-y-gimnasios/
+      unit: null
     pain_signals:
     - text: "Paraphrase: Puntal Villa María reported on 2024-05-06 that Villa María gym owners Ernesto Morello (Frecuencia), Andrés Bianchi (Heed) and Agustín Ludueña (Central Gym) spoke about rising costs; Morello in particular said utility bills had risen 300-400% in four months and rent 25% per quarter while memberships could be raised only about 7-8% a month without making them unaffordable; Morello said paying the electricity bill went from needing 3-4 members to 12, equipment items such as elastic bands rose 400-500%, members churn month to month or ask to pay late, and nothing was left to reinvest in machines."
       urls:

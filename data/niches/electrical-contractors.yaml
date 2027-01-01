@@ -460,6 +460,51 @@ regions:
       in Argentina) https://servipro.ngsistemas.com/; BelloPOS — fontaneros/electricistas y reparaciones
       del hogar genérico, versión Argentina (generic plumbers/electricians and home repairs, Argentina version)
       https://bellopos.app/es-ar/industries/home-services/'
+    incumbent_pricing:
+    - product: COMERZO Oficios
+      plan: Esencial
+      price: 49900
+      price_high: 69900
+      currency: ARS
+      period: month
+      unit: per business, unlimited users
+      billing_note: Final price fixed 12 months; Pro ARS 69,900/month adds ARCA invoicing; 15-day free trial.
+        Launch promo ARS 34,900/48,900 for first 6 months applied only to sign-ups before 2026-12-31, so list
+        prices used at checked date
+      source_url: https://comerzo.com.ar/oficios
+      label: verified
+      checked: '2027-01-01'
+      note: Generic trades (plumbing/gas/electrical), not electrical-only. Vendor Oficios page opened; structured
+        price 49900-69900 ARS.
+    - product: ServiPro
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price found
+      source_url: https://servipro.ngsistemas.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic trades/technicians system (quotes and work orders for electricians/technicians, available
+        in Argentina per incumbent text). No published plan pricing found in Spanish search; vendor site given
+        in incumbent text.
+    - product: BelloPOS
+      plan: 'Pro (services module: trabajos, citas, calendario)'
+      price: 22
+      price_high: null
+      currency: USD
+      period: month
+      unit: per store/business
+      billing_note: 40% off first 2 months ($22/month), then $37/month; annual $221 first year then $370/year;
+        lifetime licence $401 discounted ($683 list). Prices ex-IVA, invoiced by BelloCloud LLC (US); page
+        states the monthly fee is in dollars
+      source_url: https://bellopos.app/es-ar/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic POS/home-services system, Argentina version; services/jobs module is in Pro, so Go ($13/month
+        promo, $21 regular) is not the relevant lowest plan. Vendor Argentina pricing page opened.
     pain_signals:
     - text: La escasez de trabajadores técnicos calificados, incluidos electricistas matriculados, eleva
         costos y tiempos de los servicios del hogar mientras la oferta informal amplía la dispersión de

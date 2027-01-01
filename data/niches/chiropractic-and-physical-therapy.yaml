@@ -444,6 +444,48 @@ regions:
     incumbent_software: Klia, Gremio Software and AgendaPro (software para kinesiólogos y fisioterapeutas),
       evidenced on Argentine pages for recurring appointments (turnos fijos), clinical records (historia
       clínica) and health-insurer forms (planillas de obras sociales)
+    incumbent_pricing:
+    - billing_note: 'Plans en pesos: Esencial 15.000, Profesional 28.000, Premium 48.000 ARS/month; 21-day
+        free trial'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine practice software with a kinesiólogos/fisioterapeutas vertical (turnos fijos, historia
+        clínica, planillas de obras sociales from Profesional).
+      period: month
+      plan: Esencial
+      price: 15000
+      price_high: 48000
+      product: Klia
+      source_url: https://www.klia.com.ar/kinesiologos
+      unit: per professional
+    - billing_note: Month-to-month, no minimum term; 15-day free trial
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Single all-inclusive plan; includes a kinesiólogos/fisioterapeutas version (historia clínica,
+        sesiones, obras sociales).
+      period: month
+      plan: Único
+      price: 24999
+      price_high: null
+      product: Gremio Software
+      source_url: https://gremiosoftware.lat/ar/precios/
+      unit: flat, unlimited users
+    - billing_note: IVA incluido; Básico 19.900, Premium 39.900, Pro IA 129.900 ARS/month; extra professionals
+        +5.000/+10.000 ARS; new-account pricing, frozen 12 months; annual billing saves 15%
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic multi-vertical booking/management platform (health and beauty); ficha clínica/historia
+        del paciente is in Premium or as a +10.000 ARS add-on on Individual.
+      period: month
+      plan: Individual
+      price: 9900
+      price_high: 129900
+      product: AgendaPro
+      source_url: https://agendapro.com/ar/planes
+      unit: per plan (1 professional on Individual; 2 included on Básico/Premium, up to 5 on Pro IA)
     pain_signals:
     - text: Argentine disability-service providers, including a kinesiology professional (profesional de
         kinesiología) in Aspredis, warned in 2026 that fee schedules (aranceles/nomenclador) lagged costs

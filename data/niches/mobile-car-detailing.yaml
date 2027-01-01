@@ -444,6 +444,57 @@ regions:
     incumbent_software: WashPro, an Argentine system for car washes (lavaderos) and detailing studios —
       not specific to home service — with online appointments, a board by licence plate, customer app, payments
       with Mercado Pago and ARCA electronic invoicing https://washpro.com.ar/
+    incumbent_pricing:
+    - billing_note: 'Quote-only: vendor pricing page says ask price by WhatsApp for Básico/Pro/Premium monthly
+        plans.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine lavadero/detailing-studio system; adjacent (fixed-site, not mobile-service-specific).
+      period: unknown
+      plan: Básico
+      price: null
+      price_high: null
+      product: WashPro
+      source_url: https://washpro.com.ar/precios/
+      unit: null
+    - billing_note: Prices in ARS per branch; 14-day trial on Reservas plans.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic/adjacent lavadero management software, not mobile-detailing-specific.
+      period: month
+      plan: Reservas Básico
+      price: 30000
+      price_high: 450000
+      product: Carwash360
+      source_url: https://carwash360.com.ar/
+      unit: branch
+    - billing_note: In pesos argentinos; Pro ARS 49,900/month for teams; 30-day trial.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic/adjacent booking software for lavaderos/detailing, not mobile-specific.
+      period: month
+      plan: Starter
+      price: 24900
+      price_high: null
+      product: AgendAR
+      source_url: https://kiersys.com/turnos-lavaderos-autos?utm_source=cualsistema&utm_medium=referral&utm_content=ficha-rr
+      unit: 1 operator
+    - billing_note: ARS pricing for Argentina; 50% discount first 2 months for new clients; Full + Web ARS
+        80,000/month.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Detailing/lavadero management software; adjacent (fixed-site, not mobile-specific).
+      period: month
+      plan: Full
+      price: 50000
+      price_high: null
+      product: MoveUp Manager
+      source_url: https://moveup.digital/detailing
+      unit: flat
     pain_signals:
     - text: "In November 2026 Ámbito reported Argentine car-wash and detailing owners saying falling purchasing power had cut visit frequency (some customers waiting up to 60 days), specialised shops' booking lead time had shrunk from 15-20 days to about a week, and operators were holding prices and quality to avoid losing regulars. Scope caveat: adjacent category — fixed car washes/detailing shops, not mobile detailing operators specifically."
       urls:

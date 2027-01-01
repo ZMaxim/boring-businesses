@@ -496,6 +496,22 @@ regions:
     incumbent_software: 'HouseSuite PMS (Argentina, verified on its opened site for apart-hoteles/alquiler
       temporario: Booking/Airbnb channel manager, housekeeping board, shift cash control and ARCA invoicing
       A/B/C/T) https://www.housesuitepms.com/soluciones/apart-hoteles'
+    incumbent_pricing:
+    - billing_note: 'Flat monthly/annual fee by unit scale, 0% direct-booking commission, $0 setup. Plans:
+        Anfitrión 75000, Comercial 139000 (up to 18 units), Gerencial 235000 (up to 35 units) ARS/month; -10%
+        with annual billing (Anfitrión equivalent 67500 ARS/month).'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine PMS for apart-hoteles/alquiler temporario: Booking/Airbnb channel manager, housekeeping,
+        shift cash control, ARCA invoicing A/B/C/T.'
+      period: month
+      plan: Plan Anfitrión
+      price: 75000
+      price_high: 235000
+      product: HouseSuite PMS
+      source_url: https://www.housesuitepms.com/comparativa/alternativas-a-pxsol
+      unit: per property, scaled by units
     pain_signals:
     - flags:
       - paraphrase

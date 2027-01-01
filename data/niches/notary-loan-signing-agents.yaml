@@ -426,6 +426,48 @@ regions:
       provincial sellos/Registro/Caja/honorarios, escritura tracking to inscripción, ARCA invoicing, UIF
       reporting) markets to escribanías nationwide; search also surfaced iNOTARY and Legal GHITS for notarial
       document/AI workflows. These serve escribanos, not loan-signing agents, who are absent as a category.'
+    incumbent_pricing:
+    - product: Notari
+      plan: Básico
+      price: 56000
+      price_high: 120000
+      currency: ARS
+      period: month
+      unit: per escribanía (up to 2 users)
+      billing_note: Pesos argentinos; plus one-time custom implementation ARS 380,000 on Básico (ARS 550,000
+        Plus, ARS 750,000 Enterprise)
+      source_url: https://notari.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacent: serves Argentine escribanos/escribanías, not loan-signing agents (absent as a category
+        in Argentina). Range to Enterprise ARS 120,000/month.'
+    - product: iNOTARY
+      plan: Máx. 3 usuarios
+      price: 150
+      price_high: 300
+      currency: USD
+      period: month
+      unit: per escribanía (up to 3 users)
+      billing_note: Plus one-time implementation US$250 on entry plan; amounts invoiced in ARS at official
+        selling exchange rate; extra user USD 20/month
+      source_url: https://www.inotary.ar/precios
+      label: verified
+      checked: '2027-01-01'
+      note: 'Adjacent: escribanía management/AI, not loan-signing agents. Range to Máx. 15 usuarios US$300/month.
+        A separate iNOTARY AI page lists ARS per-user pricing; entry here uses the vendor Precios page.'
+    - product: Legal GHITS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price
+      source_url: https://www.ghits.com.ar/legal
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Adjacent: notarial document/AI workflow for escribanías; contracting via demo and tailored proposal,
+        no published price.'
     pain_signals:
     - flags:
       - paraphrase

@@ -460,6 +460,61 @@ regions:
       clinics: scheduling, clinical history, stock and ARCA invoicing) https://www.ituvetcrm.com.ar/software-para-clinicas-veterinarias;
       ClubPet — gestión veterinaria argentina con factura ARCA y app del dueño (Argentine veterinary management
       with ARCA invoicing and owner app) https://clubpet.ar/negocios/veterinarias'
+    incumbent_pricing:
+    - billing_note: Básico $50.000/mes, Pro $80.000/mes, precios en pesos argentinos; 10-day free Pro trial,
+        no card; ARCA invoicing and stock/caja in Pro
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine veterinary management: turnos online, historia clínica, stock and ARCA invoicing.'
+      period: month
+      plan: Básico / Pro
+      price: 50000
+      price_high: 80000
+      product: VetPanel
+      source_url: https://www.vetpanel.com.ar/
+      unit: per clinic (Básico hasta 2 usuarios; Pro usuarios ilimitados)
+    - billing_note: Pro $36.000 ARS/mes, Premium $66.000 ARS/mes; Starter free for 45 days (hasta 50 pacientes,
+        sin factura ARCA); Enterprise a medida
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Argentine veterinary clinics: agenda por profesional, historia clínica, internación, stock con
+        vencimientos, caja y facturación ARCA (desde Pro).'
+      period: month
+      plan: Pro / Premium
+      price: 36000
+      price_high: 66000
+      product: ItuVetCRM
+      source_url: https://www.ituvetcrm.com.ar/software-para-clinicas-veterinarias
+      unit: per clinic (Pro 5 usuarios/1 sucursal; Premium 10 usuarios por sucursal/hasta 2 sucursales)
+    - billing_note: 30-day free trial, no card, Mercado Pago; paid-plan figures were not published in the
+        opened vendor page text, so no price recorded
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Veterinary management made in Argentina: turnos, historias clínicas, internaciones, cirugías
+        y stock.'
+      period: unknown
+      plan: Free / Basic / Professional / Clínica
+      price: null
+      price_high: null
+      product: Aturna VET
+      source_url: https://www.aturna-vet.com.ar/
+      unit: per clinic
+    - billing_note: Free for now ($0 por ahora), no card; vendor says any future charge will be announced
+        at least 30 days ahead — no priced period published, so no price recorded
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine veterinary management with historia clínica, turnos, factura ARCA and owner app.
+      period: unknown
+      plan: Gratis por ahora
+      price: null
+      price_high: null
+      product: ClubPet (Negocios / Veterinarias)
+      source_url: https://clubpet.ar/negocios/veterinarias
+      unit: per business
     pain_signals:
     - text: La cámara de la industria veterinaria Caprove señaló la inflación y las restricciones a las
         importaciones como desafíos que presionan precios y rentabilidad del sector (veterinary-industry

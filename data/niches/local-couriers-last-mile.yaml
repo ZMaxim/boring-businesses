@@ -388,6 +388,60 @@ regions:
     incumbent_software: QuadMinds, SimpliRoute, Drivin and Zipnova, route-optimisation and last-mile delivery
       management platforms used in Argentina, with dispatch planning, real-time tracking, driver app and
       proof of delivery https://www.quadminds.com/blog/mejores-apps-logistica-entrega-argentina/
+    incumbent_pricing:
+    - product: QuadMinds
+      plan: Professional
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle
+      billing_note: null
+      source_url: https://trakkea.com/blog/cuanto-cuesta-software-logistica
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Secondary source citing vendor plans page: Professional from $24/month per vehicle, currency
+        not stated on vendor page, so recorded unknown per currency rule; higher tiers quote-only.'
+    - product: SimpliRoute
+      plan: Route optimisation
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle/fleet
+      billing_note: null
+      source_url: https://simpliroute.com/es/demo
+      label: unknown
+      checked: '2027-01-01'
+      note: No public pricing page; demo/quote by fleet size. Aggregator figures (USD 40/vehicle) not used
+        as they are not vendor-published Argentina pricing.
+    - product: Drivin (Descartes Drivin)
+      plan: Smart / TMS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per vehicle
+      billing_note: null
+      source_url: https://trakkea.com/blog/cuanto-cuesta-software-logistica
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price; monthly charge by vehicle count, quoted via demo/consultancy.
+    - product: Zipnova Envíos
+      plan: Pro to Enterprise (Starter free)
+      price: 75000
+      price_high: 169000
+      currency: ARS
+      period: month
+      unit: per account
+      billing_note: Excl. IVA per secondary source; annual option 750,000 / 1,690,000; extra users 6,000/month
+      source_url: https://trakkea.com/blog/cuanto-cuesta-software-logistica
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Adjacent shipping-orchestration platform (also Zipnova Rutas for own fleet, no own published
+        price). Figures from secondary guide citing vendor Argentina pricing page (Nov 2026): Pro ARS 75,000,
+        Enterprise ARS 169,000/month; vendor page opened confirms Starter/Pro/Enterprise structure and $AR
+        add-ons but base plan prices did not render, so unlabeled.'
     pain_signals:
     - text: The Association of Mail Companies (Asociación de Empresas de Correo) reported that its cost
         indices rose on average 150.6% in 2024, above inflation, with last mile growing 145.7% and labour

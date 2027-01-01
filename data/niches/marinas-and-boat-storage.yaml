@@ -437,6 +437,33 @@ regions:
     incumbent_software: 'MiBarco.Online (Argentine, verified on its opened site: guarderías/marinas/amarraderos,
       camas and amarras, monthly charges, electronic invoicing, debtor/access control; vendor claims 26
       guardería clients and 6,761 camas/amarras) https://tindat-technologies.com.ar/MiBarcoOnline/'
+    incumbent_pricing:
+    - billing_note: Quote/demo only; vendor site invites requesting implementation advice, no price published.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine marina/guardería náutica management system; price not published.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: MiBarco.Online
+      source_url: https://tindat-technologies.com.ar/MiBarcoOnline/
+      unit: null
+    - billing_note: Single plan, 30-day free trial; price excludes IVA (vendor says IVA not currently chargeable);
+        Mercado Pago fees extra.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: 'Generic/adjacent: recurring-billing software marketed for guarderías náuticas, not full marina
+        management.'
+      period: month
+      plan: null
+      price: 35000
+      price_high: null
+      product: Membresía
+      source_url: https://membresia.com.ar/para/guarderias-nauticas/
+      unit: flat
     pain_signals:
     - flags:
       - paraphrase

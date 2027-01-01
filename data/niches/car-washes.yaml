@@ -462,6 +462,88 @@ regions:
     incumbent_software: 'Several Argentine lavadero systems evidenced: Washfy (Argentine app for turnos,
       caja and lavador commissions) verified on its opened comparison page, which also lists Washa, Carwash360,
       MI Lavadero, Aquapp, Izath and Control Carwash; WashPro was found in Spanish search.'
+    incumbent_pricing:
+    - billing_note: null
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine lavadero app (turnos, caja, lavador commissions), free up to 50 washes/month. Vendor
+        page lists Pro at $15,900/month in Argentina (US$10/month elsewhere) without naming the Argentine
+        currency, so no price recorded.
+      period: unknown
+      plan: Pro
+      price: null
+      price_high: null
+      product: Washfy
+      source_url: https://washfy.app/para-lavaderos/comparacion
+      unit: per lavadero, unlimited employees
+    - billing_note: Reservas Básico ARS 30,000, Reservas Plus 45,000, POS + Gestión y Control 250,000, Contabilidad
+        450,000 per month per sucursal; extra POS terminal ARS 100,000/month; prices stated in ARS
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine lavadero system; lowest paid plan is bookings-only, full POS/management starts at ARS
+        250,000/month.
+      period: month
+      plan: Reservas Básico
+      price: 30000
+      price_high: 450000
+      product: Carwash360
+      source_url: https://carwash360.com.ar/
+      unit: per sucursal
+    - billing_note: ARS 50,000/month per sucursal, or ARS 500,000/year; currency from vendor structured data.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine lavadero/detailing system (booking link/QR, caja, sueldos). Vendor page lists $50,000/month
+        per sucursal (or $500,000/year); currency ARS stated in vendor page structured data.
+      period: month
+      plan: Plan único
+      price: 50000
+      price_high: null
+      product: MI Lavadero
+      source_url: https://milavadero.com/
+      unit: per sucursal
+    - billing_note: 'Quote-only in effect: vendor Argentina page says free trial then an accessible monthly
+        cost, publishing no figure'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: LatAm lavadero control system (caja, lavador commissions, reports) with Argentine-peso reporting.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Control Carwash
+      source_url: https://controlcarwash.com/software-para-lavadero-en-argentina/
+      unit: null
+    - billing_note: 'Quote-only: Básico/Pro/Premium monthly plans all ''Consultar precio'' via WhatsApp on
+        vendor page'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Argentine lavadero system (turnos, caja, commissions, ARCA e-invoicing).
+      period: unknown
+      plan: Básico
+      price: null
+      price_high: null
+      product: WashPro
+      source_url: https://washpro.com.ar/
+      unit: per lavadero, by plan users/sucursales
+    - billing_note: null
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Adjacent/imported: lavadero booking/CRM platform listed among Argentine options, but vendor pricing
+        page publishes only EUR figures (Solo 25, Basic 50, Pro 100 per month per location), outside ARS/USD,
+        so no price recorded.'
+      period: unknown
+      plan: Washa Solo
+      price: null
+      price_high: null
+      product: Washa
+      source_url: https://business.appwasha.com/es-us/pricing/
+      unit: per location
     pain_signals:
     - text: CALAMA's manager complained in 2018 that formal lavaderos compete with unregistered home/street
         washers who charge no factura, pay no taxes or utility tariffs and skip waste-disposal rules, while

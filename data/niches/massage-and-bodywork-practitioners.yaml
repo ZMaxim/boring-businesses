@@ -480,6 +480,44 @@ regions:
       agenda, Instagram-bio reservations, Mercado Pago señas, packs and gift cards. Search also surfaced
       AgendaPro, Letbookly and AIKen for spas/estética in Argentina, so booking software for this niche
       is well supplied.'
+    incumbent_pricing:
+    - billing_note: IVA included; plans paid in pesos in Argentina; WhatsApp reminders and Pro add-on extra.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Spa/massage booking software; Negocio plan ARS 18,900/month for 2 professionals.
+      period: month
+      plan: Profesional
+      price: 11900
+      price_high: null
+      product: Ágora
+      source_url: https://agora.red/software/masajes-y-spa
+      unit: 1 professional
+    - billing_note: IVA included; new accounts only; annual billing saves 15%.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic booking/management software used by spas/estética; adjacent to massage-specific tools.
+      period: month
+      plan: Individual
+      price: 9900
+      price_high: 129900
+      product: AgendaPro
+      source_url: https://agendapro.com/ar/planes
+      unit: 1 professional
+    - billing_note: Paid in pesos argentinos via Mercado Pago in Argentina; WhatsApp assistant add-on extra;
+        free plan exists.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Generic appointment software for beauty/health/spas; adjacent.
+      period: month
+      plan: Solo
+      price: 7100
+      price_high: null
+      product: Letbookly
+      source_url: https://letbookly.com/precios
+      unit: 1 professional
     pain_signals:
     - flags:
       - paraphrase

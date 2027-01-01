@@ -419,6 +419,35 @@ regions:
     incumbent_software: 'GEFU (Argentine gestión funeraria SaaS verified on its opened page: single expediente
       per service, salas, traslados/flota, documentación, previsión/seguros y parcelas, ARCA e-invoicing)
       https://gefu.com.ar/ ; SFUN also markets Argentine funeraria/cochería software in search results.'
+    incumbent_pricing:
+    - billing_note: 'Quote-only: contracted via a personalised presentation; vendor states prices are not
+        published and depend on project scope.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Argentine funeral-management SaaS (LogTech): service file, salas, traslados, previsión/seguros,
+        parcelas, ARCA e-invoicing.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: GEFU
+      source_url: https://gefu.com.ar/
+      unit: null
+    - billing_note: Vendor's Argentina guide states SFUN publishes pricing from 130 USD/month; higher tiers
+        by volume not published in the sources read.
+      checked: '2027-01-01'
+      currency: USD
+      label: unlabeled
+      note: Cloud funeral-management software marketed to Argentine funerarias/cocherías; figure is from the
+        vendor's own Argentina guide rather than a standalone pricing page, so left unlabeled.
+      period: month
+      plan: null
+      price: 130
+      price_high: null
+      product: SFUN
+      source_url: https://sfun.co/mejor-software-para-funerarias-en-argentina/
+      unit: per business (entry tier; vendor guides cite up to 1,000 active contracts)
     pain_signals:
     - flags:
       - paraphrase

@@ -461,6 +461,33 @@ regions:
       requests, quotes, reviews and, on Muovi, identity/background/matrícula (licence) badges and PDF quotes/invoices.
       Staberman and Emplag (opened pages) sell generic home/technical-services management software; no handyman-only
       Argentine back-office standard was verified.
+    incumbent_pricing:
+    - product: Staberman
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: vendor explicitly does not publish prices; scoped proposal after a call'
+      source_url: https://staberman.com.ar/software-para-empresas-de-servicios-del-hogar/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic home-services software (plomería, gas, limpieza, mantenimiento) customised per firm; vendor
+        states it does not publish prices, proposal after a call.
+    - product: Emplag
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: price by users/modules, on request'
+      source_url: https://emplag.com/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic technical-services management (agenda, rutas, presupuestos, cobros, ARCA invoicing); price
+        depends on users/modules, given by WhatsApp/demo.
     pain_signals:
     - text: Muovi's Argentine guide for mantenimiento del hogar (home maintenance) says a twenty-minute
         arreglo (repair) does not justify a long trip, so the day only pays if several small jobs are bundled

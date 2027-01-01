@@ -502,6 +502,60 @@ regions:
       label: unknown
     incumbent_software: Fudo, Maxirest, Bistrosoft and Toteat (sistemas de gestión gastronómica), evidenced
       in Argentine comparisons of restaurant point-of-sale, table, delivery and ARCA invoicing systems
+    incumbent_pricing:
+    - product: Fudo
+      plan: Inicial to Pro
+      price: 23900
+      price_high: 93500
+      currency: ARS
+      period: month
+      unit: per location
+      billing_note: Final price incl. national taxes; table/ARCA modules extra on lower plans, included in
+        Pro
+      source_url: https://fu.do/es-ar/precios/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor Argentina pricing page states final prices in Argentine pesos: Inicial 23,900, Avanzado
+        46,500, Pro 93,500 per month.'
+    - product: Maxirest
+      plan: Full to Pro
+      price: 42500
+      price_high: 92000
+      currency: ARS
+      period: month
+      unit: per location
+      billing_note: Monthly list; IVA treatment contradicted between vendor pricing page and terms per secondary
+        sources
+      source_url: https://www.pedisy.com/comparativas/alternativa-a-maxirest
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Secondary comparison citing vendor page (Dec 2026): Full 42,500/month, Pro shown as both 89,000
+        and 92,000/month; vendor page itself not opened, so unlabeled.'
+    - product: Bistrosoft
+      plan: Inicial to Premium
+      price: 21600
+      price_high: 110000
+      currency: ARS
+      period: month
+      unit: per location
+      billing_note: Plus IVA; 15% saving paying annually in advance
+      source_url: https://bistrosoft.com/ar/precios/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor Argentina page: Inicial 21,600, Emprendedor 70,000, Avanzado 90,000, Premium 110,000 +
+        IVA/month; prices in pesos.'
+    - product: Toteat
+      plan: Básico to Avanzado (Corporativo custom)
+      price: 49
+      price_high: 69
+      currency: USD
+      period: month
+      unit: per location
+      billing_note: Plus IVA; quarterly price adjustment; corporate plan custom-priced
+      source_url: https://toteat.com/es-ar/precios
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor Argentina page: 49 USD + IVA/month entry, 69 USD + IVA/month mid tier, corporate custom.'
     pain_signals:
     - text: Argentine restaurant and bar leaders (Cámara de Restaurantes and FEHGRA) said in 2026 that venues
         had lost up to 40% of customers in two years, average tickets (ticket promedio) had fallen, and

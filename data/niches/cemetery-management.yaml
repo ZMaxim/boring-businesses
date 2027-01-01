@@ -464,6 +464,48 @@ regions:
       with holder and contract, previsión/seguros, cuotas and cobranzas, ARCA e-invoicing) https://gefu.com.ar/
       ; SFUN offers an Argentine cementerio-parque module and SIGeMi a municipal cementerio module in search
       results.'
+    incumbent_pricing:
+    - billing_note: 'Quote-only: no public price; vendor offers a personalised presentation/demo'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Argentine funeraria/cementerio SaaS: parcelas with holder and contract, previsión/seguros, cuotas/cobranzas
+        and ARCA e-invoicing. Vendor homepage fetch hit a rate limit; pricing absence confirmed via vendor
+        FAQ/search extracts.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: GEFU
+      source_url: https://gefu.com.ar/
+      unit: null
+    - billing_note: Cemetery-park module is in the Conquista plan; vendor pricing page extract published no
+        plan figure (vendor guide states SFUN overall from USD 130/month, not the Conquista price)
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'LatAm funerary platform with Argentine cementerio-parque module: parcelas/bóvedas/nichos, titularidad,
+        financed sales and maintenance.'
+      period: unknown
+      plan: Conquista (parque cementerio module)
+      price: null
+      price_high: null
+      product: SFUN
+      source_url: https://sfun.co/software-para-cementerios/
+      unit: null
+    - billing_note: 'Quote-only: municipal system sold by module/rubro, no public price found'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic/adjacent: Argentine municipal management system (JOTAFI) whose Rentas rubro includes
+        a Cementerio module for municipal cemeteries (contracts, parcelas, fallecidos, billing).'
+      period: unknown
+      plan: Módulo Cementerio
+      price: null
+      price_high: null
+      product: SIGeMi
+      source_url: https://sigemi.com.ar/cementerio/
+      unit: per municipality
     pain_signals:
     - flags:
       - paraphrase

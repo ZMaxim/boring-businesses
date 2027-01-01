@@ -464,6 +464,25 @@ regions:
       (agencias multimarca de usados) with pricing by licence plate, multi-posting on more than 20 channels
       including Mercado Libre, lead e-CRM from WhatsApp and portals, digital inspection and administration/processing
       of the deal https://deconcesionarias.com.ar/agencias-multimarca.html
+    incumbent_pricing:
+    - product: deConcesionarias
+      plan: Personal to Equipo (agencias multimarca)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per agency
+      billing_note: null
+      source_url: https://deconcesionarias.com.ar/agencias-multimarca.html
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor page publishes $80,000/$95,000/$150,000/$210,000 per month by users/vehicles but does
+        not state the currency, so recorded unknown per currency rule; prices exclude IVA+IIBB, new clients
+        pay 6 months upfront, adjusted quarterly by IPC. WhatsApp module from $90,000/month extra. Harmonised
+        in audit: vendor FAQ states prices are monthly, in pesos, excl. taxes, adjusted quarterly by IPC (deconcesionarias.com.ar),
+        so ARS recorded; batch-06 currency-unpublished demotion superseded. Demoted to unknown at PR audit:
+        opened vendor homepage shows $ amounts with no pesos/ARS wording; currency not evidenced on cited
+        page. Recorded figure was 80000 ARS per month.'
     pain_signals:
     - text: The Chamber of Automotive Commerce (Cámara del Comercio Automotor) noted at the end of 2025
         that, despite record used-car sales, financing remains outside adequate levels and improving access

@@ -524,6 +524,22 @@ regions:
     incumbent_software: 'NOMION WMS (Argentina, verified on its opened site: 3PL multi-client warehousing,
       locations/FEFO, guided picking, client portal and automatic 3PL liquidación for estadía/movements)
       https://www.nomion.com.ar/'
+    incumbent_pricing:
+    - billing_note: 'Quote only: vendor page describes a transparent monthly subscription billed in Argentine
+        pesos at Dólar MEP rate and 100% waived setup (USD 0), but publishes no subscription figure; demo/consultation
+        on request.'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Argentine WMS for 3PL multi-client warehousing: locations/FEFO, guided picking, client portal,
+        automatic 3PL billing for storage/movements. 3PL Pro up to 4000 positions / 2 warehouses.'
+      period: unknown
+      plan: NOMION 3PL Pro
+      price: null
+      price_high: null
+      product: NOMION WMS
+      source_url: https://www.nomion.com.ar/
+      unit: null
     pain_signals:
     - flags:
       - paraphrase

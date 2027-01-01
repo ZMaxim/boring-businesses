@@ -437,6 +437,22 @@ regions:
       implements Odoo for fábricas y pymes industriales including metalúrgicas (órdenes de fabricación,
       work-centre operations, costing, ARCA e-invoicing). No job-shop/tornería-specific Argentine package
       was verified; quoting and machine scheduling appear served by generic ERP/MRP plus spreadsheets.'
+    incumbent_pricing:
+    - product: Odoo
+      plan: Estándar to Personalizado (generic ERP/MRP)
+      price: 8.95
+      price_high: 16.4
+      currency: USD
+      period: month
+      unit: per user
+      billing_note: Annual billing, plus IVA; first-12-months discount to 7.25 / 13.40; implementation extra
+      source_url: https://syloper.com/es/blog/cuanto-cuesta-implementar-odoo-pyme-argentina/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Generic/adjacent industrial ERP (no job-shop-specific Argentine package verified). Argentina
+        list prices reported by local partner citing Odoo pricing page (Dec 2026): Estándar USD 8.95, Personalizado
+        USD 16.40/user/month annual billing; vendor page geo-priced in another currency when opened, so not
+        verified and other-region price not copied.'
     pain_signals:
     - flags:
       - paraphrase

@@ -520,6 +520,68 @@ regions:
       page: Tango Gestión, Bejerman ERP, Xubio and Colppy cover liquidación de impuestos, ARCA facturación
       electrónica, libros IVA and sueldos for estudios contables and pymes, alongside ARCA''s own filing
       applications. No separate consumer tax-prep software category was verified.'
+    incumbent_pricing:
+    - product: Tango Gestión (Tango Nube)
+      plan: Licencia Básica
+      price: 731000
+      price_high: 912000
+      currency: ARS
+      period: month
+      unit: per hosted licence (Básica 2 workstations, Pro 5; up to 5 companies)
+      billing_note: 'Monthly subscription + IVA, excluding IIBB perception if applicable; minimum term 6 months.
+        Licencia Básica 731000, Licencia Pro 912000 ARS/month + IVA. Installable Tango Gestión / Tango Estudios
+        Contables licence itself is quote-only by modules/workstations (Axoft: price depends on modules and
+        posts, advisor proposal).'
+      source_url: https://www.tangonube.com/
+      label: verified
+      checked: '2027-01-01'
+      note: Axoft Argentine ERP (contabilidad, IVA/Ingresos Brutos, liquidación de impuestos, sueldos) hosted
+        on virtual server; Microsoft 365 licence contracted separately by user. Same contable stack as accounting
+        firms; no separate consumer tax-prep category verified.
+    - product: Bejerman ERP
+      plan: Básico
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote only: Thomson Reuters states Bejerman ERP does not publish amounts; quote depends
+        on plan (Básico/Intermedio/Avanzado/Experto), simultaneous users, modules and implementation type.
+        Service contract agreed in Argentine pesos.'
+      source_url: https://www.thomsonreuters.com.ar/es/c/software-de-gestion-bejerman-erp.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Thomson Reuters Argentine ERP aimed at pymes and estudios contables; on-premise or online subscription.
+    - product: Xubio
+      plan: Estudio Básico
+      price: 52600
+      price_high: 288200
+      currency: ARS
+      period: month
+      unit: per estudio account, scaled by managed clients
+      billing_note: 'Estudio plans by bank debit + IVA/month: Básico 52600, Estándar 107600, Pro 176700, Ilimitado
+        288200 ARS. Básico shown with 50% off promotion for three months (26300); other payment methods higher
+        (Básico 68500, Ilimitado 371700 ARS/month + IVA). Free Estudio plan also exists (1 managed client).'
+      source_url: https://xubio.com/ar/precios-contadores
+      label: verified
+      checked: '2027-01-01'
+      note: 'Argentine cloud accounting/facturación for pymes and estudios contables: liquidación de impuestos,
+        ARCA facturación electrónica, libros IVA and sueldos.'
+    - product: Colppy
+      plan: Essential (estudios contables)
+      price: 96900
+      price_high: 234500
+      currency: ARS
+      period: month
+      unit: per estudio account, scaled by comprobantes/month
+      billing_note: 'Estudio grid reported + IVA/month: Essential 96900, Platinum 142900, Full 196900, Enterprise
+        234500 ARS (300-7000 comprobantes/month). Pyme grid higher (Essential 138500 to Enterprise 334900
+        ARS/month + IVA). Figures from aggregator review of vendor pricing page dated 2026-12-22; vendor page
+        itself not opened, hence unlabeled.'
+      source_url: https://www.lapyme.com.ar/comparativas/lapyme-vs-colppy
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Argentine cloud accounting/facturación for pymes and estudios contables, ARCA integration.
     pain_signals:
     - flags:
       - paraphrase

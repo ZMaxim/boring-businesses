@@ -428,6 +428,49 @@ regions:
     incumbent_software: 'TallerPro (Argentine taller system explicitly for mecánica, chapa y pintura: órdenes
       de trabajo, presupuestos, photos, ARCA invoicing) verified on its opened site; IntegraTaller and SOLVO/Odoo
       for chapa y pintura were found in Spanish search. Insurer claim workflows sit outside these systems.'
+    incumbent_pricing:
+    - billing_note: null
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Vendor page lists $90.000/month for Gestión de Taller (modules extra: facturación electrónica
+        $90.000, portal cliente $60.000, checklist $30.000/month; prices excl. IVA, IPC-adjusted) but does
+        not state the currency, so no price recorded. Argentine taller system explicitly covering chapa y
+        pintura.'
+      period: unknown
+      plan: Gestión de Taller
+      price: null
+      price_high: null
+      product: TallerPro
+      source_url: http://tallerpro.com.ar/
+      unit: flat, up to 4 users included
+    - billing_note: Precio fijo en pesos, final; Plan Corporation (IA) 150.000 ARS/month; annual payment =
+        10 months; 14-day free trial
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine taller management (mecánica, chapa y pintura, detailing); earlier lifetime-discount
+        promo pricing no longer shown.
+      period: month
+      plan: Plan Pro
+      price: 100000
+      price_high: 150000
+      product: IntegraTaller
+      source_url: https://integrataller.com/
+      unit: flat, all branches and team included
+    - billing_note: 'Quote-only: Base/Taller/Completo plans all ''Precio Consultar'''
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: Odoo implementation for talleres including chapa y pintura, with ARCA e-invoicing and insurer/siniestro
+        fields; price depends on modules and user count.
+      period: unknown
+      plan: Base
+      price: null
+      price_high: null
+      product: SOLVO (Odoo para talleres)
+      source_url: https://solvoweb.com/talleres
+      unit: by modules and users
     pain_signals:
     - text: FAATRA's president said in July 2025 that independent talleres can train technicians but still
         cannot do a telecarga (software download/programming) or activate a replaced part because manufacturers

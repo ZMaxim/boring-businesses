@@ -446,6 +446,72 @@ regions:
       evidenced in an Argentine comparison and vendor pages for prescriptions (recetas), laboratory job
       envelopes (sobres de laboratorio), stock, insurer settlements (liquidaciones de obras sociales) and
       ARCA invoicing
+    incumbent_pricing:
+    - product: Opticalora
+      plan: Solo
+      price: 7.99
+      price_high: 14.99
+      currency: USD
+      period: month
+      unit: per optical practice
+      billing_note: Annual Solo US$71.88; paid prices shown in app on registration, not on public pricing
+        page; no ARCA invoicing/obras sociales
+      source_url: https://www.opticalora.com/es/mejor-software-optica-argentina/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Vendor comparison page (blog) figure, hence unlabeled. Range Solo US$7.99 to Store US$14.99/month;
+        free plan exists.
+    - product: Optica360
+      plan: Mostrador
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price
+      source_url: https://www.optica360.ar/
+      label: unknown
+      checked: '2027-01-01'
+      note: Plans Mostrador/Completo/Pro shown as 'Consultar'; one-month free trial, no published price.
+    - product: Lensiar
+      plan: Básico
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per optical practice
+      billing_note: Vendor terms state published prices are final, in Argentine pesos, IVA incluido; recurring
+        charge via Mercado Pago
+      source_url: https://www.lensiar.com/signup/new?plan=starter
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Main site plans say ''Consultar''; vendor signup/checkout page publishes Básico ARS 83,880/month
+        and Profesional ARS 108,000/month. Demoted to unknown at PR audit: cited signup page shows $ figures
+        with no currency stated. Recorded figure was 83880 ARS per month.'
+    - product: Optisys (Lemon Soft)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Quote/demo only; no published price
+      source_url: https://www.lemonsoft.com.ar/?gad_campaignid=24105453070&gad_source=5
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor sends information and prices on request via contact form; no published price.
+    - product: OptiWeb
+      plan: Plan Completo
+      price: 30000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per branch
+      billing_note: Precio final; unlimited users; scales ARS 30,000/month per additional branch
+      source_url: https://www.optiweb.com.ar/
+      label: verified
+      checked: '2027-01-01'
+      note: Currency ARS from vendor page structured price data; body shows $30,000/month per branch.
     pain_signals:
     - text: The president of the Misiones opticians' college (Colegio de Ópticos de Misiones) estimated
         in December 2026 that eyeglass dispensing (expendio de anteojos) had fallen 20-30% year on year

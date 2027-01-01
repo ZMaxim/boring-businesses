@@ -454,6 +454,90 @@ regions:
     incumbent_software: AgendaPro, Turnito, Gendu, Fresha, Booksy and Tricosense are all offered to Argentine
       peluquerías/barberías (hair salons/barbershops) with online booking, reminders, till and per-professional
       commissions, compared on an opened Argentine page with peso pricing checked November 2026 https://trico-sense.com/blog/mejores-sistemas-de-gestion-para-peluquerias-y-barberias/
+    incumbent_pricing:
+    - billing_note: 'Argentina plans, IVA incluido: Individual $9.900, Básico $19.900, Premium $39.900, Pro
+        IA $129.900 per month; new-account pricing, annual billing saves 15%.'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Booking/management platform offered to Argentine peluquerías/barberías; also serves health/beauty
+        generally.
+      period: month
+      plan: Individual
+      price: 9900
+      price_high: 129900
+      product: AgendaPro
+      source_url: https://agendapro.com/ar/planes
+      unit: per business (Individual 1 profesional; Básico/Premium 2 incluidos, extras por profesional)
+    - billing_note: 'Final prices with IVA: Plus $12.700/mes ($10.500 + IVA), Advance $25.900, Pro $44.500;
+        free plan available; online-payment commission 5% down to 0% by plan.'
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine appointment platform marketed to peluquerías/barberías among other appointment businesses.
+      period: month
+      plan: Plus
+      price: 12700
+      price_high: 44500
+      product: Turnito
+      source_url: https://turnito.app/ar/app-turnos-peluqueria/
+      unit: per business
+    - billing_note: Comercial $9.100, Profesional $14.400, Premium $24.000, Master $42.100 per month in Argentine
+        pesos; free Básico plan; automatic WhatsApp reminders sold as separate packs. IVA treatment not stated
+        on the plans page.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine appointment system used by peluquerías/barberías; generic across service businesses.
+      period: month
+      plan: Comercial
+      price: 9100
+      price_high: 42100
+      product: Gendu
+      source_url: https://www.gendu.com.ar/planes
+      unit: 'per business (by agendas: Comercial 1, Profesional 3, Premium 15, Master 34)'
+    - billing_note: Independiente ARS 8,000/month per professional; Equipo ARS 5,300/month per member; taxes
+        excluded; Empresa quote-only. Figures from third-party comparisons citing vendor pricing page (vendor
+        page geo-priced, figures not extracted), so unlabeled.
+      checked: '2027-01-01'
+      currency: ARS
+      label: unlabeled
+      note: International salon/spa platform with marketplace, offered in Argentina. Figure taken from a third-party
+        comparison citing the vendor pricing page, so unlabeled.
+      period: month
+      plan: Independiente
+      price: 8000
+      price_high: null
+      product: Fresha
+      source_url: https://planify.la/comparativa/alternativas-a-agendapro
+      unit: per professional
+    - billing_note: No Argentine price published; vendor pricing found is for other markets and was not copied,
+        so Argentine pricing is quote/registration-only.
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: International salon/barbershop booking marketplace present in Argentina; no ARS or Argentina-specific
+        USD price published in sources read.
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Booksy
+      source_url: https://danielgarrido.ar/alternativa-a-booksy
+      unit: null
+    - billing_note: Equipo $20.000/mes in pesos, first month free; Gratis plan $0 without team settlements.
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Argentine management system specifically for peluquerías/barberías (agenda, caja, comisiones,
+        liquidaciones); no online client booking yet per vendor.
+      period: month
+      plan: Equipo
+      price: 18700
+      price_high: null
+      product: Tricosense
+      source_url: https://trico-sense.com/precios/
+      unit: per salon (up to 2 collaborator users)
     pain_signals:
     - flags:
       - paraphrase

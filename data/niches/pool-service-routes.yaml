@@ -498,6 +498,22 @@ regions:
       pool-specific system, no Argentine evidence on opened page, labelled generic/non-AR) https://riocare.app/es
       ; PoolXpert de Piscina Natural (Quilmes) automatiza dosificación/monitoreo de la pileta, no gestiona
       rutas de servicio.
+    incumbent_pricing:
+    - product: Rio
+      plan: Getting Started
+      price: 1
+      price_high: null
+      currency: USD
+      period: month
+      unit: per pool
+      billing_note: Minimum invoice USD 49/mo; billed in dollars at month end; Scaling Up USD 0.80/pool (min
+        USD 199), Enterprise USD 0.60/pool (min USD 500)
+      source_url: https://riocare.app/es
+      label: verified
+      checked: '2027-01-01'
+      note: 'GENERIC/non-AR: Spanish-language pool-maintenance system (contracts, routes, water readings,
+        client portal); no Argentine evidence on vendor page. PoolXpert excluded: dosing/monitoring automation
+        hardware, not route-service software.'
     pain_signals:
     - flags:
       - paraphrase

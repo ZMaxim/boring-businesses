@@ -476,6 +476,34 @@ regions:
     incumbent_software: Dentalink and Dentatools (software odontológico), evidenced on Argentine pages for
       appointments (turnos), clinical records and odontograms (historia clínica y odontograma), electronic
       prescriptions (receta electrónica) and insurer (obras sociales) management
+    incumbent_pricing:
+    - billing_note: 'Quote-only: Esencial/Pro/Titanium plans listed without prices on the Argentina page'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: LatAm dental suite with Argentina module (obras sociales, receta electrónica); only priced item
+        on the AR page is the Contact Center IA add-on at USD 50/month, excluded as an add-on. Competitor-reported
+        plan figures not used.
+      period: unknown
+      plan: Esencial
+      price: null
+      price_high: null
+      product: Dentalink
+      source_url: https://www.softwaredentalink.com/ar
+      unit: per clinic/professional (not stated on AR page)
+    - billing_note: $60.000/month en pesos, IVA incluido, for the whole team; no minimum term
+      checked: '2027-01-01'
+      currency: ARS
+      label: verified
+      note: Dental software for Argentine consultorios (historia clínica, odontograma, turnos); does not currently
+        manage obras sociales/prepagas authorisations or settlements.
+      period: month
+      plan: null
+      price: 60000
+      price_high: null
+      product: Dentatools
+      source_url: https://dentatools.co/ar/
+      unit: flat, unlimited users
     pain_signals:
     - text: 'Argentine dentists (odontólogos) in Esquel/Trevelin suspended scheduled appointments in 2026
         to demand updated insurer fees (aranceles): their dental-circle president said a restoration paid

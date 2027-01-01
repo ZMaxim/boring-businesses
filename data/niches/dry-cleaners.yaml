@@ -440,6 +440,48 @@ regions:
     incumbent_software: Tambor, LavaSoft and Sistema Tintorería 1.5 (sistemas de gestión para tintorerías
       y lavanderías), evidenced on Argentine vendor pages with order tracking and ARCA electronic invoicing
       (facturación electrónica)
+    incumbent_pricing:
+    - product: Tambor
+      plan: Tambor Go
+      price: 60000
+      price_high: 145000
+      currency: ARS
+      period: month
+      unit: per business (1 branch, 1 employee, 1 admin)
+      billing_note: Prices exclude IVA (+IVA); Starter ARS 95,000/month, Pro ARS 145,000/month; 15-day free
+        trial
+      source_url: https://tamborapp.com/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor homepage opened: Go from ARS 60,000/month, FAQ confirms Go/Starter/Pro at ARS 60,000/95,000/145,000
+        per month +IVA.'
+    - product: LavaSoft
+      plan: Up to 150 orders/month tier
+      price: 20000
+      price_high: 60000
+      currency: ARS
+      period: month
+      unit: per business, by monthly order volume
+      billing_note: 'Same features all tiers; monthly fee set by orders that month: AR$20,000 (≤150), AR$40,000
+        (≤500), AR$60,000 (>500); no installation cost'
+      source_url: https://lavasoft.vitrumsoft.com/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor (Vitrum, Rosario) pricing section: AR$20,000-60,000/month by order-volume tier.'
+    - product: Sistema Tintorería 1.5
+      plan: Alquiler/Renta (Argentina)
+      price: 18985
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per business
+      billing_note: Rental from $18,985/month in Argentina (page structured price 18985 ARS; other countries
+        U$S15/month not used); outright lifetime purchase is quote-only ('Contáctenos')
+      source_url: https://www.ts-sistemas.com.ar/tintoreria/
+      label: verified
+      checked: '2027-01-01'
+      note: 'Vendor page: monthly rental from $18,985 in Argentina vs U$S15 elsewhere, confirming Argentine
+        figure is pesos/ARS.'
     pain_signals:
     - text: Argentine laundry operators (lavaderos y tintorerías) sought state help in 2020 as rent (alquileres),
         washing inputs (insumos) and utility bills (servicios) rose while activity was almost nil; the hotel-laundry

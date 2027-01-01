@@ -429,6 +429,21 @@ regions:
       at cosmética natural producers) https://tezzi-comercial.com.ar/para/productores-artesanales-cosmetica-alimentos
       ; larger pharma/cosmetics plants use generic ERPs such as Sage X3 via Adonix for ANMAT batch traceability
       (generic, labelled as such).'
+    incumbent_pricing:
+    - product: Tezzi
+      plan: Inicial
+      price: 33780
+      price_high: 91800
+      currency: ARS
+      period: month
+      unit: per company
+      billing_note: Precios finales en pesos; Pro 56.990, Empresa 91.800 ARS/month; 15-day full trial; quarterly
+        IPC adjustment per terms
+      source_url: https://tezzi-comercial.com.ar/para/productores-artesanales-cosmetica-alimentos
+      label: verified
+      checked: '2027-01-01'
+      note: 'SME producer ERP aimed at cosmética natural producers: formulas/BOM, batch/expiry control, traceability,
+        ARCA e-invoicing, Mercado Libre/Tienda Nube sync.'
     pain_signals:
     - flags:
       - paraphrase

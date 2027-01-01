@@ -467,6 +467,33 @@ regions:
       waste, verified on its opened official page) is the mandatory incumbent for regulated streams; miResiduo
       and similar waste-traceability platforms were found in search for generators/transportistas, plus
       generic fleet/route and ARCA invoicing tools (labelled generic).
+    incumbent_pricing:
+    - product: SIMEL
+      plan: Manifiesto electrónico (national hazardous-waste system)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per manifiesto/operator
+      billing_note: null
+      source_url: https://www.argentina.gob.ar/node/212926
+      label: unknown
+      checked: '2027-01-01'
+      note: Mandatory government system, not commercial SaaS. Registration/access described as free on SIMEL
+        support pages; official page publishes 2027 Unidad de Residuos (URe) value $1,154.91 for statutory
+        fees, currency not stated as ARS on page, so no priced entry recorded.
+    - product: miResiduo
+      plan: Waste traceability platform
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: null
+      source_url: https://www.miresiduo.co/
+      label: unknown
+      checked: '2027-01-01'
+      note: Demo/quote-only; no published Argentina price found.
     pain_signals:
     - flags:
       - paraphrase

@@ -414,6 +414,37 @@ regions:
       página abierta; Emplag, plataforma genérica de servicios técnicos (visitas recurrentes, rutas, inventario,
       facturación AFIP, recordatorios de vencimiento), verificada en su página abierta (generic technical-services
       platform, labelled as such) https://emplag.com/
+    incumbent_pricing:
+    - billing_note: 'Quote-only: price depends on how many people use it and chosen modules; vendor asks to
+        write via WhatsApp or request a demo for the price'
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic Argentine technical-services platform (labelled generic): visitas recurrentes, rutas,
+        inventario, facturación ARCA, recordatorios de vencimiento. No filtration-dealer-specific Argentine
+        software was verified.'
+      period: unknown
+      plan: null
+      price: null
+      price_high: null
+      product: Emplag
+      source_url: https://emplag.com/
+      unit: per business, by users/modules
+    - billing_note: Vendor page publishes $68.190 + IVA/mes but does not state the currency of that figure,
+        so no price recorded; 30 días gratis
+      checked: '2027-01-01'
+      currency: null
+      label: unknown
+      note: 'Generic Argentine service-business management (labelled generic): órdenes de trabajo, técnicos
+        en campo, presupuestos, stock y facturación ARCA. Adjacent tool for filtration dealers'' install/service
+        visits.'
+      period: unknown
+      plan: Empresas de servicios (2 usuarios, todos los módulos)
+      price: null
+      price_high: null
+      product: SaaS Gestión (SaaS Argentina)
+      source_url: https://www.saasargentina.com/landing/servicios/
+      unit: per business, 2 usuarios
     pain_signals:
     - flags:
       - paraphrase

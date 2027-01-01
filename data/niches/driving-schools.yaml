@@ -479,6 +479,23 @@ regions:
       turnos by instructor/vehicle, señas/saldos, WhatsApp AI) verified on its opened site; no other Argentine
       driving-school system was verified on an opened page, and generic scheduling tools are not counted
       here.'
+    incumbent_pricing:
+    - product: GENESIS
+      plan: Sistema con CRM de WhatsApp
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: Currency not published on vendor pricing page; figure in note only
+      source_url: https://genesismarketing.app/app
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Vendor app page opened (La Plata agency system with moto/auto-escuela module): Web+tienda $27.000/mes,
+        Sistema con CRM de WhatsApp $66.000/mes, Plan 3 Sistema+Chatbot $110.000/mes, Plan 4 Completo $157.000/mes,
+        per business/month. Page shows ''$'' only with no ARS/USD currency stated, so recorded unknown per
+        unpublished-currency rule; lowest system plan relevant to driving schools is the $66.000/mes Sistema
+        con CRM (web-only $27.000 excluded as not the school system).'
     pain_signals:
     - text: The Buenos Aires driving-academy association and road-safety specialists complained in 2017
         that unlicensed escuelas de manejo proliferate without basic teaching regulation, while authorised

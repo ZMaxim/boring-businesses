@@ -419,6 +419,59 @@ regions:
       QR repair tracking, photos/signatures, online estimates, parts stock, cash, technician commissions,
       WhatsApp and ARCA electronic invoicing). Other Argentine repair-shop systems found in search include
       PuntoOut, Qaja R and Sistema Uno.'
+    incumbent_pricing:
+    - product: Tekly
+      plan: Taller
+      price: 12900
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per active technician
+      billing_note: Launch price; final prices in Argentine pesos, Mercado Pago auto-debit; annual payment
+        2 months free; Crecimiento ARS 17,800/mo with 1 technician, Multi Sucursal ARS 25,000/mo
+      source_url: https://teklyapp.com/web/index.html
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine repair-workshop system (phones/tablets/notebooks/PCs/consoles/TVs), ARCA invoicing.
+    - product: PuntoOut
+      plan: Comercio
+      price: 29900
+      price_high: 64900
+      currency: ARS
+      period: month
+      unit: flat (up to 3 users, 800 products)
+      billing_note: ARS 23,900/mo billed annually; free Personal plan exists; vendor suggests Negocio ARS
+        54,900/mo for repair shops
+      source_url: https://puntoout.com.ar/soluciones/servicio-tecnico-y-talleres
+      label: verified
+      checked: '2027-01-01'
+      note: Argentine system with repair-order/workshop module; broader POS/ERP, workshop workflow included.
+    - product: Qaja R
+      plan: Pro
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      billing_note: 'Quote-only: vendor page says ''Consultar precio'' for Pro/Enterprise; 15-day free trial'
+      source_url: https://www.qajar.app/
+      label: unknown
+      checked: '2027-01-01'
+      note: Argentine POS/management with repair-shop module; paid price not published.
+    - product: Sistema Uno
+      plan: Técnico
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: flat (2 users)
+      billing_note: Profesional ARS 49,900/mo (first 3 months ARS 24,950 after trial); 15-day free trial
+      source_url: https://sistemauno.com.ar/planes
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Argentine repair-shop system (IMEI orders, photos, WhatsApp, ARCA from Profesional). Demoted
+        to unknown at PR audit: cited page confirms $ figure but no ARS/pesos currency statement found. Recorded
+        figure was 15000 ARS per month.'
     pain_signals:
     - flags:
       - paraphrase
