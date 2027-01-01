@@ -552,64 +552,72 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Oct 2026 operator prices incl. materials+labour: asphalt membrane with aluminium ARS 32,000/m2,
+          liquid membrane ARS 24,000/m2, sheet replacement ARS 38,000/m2, complete new sheet roof ARS 105,000/m2
+          (Techistas Buenos Aires, CABA/GBA).'
+        source_url: https://techistasbuenosaires.com/precios/
+      purchase_frequency:
+        label: unlabeled
+        text: Asphalt membrane waterproofing is stated to last 8-10 years and liquid membrane 3-5 years, implying
+          re-waterproofing on that cycle (Techos Buenos Aires, Oct 2026).
+        source_url: https://techosbuenosaires.com/guias/cuanto-cuesta-impermeabilizar-un-techo/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator website with per-m2 calculator and photo-based quotes for tile roofs/leaks; written
+          quote after roof inspection (Techistas Buenos Aires, Oct 2026).
+        source_url: https://techistasbuenosaires.com/precios/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Per-project written quote; extras (old membrane removal, screed repair, scaffold) itemised separately
+          (Techistas Buenos Aires, Oct 2026).
+        source_url: https://techistasbuenosaires.com/precios/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: 15269

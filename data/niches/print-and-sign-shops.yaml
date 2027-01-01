@@ -494,64 +494,67 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: About ARS 3.9 million for basic small digital print-shop equipment plus first paper, and about
+          ARS 1.8 million for a home sublimation kit plus cutting plotter, at November-December 2026 prices;
+          excludes premises, fit-out and a professional colour laser (December 2026 guide's own sums).
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-imprenta-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: Guide advises reserving three months of fixed costs, about ARS 10.9 million in its worked example
+          with average CABA rent and one category-1 employee (December 2026); selling to firms on account
+          means paying for paper before collecting.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-imprenta-argentina
+      typical_ticket:
+        label: verified
+        text: 'Operator online list checked December 2026: roll-up banner 85x200 cm with printed canvas ARS
+          69,900; 1,000 full-colour 10x15 cm flyers ARS 49,900; printed banner 1.90x0.90 m with stand ARS
+          59,900.'
+        source_url: https://www.xps.com.ar/empresas-y-emprendedores/emprendedores/
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency source was found for this niche'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Own online store selling print/sign products with delivery to CABA, AMBA and nationwide (operator
+          page, checked December 2026).
+        source_url: https://www.xps.com.ar/empresas-y-emprendedores/emprendedores/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: B2B work may be sold to companies on current account, so the shop pays for paper before it collects;
+          no standard terms or days were published (December 2026 guide).
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-imprenta-argentina
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 6900

@@ -524,64 +524,72 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: San Miguel municipality official budget ARS 278,274,000 for 6 months of laundry and sterilisation
+          of hospital clothing/linen for municipal hospitals and emergency service (Public Tender opening
+          2 Jul 2026) — institutional contract value, not a per-piece rental price.
+        source_url: https://www.msm.gov.ar/wp-content/uploads/2026/06/PUBLICA-2726-1-SERVICIO-LAVADO-ROPA-HOSPITALARIA-COPIA-WEB.pdf
+      purchase_frequency:
+        label: verified
+        text: Hospital external laundry with clothing provision is contracted as a continuous monthly service
+          (quoted per month over 6-12 month terms in 2026 tenders).
+        source_url: https://hospitalfavaloro.org/wp-content/uploads/2026/02/PBCP-Licitacion-Publica-N°-02-2026-Lavadero-externo.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Institutional clients procure by public tender (San Miguel 2026; Hospital Favaloro Public Tender
+          02/2026 for external laundry with new clothing provision, operating-theatre packs and sterilisation).
+        source_url: https://hospitalfavaloro.org/wp-content/uploads/2026/02/PBCP-Licitacion-Publica-N°-02-2026-Lavadero-externo.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Examples: 6 months (San Miguel, second semester 2026) and 12 months from 1 Apr 2026 with option
+          to renew up to 12 more months (Hospital Favaloro), prices fixed first 6 months then semiannual redetermination.'
+        source_url: https://hospitalfavaloro.org/wp-content/uploads/2026/02/PBCP-Licitacion-Publica-N°-02-2026-Lavadero-externo.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'San Miguel quote sheet: payment within 30 days of invoice receipt; prices in pesos incl. VAT
+          in Favaloro tender.'
+        source_url: https://www.msm.gov.ar/wp-content/uploads/2026/06/PUBLICA-2726-3-PEDIDO-COTIZACION.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

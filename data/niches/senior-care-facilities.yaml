@@ -507,64 +507,64 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: ARS 2,000,000-5,000,000 per resident per month for most private Buenos Aires senior residences
+          in December 2026, from about ARS 1,600,000 in the conurbano and over ARS 6,500,000 at the high end;
+          source states these are orientative ranges, not an official price index, and medication/diapers
+          are usually extra.
+        source_url: https://unhogarparaellos.com.ar/guias/cuanto-cuesta-un-geriatrico/
+      purchase_frequency:
+        label: estimate
+        text: Monthly resident fee (December 2026 ranges quoted per person per month).
+        source_url: https://unhogarparaellos.com.ar/guias/cuanto-cuesta-un-geriatrico/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Families compare residences by zone through a specialised portal and contact residences directly;
+          PAMI-covered places require a sociosanitary evaluation and vacancy (December 2026 guide).
+        source_url: https://unhogarparaellos.com.ar/guias/cuanto-cuesta-un-geriatrico/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Almost all residences charge the month in advance and many require a deposit or one month's
+          guarantee on entry; some discount cash or bank transfer (December 2026 guide).
+        source_url: https://unhogarparaellos.com.ar/guias/cuanto-cuesta-un-geriatrico/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 11153

@@ -516,64 +516,72 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: ColVending Argentina listed its smart machine (up to 60 varieties) at ARS 10,000,000 (ARS 5,000,000
+          down plus 4 interest-free instalments of ARS 1,250,000) on its site, with a profitability calculator
+          example using ARS 10 million investment per machine (site figures updated July 2026).
+        source_url: https://colvending.com/
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific vending-route working-capital figure in ARS.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: Yellow Bear Store reported high-traffic points (24-hour shops, service stations at night) reaching
+          about 70–80 sales/day with average ticket near ARS 4,000 and ARS 5–6 million monthly gross sales
+          (Aug 2026); successful-point figures, not route averages
+        source_url: https://www.iprofesional.com/negocios/461089-nuevas-expendedoras-inteligentes-cuestan-9000-dolares-y-permiten-facturar-hasta-6-millones-de-pesos
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific vending per-customer purchase-frequency figure.'
+        source_url: null
+      gross_margin:
+        label: unlabeled
+        text: Yellow Bear partners said the average obtained from a kiosk-format machine is 60–122% depending
+          on product family (Aug 2026) — reported as product-level return/markup, explicitly not the investor's
+          final profit after restocking, logistics, maintenance, payment commissions and site terms
+        source_url: https://www.iprofesional.com/negocios/461089-nuevas-expendedoras-inteligentes-cuestan-9000-dolares-y-permiten-facturar-hasta-6-millones-de-pesos
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific vending-operator owner-earnings figure in ARS.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific vending-route sale multiple found in opened sources
+          (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific vending-route seasonality evidence found in opened
+          sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Placement-led: machines sited where footfall is constant — schools, companies, gyms, gated
+          communities, clubs, clinics/hospitals, terminals and shops; site flow, visibility and accessibility
+          are assessed before placement (Aug 2026)'
+        source_url: https://www.iprofesional.com/negocios/461089-nuevas-expendedoras-inteligentes-cuestan-9000-dolares-y-permiten-facturar-hasta-6-millones-de-pesos
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific vending site-contract length.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific vending site/customer churn figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Consumer pays at the machine, e.g. by QR, and collects in seconds; ColVending lists QR, card
+          and cash acceptance. Site terms vary by location agreement
+        source_url: https://www.iprofesional.com/negocios/461089-nuevas-expendedoras-inteligentes-cuestan-9000-dolares-y-permiten-facturar-hasta-6-millones-de-pesos
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Low for consumer sales because payment precedes dispensing (QR/card/cash at machine); cash handling
+          and site-commission terms are operator risks not quantified in opened sources
+        source_url: https://colvending.com/
   DE:
     operators:
       count: null

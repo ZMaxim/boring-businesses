@@ -663,64 +663,68 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        source_url: https://www.diariouno.com.ar/economia/el-costo-transportar-cargas-mendoza-supero-la-inflacion-2025-y-arranco-el-2026-arriba-n1514948
+        text: 'Cost-structure split reported January 2026 for Mendoza carriers: 85% of the per-kilometre cost
+          (which includes carrier margin) is operating expense and truck replacement, leaving the remaining
+          15% as the margin component in that index.'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific purchase frequency source was found for this niche'
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        level: strong
+        note: Grain haulage peaks March-May (coarse harvest) and December-January (fine harvest) in south-east
+          Buenos Aires province, with seasonal demand surges for trucks at harvest (academic study, December
+          2014; grain segment only).
+        source_url: https://www.mundoagrario.unlp.edu.ar/article/download/MAv15n30a09/6436
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+      typical_ticket:
+        label: unlabeled
+        source_url: https://www.diariouno.com.ar/economia/el-costo-transportar-cargas-mendoza-supero-la-inflacion-2025-y-arranco-el-2026-arriba-n1514948
+        text: ARS 2,019.50 per loaded kilometre Mendoza-Buenos Aires in December 2025 (Aprocam/Economic Trends
+          cost index including carrier margin, reported January 2026); Mendoza-Tucuman was ARS 2,142.50/km
+          the same month.
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
+        label: unlabeled
+        source_url: https://www.contiabogados.com/comercial/contratos-comerciales/fletes-impagos-como-cobrar-y-cuando-prescriben/
+        text: 'Unpaid-freight collection is a recognised risk: MiPyME carriers invoicing large companies must
+          use electronic credit invoices, with 21 calendar days for the buyer to reject (rule in force to
+          October 2027, reported December 2026), and ordinary invoices require proof of trip, rate and delivery
+          in court.'
+      contract_length:
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+      discovery_channels:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific discovery channels source was found for this niche'
+      payment_terms:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
   DE:
     operators:
       count: 38772

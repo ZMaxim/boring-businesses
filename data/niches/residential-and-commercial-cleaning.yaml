@@ -566,64 +566,72 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Duo0 micro-franchise entry is advertised with no sign-up cost (training, uniform and insurance
+          in the operator's name included); this is not total startup capex - own mobility/equipment needs
+          are not priced (Duo0, Dec 2026).
+        source_url: https://duo0.co/
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: ARS 11,500-15,500 per person-hour depending on plan (OnDemand ARS 15,500; subscription plans
+          ARS 11,500-13,000 plus ARS 10,000-70,000/month + IVA plan fee), 1-8 hours per clean (Duo0, Dec 2026).
+        source_url: https://duo0.co/
+      purchase_frequency:
+        label: verified
+        text: On-demand single cleans or monthly subscription plans (from 3 hours/month; office/business cleaning
+          a few hours per week or as needed) (Duo0, Dec 2026).
+        source_url: https://duo0.co/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Online/chat booking via the Duo0 platform across Cordoba, Buenos Aires, Mendoza, Santa Fe and
+          Entre Rios; customers pick favourite cleaners and reschedule in-account (Dec 2026).
+        source_url: https://duo0.co/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Subscription lasts 30 days and can be cancelled at any time; booked cleans must be used within
+          60 days (Duo0, Dec 2026).
+        source_url: https://duo0.co/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Online deposit, with the balance paid to the cleaner before each clean starts, in cash or by
+          transfer; weekends/holidays +20% (Duo0, Dec 2026).
+        source_url: https://duo0.co/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: In this model the balance is due before each clean begins, so there is no post-service receivable
+          for the visit (Duo0 terms, Dec 2026).
+        source_url: https://duo0.co/
   DE:
     operators:
       count: 34289

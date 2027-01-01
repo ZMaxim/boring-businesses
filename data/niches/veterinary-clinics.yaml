@@ -539,64 +539,64 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: ARS 6,670,000 for three months of rent and one employee in the western conurbano, calculated
+          in a December 2026 secondary guide from November 2026 rent/salary references; excludes social charges
+          and other fixed costs, so it is a partial working-capital example, not a clinic total.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-veterinaria-argentina
+      typical_ticket:
+        label: verified
+        text: 'Mendoza veterinary colegio minimum-fee nomenclator, May 2026: ARS 35,565 for a daytime in-clinic
+          dog/cat consultation, ARS 56,904 at night or daytime at home, ARS 37,343 for rabies/triple/quintuple
+          vaccine items, and ARS 17,783 for a follow-up control.'
+        source_url: https://www.colvetmza.com.ar/wp-content/uploads/2026/05/NOMENCLADOR-Caninos-felinos-y-Especializados-Mayo-2026-con-IPC.pdf
+      purchase_frequency:
+        label: verified
+        text: Annual revaccination is a priced recurring item in the May 2026 Mendoza nomenclator (ARS 64,017
+          for two-vaccine annual revaccination combinations).
+        source_url: https://www.colvetmza.com.ar/wp-content/uploads/2026/05/NOMENCLADOR-Caninos-felinos-y-Especializados-Mayo-2026-con-IPC.pdf
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific discovery channels source was found for this niche'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 10348

@@ -501,64 +501,72 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Salta municipality official budget ARS 3,600,000 incl. VAT for 6 chemical toilets at each of
+          8 sporting events Aug-Nov 2026 (48 unit-events), including transport, set-up, removal, emptying
+          and cleaning — i.e. ARS 75,000 per unit-event at budget, not an awarded price.
+        source_url: https://municipalidadsalta.gob.ar/wp-content/uploads/2026/07/PLIEGO-MENOR-CAS-N°-232-26-ALQUILER-BANOS-QCOS-DEPORTES.pdf
+      purchase_frequency:
+        label: unlabeled
+        text: Rentals are hired by day, week, fortnight, month or per event for works and celebrations, with
+          cleaning/emptying frequency agreed by user count; weekly cleaning service for works is offered in
+          Córdoba (KOR listing, Dec 2026).
+        source_url: https://paraeventoscordoba.com.ar/proveedores/kor-equipos-industriales/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Quotes via WhatsApp from local operators (Córdoba KOR) and municipal procurement for public
+          events (Salta Simple Award 232/2026, opening 6 Aug 2026).
+        source_url: https://paraeventoscordoba.com.ar/proveedores/kor-equipos-industriales/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Salta example is a fixed series of 8 event dates (22 Aug-20 Nov 2026) under one procurement;
+          private rentals run day to month/per event per operator listing.
+        source_url: https://municipalidadsalta.gob.ar/wp-content/uploads/2026/07/PLIEGO-MENOR-CAS-N°-232-26-ALQUILER-BANOS-QCOS-DEPORTES.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Salta terms: 100% cash against approved monthly or partial invoice, quotes incl. VAT, in pesos.'
+        source_url: https://municipalidadsalta.gob.ar/wp-content/uploads/2026/07/PLIEGO-MENOR-CAS-N°-232-26-ALQUILER-BANOS-QCOS-DEPORTES.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

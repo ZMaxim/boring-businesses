@@ -490,64 +490,67 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific purchase frequency source was found for this niche'
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        level: strong
+        note: 'Summer peak on Atlantic-coast routes: 6,000-7,000 assistance requests per month in the first
+          half of January 2025, with about 730 services requested in the first two days of January on Buenos
+          Aires-coast routes (Infobae, January 2025).'
+        source_url: https://www.infobae.com/economia/2025/01/05/como-funcionan-las-gruas-de-auxilio-mecanico-para-asistir-a-los-turistas-en-las-rutas-de-la-costa-atlantica/
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://www.cronista.com/informacion-gral/chau-gruas-que-hacer-ahora-que-no-estan-mas-cubiertas-por-el-seguro/
+        text: ARS 650-1,200 per kilometre travelled depending on location, vehicle, problem, weather and demand,
+          with providers estimating about ARS 100,000 for a 150 km tow and at least ARS 50,000 for basic roadside
+          assistance (El Cronista, June 2024).
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://www.cronista.com/informacion-gral/chau-gruas-que-hacer-ahora-que-no-estan-mas-cubiertas-por-el-seguro/
+        text: 'Monthly assistance plans rather than per-job only: AutoAuxilio24 plans were ARS 6,500-16,000
+          per month and ACA membership ARS 38,500 per month in June 2024 reporting.'
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.cronista.com/informacion-gral/chau-gruas-que-hacer-ahora-que-no-estan-mas-cubiertas-por-el-seguro/
+        text: Drivers reach towing via a trusted provider, an insurer add-on, credit-card roadside assistance,
+          or ACA membership; insurers were barred from bundling mechanical-breakdown towing into policies
+          by SSN Resolution 217/2024 (El Cronista, June 2024).
+      payment_terms:
+        label: unlabeled
+        source_url: https://www.cronista.com/informacion-gral/chau-gruas-que-hacer-ahora-que-no-estan-mas-cubiertas-por-el-seguro/
+        text: Pay-per-use customers contract and pay independently at the time of need; providers noted urgency
+          can require particular payment conditions with no service guarantee (El Cronista, June 2024).
   DE:
     operators:
       count: null

@@ -498,64 +498,74 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Tandil municipality awarded ARS 169,041,000 in Dec 2026 for one new vacuum (atmospheric) truck
+          for septic-pit extraction/transport (Decreto 3649/2026, lowest of four bids).
+        source_url: https://www.eleco.com.ar/la-ciudad/el-municipio-invertira-mas-de-169-millones-de-pesos-en-un-camion-atmosferico-para-gardey
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Secondary 2026 guide: free-market pump-out ARS 30,000-100,000 nationally, official tariff example
+          ARS 60,000 up to 30m hose and ARS 80,000 beyond; Córdoba capital around ARS 200,000 for pit or chamber
+          and ARS 340,000 for both. Operators quote closed price by litres/distance/access.'
+        source_url: https://desague.com/ar/
+      purchase_frequency:
+        label: unlabeled
+        text: 'Argentine guides cited by a Córdoba operator (Dec 2026): inspect yearly; empty roughly yearly
+          under national sizing, every 2-3 years (UNLP), 2-4 years (Salsipuedes) or 3-5 years (FREPLATA),
+          sooner if undersized/heavily used.'
+        source_url: https://vortedesagotes.com.ar/blog/camara-septica-que-es-y-como-funciona/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: WhatsApp enquiry with neighbourhood, pit/chamber dimensions or photo of lid and truck access;
+          operator returns closed price and day/time window in writing before dispatch (Rosario operator,
+          2026).
+        source_url: https://desagotadorasolano.com.ar/desagote-de-pozo-ciego/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Sold per single pump-out visit with price fixed before arrival; no term contract stated by the
+          Rosario operator.
+        source_url: https://desagotadorasolano.com.ar/desagote-de-pozo-ciego/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Pay on completion, at the amount agreed in the chat, once the pit is empty and lid replaced
+          (Rosario operator).
+        source_url: https://desagotadorasolano.com.ar/desagote-de-pozo-ciego/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

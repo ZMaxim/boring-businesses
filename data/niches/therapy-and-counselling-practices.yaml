@@ -492,64 +492,68 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: ARS 27,500-49,600 minimum ethical fee per individual psychotherapy session across eight provinces
+          with published colegio grids (November 2026 compilation; e.g. Buenos Aires Province ARS 31,500 in
+          October 2026, Córdoba ARS 37,000 in September 2026, Tucumán ARS 49,600 November 2026-January 2027);
+          source states this is a floor, not the market price, and practitioners may charge more.
+        source_url: https://www.sesionero.com/cuanto-cobra-un-psicologo/
+      purchase_frequency:
+        label: unlabeled
+        text: For non-disability coverage, the usual Programa Médico Obligatorio reference is up to 30 psychotherapy
+          sessions per year, with each obra social/prepaga defining cartilla, copay or reimbursement (November
+          2026).
+        source_url: https://www.sesionero.com/cuanto-cobra-un-psicologo/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Patients access covered care through obra social/prepaga provider cartillas, copay or reimbursement
+          routes described in the November 2026 compilation; no Argentina-specific referral-channel share
+          was found.
+        source_url: https://www.sesionero.com/cuanto-cobra-un-psicologo/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Covered sessions are paid via obra social/prepaga arrangements (cartilla, copay or reimbursement);
+          published convenio payments in Santa Fe/Buenos Aires ranged roughly ARS 21,400-45,000 per session
+          in 2026 grids compiled November 2026.
+        source_url: https://www.sesionero.com/cuanto-cobra-un-psicologo/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 32437
