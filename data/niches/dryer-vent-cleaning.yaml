@@ -530,6 +530,49 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Generic German trades/cleaning software (generic, not dryer-vent-specific): HERO (Gebäudereiniger software), AuftragsDesk and KernHandwerk serve German cleaning/field-service firms; no dryer-vent-specific product was evidenced in Germany."
+    incumbent_pricing:
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Plus VAT (zzgl. MwSt.), as published.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades/field-service software, not dryer-vent-specific. Select EUR 69, OS EUR 119,
+        OS Plus EUR 299/month; extra standard licence EUR 69/user/month, app licence EUR 22/user/month; 24-month
+        term prices EUR 55.20/105.20/285.20. OS Plus requires a paid implementation service.
+    - product: AuftragsDesk
+      plan: Basis to Enterprise
+      price: 30
+      price_high: 75
+      currency: EUR
+      period: month
+      unit: per company (one plan per company, no per-user fee)
+      billing_note: Net plus VAT (netto zzgl. USt.), as published; no setup fee, no minimum term.
+      source_url: https://www.auftragsdesk.de/lizenzen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades/field-service order-management software, not dryer-vent-specific. Basis
+        EUR 30, Standard EUR 40, Professional EUR 50, Enterprise EUR 75/month on the vendor pricing page.
+    - product: KernHandwerk
+      plan: Grundlizenz, 1-year to monthly term
+      price: 149.9
+      price_high: 189.9
+      currency: EUR
+      period: month
+      unit: per business incl. 1 Meister office licence
+      billing_note: Net plus statutory VAT (netto zuzüglich gesetzlicher Umsatzsteuer), as published; one-time
+        EUR 249 net initial setup/onboarding.
+      source_url: https://www.kernlogik.de/kernhandwerk-preise.html
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not dryer-vent-specific. Base licence EUR 149.90/month on a 1-year
+        term, EUR 189.90 on a monthly term, 20% less on a 2-year term; extra office user EUR 49.90/month,
+        mobile user EUR 19.90/month (1-year term).
     pain_signals:
     - text: No German operator complaint specific to dryer vent cleaning was found in free public search;
         other regions' pain was not reused

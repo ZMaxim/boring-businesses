@@ -554,6 +554,33 @@ regions:
     incumbent_software: TIMOCOM freight exchange (Frachtenbörse) is a marketplace/platform, not back-office
       software; forwarding/TMS products evidenced in Germany include LIS WinSped and Riege Scope, but no
       broker-specific back-office product was evidenced
+    incumbent_pricing:
+    - product: LIS WinSped
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.lis.eu/software/loesungen/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic forwarding/TMS software evidenced in Germany; no broker-specific back-office product was
+        evidenced and TIMOCOM is a freight-exchange platform, excluded. Vendor states price depends on modules,
+        workstations and operating model, with individual offer after presentation; quote-only.
+    - product: Riege Scope
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.riege.com/de/ressourcen/blog/machen-wie-die-gro%C3%9Fen
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic forwarding/customs TMS evidenced in Germany; no broker-specific back-office product was
+        evidenced and TIMOCOM is a freight-exchange platform, excluded. Vendor describes monthly usage fees
+        via sales contact with no published numeric price; quote-only.
     pain_signals:
     - text: Transport firms surveyed by IHK Niedersachsen and GVN in 2026 complained about phantom carriers
         (Phantomfrachtführer) posing as forwarders, taking loads and making off with goods, alongside fuel,

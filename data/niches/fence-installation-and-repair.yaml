@@ -607,6 +607,48 @@ regions:
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
     incumbent_software: "Generic German trades software (Handwerkersoftware) such as HERO or ToolTime (generic); GaLaBau firms may use DATAflor BUSINESS (GaLaBau-specific). MyHammer/CHECK24 are lead platforms, not back-office software."
+    incumbent_pricing:
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Plus VAT (zzgl. MwSt.), as published.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not fence-specific. Select EUR 69, OS EUR 119, OS Plus EUR 299/month;
+        extra standard licence EUR 69/user/month, app licence EUR 22/user/month; 24-month term prices EUR
+        55.20/105.20/285.20.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 licence, Team 5, Max 10)
+      billing_note: Standard annual-billing prices after the first year; VAT treatment not stated on the vendor
+        pricing page.
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not fence-specific. Solo EUR 79, Team EUR 149, Max EUR 299/month
+        (first year EUR 69/145/279; monthly payment EUR 89/169/329). Promotional first-year credit prices
+        excluded.
+    - product: DATAflor BUSINESS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.dataflor.de/produkte/unternehmenssoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: GaLaBau-specific adjacency for fence firms, not fence-specific software. Vendor pages (easy/pro/xpert
+        packages) publish no price; costs depend on business size, products and scope, customized quote.
     pain_signals:
     - text: 'Adjacent category: broader metal trades (Metallhandwerk), not fence firms alone. In the Bundesverband
         Metall Q4 2026 survey, conducted in October 2026 and published 2 November 2026, 47.9% of participating

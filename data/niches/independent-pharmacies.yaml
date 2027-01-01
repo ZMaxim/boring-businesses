@@ -569,6 +569,66 @@ regions:
       label: verified
     incumbent_software: German Apotheken-EDV includes Pharmatechnik IXOS, CGM LAUER WINAPO ux / CGM STELLA,
       ADG A3000/S3000 and NOVENTI awinta/PROKAS, covering inventory, e-prescription and Telematikinfrastruktur.
+    incumbent_pricing:
+    - product: Pharmatechnik IXOS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.pharmatechnik.de
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices found; quote/demo only. Monthly base software plus modules per third-party
+        comparisons; VAT basis not published.
+    - product: CGM STELLA
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.cgm.com/deu_de/lp/cgm-lauer/cgm-lauer-apothekensoftware.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page describes SaaS named-user monthly cost model with no amounts; individual offer/demo.
+        VAT basis not published.
+    - product: CGM LAUER WINAPO ux
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.cgm.com/deu_de/lp/cgm-lauer/cgm-lauer-apothekensoftware.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page offers purchase or rental with licence/maintenance costs but no amounts; individual
+        offer/demo. VAT basis not published.
+    - product: ADG A3000 / S3000
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.adg.de/testseite/warenwirtschaft
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices on vendor product page; demo appointment/quote. VAT basis not published.
+    - product: NOVENTI awinta / PROKAS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.noventi.de/newsroom/pressemeldungen/presse-single/news/noventi-setzt-zeichen-fuer-die-zukunft-mit-prokas-evolution/
+      label: unknown
+      checked: '2027-01-01'
+      note: Prices on request per third-party reviews (PROKAS and awintaONE systems); no vendor price list
+        found. VAT basis not published.
     pain_signals:
     - text: 'German pharmacists via ABDA describe an Apothekensterben: the fixed dispensing fee was barely
         raised for over a decade while pharmacy costs rose sharply, making an economic operation impossible

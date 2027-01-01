@@ -552,6 +552,33 @@ regions:
     incumbent_software: horsemanager+ (German stable management for Pensionsställe, contracts, boxes and
       pension invoicing); Stallverwaltung (stallverwaltung.online, box plan, boarder contracts and monthly
       pension billing); iQUEST (stable/boarder management and pension invoicing)
+    incumbent_pricing:
+    - product: iQUEST
+      plan: iQUEST complete (stable operators)
+      price: 89
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per stable, depending on number of boarders (Einsteller)
+      billing_note: From €89/month plus VAT (zzgl. MwSt.). Incl. boarder/horse management, automated pension
+        invoicing, DATEV export and ZUGFeRD e-invoices. Horse-owner app and StablePad hardware excluded.
+      source_url: https://www.i-quest.app/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Pricing published on vendor homepage. Audit: demoted verified->unlabeled, price on vendor product/homepage/docs
+        page, not dedicated pricing page.'
+    - product: horsemanager+
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://horsemanager.plus/agb
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Quote-only; no public price list, individual written offer after demo. Vendor AGB: fee per current
+        price list, billed monthly or yearly, plus VAT (zzgl. Umsatzsteuer).'
     pain_signals:
     - text: German horse-business operators report persistent difficulty recruiting and retaining grooms,
         stable staff and riding instructors, with physically demanding, weekend and round-the-clock animal-care

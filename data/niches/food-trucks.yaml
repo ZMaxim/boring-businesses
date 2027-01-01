@@ -580,6 +580,48 @@ regions:
       source_url: https://lexpress-franchise.com/de/artikel/einen-foodtruck-eroeffnen/
       label: estimate
     incumbent_software: "Generic German hospitality POS used by mobile caterers, e.g. gastronovi and orderbird (generic, not food-truck-specific)."
+    incumbent_pricing:
+    - product: gastronovi
+      plan: Checkout system (first licence)
+      price: 69
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per licence/device (first licence; licences 2-5 €59/month, from 6th €49/month)
+      billing_note: €690/year alternative for first licence; Cloud-TSE DE €14/month extra; other modules (e.g.
+        merchandise management, reservations, self-ordering) priced separately and not summed; VAT treatment
+        not stated on vendor price list
+      source_url: https://www.gastronovi.com/fileadmin/gastronovi/preise/preisuebersicht/2026-07-Preisliste-%C3%9Cbersicht-EN.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German hospitality POS used by mobile caterers, not food-truck-specific.
+    - product: orderbird MINI
+      plan: MINI licence
+      price: 18.33
+      price_high: 39.9
+      currency: EUR
+      period: month
+      unit: per POS licence/device
+      billing_note: €18.33/month on 5-year prepaid term, €19.99 on 2-year, €24.99 annual, €39.90 monthly cancellable;
+        hardware from €149 one-off and transaction fees excluded; VAT treatment not stated on vendor page
+      source_url: https://www.orderbird.com/en/mini-pricing-licenses
+      label: verified
+      checked: '2027-01-01'
+      note: Generic hospitality POS, though vendor markets MINI to food trucks and mobile hospitality; not
+        food-truck-specific software.
+    - product: orderbird PRO
+      plan: Package S to Package L
+      price: 99.9
+      price_high: 169.9
+      currency: EUR
+      period: month
+      unit: per business package (S 1, M 2, L 3 device licences, certified online TSS included)
+      billing_note: 12-month term, excl. VAT; prices apply only with orderbird card payment booked, otherwise
+        €119.90/€159.90/€199.90; extra device licence €39.90/month, add-ons extra; hardware/card fees excluded
+      source_url: https://www.orderbird.com/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German hospitality POS, not food-truck-specific; larger package line than orderbird MINI.
     pain_signals:
     - text: A 21 November 2026 summary of Fabian Hengmith's spring 2026 anonymous online survey of 142 German
         food-truck operators (Food-Truck-Betreiber) found 58% reported under €40,000 annual profit and only

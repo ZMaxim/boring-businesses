@@ -554,6 +554,32 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Insert BMS and tegos enwis) are German Entsorgungssoftware (waste-management software) for container and tour planning (generic); no grease-trap-specific product was evidenced in Germany"
+    incumbent_pricing:
+    - product: Insert BMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.insert-infotech.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic German waste-management ERP (container, tour and deployment planning), not grease-trap/hood-cleaning-specific;
+        no grease-trap-specific product evidenced in Germany. No prices published on vendor site; quote-only.
+    - product: tegos enwis / tegossuite
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://tegos-group.com/branchen/entsorger-gefahrlicher-abfalle-software/
+      label: unknown
+      checked: '2027-01-01'
+      note: Generic German waste/recycling ERP, not grease-trap/hood-cleaning-specific; no grease-trap-specific
+        product evidenced in Germany. Vendor process ends in a customized offer/project plan for licences
+        and services; quote-only, no numeric prices published.
     pain_signals:
     - text: On 13 October 2025, grease-separator service operator REMONDIS Industrie Service said some restaurants
         and hotels try to save cleaning costs by having grease separators (Fettabscheider) cleaned as rarely

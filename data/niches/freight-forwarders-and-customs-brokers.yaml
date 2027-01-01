@@ -556,6 +556,78 @@ regions:
     incumbent_software: LIS WinSped (Speditionssoftware), Riege Scope, WiseTech CargoWise, Descartes and
       German AEB customs/trade software evidenced for German forwarding and customs work; TIMOCOM is a freight-exchange
       platform, not back-office software
+    incumbent_pricing:
+    - product: LIS WinSped
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.lis.eu/software/loesungen/
+      label: unknown
+      checked: '2027-01-01'
+      note: German Speditionssoftware/TMS for forwarding. Vendor states price depends on modules, workstations
+        and operating model (own server or cloud), with individual offer after presentation; quote-only, no
+        numeric prices published.
+    - product: Riege Scope
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.riege.com/de/ressourcen/blog/machen-wie-die-gro%C3%9Fen
+      label: unknown
+      checked: '2027-01-01'
+      note: Cloud TMS for forwarding, customs and handling. Vendor describes monthly usage fees and sales
+        contact with no published numeric price for the full Scope system; quote-only.
+    - product: WiseTech CargoWise
+      plan: Forwarding Value Pack
+      price: 2.63
+      price_high: 19.95
+      currency: USD
+      period: per-job
+      unit: per shipment by type (gateway/transit/co-load $2.63-$3.95, export $8.35-$12.75, import $13.30-$19.95)
+      billing_note: List prices in USD as published, not converted; includes all international forwarding
+        and customs functions; stand-alone Customs Value Pack $3.28 per export/core formal procedure and $9.95
+        per import formal procedure; optional cloud/network services and credit-terms surcharges extra; VAT/tax
+        treatment not stated on vendor pricing page (version 26.10)
+      source_url: https://www.cargowise.com/cargowise-value-pack/cargowise-value-pack-pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Global forwarding/customs system used by German forwarders and customs brokers; per-transaction
+        pricing, no seat fee in the Forwarding Value Pack.
+    - product: Descartes e-Customs
+      plan: Base Platform (starting from)
+      price: 200
+      price_high: null
+      currency: EUR
+      period: month
+      unit: base platform incl. Core module and base user/volume package
+      billing_note: Starting-from price; setup €800 + VAT, additional users €66/month/user, optional modules
+        €170-€1,050/month, volume-tiered; VAT treatment of base fee not explicitly stated on vendor page
+      source_url: https://www.descartes.com/EU-customs-pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Customs filing software for forwarders/customs brokers; total depends on modules, users and declaration
+        volume, so no highest total is stated.
+    - product: AEB Compliance Screening
+      plan: Basic to Enterprise (cloud fee)
+      price: 150
+      price_high: 2755
+      currency: EUR
+      period: month
+      unit: per account by annual address-check volume (Basic 25,000, Business 2,500,000, Enterprise 25,000,000
+        checks/year)
+      billing_note: Cloud fee from €150/month (Basic), €530 Business, €2,755 Enterprise, Enterprise+ on request;
+        SAP plug-in versions €460/€840/€3,065 per month, setup and additional checks extra; VAT treatment
+        not stated on vendor pricing page
+      source_url: https://www.aeb.com/ja/compliance-screening/pricing-risk-management-solution.php
+      label: verified
+      checked: '2027-01-01'
+      note: German AEB trade-compliance software; sanctions/restricted-party screening only, not full customs
+        filing or forwarding TMS (generic adjacency).
     pain_signals:
     - text: In a 2026 IHK Niedersachsen/GVN survey of transport-logistics firms, operators ranked fuel costs,
         personnel/minimum-wage costs, skilled-worker shortages, infrastructure problems and regulatory hurdles

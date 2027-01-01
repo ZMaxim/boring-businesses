@@ -526,6 +526,65 @@ regions:
     incumbent_software: German Pflegesoftware for ambulatory services includes MEDIFOX DAN (MD Ambulant),
       euregon .snap ambulant, Connext Vivendi, myneva and CGM VIYU, covering tour planning, mobile documentation
       and SGB V/XI billing.
+    incumbent_pricing:
+    - product: MEDIFOX DAN (MD Ambulant)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.medifoxdan.de/software-ambulante-pflege
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only; no public price list. Price depends on modules, users and hosting.
+    - product: euregon.snap ambulant
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://euregon.de/software/ambulante-pflege/
+      label: unknown
+      checked: '2027-01-01'
+      note: No public pricing on vendor page; consultation-led. A third-party comparison figure was not used
+        as it is absent from the vendor page.
+    - product: Connext Vivendi (Vivendi NG Ambulant)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.connext.de/pdf/Vivendi-NG.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only, module-dependent; vendor product brochure carries no prices.
+    - product: myneva.heimbas
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.myneva.eu/hubfs/DE_myneva.heimbas_brochure.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only, consultation first; no public pricing. Mainly stationary care, also covers outpatient
+        and day care.
+    - product: CGM VIYU
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.cgm.com/deu_de/loesungen/pflegedienst.html
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor page advertises an entry price from €289 in a one-price model but states no billing period
+        and no VAT treatment, so it cannot be recorded as a priced entry.
     pain_signals:
     - text: German care providers and associations warn that rising numbers of people needing care meet
         a growing shortage of qualified staff (Fachkräftemangel/Pflegenotstand), and that extra administrative

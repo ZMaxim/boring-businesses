@@ -699,6 +699,85 @@ regions:
       label: unlabeled
     incumbent_software: Maklerverwaltungsprogramme (MVP) in Germany including Ameise (blau direkt), assfinet
       ams, CORPIT, Smart Admin, Professional Works, Insurgo and Keasy, plus Maklerpool platforms
+    incumbent_pricing:
+    - product: Ameise (blau direkt Maklerverwaltungsprogramm)
+      plan: MVP
+      price: 299
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per brokerage incl. 5 employees, 5 Tippgeber and comparison calculators
+      billing_note: €299/month net plus VAT (zzgl. Mehrwertsteuer) per vendor Preisliste 2026 (Stand 06/2026).
+        Setup fee €198 one-time; MVP+ €99/month, document management €69/month, extra employee €29/month.
+        Maklerpool membership fees listed separately and excluded from the software price.
+      source_url: https://www.blaudirekt.de/wp-content/uploads/2026/06/uebersicht_preisliste_2026.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: Broker management program tied to the blau direkt pool ecosystem.
+    - product: assfinet ams (ams6)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.assfinet.de/vermittler/ams6/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only; sold via online presentation and offer. Built for Vertriebe/pools with sub-brokers.
+    - product: Smart Admin
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.smartinsurtech.de/maklerverwaltungsprogramm/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only usage-based pricing (Smart InsurTech/Hypoport), not published; no upfront software/licence
+        investment claimed.
+    - product: Professional Works
+      plan: Premium to Corporate
+      price: 159.8
+      price_high: 359.8
+      currency: EUR
+      period: month
+      unit: per brokerage (Premium up to 5 users; extra user €59.80/month)
+      billing_note: Premium €159.80/month, Corporate €359.80/month, incl. VAT (inkl. MwSt.), monthly cancellable.
+        Free Business package (connected insurers/partner pools only, free DEMV membership mandatory) excluded
+        from range.
+      source_url: https://www.hackceleration.com/de/labs/vergleich/versicherungsmakler-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from a third-party comparison; DEMV broker software.
+    - product: Insurgo
+      plan: Per user (annual to monthly payment)
+      price: 89
+      price_high: 108
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: €89/user/month with annual payment, €108/user/month with monthly payment, plus VAT (zzgl.
+        USt.), 12-month term. Postfach Plus add-on €99/company account/month; AI agent €29/user/month.
+      source_url: https://www.hackceleration.com/de/labs/vergleich/versicherungsmakler-software
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Prices from a third-party comparison.
+    - product: Keasy
+      plan: Mietmodell Hauptlizenz (partner to standard)
+      price: 115
+      price_high: 159
+      currency: EUR
+      period: month
+      unit: per main licence, 1 user (named-user licensing)
+      billing_note: 'Rental model: main licence €115/month at vfm/ADMINOVA partner special conditions, €159/month
+        standard; extra user €55/€79 per month. Purchase model alternative: €1,250/€1,599 one-time plus €79/€109
+        per month maintenance. Prices plus VAT (zzgl. USt.) per vendor price-list flyer, Stand 05/2025.'
+      source_url: https://portal.vfm.de/fileadmin/redaktion/portal_vfm_de/it/software/Keasy/Keasy_FlyerPreisliste_A4_250513_vfm_WEB.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: vfm broker software; monthly fee incl. updates, Cloud-Connect hosting and document cloud.
     pain_signals:
     - text: German insurance-broker associations complain of over-regulation and state mistrust, including
         court limits on calling Makler independent, and argue for dual licensing so brokers could combine

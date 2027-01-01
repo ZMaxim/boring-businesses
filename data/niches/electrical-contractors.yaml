@@ -598,6 +598,91 @@ regions:
     incumbent_software: 'German electrical/SHK trades software: Labelwin/Label Mobile and MOSER and pds
       for electrical firms with customer service, testing and wholesale interfaces, plus generic trades
       tools (generic) HERO, ToolTime, Craftnote and plancraft.'
+    incumbent_pricing:
+    - product: Labelwin (Label Software)
+      plan: Starter to Profi Plus
+      price: 1850
+      price_high: 4150
+      currency: EUR
+      period: one-time
+      unit: per package incl. first workstation licence (Starter max. 2 users, Profi/Profi Plus from 3 users)
+      billing_note: All prices plus VAT (zzgl. MwSt.), as published.
+      source_url: https://www.label-software.de/preise-pakete/labelwin-buerosoftware
+      label: verified
+      checked: '2027-01-01'
+      note: 'Purchase licence: Starter from EUR 1,850, Profi from EUR 3,750, Profi Plus from EUR 4,150; each
+        further workstation licence from EUR 495. Extra modules, installation, maintenance and training extra;
+        Label Mobile app priced separately.'
+    - product: MOSER
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.moser.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor site (SHK/electrical trades software, modular, cloud and local variants) publishes no price;
+        comparison sources report prices only on request (quote-only).
+    - product: pds Handwerkersoftware
+      plan: SaaS
+      price: 90
+      price_high: 130
+      currency: EUR
+      period: month
+      unit: per office workplace
+      billing_note: VAT treatment not stated on the vendor pricing page, as reported.
+      source_url: https://www.softwarecompare.net/de/vergleich/software-elektrobetriebe
+      label: unlabeled
+      checked: '2027-01-01'
+      note: SaaS range EUR 90-130/office workplace/month incl. cloud and updates, pds apps about EUR 16/employee/month,
+        per comparison sources citing the vendor pricing page; the figure was not readable in the vendor page
+        text opened, so unlabeled. Purchase alternative reported at EUR 1,400-2,100 per workplace; ERP variant
+        EUR 180-230/workplace/month.
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Plus VAT (zzgl. MwSt.), as published.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software used by electrical firms. Select EUR 69, OS EUR 119, OS Plus EUR
+        299/month; extra standard licence EUR 69/user/month, app licence EUR 22/user/month; 24-month term
+        prices EUR 55.20/105.20/285.20.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 licence, Team 5, Max 10)
+      billing_note: Standard annual-billing prices after the first year; VAT treatment not stated on the vendor
+        pricing page.
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software. Solo EUR 79, Team EUR 149, Max EUR 299/month (first year EUR 69/145/279;
+        monthly payment EUR 89/169/329); extra Max licences EUR 29.90/employee/month. Promotional first-year
+        credit prices excluded.
+    - product: plancraft
+      plan: Business to Premium
+      price: 59.9
+      price_high: 199.9
+      currency: EUR
+      period: month
+      unit: per business (Business 1 office user, Pro 2, Premium 3)
+      billing_note: Plus VAT (zzgl. USt.), annual prepayment, as published.
+      source_url: https://plancraft.com/de-de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software. Business EUR 59.90, Pro EUR 109.90, Premium EUR 199.90/month with
+        annual prepayment; two-year prepayment EUR 47.92/87.92/159.92, monthly prepayment EUR 74.90/139.90/249.90;
+        extra office/mobile users charged separately.
     pain_signals:
     - text: 'Paraphrase: electrical firms cannot fill most building-electrics vacancies because suitably
         qualified unemployed candidates are lacking nationwide, so existing teams absorb the work with overtime

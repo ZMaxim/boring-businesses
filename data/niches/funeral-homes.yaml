@@ -540,6 +540,87 @@ regions:
       label: verified
     incumbent_software: Rapid Data PowerOrdo/Rapid Next, Pacemo Flow, CleverOne, Revean, bestattungs.app,
       BestattungONE and LUMO for German Bestattungsunternehmen case, document, Trauerdruck and billing workflows
+    incumbent_pricing:
+    - product: Rapid Data PowerOrdo / Rapid Next
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.rapid-data.de/branchenloesung-bestattersoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: Established German funeral-home software (packages SMART, PLUS, MAX and DigitalStart shown without
+        prices); price after consultation/requirements analysis, quote-only.
+    - product: Pacemo Flow
+      plan: One to Enterprise
+      price: 175
+      price_high: 765
+      currency: EUR
+      period: month
+      unit: per funeral-home account by included accesses (One 1, Pro 3, Business 7, Enterprise 12)
+      billing_note: Annual billing monthly equivalents €175/€315/€520/€765, excl. VAT; monthly billing €195/€350/€580/€850;
+        setup €500-€2,000, extra access €80/month (Enterprise individual), cash book and inventory modules
+        €15/month each
+      source_url: https://pacemo.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: German funeral-home case-management software.
+    - product: CleverOne
+      plan: Whole-company licence
+      price: 829
+      price_high: 829
+      currency: EUR
+      period: month
+      unit: per company, unlimited branches/users/cases
+      billing_note: One-off setup €3,750; add-ons e.g. deregistration service €1.80 per deregistration and
+        music library €4.95 per death case, migration extra; VAT treatment not stated for CleverOne on its
+        pricing page
+      source_url: https://www.hackceleration.com/de/labs/vergleich/bestattungssoftware
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German funeral-home software. Numeric price from comparison page; vendor pricing page opened but
+        main price not extractable there, so not labelled verified.
+    - product: Revean
+      plan: All-inclusive licence
+      price: 249
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per company, all locations/employees/functions
+      billing_note: Excl. VAT, no setup fee, one-year term; annual prepayment 11 instead of 12 monthly payments
+        (€2,739/year excl. VAT)
+      source_url: https://www.revean.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: German funeral-home software.
+    - product: bestattungs.app
+      plan: Basis to Komplett
+      price: 99
+      price_high: 499
+      currency: EUR
+      period: month
+      unit: per funeral home by plan limits (Basis 2 users/1 branch/up to 120 deaths/year, Plus 8 users/2
+        branches/up to 300, Komplett unlimited)
+      billing_note: Annual contract €99/€399/€499 per month excl. VAT; monthly cancellable €119/€479/€599;
+        setup €290 Basis and €1,000 Plus/Komplett on annual contract (€490/€1,490 monthly cancellable)
+      source_url: https://www.bestattungs.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: German funeral-home software.
+    - product: BestattungONE
+      plan: All-inclusive licence
+      price: 89
+      price_high: 89
+      currency: EUR
+      period: month
+      unit: per funeral home, unlimited users, all functions
+      billing_note: €89 net/month plus statutory VAT, €0 setup fee
+      source_url: https://www.bestattungone.de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Funeral-home software targeting German/DACH funeral homes (vendor Neolu is Dutch).
     pain_signals:
     - text: The Bundesverband Deutscher Bestatter/ADELTA Funeral Industry Report 2026 (Bestattungsreport 2026),
         based on a September-December 2024 survey of 245 German funeral businesses (Bestattungsunternehmen),

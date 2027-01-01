@@ -601,6 +601,49 @@ regions:
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
     incumbent_software: "Generic German trades software (Handwerkersoftware) such as HERO, ToolTime or plancraft (generic, not epoxy-specific); MyHammer/CHECK24 are lead platforms, not back-office software."
+    incumbent_pricing:
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business incl. 1 standard licence
+      billing_note: Plus VAT (zzgl. MwSt.), as published.
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not epoxy-specific. Select EUR 69, OS EUR 119, OS Plus EUR 299/month;
+        extra standard licence EUR 69/user/month, app licence EUR 22/user/month; 24-month term prices EUR
+        55.20/105.20/285.20.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1 licence, Team 5, Max 10)
+      billing_note: Standard annual-billing prices after the first year; VAT treatment not stated on the vendor
+        pricing page.
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not epoxy-specific. Solo EUR 79, Team EUR 149, Max EUR 299/month
+        (first year EUR 69/145/279; monthly payment EUR 89/169/329). Promotional first-year credit prices
+        excluded.
+    - product: plancraft
+      plan: Business to Premium
+      price: 59.9
+      price_high: 199.9
+      currency: EUR
+      period: month
+      unit: per business (Business 1 office user, Pro 2, Premium 3)
+      billing_note: Plus VAT (zzgl. USt.), annual prepayment, as published.
+      source_url: https://plancraft.com/de-de/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades software, not epoxy-specific. Business EUR 59.90, Pro EUR 109.90, Premium
+        EUR 199.90/month with annual prepayment; two-year and monthly prepayment alternatives published.
     pain_signals:
     - text: No German operator complaint specific to epoxy garage floor coating contractors was found in
         free public search; other regions' pain was not reused

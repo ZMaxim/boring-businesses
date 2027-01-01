@@ -660,6 +660,58 @@ regions:
     incumbent_software: 'German Hausverwaltung/WEG software: DOMUS, Immoware24 and Haufe/Aareon PowerHaus
       for WEG Jahresabrechnung, Wirtschaftsplan, Hausgeld and owner meetings, plus casavi for owner/tenant
       communication.'
+    incumbent_pricing:
+    - product: casavi
+      plan: Core S to Core L (price examples, from-prices)
+      price: 219
+      price_high: 599
+      currency: EUR
+      period: month
+      unit: 'per property management company (Core S: 1 staff licence/up to 500 units; Core M: 2 licences/1,500
+        units; Core L: 4 licences/4,000 units)'
+      billing_note: 'From-prices: Core S from €219, Core M from €329, Core L from €599 per month, all plus
+        VAT (zzgl. Mehrwertsteuer). Above 4,000 units by individual offer. MyBrand Premium add-on €199/month
+        excluded from range.'
+      source_url: https://www.casavi.com/de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: Customer portal/communication layer complementing the ERP; bookkeeping and Jahresabrechnung remain
+        in the ERP system.
+    - product: Immoware24
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.immoware24.de/vdiv/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only; vendor states concrete prices are hard to show online and depend on units, users and
+        optional modules. 12-month minimum term, prices net plus VAT per vendor AGB.
+    - product: DOMUS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.domus-software.de/immobiliensoftware/crm/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only modular ERP/CRM for property managers (DOMUS Software AG); no public prices published,
+        consultation-led sales.
+    - product: Aareon PowerHaus
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.aareon.de/immomanagement/weg-verwaltungssoftware
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only; no published PowerHaus prices. Vendor WEG-administration page carries no pricing.
     pain_signals:
     - text: VDIV's Branchenbarometer reports most Immobilienverwaltungen overloaded by staff shortages,
         with many dropping unprofitable small-WEG mandates or refusing new ones, leaving small Eigentümergemeinschaften
