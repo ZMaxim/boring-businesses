@@ -715,7 +715,8 @@ regions:
       period: month
       unit: per dispatch-centre licence
       billing_note: Monthly; plus driver app 300 JPY/vehicle/month and per-dispatch fee from 8 JPY excluded
-        as transaction; setup 60,000
+        as transaction; setup 60,000 Setup ¥60,000 conditionally free; per-dispatch fee conflict in source
+        (¥10 headline vs ¥8 fee table).
       source_url: https://www.mapion.co.jp/news/release/000000002.000135788-all/
       label: unlabeled
       checked: '2027-01-01'

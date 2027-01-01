@@ -746,13 +746,14 @@ regions:
       note: Aggregator lists fees as inquiry-only.
     - product: DXE Station
       plan: Trial–Collector/Disposer mode
-      price: 11000
+      price: 55000
       price_high: 88000
       currency: JPY
       period: month
       unit: null
       billing_note: Monthly; trial 11,000, standard collector 55,000, collector+disposer 88,000; setup 33,000,
-        options extra; tax not stated in aggregator table
+        options extra; tax not stated in aggregator table Trial plan ¥11,000 excluded from range in audit;
+        standard tiers ¥55,000-88,000. Initial setup ¥33,000, waived with annual basic-fee payment.
       source_url: https://next-sfa.jp/journal/industrial-waste-management-system/industrial-waste-management-system-comparison/
       label: unlabeled
       checked: '2027-01-01'

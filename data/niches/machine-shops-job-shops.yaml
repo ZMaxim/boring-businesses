@@ -660,24 +660,26 @@ regions:
     incumbent_pricing:
     - product: SmartF (スマートF)
       plan: Minimum Pack (from)
-      price: 48000
+      price: 50000
       price_high: null
       currency: JPY
       period: month
       unit: null
-      billing_note: Monthly from; setup from 300,000; tax treatment not stated in aggregator
+      billing_note: 'Monthly from; setup from 300,000; tax treatment not stated in aggregator Corrected in
+        audit: comparison citing official page gives ¥50,000/mo from, initial ¥500,000 from (supersedes ¥48,000/¥300,000
+        aggregator pair).'
       source_url: https://www.itmedia.co.jp/itselect/product/461
       label: unlabeled
       checked: '2027-01-01'
       note: Aggregator opened; vendor comparison elsewhere lists 50,000/month from and 500,000 setup, conflict
         noted. From-price.
     - product: エムネットくらうど
-      plan: Basic (10 IDs, from)
+      plan: Flat incl. up to 10 IDs
       price: 50000
       price_high: null
       currency: JPY
       period: month
-      unit: per 10 IDs
+      unit: per company/contract incl. up to 10 IDs
       billing_note: Monthly, tax excluded; initial fee from ¥360,000 tax excl.; 11th ID onward ¥3,000/ID/mo;
         annual contract, 12-month minimum
       source_url: https://mnet.netkojo.biz/

@@ -762,7 +762,7 @@ regions:
       price_high: 5980
       currency: JPY
       period: month
-      unit: per salon/account
+      unit: null
       billing_note: Tax included, web payment; Standard ¥1,980, Premium ¥3,980, Business ¥5,980/month; initial
         fee ¥0; free Starter plan excluded.
       source_url: https://lp.reserve-m.com/guide/hair-salon-reservation-system/
@@ -778,8 +778,9 @@ regions:
       currency: JPY
       period: month
       unit: per salon
-      billing_note: Tax excluded; personal ¥1,980/month, store ¥7,980/month; initial fee ¥9,800 tax excluded;
-        options and LINE official-account costs extra.
+      billing_note: 'Tax excluded; personal ¥1,980/month, store ¥7,980/month; initial fee ¥9,800 tax excluded;
+        options and LINE official-account costs extra. Initial-fee campaign: half for store use, free for
+        personal use via SNS share; list ¥9,800.'
       source_url: https://repittebeauty.cnctor.jp/index.html
       label: verified
       checked: '2027-01-01'
@@ -804,10 +805,10 @@ regions:
       price_high: 46200
       currency: JPY
       period: month
-      unit: per account/store
+      unit: null
       billing_note: Tax included annual-billing monthly equivalents Blue ¥3,850–Suite ¥46,200/month; monthly
         billing ¥5,500–¥63,800/month; initial/support ¥0; free plan excluded; options and 4.9% online card
-        fee excluded.
+        fee excluded. Higher-than-Suite plans by inquiry; ¥46,200 is Blue-Suite range top, not product ceiling.
       source_url: https://biz.reserva.be/price/
       label: verified
       checked: '2027-01-01'
