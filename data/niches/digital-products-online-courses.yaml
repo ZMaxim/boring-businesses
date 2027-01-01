@@ -1,0 +1,800 @@
+slug: digital-products-online-courses
+name: Digital products and online courses
+aliases:
+- online course creators
+- infoproducts
+- infoprodutos
+- creator-sold digital products
+sector: Education & childcare
+skills:
+- payments & billing
+- integrations
+- reporting
+subreddits:
+- name: r/coursecreators
+  url: https://www.reddit.com/r/coursecreators/
+  audience: mixed
+  note: 'Educators, entrepreneurs and content creators discussing online-course development, marketing and monetisation; advice-heavy and not region-specific, so not a pure operator community.'
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: 'Creative, personal-brand and status-driven work; selling courses and templates is lifestyle and audience work, not unglamorous trade work.'
+    needed_not_wanted:
+      result: fail
+      reason: 'Mostly discretionary self-improvement, entertainment and status purchases; only a minority is must-have professional training.'
+    steady_demand:
+      result: mild
+      reason: 'Underlying demand for learning persists, but topics, formats and platforms follow trends and hype cycles.'
+    physical_local_recurring_or_compliance:
+      result: fail
+      reason: 'Digital and nonlocal by design; memberships can recur, but the core product is not physical, local or compliance-driven.'
+    run_by_operators:
+      result: fail
+      reason: 'Run by creators, coaches, marketers and tech or creative founders, not by tradespeople or service operators.'
+  verdict: Not boring
+  reason: 'Fails unglamorous, needed_not_wanted, physical_local_recurring_or_compliance and run_by_operators; steady_demand is only mild because topics and platforms are trend-driven.'
+regions:
+  US:
+    operators:
+      count: null
+      text: 'unknown: no credible US-specific count of independent digital-product and online-course sellers found; global platform creator totals and broader creator-economy figures are not US operator counts and are not promoted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Gumroad, Teachable, Kajabi, Podia, Thinkific, Udemy (marketplace)'
+    incumbent_pricing:
+    - product: Gumroad
+      plan: No monthly fee (direct sales)
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'No monthly charges; 10% + $0.50 per direct/profile transaction, 30% per Discover marketplace transaction'
+      note: 'Vendor pricing page; Gumroad is merchant of record and handles sales tax worldwide.'
+      source_url: https://gumroad.com/pricing
+      label: verified
+      checked: '2027-01-01'
+    - product: Teachable
+      plan: Starter
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Billed annually; $39/mo billed monthly; 7.5% transaction fee'
+      note: 'Vendor support page on the June 2025 plans.'
+      source_url: https://support.teachable.com/en/articles/11682410-new-teachable-plans-in-june-2025
+      label: verified
+      checked: '2027-01-01'
+    - product: Teachable
+      plan: Builder
+      price: 69
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Billed annually; $89/mo billed monthly; 0% transaction fee'
+      note: 'Vendor support page on the June 2025 plans.'
+      source_url: https://support.teachable.com/en/articles/11682410-new-teachable-plans-in-june-2025
+      label: verified
+      checked: '2027-01-01'
+    - product: Kajabi
+      plan: Basic
+      price: 179
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Monthly billing; $1,716/yr on annual billing; US processing 2.9% + 30c per transaction'
+      note: 'Vendor help page on plans and pricing.'
+      source_url: https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing
+      label: verified
+      checked: '2027-01-01'
+    - product: Kajabi
+      plan: Growth
+      price: 249
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Monthly billing; $2,388/yr on annual billing; US processing 2.8% + 30c per transaction'
+      note: 'Vendor help page on plans and pricing.'
+      source_url: https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing
+      label: verified
+      checked: '2027-01-01'
+    - product: Thinkific
+      plan: Start
+      price: 82
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Billed annually; $109/mo billed monthly; 2% gateway fee if using own Stripe/PayPal'
+      note: 'Vendor blog plan comparison; prices published in USD.'
+      source_url: https://www.thinkific.com/blog/which-thinkific-plan-for-you/
+      label: verified
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Competitor-authored guide says creators leave Teachable over the Starter 7.5% transaction fee stacking with processing, product and student caps, and legal-seller/tax-registration liability left with the creator (Teachable itself handles US sales tax and VAT/GST).'
+      urls:
+      - https://dodopayments.com/blogs/teachable-alternatives
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    - text: 'Review aggregator summary reports Gumroad payout holds, hard-to-reach support and account reviews as recurring creator complaints; no direct operator quote was read.'
+      urls:
+      - https://paymentreview.com/reviews/gumroad/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The creator-seller chooses and pays for the platform, not the student: Podia reports 94.4% of creators with paying customers ran solo in 2026 (global Podia platform data, not US-only).'
+      source_url: https://www.podia.com/articles/state-of-human-creators-report
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'No general licence for independent digital products, but advertising and earnings-claim substantiation, consumer protection, copyright and sales-tax handling apply; merchant-of-record platforms shift some tax work, regulated topics such as finance, health and professional credit are heavier.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: 'Average (middle 90%) online course price $247 and digital download $42 in 2026, Podia State of Human Creators report; global Podia platform data converted to USD, not US-only, vendor-published.'
+        source_url: https://www.podia.com/articles/state-of-human-creators-report
+        label: unlabeled
+      purchase_frequency:
+        text: 'Mostly one-time purchases: 59.1% of Podia creators sold one-time only, 40.1% sold both one-time and recurring, 0.8% recurring only in 2026; global Podia platform data, vendor-published.'
+        source_url: https://www.podia.com/articles/state-of-human-creators-report
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found; platform revenue shares and processing fees are not gross margin and are not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible US startup-cost figure found; platform subscription prices are tooling costs, not startup capex'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for US creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found; platform sales averages are revenue before expenses and tax, not owner earnings, and are not promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'Content sites (monetised by ads, affiliates, sponsorships and/or digital products such as courses, templates and memberships) mostly sell at 2x-4x annual net profit, within a wider 1.7x-5x+ range (Empire Flippers broker guide, 2026); global broker/marketplace proxy, and the broker accepts content businesses only from about $2,000/mo net profit with at least 12 months of history, so not a typical small US creator.'
+        source_url: https://empireflippers.com/how-to-sell-content-online/
+        label: unlabeled
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced US seasonality pattern found for creator-sold digital products'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Larger email lists, affiliate programmes and checkout upsells are associated with higher creator sales in Podia 2026 data (top-10% creators vs the rest). Global Podia platform data, vendor-published, not US-only.'
+        source_url: https://www.podia.com/articles/state-of-human-creators-report
+        label: unlabeled
+      contract_length:
+        text: 'No customer contract for one-time course and download purchases; recurring memberships/subscriptions exist alongside one-time sales (Podia 2026 one-time versus recurring mix, global platform data; billing interval not stated in the cited report).'
+        source_url: https://www.podia.com/articles/state-of-human-creators-report
+        label: unlabeled
+      churn:
+        text: 'unknown: no defensible US membership churn rate found; completion and refund figures are not churn and are not converted'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: no vendor-confirmed US payout timing recorded; aggregator payout claims were not promoted'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no defensible US collection-risk figure found; aggregator chargeback and payout-hold claims were not promoted to a rate'
+        source_url: null
+        label: unknown
+  CA:
+    operators:
+      count: null
+      text: 'unknown: no credible Canada-specific count of independent digital-product and online-course sellers found; platform creator totals are global, not Canada counts, and are not promoted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Thinkific, Kajabi, Gumroad, Teachable'
+    incumbent_pricing:
+    - product: Thinkific
+      plan: Start
+      price: 82
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Billed annually; $109/mo billed monthly; 2% gateway fee if using own Stripe/PayPal'
+      note: 'Global USD pricing as published on the vendor page, recorded for Canada because Thinkific is headquartered in Vancouver and operates in Canada; no CAD plan price was published on the cited page.'
+      source_url: https://www.thinkific.com/blog/which-thinkific-plan-for-you/
+      label: verified
+      checked: '2027-01-01'
+    - product: Thinkific
+      plan: Grow
+      price: 164
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Billed annually; $219/mo billed monthly; 1% gateway fee if using own Stripe/PayPal'
+      note: 'Global USD pricing as published on the vendor page, recorded for Canada because Thinkific is headquartered in Vancouver and operates in Canada; no CAD plan price was published on the cited page.'
+      source_url: https://www.thinkific.com/blog/which-thinkific-plan-for-you/
+      label: verified
+      checked: '2027-01-01'
+    - product: Kajabi
+      plan: Basic
+      price: 179
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'Monthly billing; $1,716/yr on annual billing; Canada processing 2.9% + $0.30 CAD per transaction'
+      note: 'Plan price in USD as published on the vendor help page; Canada operation is evidenced by the published Canada processing rates in CAD on the same page.'
+      source_url: https://help.kajabi.com/en/articles/18440112-kajabi-plans-and-pricing
+      label: verified
+      checked: '2027-01-01'
+    - product: Gumroad
+      plan: No monthly fee (direct sales)
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: flat
+      billing_note: 'No monthly charges; 10% + $0.50 per direct/profile transaction, 30% per Discover marketplace transaction'
+      note: 'Global USD pricing as published; Gumroad is merchant of record handling sales tax worldwide, and no Canada-specific price was published on the cited page.'
+      source_url: https://gumroad.com/pricing
+      label: verified
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Canadian payments vendor guide says course platforms bundle hosting with restricted payment methods, so Canadian customers may be unable to pay by Interac e-Transfer, and that chargebacks are common because digital delivery is hard to prove; vendor-authored, no operator quote read.'
+      urls:
+      - https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The creator-seller chooses and pays for the platform, not the student; inferred from vendor plan targeting of academies, subject-matter experts and training businesses on a global USD pricing page (no Canada-specific buyer source; Canada operation is evidenced separately in the pricing entries).'
+      source_url: https://www.thinkific.com/blog/which-thinkific-plan-for-you/
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'GST/HST and provincial sales taxes, CASL consent rules for email marketing, consumer-protection law, privacy law and French-language requirements in Quebec apply to Canadian creator-sellers.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: 'Guide ranges for Canada: low-cost downloads, templates and short ebooks $9-$49 CAD, mid-range courses and workshops $97-$497 CAD, memberships $19-$97 CAD/mo (Invincible Pay vendor guide, 2026); planning ranges, not market data.'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+      purchase_frequency:
+        text: 'One-time course and download purchases alongside monthly or annual memberships and subscriptions (Invincible Pay vendor guide for Canadian sellers, 2026).'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found for Canadian creator-sellers; qualitative margin claims in vendor guides are not promoted'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible Canada startup-cost figure found; done-for-you course-creation service prices are vendor quotes, not typical startup capex'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for Canadian creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found for Canadian creator-sellers; side-hustle income ranges are not promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Canada sale-multiple figure found for creator-sold digital-product businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced Canada seasonality pattern found for creator-sold digital products'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Payment links shared through email campaigns, social media posts and direct messages, sold via the seller website or course platform (Invincible Pay vendor guide for Canadian sellers, 2026).'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+      contract_length:
+        text: 'No customer contract for one-time purchases; memberships are monthly, with annual subscriptions also offered (Invincible Pay vendor guide, 2026).'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+      churn:
+        text: 'unknown: no defensible Canada membership churn rate found; qualitative claims that annual plans reduce churn are not a rate'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Traditional card processors hold funds one to three business days before release, while the guide vendor claims e-Transfer settlement within minutes (Invincible Pay vendor guide, 2026); vendor claim, not independently verified.'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+      collection_risk:
+        text: 'Chargebacks are described as common for digital goods, with chargeback fees typically $15-$50 CAD depending on processor and account-freeze risk at high chargeback rates (Invincible Pay vendor guide, 2026).'
+        source_url: https://invinciblepay.com/blog/complete-guide-accepting-payments-canadian-online-courses-digital-products
+        label: estimate
+  BR:
+    operators:
+      count: null
+      text: 'unknown: no credible Brazil-specific count of independent digital-product sellers (produtores de infoprodutos) found; published creator totals and sector occupation figures count creators and jobs, not operators, and are not promoted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Hotmart, Kiwify, Eduzz, Monetizze, Ticto'
+    incumbent_pricing:
+    - product: Hotmart
+      plan: No monthly fee (sale commission)
+      price: 0
+      price_high: null
+      currency: BRL
+      period: month
+      unit: flat
+      billing_note: 'No initial cost; BRL sales above R$10 charged 9.9% + R$2.49 per approved sale, BRL microtransactions at or below R$10 charged 20%'
+      note: 'Vendor help page fee table; fees apply only on approved sales.'
+      source_url: https://help.hotmart.com/en/article/208298448
+      label: verified
+      checked: '2027-01-01'
+    - product: Kiwify
+      plan: No monthly fee (sale commission)
+      price: 0
+      price_high: null
+      currency: BRL
+      period: month
+      unit: flat
+      billing_note: 'No joining or monthly fee; 8.99% + R$2.49 per approved sale, withdrawal fee R$3.67'
+      note: 'Vendor help page on platform fees.'
+      source_url: https://ajuda.kiwify.com.br/pt-br/article/quais-sao-as-taxas-da-plataforma-1ems3wq/
+      label: verified
+      checked: '2027-01-01'
+    - product: Eduzz
+      plan: No monthly fee (sale commission)
+      price: 0
+      price_high: null
+      currency: BRL
+      period: month
+      unit: flat
+      billing_note: 'Aggregator-reported: Basic plan 4.9% + R$2.49 per direct sale (Intermediario 6.9% + R$2.49), 8.9% + R$2.49 per affiliate sale'
+      note: 'Aggregator comparison figure, not checked on a vendor pricing page.'
+      source_url: https://getvitri.com/blog/pt/melhores-plataformas-para-vender-produtos-digitais
+      label: unlabeled
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Hotmart vendor guide describes low-ticket infoprodutos as needing high volume because platform fees, taxes and advertising take a large share of each small sale, with heavy support demand and dependence on follow-on offers; vendor-authored, no operator quote read.'
+      urls:
+      - https://hotmart.com/pt-br/blog/low-ticket
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The produtor (creator-seller) chooses and pays for the platform, not the student; inferred from vendor targeting of individual producers and creator businesses in Brazil.'
+      source_url: https://hotmart.com/pt-br/blog/low-ticket
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Consumer-law refund rights for online purchases, nota fiscal and tax-regime choices for producers, LGPD data-protection duties and advertising and earnings-claim rules apply in Brazil.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: 'Market reference bands published by Hotmart: low ticket generally up to about R$100 (ebook, spreadsheet, templates, mini-course), mid ticket about R$100-R$1,000 (complete online course), high ticket above about R$1,000 (mentoring); vendor guide bands, not an official classification.'
+        source_url: https://hotmart.com/pt-br/blog/low-ticket
+        label: estimate
+      purchase_frequency:
+        text: 'One-time course, ebook and template purchases alongside recurring communities and subscriptions (Hotmart vendor guides on infoprodutos and the creator economy in Brazil).'
+        source_url: https://hotmart.com/pt-br/blog/creator-economy-no-brasil
+        label: estimate
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found; near-zero marginal delivery cost and platform commission rates are not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible Brazil startup-cost figure found for independent produtores'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for Brazilian creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found; published producer revenue averages are faturamento before expenses and tax, not owner earnings, and are not promoted'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Brazil sale-multiple figure found for infoproduto businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced Brazil seasonality pattern found for infoprodutos'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Organic content, paid ads and direct sales pages for low-ticket products; campaigns, launches and sales funnels for mid-ticket courses (Hotmart vendor guide).'
+        source_url: https://hotmart.com/pt-br/blog/low-ticket
+        label: estimate
+      contract_length:
+        text: 'No customer contract for one-time infoproduto purchases; paid communities and subscriptions recur where offered (billing interval not stated in the cited Hotmart guide).'
+        source_url: https://hotmart.com/pt-br/blog/creator-economy-no-brasil
+        label: estimate
+      churn:
+        text: 'unknown: no defensible Brazil membership or subscription churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: no vendor-confirmed Brazil payout-release timing recorded; aggregator payout claims were not promoted'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'Refunded sales reverse the platform fee on Kiwify, and boleto refunds carry a withdrawal fee, so refund and payment-reversal costs fall partly on the producer (Kiwify vendor help).'
+        source_url: https://ajuda.kiwify.com.br/pt-br/article/quais-sao-as-taxas-da-plataforma-1ems3wq/
+        label: unlabeled
+  AR:
+    operators:
+      count: null
+      text: 'unknown: no credible Argentina-specific count of independent digital-product and online-course sellers found'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Hotmart, Tiendanube (general e-commerce), Educreia, Tiendup, Wisboo'
+    incumbent_pricing:
+    - product: Tiendanube
+      plan: Inicial (free)
+      price: 0
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat
+      billing_note: 'Free plan in Argentina; Tiendanube transaction cost with other payment methods 0.7%-2% depending on plan, plus payment-gateway fees'
+      note: 'Vendor costs article with Argentina plan prices; general e-commerce platform, not course-specific.'
+      source_url: https://www.tiendanube.com/blog/tiendanube-costos/
+      label: verified
+      checked: '2027-01-01'
+    - product: Tiendanube
+      plan: Esencial
+      price: 29999
+      price_high: null
+      currency: ARS
+      period: month
+      unit: flat
+      billing_note: 'Monthly billing in Argentina; 25% off with annual payment; transaction cost with other payment methods 0.7%-2% depending on plan'
+      note: 'Vendor costs article with Argentina plan prices; general e-commerce platform, not course-specific.'
+      source_url: https://www.tiendanube.com/blog/tiendanube-costos/
+      label: verified
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Argentine infoproduct guide says creating the product is faster than getting discovered: sales require a sustained content strategy and an existing audience, not a single launch post; guide paraphrase, no operator quote read.'
+      urls:
+      - https://ingresoslab.com/blog-que-es-un-infoproducto.html
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    - text: 'Same guide describes tax and invoicing complexity for Argentine sellers: ARCA registration, Monotributo category caps versus Responsable Inscripto, and foreign-platform treatment; guide paraphrase, no operator quote read.'
+      urls:
+      - https://ingresoslab.com/blog-que-es-un-infoproducto.html
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The creator-seller chooses and pays for the platform, not the student; inferred from vendor targeting of emprendimientos through to consolidated companies in Argentina.'
+      source_url: https://www.tiendanube.com/blog/tiendanube-costos/
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'ARCA tax registration, Monotributo category caps or Responsable Inscripto status, invoicing duties, consumer-defence law and foreign-platform and currency-conversion rules apply in Argentina.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: 'Orientative 2026 guide ranges for Argentina: template or checklist ARS 3,000-15,000, ebook or guide ARS 5,000-25,000, recorded online course ARS 20,000-150,000+, monthly membership ARS 3,000-20,000/mo (IngresosLab guide); inflation-sensitive planning ranges.'
+        source_url: https://ingresoslab.com/blog-que-es-un-infoproducto.html
+        label: estimate
+      purchase_frequency:
+        text: 'One-time course, ebook and template purchases alongside monthly memberships where offered (IngresosLab guide to infoproductos in Argentina).'
+        source_url: https://ingresoslab.com/blog-que-es-un-infoproducto.html
+        label: estimate
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found; near-zero marginal cost per sale is not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible Argentina startup-cost figure found; tooling and equipment lists in guides are not typical startup capex'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for Argentine creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found for Argentine creator-sellers'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Argentina sale-multiple figure found for digital-product businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced Argentina seasonality pattern found for infoproductos and cursos online'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Sustained content, existing audience and client questions, including Instagram, rather than marketplace discovery alone (IngresosLab guide).'
+        source_url: https://ingresoslab.com/blog-que-es-un-infoproducto.html
+        label: estimate
+      contract_length:
+        text: 'No customer contract for one-time infoproducto purchases; memberships bill monthly where offered (IngresosLab guide).'
+        source_url: https://ingresoslab.com/blog-que-es-un-infoproducto.html
+        label: estimate
+      churn:
+        text: 'unknown: no defensible Argentina membership churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: no vendor-confirmed Argentina payout timing recorded for creator-sellers'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'unknown: no defensible Argentina collection-risk figure found for digital-product sales'
+        source_url: null
+        label: unknown
+  DE:
+    operators:
+      count: null
+      text: 'unknown: no credible Germany-specific count of independent digital-product and online-course sellers found; broader creator, coach and Fernschule figures count different populations and are not promoted'
+      source_url: null
+      label: unknown
+    incumbent_software: 'Digistore24, CopeCart, ablefy (formerly elopage)'
+    incumbent_pricing:
+    - product: Digistore24
+      plan: No monthly fee (sale margin, Germany)
+      price: 0
+      price_high: null
+      currency: EUR
+      period: month
+      unit: flat
+      billing_note: 'Registration and basic use free; margin per transaction 7.9% + EUR 1 on the price portion up to EUR 400, lower percentage above that threshold depending on payment method'
+      note: 'Vendor help page on costs for Digistore24 GmbH in Germany; costs arise only when sales occur.'
+      source_url: https://help.digistore24.com/hc/de/articles/23694504392721-Kosten-bei-Digistore24-GmbH-Deutschland
+      label: verified
+      checked: '2027-01-01'
+    - product: CopeCart
+      plan: No monthly fee (sale fee)
+      price: 0
+      price_high: null
+      currency: EUR
+      period: month
+      unit: flat
+      billing_note: 'No monthly or annual fees; vendor fee from 4.9% + EUR 1 per sale, Klarna orders 6.99% + EUR 1'
+      note: 'Vendor help page on the CopeCart fee; page is not Germany-specific, Germany evidenced by the 19% VAT worked example.'
+      source_url: https://intercom.help/copehelp/en/articles/6990780-copecart-fee
+      label: verified
+      checked: '2027-01-01'
+    - product: ablefy
+      plan: Create & Sell (up to 150 members)
+      price: 59
+      price_high: null
+      currency: EUR
+      period: month
+      unit: flat
+      billing_note: 'Aggregator-reported; Sell plan EUR 27/mo also offered; standard payment 2.7% + EUR 0.50, optional reseller model +2.5% + EUR 1 per payment'
+      note: 'Aggregator figure, not checked on a vendor pricing page.'
+      source_url: https://zahlungsanbieter24.info/ablefy/
+      label: unlabeled
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Legal guides describe Fernunterrichtsschutzgesetz (FernUSG) risk for paid Online-Kurse: where knowledge transmission is predominantly at a distance with learning-success monitoring, ZFU approval can be required and a missing approval can void the contract; paraphrase, no operator quote read.'
+      urls:
+      - https://stripe.com/at/resources/more/distance-learning-protection-act
+      - https://www.sbs-legal.de/lexikon/das-fernunterrichtsschutzgesetz-fernusg
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The vendor-creator chooses and pays for the platform, not the student; inferred from vendor cost terms addressed to vendors selling via Digistore24 GmbH in Germany.'
+      source_url: https://help.digistore24.com/hc/de/articles/23694504392721-Kosten-bei-Digistore24-GmbH-Deutschland
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Consumer withdrawal rights for digital content, Impressum, terms and price-indication duties, GDPR and EU VAT rules for B2C digital services apply; FernUSG and ZFU approval make a subset of paid distance courses heavy.'
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: 'Guide ranges for Western European buyers including Germany: guide or ebook EUR 9-29, mini-course EUR 29-79, full online course EUR 79-299, monthly membership EUR 7-25/mo (Mia pricing guide); the guide states no public survey exists and ranges come from examples and audience reports, not market data.'
+        source_url: https://mia.store/blog/how-to-price-digital-products
+        label: estimate
+      purchase_frequency:
+        text: 'One-time guide, course and template purchases alongside monthly memberships where offered (Mia pricing guide); one-time character inferred from product types, not stated in the guide.'
+        source_url: https://mia.store/blog/how-to-price-digital-products
+        label: estimate
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found; platform margins and card fees are not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible Germany startup-cost figure found; EU-wide setup-cost guides are not Germany-specific and are not promoted'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for German creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found for German creator-sellers'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Germany sale-multiple figure found for digital-product businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced Germany seasonality pattern found for Online-Kurse and digital products'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Affiliate and joint-venture partner commissions are supported and handled by the platform (CopeCart vendor help).'
+        source_url: https://intercom.help/copehelp/en/articles/6990780-copecart-fee
+        label: unlabeled
+      contract_length:
+        text: 'No customer contract for one-time course and guide purchases; memberships bill monthly where offered (Mia pricing guide); no-contract character inferred, not stated in the guide.'
+        source_url: https://mia.store/blog/how-to-price-digital-products
+        label: estimate
+      churn:
+        text: 'unknown: no defensible Germany membership churn rate found'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'unknown: no vendor-confirmed Germany payout timing recorded; aggregator payout-schedule claims were not promoted'
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: 'Chargeback fees fall on the vendor on Digistore24 in Germany, varying by payment method, alongside refund fees (Digistore24 vendor help on German costs).'
+        source_url: https://help.digistore24.com/hc/de/articles/23694504392721-Kosten-bei-Digistore24-GmbH-Deutschland
+        label: unlabeled
+  JP:
+    operators:
+      count: null
+      text: 'unknown: no credible Japan-specific count of independent digital-product and online-course sellers found'
+      source_url: null
+      label: unknown
+    incumbent_software: 'STORES, note, Brain'
+    incumbent_pricing:
+    - product: STORES
+      plan: Free (digital content)
+      price: 0
+      price_high: null
+      currency: JPY
+      period: month
+      unit: flat
+      billing_note: 'Payment fee 5.5% + JPY 40 and up depending on payment method'
+      note: 'Vendor page for selling digital content on STORES.'
+      source_url: https://stores.fun/ec/categories/digital
+      label: verified
+      checked: '2027-01-01'
+    - product: STORES
+      plan: Standard (digital content)
+      price: 3300
+      price_high: null
+      currency: JPY
+      period: month
+      unit: flat
+      billing_note: 'Per store; tax included on annual contract; monthly contract JPY 3,960; payment fee 3.6% and up; from 2027-02-01 renewal Standard rises to JPY 4,950/mo annual contract, JPY 6,930/mo monthly contract'
+      note: 'Vendor page for selling digital content on STORES.'
+      source_url: https://stores.fun/ec/categories/digital
+      label: verified
+      checked: '2027-01-01'
+    - product: note
+      plan: Membership (no opening fee)
+      price: 0
+      price_high: null
+      currency: JPY
+      period: month
+      unit: flat
+      billing_note: 'No fee to open a membership; platform fee 10%, same rate as paid articles and magazines; further deductions per note linked fee help (aggregator: 10% applied after payment-method transaction fee)'
+      note: 'Vendor help centre membership FAQ.'
+      source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
+      label: verified
+      checked: '2027-01-01'
+    - product: Brain
+      plan: No monthly fee (sale fee)
+      price: 0
+      price_high: null
+      currency: JPY
+      period: month
+      unit: flat
+      billing_note: 'Aggregator-reported sale fee 12% of sale price; referral sales add seller-set referral rewards on top of the 12% fee; withdrawal fee JPY 250 excl. tax per withdrawal'
+      note: 'Aggregator figure citing official help pages as of 2026-11-15, not checked on a vendor pricing page.'
+      source_url: https://riala.jp/blog/note-brain-hanbai/
+      label: unlabeled
+      checked: '2027-01-01'
+    pain_signals:
+    - text: 'Aggregator comparison of note and Brain describes slow Brain payouts, stacked referral fees and seller disclosure duties under Japanese mail-order law as friction for content sellers; paraphrase, no operator quote read.'
+      urls:
+      - https://riala.jp/blog/note-brain-hanbai/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: 'The creator-seller chooses and pays for the platform, not the student; inferred from vendor pricing addressed to shop operators selling digital content in Japan.'
+      source_url: https://stores.fun/ec/categories/digital
+      label: estimate
+    regulation:
+      level: moderate
+      note: 'Mail-order disclosure duties under the Specified Commercial Transactions Act, misleading-claim rules under the Premiums and Representations Act, consumption and income tax, copyright and platform identity checks apply in Japan.'
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: 'note recommends a standard membership plan at JPY 500-1,000/mo as a starting point (note vendor help); no defensible Japan course or download ticket range was recorded, so this is a membership guide figure only.'
+        source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
+        label: estimate
+      purchase_frequency:
+        text: 'Monthly membership billing alongside one-time paid articles and magazines (note vendor help on memberships).'
+        source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
+        label: unlabeled
+      gross_margin:
+        text: 'unknown: no defensible gross-margin figure found; platform and processing fees are not gross margin'
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: 'unknown: no defensible Japan startup-cost figure found; equipment lists in guides are tooling only, not typical startup capex'
+        source_url: null
+        label: unknown
+      working_capital:
+        text: 'unknown: no defensible working-capital figure found for Japanese creator-sellers'
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: 'unknown: no defensible owner-earnings (SDE) figure found for Japanese creator-sellers'
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: 'unknown: no defensible Japan sale-multiple figure found for digital-product businesses'
+        source_url: null
+        label: unknown
+      seasonality:
+        level: unknown
+        note: 'unknown: no sourced Japan seasonality pattern found for online courses and digital content'
+        source_url: null
+    customer_acquisition:
+      discovery_channels:
+        text: 'Referral and affiliate sharing inside Brain is a built-in discovery channel, with seller-set referral rewards (aggregator comparison of note and Brain).'
+        source_url: https://riala.jp/blog/note-brain-hanbai/
+        label: unlabeled
+      contract_length:
+        text: 'Memberships bill monthly and members can withdraw; one-time paid content has no ongoing customer contract (note vendor help).'
+        source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
+        label: unlabeled
+      churn:
+        text: 'unknown: no defensible Japan membership churn rate found; vendor trial-continuation anecdotes are not a churn rate and are not converted'
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: 'Brain withdrawals are aggregator-reported as manually requestable once 30+ days have passed since the sale, with payout processed at the end of the month following the application month, so payout lag is long (aggregator comparison).'
+        source_url: https://riala.jp/blog/note-brain-hanbai/
+        label: unlabeled
+      collection_risk:
+        text: 'note membership fees are not refundable through note; any refund is left to the creator to handle (note vendor help), so refund disputes fall on the seller.'
+        source_url: https://www.help-note.com/hc/ja/articles/900000164086-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AB%E9%96%A2%E3%81%99%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8B
+        label: unlabeled

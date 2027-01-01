@@ -7,25 +7,12 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Incumbent software pricing, Japan.** What operators actually pay
-  for the software they already use — product, plan, price, currency,
-  billing period and source, per niche and region. The pricing schema is
-  done; US pricing is in (113 niches, 357 entries), Canada pricing is in
-  (115 niches, 382 entries), Brazil pricing is in (117 niches, 343
-  entries), Argentina pricing is in (103 niches, 245 entries), Germany
-  pricing is in (112 niches, 362 entries), and Japan pricing is in this
-  pass, the last region: 105 niches gained structured pricing (64 with
-  at least one priced entry, 278 entries — 48 verified from the
-  vendor's own pricing page, 66 unlabeled from
-  aggregators/comparisons, 164 quote-only recorded as unknown;
-  currencies as published, mostly JPY, never converted). Quote-only
-  ("contact sales") pricing is recorded as such, never guessed.
-
-## Next
-
 - **Buyer verification for Canada, Brazil, Argentina, Germany and Japan.**
   The US pass verified who actually buys in 106 of 118 niches; the other
   regions get the same primary-source check.
+
+## Next
+
 - **Argentina and Germany economics + customer-acquisition backfills.**
   Both regions shipped before our rule that a new region must include
   per-niche economics (in local currency) and customer acquisition, so
@@ -64,8 +51,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 - Operator pain signals for all regions (Canada, Brazil, Germany,
   Argentina, Japan and the US): real, sourced operator complaints, not
   generic market commentary.
-- Incumbent software pricing schema, plus US, Canada, Brazil, Argentina, Germany and Japan pricing
-  (see Now for the counts).
+- Incumbent software pricing for all six regions (US, Canada, Brazil,
+  Argentina, Germany, Japan), plus the pricing schema.
+- Three new niches added at reader request — print-on-demand,
+  digital-products-online-courses and airbnb-rental-arbitrage — each
+  across all six regions with economics, customer acquisition and
+  incumbent pricing; all three are honestly recorded as "Not boring"
+  against the five checks. Catalog is now 122 niches / 734 region rows.
 - SEO basics for the site: sitemap, robots file and the Search Console
   verification file.
 - Operator counts for all six regions (how many businesses actually

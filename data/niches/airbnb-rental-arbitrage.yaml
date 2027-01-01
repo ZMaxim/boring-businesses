@@ -1,0 +1,1272 @@
+slug: airbnb-rental-arbitrage
+name: Airbnb rental arbitrage
+aliases:
+- rental arbitrage
+- rent-to-rent
+- Airbnb arbitrage
+- short-term rental arbitrage
+sector: Property & storage
+skills:
+- compliance records
+- payments & billing
+- integrations
+- reporting
+- hardware & devices
+subreddits:
+- name: r/airbnb_hosts
+  url: https://www.reddit.com/r/airbnb_hosts/
+  audience: mixed
+  note: >-
+    Airbnb hosts generally, including owner-occupiers and small landlords; not specific to
+    rental-arbitrage operators who lease units to sublet.
+- name: r/ShortTermRentals
+  url: https://www.reddit.com/r/ShortTermRentals/
+  audience: mixed
+  note: >-
+    Short-term rental owners, managers and investors across Airbnb, Vrbo and Booking.com;
+    arbitrage operators are one subgroup among property owners.
+boring:
+  checks:
+    unglamorous:
+      result: fail
+      reason: >-
+        Marketed heavily as a lifestyle and passive-income business by course and coaching
+        sellers; the entry pitch is income without owning property, not unglamorous trade work.
+    needed_not_wanted:
+      result: fail
+      reason: >-
+        Guests buy leisure and travel stays, which are wanted rather than needed; demand is
+        discretionary.
+    steady_demand:
+      result: fail
+      reason: >-
+        Demand follows travel cycles, platform policy and fast-changing city regulation;
+        several large cities have effectively barred non-resident arbitrage, so the model
+        itself is not steady even where travel demand is.
+    physical_local_recurring_or_compliance:
+      result: pass
+      reason: >-
+        Physical local units, recurring rent, cleaning turnovers and heavy local compliance
+        (registration, caps, landlord and condo consent) are core to operating.
+    run_by_operators:
+      result: mild
+      reason: >-
+        Some professional multi-unit operators exist, but much of the visible entry is solo
+        investors and course-led newcomers rather than career operators.
+  verdict: Not boring
+  reason: >-
+    Fails unglamorous, needed_not_wanted and steady_demand, mild on run_by_operators; only
+    the physical/local/compliance check passes. Recorded at the catalog owner's request
+    despite the verdict.
+regions:
+  US:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of US rental-arbitrage operators found. Broader-category
+        proxy only: about 1.68 million active US Airbnb listings (AirDNA, Dec 2025, via the
+        cited guide), counting all listings, not operators leasing units to sublet.
+      source_url: https://businessplanfirm.com/airbnb-business-plan
+      label: unknown
+    incumbent_software: >-
+      Airbnb, Vrbo and Booking.com as booking platforms; Hospitable and Guesty as
+      property-management/channel tools; PriceLabs for dynamic pricing.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price.
+      note: >-
+        Most hosts pay a 15.5% single service fee on the booking subtotal (Airbnb Help
+        Centre, opened 2027-01-01); recorded as null price because the schema currency
+        field cannot represent a percentage.
+    - product: PriceLabs
+      plan: Dynamic Pricing
+      price: 19.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing; alternative 1% of booking revenue plan.
+      note: Vendor FAQ lists the USA in the USD 19.99 per listing/month tier.
+    - product: Hospitable
+      plan: Essentials
+      price: 0
+      price_high: null
+      currency: USD
+      period: month
+      unit: unlimited properties
+      source_url: https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Dynamic-pricing add-on USD 15 per property/month after trial.
+      note: Free entry plan on the vendor pricing help page (updated 2026-12-23).
+    - product: Hospitable
+      plan: Host
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: 1 active property included, +USD 10 per additional (max 2)
+      source_url: https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing 12% discount; prices exclude tax.
+      note: Mid plan on the same vendor page; Professional USD 59 and Mogul USD 99 also listed.
+    - product: Guesty
+      plan: Lite (1-3 listings, from)
+      price: 9
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 1% per reservation; 14-day trial.
+      note: Vendor pricing page FAQ; Pro (4-199 listings) is quote-based.
+    pain_signals:
+    - text: >-
+        An Austin operator described running two rental-arbitrage units for 24 months before
+        the landlord declined to renew the lease in order to run the Airbnb himself; the
+        operator then pivoted to selling coaching. Lease non-renewal and loss of the unit
+        to the landlord are the arbitrage-specific pain; the source is a coaching pitch.
+      urls:
+      - https://www.facebook.com/reel/2020095975304075/
+      flags:
+      - paraphrase
+      - vendor-seeded
+    buyer:
+      role: owner-operator
+      text: >-
+        The arbitrage operator who holds the lease buys the PMS/channel manager and pricing
+        tools per listing; vendor plans are priced per property for hosts and small
+        operators (Hospitable Host, Guesty Lite), not sold to guests or landlords.
+      source_url: https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs
+      label: estimate
+    regulation:
+      level: heavy
+      note: >-
+        No single national regime; city rules decide. New York Local Law 18 requires host
+        registration with the Mayor's Office of Special Enforcement and bars platforms from
+        processing unregistered short-term rentals (enforced from 2023-09-05), and
+        entire-unit letting under 30 days is effectively barred for non-resident operators;
+        Los Angeles and San Francisco similarly restrict to primary residences. Other
+        cities permit with registration, caps and transient-occupancy tax. Written
+        landlord permission and HOA/lease consent are separate requirements everywhere.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: USD
+      typical_ticket:
+        text: >-
+          Average daily rate about USD 247 per night, US average listing (AirDNA Dec 2025
+          via the cited business-plan guide); a typical mid-tier 2-bedroom arbitrage unit
+          is modelled at USD 175-200 per night in the same guide.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      purchase_frequency:
+        text: >-
+          About 51% occupancy for the average US listing (AirDNA Dec 2025 via the cited
+          guide), i.e. roughly half of nights sold; the guide models viable arbitrage
+          units at 65-85% occupancy and warns 40% occupancy can lose money.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      gross_margin:
+        text: >-
+          Guide estimate only: short-term rental income around 138% of equivalent
+          long-term rent in many markets, with arbitrage margins of 15-35% claimed for
+          well-located units after the rent spread; the guide does not publish an audited
+          gross-margin definition, so this is a spread guide, not measured gross margin.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      startup_capex:
+        text: >-
+          USD 5,000-15,000 per unit to launch a rental-arbitrage unit (deposit, furnishing,
+          permits) per the cited guide; a professionally outfitted 2-bedroom is put at
+          USD 8,000-12,000, with deposit plus first month USD 3,000-5,000 and
+          furniture/staging USD 4,500-15,000.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      working_capital:
+        text: >-
+          Operating reserve of about two months of fixed costs, USD 2,000-5,000 per unit,
+          advised in the cited guide.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      owner_earnings:
+        text: >-
+          Guide model: a typical 2-bedroom mid-tier unit nets USD 1,015-1,913 per month at
+          65-85% occupancy and USD 175-200 nightly after rent, 15.5% platform fee,
+          cleaning, utilities and supplies. Planning estimate, not surveyed earnings.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found;
+          the operator owns furniture and listings but not the property, and leases are
+          usually not freely transferable.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          June-July peak and January trough for US short-term rentals (AirDNA seasonality
+          reporting; 4 July 2025 occupancy 86% in the cited analysis).
+        source_url: https://www.airdna.co/blog/weekday-vs-weekend-pricing
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb, Vrbo and Booking.com listings; the
+          operator's acquisition problem is two-sided, since units themselves must be
+          sourced from landlords willing to permit subletting.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay with no contract; the binding contract is the operator's
+          long-term lease with the landlord, and guides stress explicit written landlord
+          permission for short-term subletting before signing.
+        source_url: https://honestlyprofitable.com/businesses/airbnb-arbitrage-business/
+        label: estimate
+      churn:
+        text: >-
+          unknown: no operator or guest churn rate for US rental arbitrage found; lease
+          non-renewal anecdotes are not a churn rate and are not converted into one.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          Airbnb generally initiates host payout 24 hours after the guest's scheduled
+          check-in; for bookings of 28+ nights the first payout follows check-in and
+          further payouts run every 30 days (Airbnb Payments Terms).
+        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
+        label: unlabeled
+      collection_risk:
+        text: >-
+          Platform refunds, payout holds and chargebacks sit with the operator while rent
+          is due monthly regardless of occupancy; the cited guide models losses at low
+          occupancy because fixed rent does not flex with bookings.
+        source_url: https://businessplanfirm.com/airbnb-business-plan
+        label: estimate
+  CA:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of Canadian rental-arbitrage operators found.
+        Broader-category proxy only: Toronto alone had 14,229 active short-term-rental
+        listings across Airbnb, Vrbo and Booking.com, de-duplicated (AirDNA Canada
+        market page, updated 2026-12-29), counting all hosts, not
+        operators leasing units to sublet; principal-residence rules in the largest
+        markets also exclude most multi-unit arbitrage.
+      source_url: https://www.airdna.co/vacation-rental-data/app/ca
+      label: unknown
+    incumbent_software: >-
+      Airbnb, Vrbo and Booking.com as booking platforms; Hospitable and Guesty as
+      property-management/channel tools; PriceLabs for dynamic pricing.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price.
+      note: >-
+        Most hosts pay a 15.5% single service fee on the booking subtotal (Airbnb Canada
+        Help Centre, opened 2027-01-01); null price because a percentage has no schema
+        currency.
+    - product: PriceLabs
+      plan: Dynamic Pricing
+      price: 19.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing; alternative 1% of booking revenue plan.
+      note: Vendor FAQ explicitly lists Canada in the USD 19.99 tier; price is published in USD, not CAD.
+    - product: Hospitable
+      plan: Host
+      price: 29
+      price_high: null
+      currency: USD
+      period: month
+      unit: 1 active property included, +USD 10 per additional (max 2)
+      source_url: https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Annual billing 12% discount; prices exclude tax; HST applies in Ontario from 2027-01-01 per vendor page.
+      note: Published in USD; no CAD price published by the vendor. Essentials free plan also listed.
+    - product: Guesty
+      plan: Lite (1-3 listings, from)
+      price: 9
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 1% per reservation; 14-day trial.
+      note: Vendor pricing page FAQ, published in USD.
+    - product: Guesty
+      plan: Pro (4-199 listings)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-based; vendor publishes no Pro subscription price, price agreed before contract.
+    pain_signals:
+    - text: >-
+        A Toronto landlord dispute reported in Dec 2026 involved a tenant described as an
+        Airbnb entrepreneur and rental-arbitrage mentor who allegedly listed the
+        landlord's house despite a lease ban, with a city licence and principal-residence
+        dispute and slow Landlord and Tenant Board process; landlord-side account, no
+        operator complaint recorded, allegations not presented as proven.
+      urls:
+      - https://torontotelegraph.ca/story/toronto-homeowner-says-tenant-got-a-city-short-term-rental-licence-and-listed-his-lakefront-house-on-airbnb-against-the-lease
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: >-
+        The operator holding the lease buys per-listing PMS and pricing tools; PriceLabs
+        prices Canada per listing and Hospitable per property for hosts, so the buyer is
+        the operator, not the guest or landlord.
+      source_url: https://hello.pricelabs.co/plans/
+      label: estimate
+    regulation:
+      level: heavy
+      note: >-
+        No single national regime; provincial and city rules decide. British Columbia
+        requires the unit to be the host's principal residence (plus one secondary suite
+        on the same property) in municipalities of 10,000+ and neighbouring communities,
+        with per-unit provincial registration; Toronto allows short-term rental under 28
+        days only in a principal residence with registration. Montreal/Quebec require
+        tourist-accommodation registration and landlord authorization for tenants. These
+        principal-residence rules effectively exclude multi-unit non-resident arbitrage in
+        the largest markets; some other markets allow non-primary units with a licence.
+        Landlord and condo consent are separate requirements.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: CAD
+      typical_ticket:
+        text: >-
+          Toronto average daily rate about CAD 171 and Montreal about CAD 157 (Airbtics/
+          AirROI trailing 12 months to Oct-Nov 2025 via the cited Canada statistics page);
+          city figures, not a national arbitrage rate.
+        source_url: https://www.viewhomes.ca/blog/airbnb-statistics-canada/
+        label: estimate
+      purchase_frequency:
+        text: >-
+          Occupancy about 70% in Toronto and 69% in Montreal on the same trailing-12-month
+          basis (ViewHomes Canada statistics page).
+        source_url: https://www.viewhomes.ca/blog/airbnb-statistics-canada/
+        label: estimate
+      gross_margin:
+        text: >-
+          unknown: no defensible gross-margin percentage for Canadian rental arbitrage
+          found; published Calgary examples model owner/manager gross against long-term
+          rent and do not isolate an arbitrage gross margin.
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: >-
+          Furnishing only: Alberta mid-tier furnishing estimated at CAD 11,000-14,000 for
+          a 1-bedroom, CAD 15,000-20,000 for a 2-bedroom and CAD 20,000-28,000 for a
+          3-bedroom (Q1-Q2 2026 Canadian retail pricing, vendor furnishing calculator);
+          deposit and first rent are excluded, so total arbitrage startup is not stated.
+        source_url: https://www.threebnb.com/tools/furnishing-calculator
+        label: estimate
+      working_capital:
+        text: >-
+          unknown: no Canadian rent-reserve or working-capital figure for arbitrage
+          operators found.
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: >-
+          unknown: no arbitrage-specific owner earnings after rent found for Canada;
+          published host earnings are the broader category and do not deduct an
+          arbitrageur's lease rent.
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          Toronto sample of 218 short-term rentals: busiest July-September, quietest
+          January-March; August 2026 occupancy 69.4% versus January 2026 32.6% (Beyond
+          Toronto market report).
+        source_url: https://beyondpricing.com/market-reports/toronto-short-term-rental-market-report
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb and other booking platforms; operators
+          must separately source landlords willing to permit subletting, which
+          principal-residence rules make difficult in the largest markets.
+        source_url: https://www.viewhomes.ca/blog/airbnb-statistics-canada/
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay with no contract (Toronto defines short-term rental as
+          under 28 consecutive days, with registration and principal-residence rules); the
+          binding contract is the operator's lease.
+        source_url: https://www.toronto.ca/explore-enjoy/visitor-toronto/where-to-stay/
+        label: unlabeled
+      churn:
+        text: >-
+          unknown: no operator or guest churn rate for Canadian rental arbitrage found.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          Airbnb generally initiates host payout 24 hours after the guest's scheduled
+          check-in, with monthly payouts on bookings of 28+ nights (Airbnb Payments Terms
+          for users outside the EEA/UK/Australia).
+        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
+        label: unlabeled
+      collection_risk:
+        text: >-
+          Platform refunds and payout holds sit with the operator while lease rent is due
+          regardless of occupancy; registration or principal-residence non-compliance can
+          also remove the listing entirely.
+        source_url: https://www2.gov.bc.ca/gov/content/housing-tenancy/short-term-rentals/principal-residence-requirement
+        label: estimate
+  BR:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of Brazilian rental-arbitrage (arbitragem) operators
+        found. Broader-category proxy only: about 729,874 properties listed on Airbnb in
+        Brazil in Jan 2026 (PriceLabs data via the cited analysis), counting all listings,
+        not operators leasing units to sublet.
+      source_url: https://www.rentohousing.com/blog/aluguel-temporada-por-que-cada-noite-rende-menos/
+      label: unknown
+    incumbent_software: >-
+      Airbnb and Booking.com as booking platforms; Stays, Hospedin and Pouzo as Brazilian
+      PMS/channel managers for aluguel por temporada; PriceLabs for dynamic pricing.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee (Brazil)
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price.
+      note: >-
+        Airbnb Help Centre states the single host fee is 16% for listings in Brazil and
+        Mexico (opened 2027-01-01); null price because a percentage has no schema
+        currency.
+    - product: Stays
+      plan: Host
+      price: 116
+      price_high: null
+      currency: BRL
+      period: month
+      unit: priced by number of accommodations
+      source_url: https://stays.net/nova-precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 3% per reservation; minimum contract 6 months; promotional price shown on vendor page.
+      note: Brazilian PMS/channel manager vendor pricing page.
+    - product: Stays
+      plan: Professional
+      price: 220
+      price_high: null
+      currency: BRL
+      period: month
+      unit: priced by number of accommodations
+      source_url: https://stays.net/nova-precos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 5% per reservation; minimum contract 6 months.
+      note: Mid plan on the same vendor page; Enterprise is quote-only.
+    - product: PriceLabs
+      plan: Dynamic Pricing (Brazil)
+      price: 47.50
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing.
+      note: Vendor FAQ publishes a Brazil-specific BRL 47.50 per listing/month tier.
+    - product: Hospedin
+      plan: PMS (from)
+      price: 59.90
+      price_high: null
+      currency: BRL
+      period: month
+      unit: priced by number of accommodation units
+      source_url: https://hospedin.com/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: From-price on vendor homepage (not a dedicated pricing page, hence unlabeled); final price calculated by number of accommodation units.
+      note: Brazilian hotel PMS; channel manager and booking engine sold separately.
+    - product: Stays
+      plan: Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by number of accommodations
+      source_url: https://stays.net/nova-precos/
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-only ('Consulte') on the vendor pricing page; no published price.
+    pain_signals:
+    - text: >-
+        A Loft Portal account of tenant arbitrage describes a tenant on a 30-month lease
+        covering the monthly rent in 10-12 occupied nights, then facing condominium fines
+        and the owner discovering the listing, with legal, insurance and guarantee risks;
+        platform-side narrative, no direct operator complaint recorded.
+      urls:
+      - https://portal.loft.com.br/o-inquilino-que-virou-anfitriao-sem-avisar-ninguem/
+      flags:
+      - paraphrase
+      - vendor-seeded
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: >-
+        The arbitrage operator or small gestora holding the lease buys the PMS/channel
+        manager; Stays prices by number of accommodations for hosts and managers of
+        aluguel por temporada,
+        so the buyer is the operator, not the guest or landlord.
+      source_url: https://stays.net/nova-precos/
+      label: estimate
+    regulation:
+      level: heavy
+      note: >-
+        No national Airbnb licence or night cap, but two structural barriers: the Superior
+        Tribunal de Justiça ruled in May 2026 that short-stay use in residential
+        condominiums requires a destination change approved by at least two-thirds of
+        condôminos (a repetitive-appeal thesis is pending for 2027), and the Lei do
+        Inquilinato requires prior written landlord consent to sublet (art. 13) and caps
+        sublet rent at the main lease rent (art. 21), which conflicts with an arbitrage
+        spread; seasonal rental itself runs up to 90 days (art. 48). Municipal tax and
+        social-housing (HIS/HMP in São Paulo) restrictions also apply locally.
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: BRL
+      typical_ticket:
+        text: >-
+          Brazil average nightly rate about BRL 343 in 2025 (Airbtics data via Pouzo, a
+          PMS vendor); São Paulo BRL 245 and Rio de Janeiro BRL 352 on the same basis.
+        source_url: https://pouzo.com.br/blog/quanto-rende-airbnb-cidades-brasil
+        label: estimate
+      purchase_frequency:
+        text: >-
+          Average occupancy 45.4% across Brazil in 2025, with São Paulo and Rio de Janeiro
+          at 61% (Airbtics via Pouzo); gross revenue averaged BRL 56,411 per listing in
+          2025 before costs and before any arbitrage rent.
+        source_url: https://pouzo.com.br/blog/quanto-rende-airbnb-cidades-brasil
+        label: estimate
+      gross_margin:
+        text: >-
+          unknown: no defensible gross-margin percentage for Brazilian rental arbitrage
+          found; published worked examples deduct platform fee and running costs for an
+          owner and do not deduct an arbitrageur's lease rent.
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: >-
+          Furnishing only: an essential studio/1-bedroom Airbnb setup is budgeted at about
+          BRL 8,000 in a vendor/manager guide (itemised BRL 6,940 plus freight margin,
+          assuming fridge, stove and microwave already exist, linens excluded); deposit,
+          first rent and guarantee costs are excluded, so total startup is not stated.
+        source_url: https://hostnjoy.com.br/blog/como-mobiliar-apartamento-airbnb
+        label: estimate
+      working_capital:
+        text: >-
+          unknown: no Brazilian rent-reserve or working-capital figure for arbitrage
+          operators found.
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: >-
+          unknown: no arbitrage-specific owner earnings after lease rent found;
+          published worked examples are owner examples with no rent deducted and are
+          not promoted as arbitrage earnings.
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          January (summer) peak in the cited analysis: Jan 2026 occupancy about 53% at
+          BRL 575 average daily rate in PriceLabs data, against 37-38% occupancy overall.
+        source_url: https://www.rentohousing.com/blog/aluguel-temporada-por-que-cada-noite-rende-menos/
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb and Booking.com; operators separately
+          source units from landlords and must also clear condominium destination rules,
+          which is the binding acquisition constraint in residential buildings.
+        source_url: https://pouzo.com.br/blog/quanto-rende-airbnb-cidades-brasil
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay (seasonal rental up to 90 days under the Lei do
+          Inquilinato); the binding contract is the operator's long-term lease, which
+          needs prior written landlord consent to sublet.
+        source_url: https://bussoladacasa.com.br/guias/sublocacao-e-airbnb-pelo-inquilino
+        label: unlabeled
+      churn:
+        text: >-
+          unknown: no operator or guest churn rate for Brazilian rental arbitrage found.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          Airbnb generally initiates host payout 24 hours after the guest's scheduled
+          check-in, with monthly payouts on bookings of 28+ nights (Airbnb Payments Terms
+          for users outside the EEA/UK/Australia).
+        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
+        label: unlabeled
+      collection_risk:
+        text: >-
+          Platform refunds and holds sit with the operator while rent, condominium fees
+          and fines are due regardless of occupancy; condominium destination disputes can
+          shut a unit down mid-lease.
+        source_url: https://portal.loft.com.br/o-inquilino-que-virou-anfitriao-sem-avisar-ninguem/
+        label: estimate
+  AR:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of Argentine rental-arbitrage operators found.
+        Broader-category proxy only: Buenos Aires had 22,053 Airbnb listings (Airbtics,
+        Nov 2025-Oct 2026), counting all hosts and units, not operators leasing to sublet.
+      source_url: https://airbtics.com/annual-airbnb-revenue-in-buenos-aires-argentina-es
+      label: unknown
+    incumbent_software: >-
+      Airbnb and Booking.com as booking platforms; HouseSuite PMS as an Argentine PMS with
+      ARCA invoicing; PriceLabs for dynamic pricing.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price.
+      note: >-
+        Most hosts pay a 15.5% single service fee on the booking subtotal (Airbnb Help
+        Centre, opened 2027-01-01); null price because a percentage has no schema
+        currency.
+    - product: HouseSuite PMS
+      plan: Plan Anfitrión
+      price: 75000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per month; fee varies by property unit scale
+      source_url: https://www.housesuitepms.com/comparativa/alternativas-a-pxsol
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing 10% off; no setup fee and 0% direct-booking commission per vendor page.
+      note: Argentine PMS vendor comparison/alternatives page publishing ARS plan prices (not a dedicated pricing page, hence unlabeled).
+    - product: HouseSuite PMS
+      plan: Plan Comercial
+      price: 139000
+      price_high: null
+      currency: ARS
+      period: month
+      unit: per month; fee varies by property unit scale
+      source_url: https://www.housesuitepms.com/comparativa/alternativas-a-pxsol
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual billing 10% off.
+      note: Mid plan on the same vendor comparison page; Plan Gerencial ARS 235,000 also listed.
+    - product: PriceLabs
+      plan: Dynamic Pricing (rest of world)
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing.
+      note: >-
+        Vendor FAQ puts countries outside its named USD 19.99 tier and Brazil in a
+        rest-of-world USD 9.99 tier, which covers Argentina; published in USD, not ARS.
+    pain_signals:
+    - text: >-
+        iProfesional reported CABA temporario occupancy falling to 58% from a 75% peak in
+        2022-23 as demand cooled, supply fell from its maximum and Buenos Aires stopped
+        being cheap in dollars, with owners moving units back to traditional and
+        mid-term rental; operator and
+        manager voices paraphrased in news reporting.
+      urls:
+      - https://www.iprofesional.com/realestate/472743-por-que-se-pincho-el-negocio-de-los-alquileres-temporarios.amp
+      flags:
+      - paraphrase
+    buyer:
+      role: owner-operator
+      text: >-
+        The operator holding the lease buys the PMS/channel tools; HouseSuite prices by
+        property unit scale for Argentine hosts and managers with ARCA invoicing, so the
+        buyer is the operator, not the guest or landlord.
+      source_url: https://www.housesuitepms.com/comparativa/alternativas-a-pxsol
+      label: estimate
+    regulation:
+      level: moderate
+      note: >-
+        City-centred rather than national. In CABA, offering alquiler temporario turístico
+        (1 night to 3 months, Ley 6.255) requires free but mandatory registration of every
+        unit in the Registro de Alquileres Temporarios Turísticos, including by those who
+        administer or offer units under any title, with insurance/safety declarations; no
+        night cap was found in that regime. Consorcio (building) rules may prohibit
+        temporario use, tenants need sufficient owner authorization, and temporario income
+        can attract 21% IVA unlike permanent housing. Rules outside CABA vary by province and
+        municipality.
+    recurring_revenue: partly
+    software_saturation: few
+    economics:
+      currency: ARS
+      typical_ticket:
+        text: >-
+          Buenos Aires median nightly rate ARS 93,223 (Airbtics, Nov 2025-Oct 2026).
+        source_url: https://airbtics.com/annual-airbnb-revenue-in-buenos-aires-argentina-es
+        label: estimate
+      purchase_frequency:
+        text: >-
+          Adjusted occupancy 72% for Buenos Aires listings (Airbtics, Nov 2025-Oct 2026).
+        source_url: https://airbtics.com/annual-airbnb-revenue-in-buenos-aires-argentina-es
+        label: estimate
+      gross_margin:
+        text: >-
+          unknown: no defensible gross-margin percentage in ARS found; CABA spread
+          evidence is published in USD and is not converted or promoted as an ARS
+          margin.
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: >-
+          Furnishing/equipment only: minimum ARS 800,000-1,200,000 for a monoambiente or
+          2-ambiente unit, ARS 1,500,000-2,500,000 recommended for 3 ambientes (vendor
+          installer guide, updated 2026-08-24); deposit, guarantee and first rent are
+          excluded, so total startup is not stated.
+        source_url: https://www.accesosimple.com/guias/cuanto-cuesta-equipar-airbnb
+        label: estimate
+      working_capital:
+        text: >-
+          unknown: no Argentine rent-reserve or working-capital figure for arbitrage
+          operators found.
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: >-
+          unknown: no arbitrage-specific owner earnings after lease rent found; CABA
+          gross-versus-traditional-rent comparisons suggest a thin spread before
+          commissions and costs, but no earnings figure is published.
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          Buenos Aires seasonality rated high by Airbtics, demand peaking in November and
+          weakest in January (Nov 2025-Oct 2026 basis).
+        source_url: https://airbtics.com/annual-airbnb-revenue-in-buenos-aires-argentina-es
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb and Booking.com; operators separately
+          source units from owners, with CABA registration and consorcio rules as the
+          binding constraints.
+        source_url: https://turismo.buenosaires.gob.ar/es/alquileres-temporarios
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay; the binding contract is the operator's lease. CABA
+          registration covers owners and those who administer, manage, intermediate or
+          offer temporario units under any title (city registration page).
+        source_url: https://buenosaires.gob.ar/tramites/inscripcion-en-el-registro-de-alquileres-temporarios-turisticos
+        label: unlabeled
+      churn:
+        text: >-
+          unknown: no operator or guest churn rate for Argentine rental arbitrage found;
+          units returning to traditional rental are not a churn rate.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          Airbnb generally initiates host payout 24 hours after the guest's scheduled
+          check-in, with monthly payouts on bookings of 28+ nights (Airbnb Payments Terms
+          for users outside the EEA/UK/Australia).
+        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
+        label: unlabeled
+      collection_risk:
+        text: >-
+          Platform refunds and holds sit with the operator while rent is due regardless of
+          occupancy; with CABA temporario gross only slightly above traditional rent in
+          the cited analysis, a weak season can erase the spread.
+        source_url: https://www.iprofesional.com/realestate/472743-por-que-se-pincho-el-negocio-de-los-alquileres-temporarios.amp
+        label: estimate
+  DE:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of German Airbnb-arbitrage operators found.
+        Broader-category proxy only: 68.3 million guest nights in German holiday homes
+        booked via Airbnb, Booking.com and Expedia in 2025 (via the cited
+        analysis, which lists Destatis among its sources), counting all holiday-home demand, not operators leasing units to
+        sublet.
+      source_url: https://webdesign-hotel.de/blog/860-ferienwohnungen-2027-die-wichtigsten-trends-und-chancen-f%C3%BCr-vermieter
+      label: unknown
+    incumbent_software: >-
+      Airbnb and Booking.com as booking platforms; Smoobu as a German channel
+      manager/PMS for Ferienwohnungen; PriceLabs and Guesty used by larger operators.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price; VAT may apply.
+      note: >-
+        Most hosts pay a 15.5% single service fee (Airbnb Help Centre, opened
+        2027-01-01); Germany moved hosts to the single fee in 2026. Null price because a
+        percentage has no schema currency.
+    - product: Smoobu
+      plan: Professional Flex
+      price: 29
+      price_high: null
+      currency: EUR
+      period: month
+      unit: 1 unit
+      source_url: https://www.smoobu.com/en/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 0.9% booking fee; billed in EUR; VAT calculated at checkout.
+      note: German vendor pricing page; each additional unit from EUR 9.60/month per FAQ.
+    - product: Smoobu
+      plan: Professional Prepaid
+      price: 28
+      price_high: null
+      currency: EUR
+      period: month
+      unit: 1 unit
+      source_url: https://www.smoobu.com/en/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: EUR 28/month shown with a 2-year term (-20% off EUR 35 list); annual billing -10% per FAQ.
+      note: Mid plan on the same vendor page.
+    - product: PriceLabs
+      plan: Dynamic Pricing (Europe)
+      price: 19.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing.
+      note: Vendor FAQ lists Europe in the USD 19.99 tier; published in USD, not EUR.
+    - product: Guesty
+      plan: Lite (1-3 listings, from)
+      price: 9
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://www.guesty.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus 1% per reservation; 14-day trial.
+      note: Vendor pricing page FAQ, published in USD.
+    pain_signals:
+    - text: >-
+        Germany's Federal Court of Justice ruled on 2026-01-28 (VIII ZR 228/23) that
+        profit-making subletting (in that case long-term sublets at more than double the
+        tenant's own rent) is not a legitimate interest under BGB section 553;
+        separately, established BGH case law gives no consent claim for day-wise tourist
+        letting and a general sublet permission does not cover it, so unauthorized
+        tourist subletting can justify termination. Law-firm summary, no direct operator
+        complaint recorded.
+      urls:
+      - https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/bgh-schiebt-airbnb-geschaeftsmodell-den-riegel-vor-keine-gewinnerzielung-durch-untervermietung.html
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: >-
+        The operator holding the lease buys the channel manager/PMS per unit; Smoobu
+        prices per Ferienwohnung for independent hosts and operators, so the buyer is the
+        operator, not the guest or landlord.
+      source_url: https://www.smoobu.com/en/pricing/
+      label: estimate
+    regulation:
+      level: heavy
+      note: >-
+        City and state rules decide, on top of a national landlord-consent barrier: BGB
+        section 540 bars giving use to third parties without landlord permission, a
+        general sublet permission does not automatically cover day-wise tourist letting
+        (BGH 2014), and profit-making subletting gives no consent claim (BGH 2026).
+        Berlin's Zweckentfremdungsverbot requires permits and a registration number shown
+        in offers, permits are for self-used main/secondary homes (secondary at most 90 days/year), so a non-resident arbitrage unit generally has no permit route; Munich's 2026
+        bylaw provides for online registration of each home before offering, with
+        registration breaches finable up to EUR 50,000.
+    recurring_revenue: partly
+    software_saturation: crowded
+    economics:
+      currency: EUR
+      typical_ticket:
+        text: >-
+          Average German Airbnb about EUR 140 per night, median roughly EUR 90-110; a
+          Berlin 2-bedroom about EUR 224 and Munich 2-bedroom about EUR 319 per night
+          (AirROI data via the cited guide, year to Oct 2026).
+        source_url: https://investropa.com/blogs/news/germany-airbnb
+        label: estimate
+      purchase_frequency:
+        text: >-
+          Average listing booked about 38% of available nights, grossing about EUR 1,100
+          per month (same guide basis); Berlin permits cover self-used homes only, so arbitrage units generally have no legal-night route there.
+        source_url: https://investropa.com/blogs/news/germany-airbnb
+        label: estimate
+      gross_margin:
+        text: >-
+          unknown: no defensible arbitrage gross-margin percentage found; published
+          owner running-cost models do not deduct an arbitrageur's lease rent, so no
+          gross margin is promoted.
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: >-
+          Furnishing only: a fully furnished holiday unit about EUR 5,000-20,000, with an
+          average 2-room unit around 65 sqm at EUR 10,000-15,000 (furnishing cost guide);
+          deposit (Kaution) and first rent are excluded, so total startup is not stated.
+        source_url: https://annabergner.com/ferienwohnung-einrichten-kosten/
+        label: estimate
+      working_capital:
+        text: >-
+          unknown: no German rent-reserve or working-capital figure for arbitrage
+          operators found.
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: >-
+          unknown: no arbitrage-specific owner earnings after lease rent found;
+          published net operating profit models are owner models with no arbitrage
+          rent deducted.
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          German Airbnb demand is seasonal: low season January, February and November,
+          high season May-September plus Christmas markets (cited guide).
+        source_url: https://investropa.com/blogs/news/germany-airbnb
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb and Booking.com; operators separately
+          need a landlord willing to consent to tourist subletting plus any city permit
+          and registration number before a unit can be listed.
+        source_url: https://www.berlin.de/sen/wohnen/rechtliches/zweckentfremdungsverbot
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay with no contract; the binding contract is the
+          operator's lease, and landlord consent to subletting is the gating term, with
+          no consent claim for day-wise tourist letting under established BGH case law.
+        source_url: https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/bgh-schiebt-airbnb-geschaeftsmodell-den-riegel-vor-keine-gewinnerzielung-durch-untervermietung.html
+        label: unlabeled
+      churn:
+        text: >-
+          unknown: no operator or guest churn rate for German rental arbitrage found.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          unknown: German host payout timing not sourced here; the EEA Payments Terms
+          were not opened and non-EEA terms do not apply to Germany.
+        source_url: null
+        label: unknown
+      collection_risk:
+        text: >-
+          Platform refunds and holds sit with the operator while rent is due regardless of
+          occupancy; permit refusal, day caps or landlord termination for unauthorized
+          subletting can remove the unit mid-lease.
+        source_url: https://www.berlin.de/sen/wohnen/rechtliches/zweckentfremdungsverbot
+        label: estimate
+  JP:
+    operators:
+      count: null
+      text: >-
+        unknown: no credible count of Japanese rental-arbitrage (転貸) operators found.
+        Broader-category proxy only: 44,555 currently notified minpaku dwellings as of
+        2026-11-16 (70,345 cumulative notifications, 25,790 abolished; MLIT), counting
+        all housing-accommodation notifications, not the subset leasing units to sublet.
+      source_url: https://www.mlit.go.jp/kankocho/minpaku/business/host/construction_situation.html
+      label: unknown
+    incumbent_software: >-
+      Airbnb and Booking.com as booking platforms; AirHost ONE HMS as a Japanese
+      site-controller/PMS for minpaku; Temairazu and Neppan site controllers;
+      PriceLabs for dynamic pricing.
+    incumbent_pricing:
+    - product: Airbnb
+      plan: Single host service fee
+      price: null
+      price_high: null
+      currency: null
+      period: per-job
+      unit: per booking
+      source_url: https://www.airbnb.ca/help/article/1857
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Percentage platform fee, not a monthly subscription price.
+      note: >-
+        Most hosts pay a 15.5% single service fee (Airbnb Help Centre, opened
+        2027-01-01), split-fee hosts pay about 3% generally, but hosts on site-controller connections moved to 15.5% host-paid from 2025-10-27 (MOSVA operator data), so the structure varies by account; null price because a percentage
+        has no schema currency.
+    - product: AirHost ONE HMS
+      plan: Lite
+      price: 2000
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per room (1-3 rooms charged as 3 rooms)
+      source_url: https://www.airhost.jp/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Price is the 10-room-or-fewer tier; lower per-room tiers at volume, 20+ rooms by consultation; setup from JPY 11,000 tax incl.; reverse-charge consumption tax.
+      note: Japanese vendor pricing page for site-controller plus PMS (hotel/minpaku).
+    - product: AirHost ONE HMS
+      plan: Pro
+      price: 2500
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per room (1-3 rooms charged as 3 rooms)
+      source_url: https://www.airhost.jp/pricing
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Price is the 10-room-or-fewer tier; lower per-room tiers at volume; setup from JPY 11,000 tax incl.; reverse-charge consumption tax.
+      note: Mid plan on the same vendor page; Premium JPY 3,000 per room also listed.
+    - product: PriceLabs
+      plan: Dynamic Pricing (rest of world)
+      price: 9.99
+      price_high: null
+      currency: USD
+      period: month
+      unit: per listing
+      source_url: https://hello.pricelabs.co/plans/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Plus taxes; sliding-scale discount from the second listing.
+      note: >-
+        Vendor FAQ rest-of-world USD 9.99 tier covers Japan; published in USD, not JPY.
+    - product: Temairazu mini
+      plan: Site controller (1-4 rooms)
+      price: 9600
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per property, 1-4 rooms
+      source_url: https://www.issoh.co.jp/column/details/16809/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Tax excluded; setup fee JPY 38,000; per-booking fee amount unpublished in the source.
+      note: Aggregator/comparison figure, not opened on the vendor pricing page; main Temairazu is quote-only.
+    - product: Neppan site controller ++
+      plan: Up to 5 rooms
+      price: 6600
+      price_high: null
+      currency: JPY
+      period: month
+      unit: per property, up to 5 rooms
+      source_url: https://www.issoh.co.jp/column/details/16809/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Tax included; setup fee JPY 55,000; no per-booking fee per source; JPY 10,780 for 6+ rooms.
+      note: Aggregator/comparison figure, not opened on the vendor pricing page.
+    pain_signals:
+    - text: >-
+        A lawyer column on a proposed Shinjuku ordinance revision (updated 2026-12-04)
+        argues it would generally ban minpaku year-round in residential zones (a narrow
+        owner-occupied exception may allow 120 days) and cap commercial zones at 120
+        days, applying to existing notified dwellings after two years, so
+        lawful operators who invested in leases, fit-out, fire equipment and management
+        contracts could be shut out regardless of complaints; lawyer advocacy, no direct
+        operator quote.
+      urls:
+      - https://matsumura-lawoffice.jp/column/detail/shinjuku-minpaku-jourei-kaisei/
+      flags:
+      - paraphrase
+      - no-operator-complaint
+    buyer:
+      role: owner-operator
+      text: >-
+        The minpaku operator holding the lease buys the site-controller/PMS per room;
+        AirHost prices per room for hotel and minpaku operators including multi-property
+        accounts, so the buyer is the operator business, not the guest or landlord.
+      source_url: https://www.airhost.jp/pricing
+      label: estimate
+    regulation:
+      level: heavy
+      note: >-
+        National framework: the Housing Accommodation Business Act (住宅宿泊事業法)
+        requires notification to the prefectural governor or equivalent authority, caps
+        hosting at 180 days/year, and imposes hygiene, safety, guest-ledger, neighbour
+        complaint and reporting duties; absent-host operation must delegate management to
+        a registered management business. Tenant and subtenant filers must document
+        landlord and sublandlord consent to sublet for housing-accommodation business.
+        Local ordinances can restrict areas and periods further (for example about 60
+        days/year in Kyoto residential zones); operating beyond 180 days generally needs
+        an Inns and Hotels Act licence (special-zone minpaku is a separate route).
+    recurring_revenue: partly
+    software_saturation: some
+    economics:
+      currency: JPY
+      typical_ticket:
+        text: >-
+          Average daily rate about JPY 22,474 in PriceLabs' Japan market report (up from
+          JPY 18,780).
+        source_url: https://hello.pricelabs.co/ja/japan-market-report/
+        label: estimate
+      purchase_frequency:
+        text: >-
+          Occupancy 55.8% across one operator's 11 measured rooms (Tokyo urban apartments
+          59.2%; MOSVA). The sample mixes ryokan-licence facilities and notified minpaku
+          dwellings, so it is not purely subject to the 180-day cap.
+        source_url: https://mosva.jp/autominpaku/contents/minpaku-mokaru-jissoku
+        label: estimate
+      gross_margin:
+        text: >-
+          unknown: no defensible gross-margin percentage for Japanese rental arbitrage
+          found; published simulations state profit before lease rent, which is not a
+          gross margin for an operator paying rent.
+        source_url: null
+        label: unknown
+      startup_capex:
+        text: >-
+          Minpaku initial investment guide JPY 500,000-1,550,000; a 1-room mansion total
+          JPY 500,000-1,850,000 including deposit/key money etc. JPY 200,000-500,000,
+          light renovation JPY 0-300,000 and furniture/appliances JPY 200,000-600,000
+          (2026 opening guide).
+        source_url: https://www.ryokan-news.com/articles/minpaku-hajimekata-kaigyo-7step-2026
+        label: estimate
+      working_capital:
+        text: >-
+          unknown: no defensible rent-reserve figure found; no reserve multiple is
+          published.
+        source_url: null
+        label: unknown
+      owner_earnings:
+        text: >-
+          unknown: no arbitrage-specific owner earnings after lease rent found;
+          published simulations explicitly exclude rent, so they are not promoted as
+          owner earnings.
+        source_url: null
+        label: unknown
+      sale_multiple:
+        text: >-
+          unknown: no defensible sale multiple for a lease-based arbitrage operation found.
+        source_url: null
+        label: unknown
+      seasonality:
+        level: strong
+        note: >-
+          Same operator's measured rooms: June 2026 about JPY 187,000 revenue per room,
+          July JPY 299,000, August JPY 514,000 (MOSVA), a summer rise on that sample.
+        source_url: https://mosva.jp/autominpaku/contents/minpaku-mokaru-jissoku
+    customer_acquisition:
+      discovery_channels:
+        text: >-
+          Guests find units mainly through Airbnb and other OTAs connected via a
+          site controller; operators separately need a lease whose landlord consents in
+          writing to subletting for housing-accommodation business.
+        source_url: https://www.airhost.jp/pricing
+        label: estimate
+      contract_length:
+        text: >-
+          Guest stays are per-stay under a 180-day annual hosting cap; the binding
+          contract is the operator's lease, with documented landlord/sublandlord consent
+          required at notification.
+        source_url: https://www.pref.gifu.lg.jp/uploaded/attachment/437702.pdf
+        label: unlabeled
+      churn:
+        text: >-
+          unknown: no operator churn rate found; MLIT cumulative abolitions are a
+          stock figure for all minpaku, not an arbitrage churn rate, and are not
+          converted into one.
+        source_url: null
+        label: unknown
+      payment_terms:
+        text: >-
+          Airbnb generally initiates host payout 24 hours after the guest's scheduled
+          check-in, with monthly payouts on bookings of 28+ nights (Airbnb Payments Terms
+          for users outside the EEA/UK/Australia).
+        source_url: https://assets.airbnb.com/help/Payments_Terms_of_Service_for_Users_Outside_of_the_EEA_UK_and_Australia_-_English_June_2024.pdf?disposition=inline
+        label: unlabeled
+      collection_risk:
+        text: >-
+          Platform refunds and holds sit with the operator while rent is due regardless of
+          occupancy, and the 180-day cap plus local ordinance tightening can strand a
+          lease whose fit-out was sized for more nights.
+        source_url: https://matsumura-lawoffice.jp/column/detail/shinjuku-minpaku-jourei-kaisei/
+        label: estimate
