@@ -493,6 +493,21 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "No standalone furniture-hoist (içamento de móveis) software was found in Brazil; hoisting is handled inside moving-company operations, where moving quotes list hoisting ropes/external lift as equipment and Brazilian moving systems such as Fragasoft MUDANÇAS manage the move's volume quote, inventory and checklist"
+    incumbent_pricing:
+    - product: Fragasoft MUDANÇAS
+      plan: MUDANÇAS (all modules)
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/mudancas
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; no free trial, demo with team.
+      note: Brazilian moving-company system; no standalone furniture-hoist software evidenced, hoisting handled
+        inside moving operations.
     pain_signals:
     - text: Brazilian moving-company guidance notes condominiums can legitimately require an insurance policy,
         a liability term and sometimes a structural report before façade furniture hoisting (içamento de

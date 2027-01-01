@@ -362,6 +362,52 @@ regions:
     incumbent_software: Brazilian restaurant systems evidenced include Anota AI (WhatsApp ordering/cardápio
       digital), Goomer (QR-code menu/delivery) and Consumer (PDV, fiscal invoice and menu); iFood is a major
       marketplace channel rather than back-office software.
+    incumbent_pricing:
+    - product: Anota AI
+      plan: Mensal by order volume / Anual
+      price: 99.99
+      price_high: 299.99
+      currency: BRL
+      period: month
+      unit: 'per restaurant (monthly: up to 150 / 151-250 / over 250 orders)'
+      source_url: https://anota.ai/blog/precos-e-planos/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual 12x R$99.99 unlimited orders; 7-day free trial; online-payment fees extra (Pix
+        0.99%, card 3.49-4.69%); no sales commission
+      note: 'Vendor pricing article opened and corroborated on vendor homepage pricing section: monthly R$99.99/R$199.99/R$299.99
+        by order band, annual 12x R$99.99. iFood marketplace channel excluded as non-back-office software.'
+    - product: Goomer
+      plan: Grátis / Básico / Automatizar / Integrar
+      price: 99.9
+      price_high: 299.9
+      currency: BRL
+      period: month
+      unit: per restaurant
+      source_url: https://goomer.com.br/blog/conheca-os-planos-da-goomer
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Free tier up to 30 orders/month then R$1.39/order; annual equivalents reported Básico
+        12x R$59.94, Automatizar 12x R$138.68, Integrar 12x R$224.92
+      note: 'Vendor blog article (values updated Feb 2026, not a pricing page) opened: Básico R$99.90/month
+        or 12x R$59.94 annual; blog wording for Automatizar (12x R$184.90 ''annual'') and Integrar (R$299.90
+        ''annual'') conflicts with Dec 2026 readings of vendor plans page showing those as monthly prices,
+        so range treated as unlabeled.'
+    - product: Consumer
+      plan: Essencial / Profissional / Alta Performance
+      price: 99.9
+      price_high: 359.9
+      currency: BRL
+      period: month
+      unit: per restaurant
+      source_url: https://ecta.com.br/ecta-vs-consumer.html
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Annual per-month equivalents R$59.90 / R$179.90 / R$269.90; free PDV version up to 200
+        orders/month
+      note: 'Competitor comparison citing vendor store (loja.consumer.com.br, read 19/12/2026): Essencial
+        R$99.90, Profissional R$249.90, Alta Performance R$359.90 monthly. Vendor store page itself not opened,
+        so unlabeled.'
     pain_signals:
     - text: In Abrasel's November 2026 survey of 2049 bars/restaurants, 88% of those planning to hire said
         finding staff was difficult or very difficult, while supplier and personnel costs were pressuring

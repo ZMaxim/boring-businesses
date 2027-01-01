@@ -281,6 +281,21 @@ regions:
     incumbent_software: 'Mapp Sistemas platform for motoboy delivery firms (empresas de motoboy): order
       dispatch, routing, proof of delivery and per-run courier payment; other Brazilian last-mile systems
       were also found in search'
+    incumbent_pricing:
+    - product: Mapp Sistemas
+      plan: Start / Premium (Black quote-only)
+      price: 319
+      price_high: 599
+      currency: BRL
+      period: month
+      unit: per company (from)
+      source_url: https://www.mappsistemas.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Start from R$319/month, Premium from R$599/month; Black (Premium clients only, in-person
+        training) price on consultation
+      note: 'Vendor homepage opened: Start ''A partir R$319,00 por mês'', Premium ''A partir R$599,00 por
+        mês'', Black ''Preço sob consulta''.'
     pain_signals:
     - text: Brazilian app couriers (entregadores de aplicativo) staged a 2025 national stoppage (breque)
         demanding the minimum per-delivery fee rise from R$6.50 to R$10; iFood raised it only to R$7.00

@@ -358,6 +358,35 @@ regions:
       PMOC checklists, preventive maintenance by equipment, service orders and QR-code equipment history)
       and Field Control (Brazilian, for assistências técnicas and climatização maintenance contracts), both
       evidenced in Portuguese for this segment.'
+    incumbent_pricing:
+    - product: Auvo
+      plan: Auvo Service (climatização/refrigeração, PMOC)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price depends on technicians/users and modules, proposal after demonstration
+      note: 'Same product as in handyman-services; PMOC checklists/preventive maintenance for climatização.
+        Vendor blog opened; no published figure. Generic field-service platform (adjacency noted): no niche-specific
+        Brazilian software evidenced for this niche.'
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor FAQ says price varies by number of technicians, no figure published
+      note: 'Same product as in handyman-services, here for assistências técnicas/climatização maintenance
+        contracts. Aggregator figures not used. Generic field-service platform (adjacency noted): no niche-specific
+        Brazilian software evidenced for this niche.'
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Auvo''s Brazilian refrigeration/climatização marketing pitches firms
         that must fill in PMOCs, schedule recurring preventive visits per equipment and prove service with

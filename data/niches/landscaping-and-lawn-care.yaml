@@ -351,6 +351,35 @@ regions:
     incumbent_software: No Brazil niche-specific landscaping software evidenced; generic Brazilian field-service
       tools Field Control and Auvo (rotas, ordens de serviço recorrentes, fotos antes/depois) are the evidenced
       incumbents for recurring-visit crews, labelled generic here.
+    incumbent_pricing:
+    - product: Field Control
+      plan: Basic (reported starting price)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per user
+      source_url: https://infraspeak.com/pt-br/comparar/alternativa-field-control
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Vendor price varies by number of technicians; demo/quote
+      note: 'Comparison page (Nov 2026) citing Capterra R$295/user/month, but notes conflict with Omie store
+        R$525/month for Basic with 4 licences. Vendor publishes no price; generic field-service software,
+        labelled generic in incumbent text. Harmonised in audit: vendor quote-only, aggregator figures conflict
+        (R$295/user/mo vs R$525/mo 4 licences), so no figure recorded.'
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor page opened: price depends on product (Auvo Service/OPS), users and modules; proposal
+        after demo, no figures published. Generic field-service software, labelled generic in incumbent text.'
     pain_signals:
     - text: 'Vendor-seeded paraphrase: a Brazilian financial-BPO vendor pitching jardinagem/paisagismo firms
         describes labour cost as the margin risk — seasonality makes right-sizing crews hard year-round,

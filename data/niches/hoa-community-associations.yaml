@@ -335,6 +335,72 @@ regions:
     incumbent_software: 'Crowded Brazil condominium platforms for administradoras/síndicos: Superlógica
       (gestão condominial, boletos, inadimplência), Group Software/uCondo and Condomob, plus resident apps
       such as Gruvi; generic accounting/banking tools are labelled generic.'
+    incumbent_pricing:
+    - product: Superlógica
+      plan: Gestão condominial (planos sob medida)
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://superlogica.com/condominios
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Custom/quote plans; 15-day free trial, no price published
+      note: Vendor condominium page opened. Financial-service/credit figures elsewhere are non-software and
+        excluded.
+    - product: Group Software (Condomínio21)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.groupsoftware.com.br/blog/software-para-gestao-de-condominios/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; personalized pricing by units/operation, no published figure found
+      note: YAML names 'Group Software/uCondo' together, but they are distinct products; recorded separately
+        so uCondo's published price is not attributed to Group Software.
+    - product: uCondo
+      plan: Plans from (starting price; optional add-ons)
+      price: 139
+      price_high: null
+      currency: BRL
+      period: month
+      unit: null
+      source_url: https://www.ucondo.com.br/blog/ucondo-e-confiavel-conheca-o-aplicativo-para-condominio-ucondo
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Starting price as published on vendor blog; optional resources/add-ons extra; unit (per
+        condominium/account) not stated on the page
+      note: Vendor blog opened states plans from R$139/month. Split from Group Software (see that entry).
+    - product: Condomob
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://condomob.net/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor FAQ says plan values are given by a specialist; free trial offered
+      note: 'Vendor homepage opened: ''Qual o preço dos sistemas Condomob?'' answered with talk to a specialist.
+        Pricing varies by customer type (administradora, síndico, controle de acesso) and scale.'
+    - product: Gruvi
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://play.google.com/store/apps/details?id=app.gruvi&hl=pt_BR
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No standalone published software price; resident app free to download, availability depends
+        on plan contracted via administradora/access-control module
+      note: Free app download is not recorded as the operator software price.
     pain_signals:
     - text: 'Censo Condominial reporting paraphrased: average taxa condominial rose to R$516 in H1 2025
         and inadimplência over 30 days reached 11.95%, while síndico pay averaged about one minimum wage,

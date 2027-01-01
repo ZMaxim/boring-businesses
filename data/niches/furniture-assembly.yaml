@@ -260,6 +260,48 @@ regions:
     incumbent_software: No Brazil niche-specific furniture-assembly software evidenced; demand runs through
       marketplaces such as GetNinjas and retailer service networks, with generic Brazilian field-service
       tools Field Control and Auvo for crew scheduling, labelled generic here.
+    incumbent_pricing:
+    - product: GetNinjas
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.getninjas.com.br/reformas-e-reparos/montador-de-moveis/sp/sao-paulo
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Marketplace; no management-software price.
+      note: Marketplace/demand channel for furniture assemblers, not furniture-assembly management software;
+        marketplace lead/service prices are non-software and not priced.
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian field-service tool (crew scheduling), not niche-specific. Vendor FAQ says price
+        varies by technician count and pushes a demo; aggregator figures conflict (R$295/user/month vs R$525/month
+        for 4 licences via Omie store), so no figure recorded.
+    - product: Auvo
+      plan: Auvo Service/OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Generic Brazilian external-team/field-service tool (crew scheduling), not niche-specific. Vendor
+        blog says price depends on users/technicians and modules, proposal after demo; hypothetical hourly
+        example on page is not Auvo pricing.
     pain_signals:
     - text: 'Paraphrase: a November 2026 Reclame AQUI complaint from Brasília says a furniture assembler
         (montador de móveis) subcontracted through retailer service networks (Zero Onze Montadora / MMS)

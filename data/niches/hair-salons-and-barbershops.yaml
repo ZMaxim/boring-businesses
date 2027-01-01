@@ -314,6 +314,49 @@ regions:
       stock, commissions, multi-unit management, integrated payments, Salão Parceiro split), alongside other
       salon systems such as SalonHero. Sources: https://negocios.trinks.com/negocios/barbearias/ ; https://negocios.trinks.com/solucoes/
       ; https://blog.organizabot.com/2026/12/avec-ou-trinks.html ; https://techload.com.br/os-5-melhores-sistemas-para-salao-de-beleza-em-2027/'
+    incumbent_pricing:
+    - product: Trinks
+      plan: 1 a 2 profissionais (anual to mensal); 3+ sob consulta
+      price: 76
+      price_high: 110
+      currency: BRL
+      period: month
+      unit: per salon/barbershop, 1-2 professionals
+      source_url: https://negocios.trinks.com/planos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: 'Published band only: R$76/month on annual plan and R$110/month on monthly plan for 1-2
+        professionals; 3-4, 5-10, 11-20 and 21+ professionals all ''sob consulta''. WhatsApp routines, NFS-e,
+        loyalty/subscription club and other add-ons extra.'
+      note: Range spans annual-to-monthly for the only published professional band; larger salons quote-only.
+    - product: Avec
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://negocios.avec.app/controle-financeiro-para-salao-de-beleza-avec
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor page opened with no price; December 2026 comparisons of Avec plan pages report all bands
+        'valor a consultar' by professional count/modules. An older secondary R$88.90 claim conflicts with
+        later checks and was not used.
+    - product: SalonHero
+      plan: Até 2 profissionais to 3+ profissionais
+      price: 79.9
+      price_high: 149.9
+      currency: BRL
+      period: month
+      unit: per salon, by professional band
+      source_url: https://techload.com.br/os-5-melhores-sistemas-para-salao-de-beleza-em-2027/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$79.90/month up to 2 professionals, R$149.90/month from 3 professionals, same features;
+        14-day free trial reported.
+      note: Only sponsored secondary Brazilian comparisons found; no Brazilian vendor pricing page located,
+        hence unlabeled. Vietnamese SalonHero prices not used.
     pain_signals:
     - text: Brazilian beauty-sector owners surveyed by Sebrae reported falling client frequency and difficulty
         attracting clients, alongside scarce qualified labour, working-capital strain, competition and weak

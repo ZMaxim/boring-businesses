@@ -330,6 +330,21 @@ regions:
       source_url: null
       label: unknown
     incumbent_software: "Fretebras TMS (sistema de gestão de transporte) for Brazilian carriers/agents: driver/vehicle records, CT-e/MDF-e issuance, insurance endorsement and driver payment"
+    incumbent_pricing:
+    - product: Fretebras TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fretebras-empresa.zendesk.com/hc/pt-br/articles/18785675256731-Funcionalidades-do-Fretebras-TMS
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found.
+      note: Vendor help page describes TMS plans/reports and unlimited CT-e/MDF-e but publishes no price;
+        subscription proposal only. Marketplace, insurance and payment fees are separate/non-software and
+        not priced.
     pain_signals:
     - text: Brazilian freight-platform guidance describes fake cargo agents (falso agenciador) charging
         upfront 'release' fees and triangulated intermediaries who pose as an honest driver to the carrier

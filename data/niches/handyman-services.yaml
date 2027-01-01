@@ -324,6 +324,48 @@ regions:
     incumbent_software: No Brazil niche-specific handyman software evidenced; demand and dispatch run through
       marketplaces such as GetNinjas, with generic Brazilian field-service tools Field Control and Auvo
       for multi-technician firms, labelled generic here.
+    incumbent_pricing:
+    - product: GetNinjas
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.getninjas.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Marketplace, not operator software; professionals buy in-app coins to unlock client contacts,
+        with no publicly listed coin-pack/contact price found
+      note: Demand/dispatch marketplace named in the BR incumbent text, not handyman management software.
+        Coin/lead costs are non-software transaction costs and are not recorded as a software price; no monthly
+        software fee was evidenced.
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor FAQ says price varies by number of technicians, with no figure published
+      note: Generic Brazilian field-service tool for multi-technician firms. Vendor page opened; aggregator
+        per-user figures were not used in place of the vendor's quote-only pricing.
+    - product: Auvo
+      plan: Auvo Service
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; price depends on technicians/users and modules (e.g. financeiro, PMOC, chamados),
+        proposal after demonstration
+      note: Generic Brazilian field-service system. Vendor blog opened; no published price figure.
     pain_signals:
     - text: 'Paraphrase: a December 2026 Reclame AQUI complaint by a GetNinjas professional says paid coins
         (moedas) used to unlock job contacts mostly buy silence — clients do not answer the first message

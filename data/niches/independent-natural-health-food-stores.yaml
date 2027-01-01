@@ -317,6 +317,58 @@ regions:
       retail ERP/PDV (labelled generic) is the underlying pattern, with expiry/lot and weighed-bulk features
       as the segment layer. Sources: https://wm10.com.br/erp-para-suplementos ; https://bmsolution.com.br/sistema-para-suplementos
       ; https://www.cplug.com.br/varejo/lojas-de-produtos-naturais ; https://qualites.com.br/segmentos/sistema-para-loja-de-suplementos/'
+    incumbent_pricing:
+    - product: WM10
+      plan: PDV 1 / PDV 2 / PDV 3 (Premium/Sob Medida custom)
+      price: 199
+      price_high: 647
+      currency: BRL
+      period: month
+      unit: per store/business
+      source_url: https://wm10.com.br/erp-para-suplementos
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$199/R$347/R$647 per month; implementation/migration free on annual contracts stated
+      note: Vendor supplements page opened with plan prices.
+    - product: BM Solution / Hiper
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://bmsolution.com.br/sistema-para-suplementos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor/reseller page says price depends on operation size and number of POS
+        points, conversation before any table
+      note: Segment page opened; no price table.
+    - product: CPlug
+      plan: Start / Gold / Platinum / Black (generic plans)
+      price: 149
+      price_high: 979
+      currency: BRL
+      period: month
+      unit: per store/business
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-distribuidora-de-bebidas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$149/R$499/R$699/R$979 displayed monthly but annual contracting; sales limits/overage
+        may apply
+      note: Comparison of generic CPlug plans, not the natural-products vendor page (https://www.cplug.com.br/varejo/lojas-de-produtos-naturais),
+        which was not opened for pricing.
+    - product: Qualites
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://qualites.com.br/segmentos/sistema-para-loja-de-suplementos/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no price/plan table on vendor segment page
+      note: Vendor supplement-store page opened.
     pain_signals:
     - text: 'Bulk stock (granel) breaks margin and trust when a new sack is poured over the old lot in the
         dispenser: the system shows kilos that are not there, staff cannot answer expiry or allergen cross-contact
