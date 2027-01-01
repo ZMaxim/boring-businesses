@@ -513,64 +513,79 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Mercado Libre asking prices checked 13 Dec 2026: new empty homologated trailer from ARS 4,800,000;
+          new 3.5 m trailer with full kitchen ARS 13,550,000; motorised trucks were priced in USD and excluded
+          here. Asking prices, not closing prices, and excluding pitch/permits/stock'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-food-truck-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck working-capital figure (source found no
+          published dated amounts for wrapping, tableware or merchandise) found in opened sources (ARS-dated
+          where a figure is required); no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'No food-truck ticket published; nearest dated item price in opened source: average hamburger
+          ARS 9,525 nationally / ARS 11,500 in CABA at 2 Jul 2026 (Fudo, 13,400 outlets) — an item price,
+          not a truck ticket'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-food-truck-argentina
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck per-customer purchase-frequency figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck gross-margin figure (opened source explicitly
+          found no current Argentine food-truck sales or margins) found in opened sources (ARS-dated where
+          a figure is required); no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck owner-earnings figure (opened source:
+          no published current data) found in opened sources (ARS-dated where a figure is required); no proxy
+          used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific food-truck sale multiple found in opened sources
+          (ARS-dated where a figure is required); no proxy used'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Pitch fees show seasonality: Rawson (Chubut) charged up to ARS 600,000/month, half in low season
+          (Oct 2026 report); event demand also varies. Directional, location-specific'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-food-truck-argentina
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Pitch-led discovery: public-space permits by municipal lottery in CABA, gastronomic fairs/events,
+          shopping-centre and transport-station pitches; CABA public-space permit is for motorised vehicles
+          only and at least 200 m from a food outlet (Dec 2026 guide)'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-food-truck-argentina
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck customer contract length (pitch/permit
+          terms are not customer contracts) found in opened sources (ARS-dated where a figure is required);
+          no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck churn figure found in opened sources (ARS-dated
+          where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck customer payment-terms evidence found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific food-truck collection-risk evidence; note event organisers
+          may retain a share of sales.'
+        source_url: null
   DE:
     operators:
       count: 2000

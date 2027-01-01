@@ -426,64 +426,68 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'CABA/GBA reference estimates, December 2026: ARS 38,000-75,000 to assemble a desk or nightstand,
+          ARS 55,000-110,000 for a TV rack or 4-6 drawer dresser, ARS 110,000-165,000 for a 2-3 door wardrobe
+          and ARS 165,000-240,000+ for a large wardrobe; hourly work ARS 28,000-48,000/hour with a two-hour
+          minimum. Source states these are reference estimates, not an official tariff.'
+        source_url: https://servidos.ar/blog/cuanto-cuesta-armar-muebles-melamina-buenos-aires
+      purchase_frequency:
+        label: verified
+        text: 'Per-job purchase tied to a furniture purchase/move: customers request assembly of specific
+          flat-pack items and choose an assembler''s quoted price, day and time (platform page current January
+          2027).'
+        source_url: https://armadofast.com/ar/faq
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Online marketplace/platform quoting: customers upload a furniture photo, verify by WhatsApp
+          and receive quotes from available local assemblers within minutes (platform page current January
+          2027).'
+        source_url: https://armadofast.com/ar/faq
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Single assembly job booked for a chosen day/time, with a 30-day service guarantee; no ongoing
+          contract (platform page current January 2027).
+        source_url: https://armadofast.com/ar/faq
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'No advance payment: in Argentina the platform states the customer pays the assembler in cash
+          on completion at the accepted quoted price (page current January 2027).'
+        source_url: https://armadofast.com/ar/faq
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

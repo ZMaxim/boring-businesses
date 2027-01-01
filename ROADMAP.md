@@ -7,10 +7,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Argentina and Germany economics + customer-acquisition backfills.**
-  Both regions shipped before our rule that a new region must include
+- **Germany economics + customer-acquisition backfill.**
+  Germany shipped before our rule that a new region must include
   per-niche economics (in local currency) and customer acquisition, so
-  those fields are still mostly unknown there.
+  those fields are still mostly unknown there. Argentina's backfill is
+  done: 481 of 1,428 economics/acquisition fields filled across 119
+  niches (266 verified, 54 estimate, 161 unlabeled), ARS figures dated
+  in text; churn, owner earnings and gross margin remain thin.
 
 ## Next
 

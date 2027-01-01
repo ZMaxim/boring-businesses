@@ -496,64 +496,62 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific typical ticket source was found for this niche'
+        source_url: null
+      purchase_frequency:
+        label: verified
+        text: A Mar del Plata wood-stove operator recommends inspection/maintenance at least once a year,
+          depending on use and manufacturer guidance (published 23 December 2026); no ARS price was published.
+        source_url: https://www.puntoquincho.com.ar/blog/posts/limpieza-y-mantenimiento-de-estufas-a-lea-en-mar-del-plata-por-qu-es-importante-realizarlo-todos-los-aos-9f27f3c0ad64
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: strong
+        note: Service is promoted for January-February/summer, before winter use, when stoves are idle and
+          booking margin is greater (published 23 December 2026).
+        source_url: https://www.puntoquincho.com.ar/blog/posts/limpieza-y-mantenimiento-de-estufas-a-lea-en-mar-del-plata-por-qu-es-importante-realizarlo-todos-los-aos-9f27f3c0ad64
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator promotes the service on its own blog/Instagram and takes bookings by WhatsApp or at
+          its Mar del Plata store (December 2026).
+        source_url: https://www.puntoquincho.com.ar/blog/posts/limpieza-y-mantenimiento-de-estufas-a-lea-en-mar-del-plata-por-qu-es-importante-realizarlo-todos-los-aos-9f27f3c0ad64
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 7387

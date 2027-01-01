@@ -484,64 +484,74 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Customs-broker (despachante) fee reference range for 2026 Argentina imports: 0.5%-2.5% of CIF
+          value with a per-declaration minimum for medium/large operations, percentage falling with volume;
+          no official tariff. Fixed per-declaration fees in the source are quoted in USD and are not converted
+          here.'
+        source_url: https://www.holacomex.com/post/que-es-un-despachante-de-aduana
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin figure found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality evidence found in Spanish or English
+          sources searched.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Online quote platforms: HolaComex states importers enter operation data once and receive quotes
+          from several qualified freight forwarders (page updated Dec 2026).'
+        source_url: https://www.holacomex.com/post/que-es-un-despachante-de-aduana
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Customs brokers may charge a monthly retainer (abono mensual, amount by agreement) for importers
+          with several operations per month, alongside per-declaration pricing (2026 reference summary).
+        source_url: https://www.holacomex.com/post/que-es-un-despachante-de-aduana
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn evidence found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
   DE:
     operators:
       count: 3000
