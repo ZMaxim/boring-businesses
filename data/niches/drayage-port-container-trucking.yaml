@@ -684,6 +684,47 @@ regions:
       interfaces); DispoHub (German TMS/disposition and invoicing for Speditionen); Logivo (transport management
       with a container-transport workflow for German logistics teams); TIMOCOM is a freight marketplace/platform,
       not back-office software
+    incumbent_pricing:
+    - product: SIRUM Logistics Suite TMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.sirum.de/preise/tms
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing page lists Basic/Professional/Premium packages but no numeric TMS prices; each
+        package is a monthly base fee plus a per-order transaction fee that falls with volume, agreed individually
+        (quote-only).
+    - product: DispoHub
+      plan: Starter to HubPro
+      price: 49
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Starter up to 5 vehicles, Team up to 20, HubPro up to 40)
+      billing_note: Net prices plus VAT (netto zuzüglich Mehrwertsteuer), as published.
+      source_url: https://www.dispo-hub.de/preise/
+      label: verified
+      checked: '2027-01-01'
+      note: Starter EUR 49/month, Team EUR 149/month, HubPro EUR 299/month on the vendor pricing page.
+    - product: Logivo
+      plan: Pay-per-use
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per chargeable job
+      source_url: https://logivo.ai/au/blog/truckula-ai-alternatives-5
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Figure from the vendor''s own comparison/blog page (no dedicated pricing page found), so unlabeled.
+        Additional usage charges: GBP 0.10 per invoiced job, GBP 0.30 per active driver day, GBP 0.10 per
+        optional walkaround check, AI features from GBP 0.05 per job/check after a free trial month. GBP as
+        published; not converted. Aggregator/comparison figure (0.3 GBP) not recorded: no Germany-facing vendor-published
+        price confirmed.'
     pain_signals:
     - text: German SME forwarders and hauliers complain about unfair EU competition and weak enforcement
         of cabotage/wage rules, lengthening customer payment terms that strain liquidity, fuel and toll

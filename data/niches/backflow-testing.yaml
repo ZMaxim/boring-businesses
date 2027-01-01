@@ -534,6 +534,62 @@ regions:
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
     incumbent_software: "Generic SHK/trades software (generic for this niche): Labelwin and MOSER for plumbing/heating firms with customer-service and maintenance modules, plus generic trades tools such as HERO and ToolTime; no evidenced German backflow-testing niche software was found."
+    incumbent_pricing:
+    - product: Labelwin
+      plan: Starter to Profi Plus (package incl. first workstation licence)
+      price: 1850
+      price_high: 4150
+      currency: EUR
+      period: one-time
+      unit: per package (Starter max 2 users; Profi/Profi Plus from 3 users)
+      billing_note: From-prices zzgl. MwSt.; each additional workstation licence from €495; modules, installation,
+        maintenance and training extra
+      source_url: https://www.label-software.de/preise-pakete/labelwin-buerosoftware
+      label: verified
+      checked: '2027-01-01'
+      note: Generic SHK/trades software, not backflow-testing-specific; no evidenced German backflow-testing
+        niche software.
+    - product: MOSER
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.moser.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: SHK software with customer-service/maintenance modules; no published price, demo/quote model.
+        Generic SHK/trades software, not backflow-testing-specific; no evidenced German backflow-testing niche
+        software.
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (1 standard licence included)
+      billing_note: zzgl. MwSt.; extra standard licence €69/user/month, app licence €22/user/month; 24-month
+        new-customer discounts shown separately
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic SHK/trades software, not backflow-testing-specific; no evidenced German backflow-testing
+        niche software.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1, Team up to 5, Max up to 10 employees)
+      billing_note: Regular prices after first year (first year €69/€145/€279 per month), annual payment,
+        12-month minimum term; monthly payment €89/€169/€329; new-customer promo excluded
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic SHK/trades software, not backflow-testing-specific; no evidenced German backflow-testing
+        niche software.
     pain_signals:
     - text: 'Paraphrase: the SHK trade association (ZVSHK) said firms face falling orders, high bureaucracy
         and policy uncertainty while about half still report unfilled vacancies, with the skilled-worker

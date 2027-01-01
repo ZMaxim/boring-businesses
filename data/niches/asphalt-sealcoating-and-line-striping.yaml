@@ -524,6 +524,50 @@ regions:
       source_url: https://genesis.destatis.de/datenbank/online/statistic/531*/table/53111-0002
       label: unknown
     incumbent_software: "Generic German trades/construction software (generic, not asphalt-specific): HERO, ToolTime and Craftnote are marketed to trades generally; no evidenced German sealcoating/line-striping niche software was found."
+    incumbent_pricing:
+    - product: HERO
+      plan: HERO Select to HERO OS Plus
+      price: 69
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (1 standard licence included)
+      billing_note: zzgl. MwSt.; extra standard licence €69/user/month, app licence €22/user/month; 24-month
+        new-customer discounts shown separately
+      source_url: https://support.hero-software.de/hc/s/article/HERO-Tarife-und-Funktionen
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades/construction software, not asphalt-sealcoating/line-striping-specific; no
+        evidenced German niche software for this trade.
+    - product: ToolTime
+      plan: Solo to Max
+      price: 79
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business (Solo 1, Team up to 5, Max up to 10 employees)
+      billing_note: Regular prices after first year (first year €69/€145/€279 per month), annual payment,
+        12-month minimum term; monthly payment €89/€169/€329; new-customer promo excluded
+      source_url: https://www.tooltime.app/preise
+      label: verified
+      checked: '2027-01-01'
+      note: Generic German trades/construction software, not asphalt-sealcoating/line-striping-specific; no
+        evidenced German niche software for this trade.
+    - product: Craftnote
+      plan: Baustelle to Büro Plus
+      price: 14.9
+      price_high: 69.9
+      currency: EUR
+      period: month
+      unit: per user
+      billing_note: Excl. VAT (zzgl. MwSt.), billed annually, 1-year term; at least one Büro package required;
+        time module €49.90/month extra
+      source_url: https://www.crew-active.de/en/compare/craftnote/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Generic German trades/construction software, not asphalt-sealcoating/line-striping-specific; no
+        evidenced German niche software for this trade. Prices from comparison citing vendor pricing page
+        (as of Oct 2026); vendor price table not extractable.
     pain_signals:
     - text: 'Adjacent-category evidence only (German road/infrastructure construction, Straßenbau, not sealcoating
         or line-striping specifically): in a 24 February 2025 release, the Bundesvereinigung Mittelständischer

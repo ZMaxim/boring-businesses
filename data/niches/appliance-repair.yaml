@@ -606,6 +606,19 @@ regions:
       source_url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Dienstleistungen/Publikationen/Downloads-Dienstleistungen-Struktur/reparatur-gueter-2090460197004.pdf?__blob=publicationFile&v=3
       label: verified
     incumbent_software: "Generic field-service and repair-workshop software marketed in Germany (generic, not appliance-specific incumbents): RepairCMS and similar service-management tools; manufacturer and retailer customer-service networks (Kundendienst) run their own systems."
+    incumbent_pricing:
+    - product: RepairCMS
+      plan: Starter to Enterprise
+      price: 29
+      price_high: 299
+      currency: EUR
+      period: month
+      unit: per business/location plan (Starter 1 user, Business 2, Team 3, Enterprise 3 per location)
+      billing_note: Annual billing, excl. VAT; monthly billing €32/€77/€110/from €329
+      source_url: https://repaircms.com/pricing/
+      label: verified
+      checked: '2027-01-01'
+      note: Generic field-service/repair-workshop software marketed in Germany, not appliance-specific.
     pain_signals:
     - text: 'Paraphrase: a representative of independent repair businesses told a Bundestag hearing that
         repairs often fail on spare-part cost and availability, and that many repair firms already face

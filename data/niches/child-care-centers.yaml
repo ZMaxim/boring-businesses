@@ -646,6 +646,68 @@ regions:
       label: verified
     incumbent_software: KigaRoo, Stay Informed, Famly, Kitalino and stepfolio (Kita administration, parent
       communication and observation documentation in Germany)
+    incumbent_pricing:
+    - product: KigaRoo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.kigaroo.de/service/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price figures found; vendor FAQ says monthly cost per current price list = base fee
+        (PROFESSIONAL incl. 20 children) plus per actively cared-for child, modules extra.
+    - product: Stay Informed
+      plan: Basis to Premium Plus (10-49 children)
+      price: 32
+      price_high: 35
+      currency: EUR
+      period: month
+      unit: per facility
+      billing_note: zzgl. MwSt.; one-time setup 59 EUR net reported
+      source_url: https://fragfitty.de/artikel/elternkommunikation-apps-kita-jugendtraining-abmeldung
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Comparison citing vendor sites (Dec 2026); Premium Plus example at 80 children 50 EUR/month net.
+        Vendor pricing page not opened with figures.
+    - product: Famly
+      plan: starting paid plan
+      price: 129
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per facility
+      source_url: https://www.capterra.com.de/software/155536/famly
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German aggregator start price; vendor's own opened page shows UK GBP pricing (Premium 159/Professional
+        209 GBP excl. VAT), not a DE EUR price, so DE figure kept unlabeled.
+    - product: Kitalino
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://kitalino.com/funktionen/kind-fokus/
+      label: unknown
+      checked: '2027-01-01'
+      note: No current published price found on vendor pages checked; only dated third-party per-child figures
+        (2021/2024) exist, not used.
+    - product: stepfolio
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://orientierungslust.de/wp-content/uploads/2021/09/kitaapps_ifp-expertise_2021.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Discontinued/migrated: stepfolio customers moved to Dokulino by 30.06.2020, developed into Kitalino;
+        no current price.'
     pain_signals:
     - flags:
       - paraphrase

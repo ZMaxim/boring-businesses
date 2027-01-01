@@ -581,6 +581,57 @@ regions:
     incumbent_software: German Heilmittel/physiotherapy practice software includes THEORG, Optica Viva,
       Thera Plus, buchnerFLOW and thevea, often paired with billing centres such as Optica, Noventi and
       opta data.
+    incumbent_pricing:
+    - product: THEORG
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://hackceleration.com/de/labs/vergleich/software-physiotherapeuten
+      label: unknown
+      checked: '2027-01-01'
+      note: No published prices; modular quote from SOVDWAER, service agreement/price-list service extra.
+        Billing centres (Optica/Noventi/opta data) are services, excluded.
+    - product: Optica Viva
+      plan: Praxisinhaber base licence
+      price: 38
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per practice-owner licence
+      billing_note: 'zzgl. MwSt.; additional roles: Verwalter 38, Therapeut 30, Therapeut Teilzeit 17 EUR/month
+        zzgl. MwSt.'
+      source_url: https://physiosoftware-vergleich.de/optica-viva/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Manufacturer interview on comparison portal, not vendor pricing page; monthly expandable/cancellable
+        per role.
+    - product: buchnerFLOW
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.buchner.de/leistungsbeschreibung-buchnerflow/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published price; individual offer via buchner. buchnerTI/TI reimbursement figures excluded
+        as gov-mandated TI charges, not software list price.
+    - product: thevea
+      plan: Starter to Plus
+      price: 39.9
+      price_high: 99.9
+      currency: EUR
+      period: month
+      unit: per practice (1 user included)
+      billing_note: netto zzgl. MwSt.; extra user 9.90 EUR/month net, data import 149 EUR one-time net
+      source_url: https://support.thevea.de/hc/de/articles/35061243976605-thevea-Tarife-und-Preise
+      label: verified
+      checked: '2027-01-01'
+      note: Starter 39.90, Basis 69.90, Plus 99.90 EUR/month net on vendor tariffs page.
     pain_signals:
     - text: German physiotherapy practices report a severe shortage of therapists (Fachkräftemangel) as
         their biggest challenge, with long patient waiting times, while prescription checking, documentation

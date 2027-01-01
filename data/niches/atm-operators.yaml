@@ -522,6 +522,51 @@ regions:
       source_url: https://www.bundesbank.de/resource/blob/935260/9074631b288e1d47cc30c9318f4c71bd/472B63F073F071307366337C94F8C870/bf2e0102-data.pdf
       label: unknown
     incumbent_software: "Diebold Nixdorf SMART Managed Services/Vynamic, KAL Kalignite (via EVO Payments in Europe incl. Germany), Auriga WWS Next Gen and Euronet Ren ATM Management serve ATM operators/IADs in Germany/Europe."
+    incumbent_pricing:
+    - product: Diebold Nixdorf SMART Managed Services/Vynamic
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.dieboldnixdorf.com/en-us/banking/portfolio/software/payments/
+      label: unknown
+      checked: '2027-01-01'
+      note: Enterprise ATM managed services/software; no published price, contact-sales/quote-only.
+    - product: KAL Kalignite
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.kal.com/en/atm-software/kalignite-platform
+      label: unknown
+      checked: '2027-01-01'
+      note: Quote-based by ATM count, deployment and support; no public price tiers.
+    - product: Auriga WWS Next Gen
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://presskit.aurigaspa.com/prodotti/wws/english/wws_atm_en_2023.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: No pricing page or published price found; enterprise quote-only.
+    - product: Euronet Ren ATM Management
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://staging.euronetsoftware.com/wp-content/uploads/2025/08/Ren-ATM-Mgmt-XFS-Solution-Brochure-040925.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Pricing on request/contact sales; no published price.
     pain_signals:
     - text: Bank-side, adjacent evidence only, not an independent-deployer complaint, and partly directed at
         independent operators. In its position paper dated July 2026 (Stand 07/2026), the Deutscher Sparkassen-

@@ -547,6 +547,34 @@ regions:
     incumbent_software: Würth Glasauskunft (glass selection, damage calculation, insurer billing and Pilkington
       ordering for Kfz businesses); LIQUI MOLY Autoglasinfo (planning, calculation and insurer billing for
       windscreen repair/replacement partners)
+    incumbent_pricing:
+    - product: Würth Glasauskunft
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.autoglas-forum.de/media/dateien/2019_03_06_Wuerth_Flyer%20Glasauskunft_neue_Features_autoglaser_de_smart-repair_de.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: Glass selection, damage calculation, insurer billing and Pilkington ordering; no published software
+        price found.
+    - product: LIQUI MOLY Autoglasinfo
+      plan: Partner access
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per partner business
+      billing_note: Free only for qualifying partners meeting purchase-volume condition; no standalone software
+        price
+      source_url: https://www.liqui-moly.com/de/at/partner/werkstattkonzepte/autoglaseinbau.html
+      label: unknown
+      checked: '2027-01-01'
+      note: 'Free only for LIQUI MOLY partners meeting a purchase-volume condition for Kleben & Dichten products,
+        with partner/MyLIQUIMOLY registration; vendor product page, not a pricing page. Audit: conditional
+        partner-free, not genuinely free software; recorded unknown.'
     pain_signals:
     - text: German auto-glass operators and concept providers complain that insurers increasingly steer
         glass claims to partner networks and cut workshop invoices, while camera/sensor calibration after

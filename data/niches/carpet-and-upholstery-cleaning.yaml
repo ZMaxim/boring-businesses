@@ -567,6 +567,74 @@ regions:
       label: unknown
     incumbent_software: 'German building-cleaning software (Gebäudereinigungs-Software, not carpet-specific):
       Mendato, PlanD, fortytools, CleanManager and Profacilo for objects, shifts, time recording and payroll.'
+    incumbent_pricing:
+    - product: Mendato
+      plan: Mini (up to 15 cleaners) to Pro Plus (51-100 cleaners)
+      price: 99
+      price_high: 499
+      currency: EUR
+      period: month
+      unit: per business, tiered by number of cleaners
+      billing_note: zzgl. MwSt.; Starter (16-30) €199, Pro (31-50) €299; no setup fee stated
+      source_url: https://www.mendato.com/preise
+      label: verified
+      checked: '2027-01-01'
+      note: German building-cleaning (Gebäudereinigung) software, not carpet/upholstery-specific.
+    - product: PlanD
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://pland.app/blog/pland-vs-mendato-2026-beide-softwarelosungen-im-vergleich
+      label: unknown
+      checked: '2027-01-01'
+      note: No public prices; individual offer after demo. German building-cleaning (Gebäudereinigung) software,
+        not carpet/upholstery-specific.
+    - product: fortytools
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.fortytools.com/branchen-software-fuer/hausmeisterdienst
+      label: unknown
+      checked: '2027-01-01'
+      note: No public price; individual calculation after demo. German building-cleaning (Gebäudereinigung)
+        software, not carpet/upholstery-specific.
+    - product: CleanManager
+      plan: Administrator (required role)
+      price: 40
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per administrator user
+      billing_note: 'Excl. VAT, billed quarterly; other roles: client with login €1.50, employee without login
+        €5, employee with login €9.50, supervisor €27 per user/month; modules extra (e.g. time app €67, invoice/wage
+        calculation €40 each, audits €53 per month)'
+      source_url: https://www.thegeeksclub.com/platforms/cleanmanager/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: German building-cleaning (Gebäudereinigung) software, not carpet/upholstery-specific. Aggregator-published
+        role prices; at least one administrator required, so administrator price recorded rather than misleading
+        €1.50 entry figure.
+    - product: Profacilo
+      plan: Admin Standard licence to Admin + time recording + QM (All In)
+      price: 349
+      price_high: 420
+      currency: EUR
+      period: month
+      unit: per admin licence
+      billing_note: Net prices (zzgl. MwSt.); Admin + time recording €398/month; one-time setup and further
+        licences/apps extra, individual offer
+      source_url: https://profacilo.de/software-fuer-gebaeudereinigung-lp/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'German building-cleaning (Gebäudereinigung) software, not carpet/upholstery-specific. Prices
+        published on vendor''s own product page. Audit: demoted verified->unlabeled, price on vendor product/homepage/docs
+        page, not dedicated pricing page.'
     pain_signals:
     - text: 'Paraphrase: building-cleaning employers (BIV) justified a restrained wage offer with falling
         orders, customers cutting services and rising social-security contributions, in a failed collective-bargaining

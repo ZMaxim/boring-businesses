@@ -563,6 +563,32 @@ regions:
       source_url: https://www.oeko.de/oekodoc/1601/2012-456-de.pdf
       label: estimate
     incumbent_software: "WeWash (Bosch/BSH, Munich) and Miele appWash are German cashless booking/payment/operator platforms for communal laundry rooms and laundromat-style operations in Germany."
+    incumbent_pricing:
+    - product: WeWash
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://we-wash.com/loesungen/
+      label: unknown
+      checked: '2027-01-01'
+      note: No published operator software price; model is per-cycle payment/revenue share plus hardware/full-service
+        (WeWash Box/Care), excluded as transaction/hardware fees. Wash prices set by operator. Vendor product
+        page publishes no price (checked 2027-01-01); quote-only.
+    - product: Miele appWash
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.miele.de/media/ex/ce/Professional/appwash_brochure_de.pdf
+      label: unknown
+      checked: '2027-01-01'
+      note: No published operator software price; appWash Pay/Relax are payment/full-service concepts with
+        connector hardware, excluded as transaction/hardware/service fees.
     pain_signals:
     - text: The head of the German Waschcenter operators' association described turnover as stable but the
         number of sites as slightly declining, in a market where almost every household owns a washing machine.

@@ -613,6 +613,22 @@ regions:
       label: unknown
     incumbent_software: Eversports Manager (platform) for dance and martial-arts studio booking/memberships
       in Germany; music schools use separate administration software
+    incumbent_pricing:
+    - product: Eversports Manager
+      plan: Light to Champion (by monthly bookings)
+      price: 49
+      price_high: 249
+      currency: EUR
+      period: month
+      unit: per studio
+      billing_note: ohne MwSt. (zzgl. MwSt.), annual billing; monthly billing 59-269 EUR; one-time setup 99
+        EUR; payment/marketplace fees excluded
+      source_url: https://www.convelly.com/de/blogs/compare/eversports-alternative
+      label: unlabeled
+      checked: '2027-01-01'
+      note: Comparison citing vendor pricing page read 2026-12-26 (Light 49/Starter 84/Accelerate 124/Professional
+        174/Champion 249); vendor page opened but plan figures not in extracted text, so not verified. Source
+        reports +4.9% DE/AT software fee from Jan 2027. Music-school admin software is separate/not named.
     pain_signals:
     - text: 'Music-school segment only (no dance or martial-arts evidence in this source): a 20 January 2026
         presentation for the Landkreis Oder-Spree music school ''Jutta Schlegel'' (Musikschule) on implementing

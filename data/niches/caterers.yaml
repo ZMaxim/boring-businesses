@@ -597,6 +597,70 @@ regions:
       label: unlabeled
     incumbent_software: Bp Event (Bankettprofi), Univents, CaterSmart, MouseClick and Ktering (German Catering/banqueting
       software for offers, kitchen and invoicing)
+    incumbent_pricing:
+    - product: Bp Event (Bankettprofi)
+      plan: Basis licence
+      price: 2100
+      price_high: null
+      currency: EUR
+      period: one-time
+      unit: per licence
+      billing_note: Price list valid from 2026-12-01, all prices zzgl. MwSt.; supplementary modules (mostly
+        €170-€1,140 per full licence), WebApps, interfaces and hotline/update service priced separately
+      source_url: https://bp-event-software.com/images/download/Preisliste.pdf
+      label: verified
+      checked: '2027-01-01'
+      note: German catering/banqueting software; base licence only, module costs not summed into range.
+    - product: Univents
+      plan: Quotes to Scale
+      price: 46
+      price_high: 879
+      currency: EUR
+      period: month
+      unit: per business/workspace (1-6 office accesses included by plan)
+      billing_note: Annual billing shown (€550-€10,548/year), net plus VAT; monthly billing €55/€299/€649/€1,199;
+        Enterprise on request; free plan excluded; add-on modules extra
+      source_url: https://univents.app/en/pricing
+      label: verified
+      checked: '2027-01-01'
+      note: Event/catering software for quotes, kitchen, staff and invoicing.
+    - product: CaterSmart
+      plan: Starting price
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per business
+      source_url: https://sourceforge.net/software/product/CaterSmart/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'German catering software (catersmart.de); free version/trial reported by aggregator. Aggregator/comparison
+        figure (140 USD) not recorded: no Germany-facing vendor-published price confirmed.'
+    - product: MouseClick
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://mouseclick-software.de
+      label: unknown
+      checked: '2027-01-01'
+      note: German catering software; no published price found.
+    - product: Ktering
+      plan: Starter to Multi-Standort
+      price: 149
+      price_high: 250
+      currency: EUR
+      period: month
+      unit: per business (Starter 1 user, Team 2, Multi-Standort up to 5)
+      billing_note: Net plus VAT; one-time onboarding EUR 400-600; 6-month minimum term; prices as of November
+        2026
+      source_url: https://www.ktering.de/catering-software-kosten/
+      label: verified
+      checked: '2027-01-01'
+      note: German catering software. Starter EUR 149, Team EUR 199, Multi-Standort from EUR 250/month on
+        vendor pricing page.
     pain_signals:
     - text: On 25 September 2025, DEHOGA reported its caterers' (Caterer im DEHOGA) member meeting demanding
         better framework conditions; chair Jörg Rutschke said hybrid working models are changing demand, client

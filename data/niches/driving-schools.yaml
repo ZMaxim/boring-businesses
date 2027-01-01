@@ -591,6 +591,72 @@ regions:
       administration, scheduling, invoicing, DATEV/SEPA); FAHRSCHULOFFICE 360° (administration with DATEV
       interface); Fahrschulcockpit (administration with integrated theory software); WINDRIVE (administration,
       theory trainer and app)
+    incumbent_pricing:
+    - product: FADATA Fahrschulverwaltung
+      plan: Standard-Version to Komfort-Version
+      price: 1409
+      price_high: 1599
+      currency: EUR
+      period: one-time
+      unit: per licence (Standard up to 5 instructors, Komfort up to 20)
+      billing_note: All prices plus applicable VAT (zuzüglich der gültigen Mehrwertsteuer), as published.
+      source_url: https://www.fadata.de/index.php/preisliste-deutschland
+      label: verified
+      checked: '2027-01-01'
+      note: One-time purchase licence from the vendor's German price list; extensions (e.g. FADATA Mobil Android
+        EUR 379, SEPA module) and updates/support cost extra.
+    - product: ClickClickDrive Fahrschulverwaltung
+      plan: Flat rate, unlimited students
+      price: 59
+      price_high: null
+      currency: EUR
+      period: month
+      unit: per driving school (unlimited student licences)
+      billing_note: Plus VAT (zzgl. MwSt.) as reported; EUR 549/year alternative.
+      source_url: https://beste-fuehrerschein-app.org/software/clickclickdrive/
+      label: unlabeled
+      checked: '2027-01-01'
+      note: No vendor pricing page with figures found (vendor partner pages require registration); price from
+        a comparison/review source, so unlabeled. Includes updates and data import as reported; not the learner
+        theory app.
+    - product: FAHRSCHULOFFICE 360°
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.degener.de/service-und-support/software-informationen/fahrschulverwaltung-fahrschuloffice-360/
+      label: unknown
+      checked: '2027-01-01'
+      note: DEGENER vendor product page publishes no price; comparison sources report the price is given only
+        on request (quote-only), with add-on modules extra.
+    - product: Fahrschulcockpit
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://fahrschulcockpit.de/
+      label: unknown
+      checked: '2027-01-01'
+      note: 'No fixed monetary price: vendor charges a licence fee of max. 1% of student payments made, summed
+        monthly (no subscription). Payments via LivePay incur a further 1% usage fee plus GoCardless fees
+        (1% + EUR 0.20, capped at EUR 1 per transaction). Percentage-of-revenue model recorded as unknown
+        rather than as a monetary price.'
+    - product: WINDRIVE
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.windrive.de/preise
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing page shows no numeric prices for the administration software (tailored offer);
+        the Theorietrainer is charged only for actually registered students with no base fee.
     pain_signals:
     - text: MOVING's analysis for the transport ministry reports an acute driving-instructor shortage in
         Germany, with thousands of Fahrlehrer missing, an ageing instructor workforce and rising personnel

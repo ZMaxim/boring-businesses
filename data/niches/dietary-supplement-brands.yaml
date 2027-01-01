@@ -540,6 +540,46 @@ regions:
       source_url: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_45_p002.html
       label: unknown
     incumbent_software: "beCPG (food-supplement formulation/labelling for EU markets), COSMO ERP Nutrition (German food-industry ERP with recipe/batch management) and Lemoniq.ai (supplement formulation/compliance software used by EU private-label manufacturers) serve supplement brands/manufacturers in Germany/EU."
+    incumbent_pricing:
+    - product: beCPG
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.becpg.net/plm-software/plm-platform/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor states prices on request, by users/environments; SaaS subscription or perpetual licence
+        plus services.
+    - product: COSMO ERP Nutrition (COSMO Nutrition2GO)
+      plan: Nutrition2GO subscription
+      price: 35
+      price_high: null
+      currency: USD
+      period: month
+      unit: per user
+      billing_note: 12-month contract commitment; requires Microsoft Dynamics 365 Business Central Premium;
+        implementation flat rate excluded
+      source_url: https://docs.cosmoconsult.com/hu-hu/digital-service/partnering/pm-nutrition2go-essential.html
+      label: unlabeled
+      checked: '2027-01-01'
+      note: 'Vendor partnering page publishes 35 USD/user/month (not EUR, recorded as published); Business
+        Central licence itself not included. Audit: demoted verified->unlabeled, price on vendor product/homepage/docs
+        page, not dedicated pricing page.'
+    - product: Lemoniq.ai
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.lemoniq.ai/
+      label: unknown
+      checked: '2027-01-01'
+      note: Vendor pricing section shows $0/month for Professional/Business/Enterprise (placeholder, no usable
+        published price); treated as quote/no published price.
     pain_signals:
     - text: The manufacturers' working group in the food industry association says its real problems are
         illegal online trade and impermissible or misleading advertising, including by influencers, rather
