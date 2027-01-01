@@ -313,6 +313,22 @@ regions:
       pitch/area reservations (reservas de áreas/vagas), per-person and vehicle/energy fees (taxas por pessoa,
       veículo e energia), monthly/seasonal contracts (mensalistas), FNRH guest registration (FNRH), Pix/card
       payment and NFS-e; generic hotel PMS/channel managers are labelled generic/adjacent.
+    incumbent_pricing:
+    - product: CampFlow
+      plan: Start / Essencial / Pro
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://campflow.com.br/?utm_source=gestaocamping&utm_medium=redirect&utm_campaign=poage
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; values not on site, free trial by arrangement
+      note: 'Vendor page opened: Start (1 user)/Essencial (2)/Pro (4), 1 unit, unlimited pitches/guests/reservations;
+        FAQ states values are not on the site — monthly fee and implementation agreed by size/moment, plan/modules/implementation
+        defined in proposal. Fiscal issuance extra per note. US/German Campflow prices are different products
+        and were not used.'
     pain_signals:
     - text: "In a MaCamp article published 5 October 2026, Brazilian campground owners were reported as saying daily rates that can exceed R$200 for a family with a motorhome/trailer reflect much higher costs of keeping a site running — bathrooms, hot showers, water/sewage and electrical networks, cleaning, security, pool maintenance, taxes, insurance and staff — including fixed costs while empty and sharp seasonality outside holidays, while campers increasingly expect water, power, sewage disposal, Wi-Fi and other amenities but resist paying more."
       urls:

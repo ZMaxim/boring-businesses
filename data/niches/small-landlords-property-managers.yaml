@@ -371,6 +371,22 @@ regions:
       imobiliária) for agencies (imobiliárias) covering lease contracts (contratos de locação), boleto billing,
       arrears (inadimplência), owner payouts (repasses), DIMOB reporting to Receita Federal and maintenance;
       condominium-management software (gestão condominial) and generic accounting are labelled adjacent/generic.
+    incumbent_pricing:
+    - product: Superlógica Imobi (ex-Arbo)
+      plan: ERP Econômico/Essencial/Enterprise/Enterprise PRO; CRM Basic to Enterprise
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: per agency
+      source_url: https://imobi.superlogica.com/superlogica-imobiliarias
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; 7-day free trial on ERP
+      note: 'Vendor page opened: lease-contract management, boletos, owner payouts, DIMOB, arrears; plans
+        via consultant (''Fale com um consultor e conheça nossos planos''), no figures. Dec 2026 Brazilian
+        comparisons likewise found no published price; a Capterra USD starting price for the condominium product
+        was not used.'
     pain_signals:
     - text: "In a TJMG report dated 1 October 2026, a Contagem (MG) landlord who hired a property manager and rent-guarantee insurer for a 30-month, R$5,000/month lease was left bearing losses after the tenant allegedly used a false identity, missed eight rents totalling R$44,000, left IPTU unpaid and damaged the house; the court upheld joint liability of the manager and insurer after she initially received no reimbursement."
       urls:

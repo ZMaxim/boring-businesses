@@ -291,6 +291,50 @@ regions:
     incumbent_software: Sementes (free WordPress/WooCommerce plugin by TICDeMoS/UFRJ for agroecological
       basket sales cycles), AgroMart (open-source CSA platform from UnB) and Open Food Brasil, evidenced
       for Brazilian family-farm/CSA direct sales.
+    incumbent_pricing:
+    - product: Sementes
+      plan: Free software (GPLv3 WordPress/WooCommerce plugin)
+      price: 0
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per store
+      source_url: https://wordpress.org/plugins/sementes-cas-gcrs
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No licence fee; WordPress/WooCommerce hosting bought separately
+      note: 'Plugin page opened: distributed under GPLv3, open source, developed by TICDeMoS/NIDES-UFRJ with
+        Cooperativa EITA for agroecological basket sales cycles. Recorded R$0; hosting/support are separate
+        costs, not software price.'
+    - product: AgroMart
+      plan: Open-source CSA platform (UnB)
+      price: 0
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per CSA/community
+      source_url: https://github.com/AgroMart
+      label: verified
+      checked: '2027-01-01'
+      billing_note: No licence fee; deployment/hosting costs separate
+      note: Project GitHub organisation describes AgroMart as open-source software for family-farm CSAs (UnB
+        hackathon origin). Recorded R$0 licence; a 2025 UnB thesis notes farmers bore cloud/IaaS hosting costs
+        in the traditional deployment, excluded as infrastructure, not software price.
+    - product: Open Food Brasil
+      plan: Open Food Network instance
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www2.ifrn.edu.br/ojs/index.php/HOLOS/article/download/12397/3537
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published producer software price found
+      note: Brazilian instance of the open-source Open Food Network used by family-farm networks; no published
+        software subscription/licence price found. A 15% administrative fee charged by one local network (Rede
+        Maos a Horta, 2022 paper) is a local network charge, not software pricing, and the unrelated openfood.com.br
+        restaurant-menu SaaS was excluded.
     pain_signals:
     - flags:
       - paraphrase

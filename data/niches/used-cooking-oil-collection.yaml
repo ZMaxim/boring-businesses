@@ -289,6 +289,75 @@ regions:
     incumbent_software: No Brazil used-cooking-oil-specific collection system was evidenced; waste-niche
       systems SISGR, Lottus and meuResíduo (collection routes, MTR/CDF via SINIR/state systems) and generic
       Field Control/Auvo field tools are the evidenced incumbents, labelled generic to this niche.
+    incumbent_pricing:
+    - product: SISGR
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sisgr.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor homepage opened: waste ERP (routes, MTR/CDF, SINIR), demo scheduling, no price/plan table.
+        Waste-niche system, generic to used-cooking-oil collection.'
+    - product: Lottus
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://lottussistemas.com.br/gestao-de-residuos
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: 'Vendor waste page opened: ERP for gerenciadores/transportadores/destinadores, free presentation
+        with consultants, no price. Generic to UCO.'
+    - product: meuResíduo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://meuresiduo.com/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found
+      note: Vendor site identified in searches (waste modules Gerador/Transportador/Receptor, MTR/CDF); no
+        plan prices published in Portuguese searches; aggregators describe module subscription/annual billing
+        without figures. Generic to UCO.
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by number of technicians
+      source_url: https://fieldcontrol.com.br/blog/duvidas-frequentes.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor price varies by number of technicians, demo/quote
+      note: Vendor publishes no price; aggregator figures conflict (Capterra-derived R$295/user/month vs Omie
+        store R$525/month Basic 4 licences +R$89/additional), so none recorded. Generic field-service software,
+        labelled generic in incumbent text (UCO collection routes).
+    - product: Auvo
+      plan: Auvo Service / Auvo OPS
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.auvo.com/blog/quanto-custa-software-de-ordem-de-servico
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; proposal after demo
+      note: 'Vendor page: price depends on product, technicians/users and modules; proposal after demo, no
+        figures published. Generic field-service software, labelled generic in incumbent text (UCO collection
+        routes).'
     pain_signals:
     - text: 'A 2019 study of São Paulo macrometropolis used-cooking-oil collectors/recyclers paraphrased:
         the studied companies interact little with each other, each forming an isolated cooperation network

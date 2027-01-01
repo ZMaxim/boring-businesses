@@ -317,6 +317,34 @@ regions:
     incumbent_software: Amparo Sistemas and Doseo, Brazilian ILPI/casa de repouso management systems covering
       resident records, medication schedules, caregiver rosters, family portal and monthly fees, positioned
       around ANVISA RDC 502/2021 records.
+    incumbent_pricing:
+    - product: Amparo Sistemas
+      plan: Essencial / Profissional / Enterprise
+      price: 80
+      price_high: 150
+      currency: BRL
+      period: month
+      unit: per unit (unlimited users; Essencial up to 15 residents, Profissional up to 40, Enterprise unlimited)
+      source_url: https://amparosistemas.com.br/blog/quanto-custa-sistema-para-ilpi-preco-por-unidade
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Essencial R$80, Profissional R$120, Enterprise R$150/month per unit; no setup fee; each
+        house/branch has its own subscription; 7-day free trial of Profissional, no card
+      note: 'Vendor page opened: published R$80/R$120/R$150 per month per unit, unlimited users, no adesão;
+        plan names/resident caps from vendor''s casa-de-repouso guide.'
+    - product: Doseo
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://doseo.com.br/financeiro-transparente-portal-familia-ilpi/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/demo only; no published price found
+      note: Vendor ILPI pages push free demonstration scheduling (family portal, eMAR, RDC 502); no plan prices
+        published in Portuguese searches.
     pain_signals:
     - text: 'Vendor-seeded paraphrase: Brazilian ILPI software marketing pitches homes that want to leave
         notebooks and spreadsheets (caderno e planilha) for resident, medication and roster records.'

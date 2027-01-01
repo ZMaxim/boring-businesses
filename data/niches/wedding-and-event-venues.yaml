@@ -344,6 +344,75 @@ regions:
       WhatsApp sales funnel, agenda, contracts, per-event finance); FestPRO, MeEventos and Gestão Festa
       — event/venue systems sold to buffets and party spaces in Brazil; Synapp — event-house system covering
       WhatsApp service, quotes, date agenda, contracts and per-event finance.'
+    incumbent_pricing:
+    - product: Oniplataforma
+      plan: Starter / Pro / Enterprise
+      price: 199
+      price_high: 799
+      currency: BRL
+      period: month
+      unit: per venue/business (Starter up to 3 users/1 unit; Pro/Enterprise unlimited users, multi-unit)
+      source_url: https://oniplataforma.com.br/sistema-para-espaco-de-eventos/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Starter R$199, Pro R$399, Enterprise R$799/month; electronic contract signature from Pro
+      note: Vendor event-space page opened with all three plan prices.
+    - product: FestPRO
+      plan: Básico / Profissional / Empresarial
+      price: 197
+      price_high: 497
+      currency: BRL
+      period: month
+      unit: per venue (Básico 1 space, 20 contracts/month)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-buffet-e-festas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Básico R$197, Profissional R$297, Empresarial R$497/month; 14-day trial per aggregator
+      note: Aggregator/comparison figure read 23/12/2026 from vendor page; no FestPRO vendor site located
+        in Portuguese searches (BuffetPro/FestivalPro are different products and were not priced), so not
+        verified.
+    - product: MeEventos
+      plan: Master / Enterprise / Experts
+      price: 209.9
+      price_high: 749.9
+      currency: BRL
+      period: month
+      unit: per business (2/6/14 users)
+      source_url: https://cajunoar.com.br/blog/quanto-custa-um-sistema-para-buffet-e-festas
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: Master R$209.90, Enterprise R$399.90, Experts R$749.90/month; nota fiscal R$0.99/note
+        (20/50 free on larger plans); implementation fee applies per vendor terms, value after trial login
+      note: Aggregator/comparison figure read 23/12/2026; vendor terms state plan values are shown after login,
+        so not verified from an open vendor page.
+    - product: Gestão Festa
+      plan: Plano único (annual plan)
+      price: 84
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per business, 2 users
+      source_url: https://gestaofesta.com/termos-de-uso/
+      label: unlabeled
+      checked: '2027-01-01'
+      billing_note: R$84/month on annual plan per vendor terms, no lock-in/cancellation fee; aggregator reports
+        R$99/month monthly billing (not on opened vendor page)
+      note: 'Vendor terms page opened: ''atualmente R$84/mês no plano anual'', single plan for buffets/casas
+        de festa/espaços.'
+    - product: Synapp
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.synapp.ia.br/site
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; unique proposal per venue after demo, monthly fee with no lock-in, guided
+        implementation
+      note: 'Vendor page opened: ''Cada casa recebe uma proposta única''; no figure published (structured
+        Price 0 BRL is not a price and was not recorded).'
     pain_signals:
     - text: 'Paraphrase (client-facing guide): in Brazil''s events market, promises made verbally or on
         WhatsApp about what is included, breakage (quebra), overtime and cancellation rarely prevent conflicts;

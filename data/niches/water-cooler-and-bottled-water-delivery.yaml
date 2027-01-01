@@ -286,6 +286,47 @@ regions:
       fiado/credit control, vasilhame/comodato control, fiscal emission for água mineral distributors, GDS
       also for gás revendas) and Fragasoft AGUAROTA (fixed routes, repurchase prediction, bottles-on-loan
       per client).'
+    incumbent_pricing:
+    - product: Sistema Eficiente
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://sistemaeficiente.com/distribuidoras-de-agua-mineral/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: No published price found
+      note: Vendor água-mineral distributor page opened (orders, fiado control); no price/plan table on page
+        or in searches.
+    - product: GDS / GDSystem
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://gdssolucoes.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote/contact only; no published price found
+      note: 'Vendor homepage opened: gás/água mineral distributor system, specialist contact/form, first training
+        included on contracting; no price published.'
+    - product: Fragasoft AGUAROTA
+      plan: All modules included
+      price: 120
+      price_high: null
+      currency: BRL
+      period: month
+      unit: per company
+      source_url: https://www.fragasoft.com.br/en/fabrica-40/aguarota
+      label: verified
+      checked: '2027-01-01'
+      billing_note: R$120/month per company, every module included, no per-user charge; first charge at signup,
+        cancel anytime with no fee; demo with team, no free trial
+      note: 'Vendor product page opened/search extract: costs R$120 per month per company (bottled-water distribution
+        routes, bottles on loan).'
     pain_signals:
     - text: 'Brazilian distributor guides paraphrased the operator pain as returnable garrafões being lost
         capital: each missing bottle is a loss, expired/damaged vasilhames (three-year life under ANM rules)

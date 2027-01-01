@@ -340,6 +340,35 @@ regions:
     incumbent_software: Brazil-evidenced vending tools include Nayax telemetry/payment for vending and coffee
       machines (telemetria para vending machines) and VendMaster route/collection software for machine operators
       (rotas, sangrias e comissões).
+    incumbent_pricing:
+    - product: Nayax (Nayax Brasil / VMpay)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.nayax.com.br/vm-em-foco/vmtecnologia-virou-nayax-2/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only in Brazil; commercial proposal via specialist; payment terminals/hardware and
+        processing fees excluded as non-software
+      note: Brazilian vendor pages are specialist/proposal-led with no BRL software price; US Nayax USD per-reader
+        plan ($9.99/month) is not Brazilian pricing and was not recorded.
+    - product: VendMaster
+      plan: By active-machine bands (vending)
+      price: 39
+      price_high: 479
+      currency: BRL
+      period: month
+      unit: per operator (band by active machines; pay only for heaviest front)
+      source_url: https://vendmaster.com.br/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: From R$39/month, 30 days free, no card, cancel anytime; exact value via vendor calculator;
+        structured data range R$39-479
+      note: 'Vendor homepage opened: FAQ ''A partir de R$ 39 por mês'', vending priced by active-machine bands,
+        price range 39.00-479.00 BRL in page data. No telemetry/hardware required.'
     pain_signals:
     - text: A Brazilian vending-telemetry vendor says operators lack real-time visibility of stock and machine
         status, causing lost sales, waste and unplanned restocking/maintenance visits.

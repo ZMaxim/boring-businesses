@@ -386,6 +386,47 @@ regions:
       owners in one warehouse, BytePlan WMS for multi-deposit/multi-client operations (vários depósitos
       e clientes) with NF-e XML receiving, and Wemov WMS integrating Brazilian ERPs; large ERP/WMS suites
       (TOTVS, Senior, SAP) are labelled generic/enterprise.
+    incumbent_pricing:
+    - product: BrainWMS (EW Informática)
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://www.ewinfo.com.br/en/sistemas/brainwms.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; proposal after demo
+      note: 'Vendor page: pricing depends on warehouses, users and integrations; demo first, then proposal.
+        No figure published.'
+    - product: BytePlan WMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://byteplan.com.br/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; no published price found
+      note: Brazilian multi-deposit/multi-client WMS in incumbent text; vendor is a logistics-tech consultancy
+        selling platform/consulting, Portuguese searches found no WMS price table (aggregator profile only).
+    - product: Wemov WMS
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: null
+      source_url: https://wemov.com.br/faq/
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; SaaS monthly fee by operation size
+      note: 'Vendor FAQ: cost varies by operation size, users, integrations and complexity; SaaS monthly fee
+        proportional to operation, exact value via specialist. Implementation typically 60–90 days. No figure
+        published.'
     pain_signals:
     - text: ABOL reported in December 2026 that 62% of surveyed logistics operators (operadores logísticos)
         had difficulty passing operating-cost increases through to final prices (repasse dos custos operacionais

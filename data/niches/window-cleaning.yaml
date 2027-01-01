@@ -299,6 +299,36 @@ regions:
       generic): Field Control has a professional-cleaning (limpeza geral) segment page with service orders,
       checklists, photos and geolocation, but no window-cleaning vertical was evidenced. Sources: https://controledeservicos.com/sample-page/
       ; https://fieldcontrol.com.br/segmentos/limpeza-geral.html'
+    incumbent_pricing:
+    - product: Controle de Serviços
+      plan: Essencial / Pessoal / Equipe / Empresarial
+      price: 49.9
+      price_high: 229.9
+      currency: BRL
+      period: month
+      unit: per business (1/1/5/10 prestadores)
+      source_url: https://controledeservicos.com/sample-page/
+      label: verified
+      checked: '2027-01-01'
+      billing_note: Essencial R$49.90, Pessoal R$89.90, Equipe R$159.90, Empresarial R$229.90/month, launch
+        promotional pricing, recurring card billing; 7-day free trial on page (14 days in app listing)
+      note: 'Vendor page opened (source in incumbent text): explicitly targets limpadores de vidros, full
+        plan table published.'
+    - product: Field Control
+      plan: null
+      price: null
+      price_high: null
+      currency: null
+      period: unknown
+      unit: priced by number of technicians
+      source_url: https://fieldcontrol.com.br/segmentos/limpeza-geral.html
+      label: unknown
+      checked: '2027-01-01'
+      billing_note: Quote only; vendor price varies by number of technicians, demo/quote
+      note: Vendor publishes no price; aggregator figures conflict (Capterra-derived R$295/user/month vs Omie
+        store R$525/month Basic 4 licences +R$89/additional), so none recorded. Generic field-service software,
+        labelled generic in incumbent text (window-cleaning crews; professional-cleaning segment, no window
+        vertical).
     pain_signals:
     - text: Access details that live only in crew leaders' heads — ladder versus platform or rope access
         (balancim/cadeirinha), gate codes, permitted hours and rain rules — make routes send the wrong crew
