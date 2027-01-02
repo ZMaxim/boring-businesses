@@ -602,64 +602,77 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Water treatment &
+          whole-home filtration dealers in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'German dealer''s November 2026 example for a 4-person single-family home: softener with connection
+          set 901.55 EUR plus regenerating salt 88.90 EUR (990.45 EUR self-install purchase), installation
+          by its technicians flat 640 EUR incl. commissioning/training/travel within Germany; optional annual
+          maintenance is offered at a fixed price incl. travel, price on the product page (not stated here).'
+        source_url: https://www.alfiltra.com/water-softening-systems/ongoing-costs-of-a-water-softener-example-calculation
+      purchase_frequency:
+        label: verified
+        text: Dealer recommends professional servicing once a year (larger duplex systems every six months)
+          and states annual maintenance costs 219 EUR including travel; running costs in its example are about
+          113-160 EUR/year.
+        source_url: https://www.alfiltra.com/water-softening-systems/ongoing-costs-of-a-water-softener-example-calculation
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Water treatment & whole-home
+          filtration dealers in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Dealer sells via its online shop/size calculator and assesses installation from customer photos
+          sent by email or WhatsApp, with installers on fixed routes throughout Germany.
+        source_url: https://www.alfiltra.com/water-softening-systems/ongoing-costs-of-a-water-softener-example-calculation
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Dealer states a maintenance contract extends warranty by one year with each annual service up
+          to 7 years; no fixed contract term is stated on the page.
+        source_url: https://www.alfiltra.com/water-softening-systems/ongoing-costs-of-a-water-softener-example-calculation
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for Water treatment & whole-home
+          filtration dealers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Water treatment &
+          whole-home filtration dealers in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
   JP:
     operators:
       count: null
