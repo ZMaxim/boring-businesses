@@ -723,64 +723,78 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Small side-business event rental can start with €2,500-€4,000, a dry garage and a trailer (example
+          starter kit €2,530: 10 beer-table sets, 3x6m party tent, standing tables, LED lights, popcorn/candyfloss
+          machines); a business with marquees, crockery and own van is put at €30,000 and more (demipo guide,
+          prices Dec 2026)'
+        source_url: https://demipo.de/eventverleih-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German working-capital reserve figure found for party/event rental'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Rental ticket by event size (miet24 guide): about €800 for a small garden party to €8,000 for
+          a larger wedding; tents/pavilions €180-€1,800 per weekend by size, chairs €1.50-€3 each, lighting
+          €100-€500 for a basic set-up'
+        source_url: https://miet24.de/blog/partyverleih
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no German per-customer rental frequency found; private events are episodic and no
+          sourced repeat cadence was found'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no German gross-margin series found for party/event rental'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Worked example only for a side-business rental (demipo): surplus before tax €320 in year 1
+          (22 rental weekends at €150 plus deliveries, after €2,530 starter kit) rising to €3,360 in year
+          2 (28 weekends); example calculation, not observed owner earnings'
+        source_url: https://demipo.de/eventverleih-gruenden/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no German sale multiple found for party/event rental businesses'
         source_url: null
+      seasonality:
+        level: strong
+        note: Main season May to September; wedding Saturdays are often booked out six to nine months ahead,
+          especially in June and July, with booking lead times of 3-9 months by season (miet24 guide)
+        source_url: https://miet24.de/blog/partyverleih
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Online rental marketplaces and local search: miet24 positions itself as the German marketplace
+          aggregating specialised rental firms by region, alongside operators'' own web shops/catalogues with
+          published prices (miet24 guide)'
+        source_url: https://miet24.de/blog/partyverleih
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Per-event rental contract: at Klein Eventservice (Düren) a binding reservation requires written
+          acceptance, written confirmation and receipt of the agreed deposit; rental period/return are fixed
+          per event (operator AGB, 5 Jun 2026)'
+        source_url: https://klein-eventservice.de/agb/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German customer churn/retention rate found; repeat private bookings are not reported
+          as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Klein Eventservice AGB: deposit of 50% of the order sum may be required, balance due before
+          start of service/delivery/handover unless otherwise agreed, full prepayment possible for short-notice
+          bookings, plus a deposit (Kaution) of at least €20 scaled to equipment value, refunded within 5
+          working days after proper return'
+        source_url: https://klein-eventservice.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Collection is protected upfront in the same AGB: if deposit, balance or Kaution is not paid
+          on time/in full, the operator may withhold the service as far as legally permitted; damage/late
+          return is covered first from the Kaution'
+        source_url: https://klein-eventservice.de/agb/
   JP:
     operators:
       count: null

@@ -598,64 +598,70 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup-capex figure for mobile oil-change services
+          found'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for mobile oil-change services
+          found'
+        source_url: null
+      typical_ticket:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific typical-ticket figure for mobile (at-home) oil changes;
+          German prices found are for partner workshops, not mobile service found'
+        source_url: null
+      purchase_frequency:
+        label: verified
+        text: Oil change due every 15,000-40,000 km, roughly every one to two years depending on driving style
+          and model (HUK Autoservice).
+        source_url: https://www.huk-autoservice.de/service/oelwechsel
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for mobile oil-change services
+          found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for mobile oil-change services
+          found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for mobile oil-change services
+          found'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality figure for mobile oil changes found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery-channel evidence for mobile oil-change services
+          in Germany found'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for mobile oil-change customers
+          found'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for mobile oil-change customers found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment-terms figure for mobile oil-change services
+          found'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/default figure for mobile oil-change
+          services found'
+        source_url: null
   JP:
     operators:
       count: null

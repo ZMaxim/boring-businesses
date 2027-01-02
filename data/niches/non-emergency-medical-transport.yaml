@@ -612,64 +612,79 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: DRK Hochtaunus bought six new fully equipped Krankentransportwagen (KTW) at around 150,000 EUR
+          each, upgraded with additional equipment to Notfall-KTW (N-KTW).
+        source_url: https://www.drk-hochtaunus.de/ueber-uns/presse-service/meldung/neue-notfall-krankentransporter-fuer-die-etwas-leichteren-faelle.html
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific source was found for this niche.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: Qualified Krankentransport (KTW) reimbursement is usually a call-out flat rate of about €100
+          to over €300 depending on region, state law and insurer contract, plus distance elements (selbststaendig.de
+          guide); no nationwide tariff exists
+        source_url: https://www.selbststaendig.de/geschaeftsideen/krankentransport
+      purchase_frequency:
+        label: unlabeled
+        text: 'Recurring series work is the core cadence: dialysis patients typically travel 3 times per week,
+          i.e. 6 one-way trips (outbound and return count separately), under a series prescription approved
+          by the insurer (Fahrvia guide on the Krankentransport-Richtlinie)'
+        source_url: https://www.fahrvia.com/blog/serienverordnung-krankenfahrten
+      gross_margin:
+        label: unknown
+        text: 'unknown: no German gross-margin series found for Krankentransport/Krankenfahrten operators'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Single sale listing only, not a typical value: a Thuringian taxi/medical-transport business
+          (dialysis and radiotherapy transport) listed on DUB with €675,000 revenue and €200,000 earnings;
+          the listing does not define earnings as owner earnings/SDE'
+        source_url: https://www.dub.de/en/listing/established-provider-of-passenger-and-medical-transportation-services/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Sector multiple, not NEMT-specific: DUB KMU-Multiples Q3/2026 for transport, logistics & freight
+          forwarding are 3.7x-5.0x EBITDA for revenue under €5m (4.5x-5.7x at €5m-€50m), per M&A adviser panel
+          summarised by Posteritas'
+        source_url: https://posteritas.co/en/insights/ebitda-multiples/
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no German source found quantifying seasonal variation in prescribed patient transport;
+          dialysis/series demand is described as year-round but that is not a seasonality measure'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Demand is prescription- and contract-led, not walk-in: a doctor''s Muster 4 prescription decides
+          KTW vs taxi/hire car, and billing statutory insurers needs a contract under §133 SGB V, often via
+          a trade association framework contract (e.g. BVTM) rather than individual marketing (selbststaendig.de
+          guide)'
+        source_url: https://www.selbststaendig.de/geschaeftsideen/krankentransport
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific source was found for this niche.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German operator churn/retention rate found; patient series end with treatment,
+          which is not reported as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Insurers pay after complete electronic billing (§302 SGB V): examples cited are 30 calendar
+          days after complete documents (AOK Hessen agreement from 1 Jan 2026) and four weeks for substitute
+          funds (Ersatzkassen); terms are set in each insurer contract, with patient co-payment deducted (Fahrvia
+          guide)'
+        source_url: https://www.fahrvia.com/blog/krankenfahrten-abrechnen
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Collection risk is mainly insurer deductions/rejections for incomplete prescriptions, missing
+          prior approval or wrong transport category, plus collecting the patient co-payment; paper billing
+          for reasons within the operator's control can draw an invoice reduction of up to 5% under §303(3)
+          SGB V (Vermo billing guide)
+        source_url: https://vermo.io/en/blog/krankenfahrten-abrechnen-krankenkasse/
   JP:
     operators:
       count: 11021

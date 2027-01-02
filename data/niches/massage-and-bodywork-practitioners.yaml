@@ -687,64 +687,79 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German massage-school start-up guide for mobile wellness massage totals initial equipment
+          at about 210-370 EUR (folding table 100-200 EUR, oils, towels, linens, speaker, face cushion), plus
+          trade registration of about 20-60 EUR and professional liability insurance of about 80-150 EUR/year;
+          premises rent and training are excluded.
+        source_url: https://massageschule-baumann.de/downloads/pdf/Nach-dem-Kurs-direkt-loslegen.pdf
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Massage & bodywork
+          practitioners in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'German wellness-massage guide prices: 60 minutes at 60-70 EUR for beginners and 75-100 EUR
+          for experienced practitioners, 30 minutes 35-55 EUR, 90 minutes 85-140 EUR, with home-visit surcharges
+          of 10-25 EUR.'
+        source_url: https://massageschule-baumann.de/downloads/pdf/Nach-dem-Kurs-direkt-loslegen.pdf
+      purchase_frequency:
+        label: unlabeled
+        text: 'Repeat purchase is packaged: the same guide suggests 5-session cards (e.g. 5x60 min for 280
+          EUR instead of 325 EUR) to bind clients and stabilise income, and example price lists include a
+          monthly membership with one 60-minute treatment per month.'
+        source_url: https://massageschule-baumann.de/downloads/pdf/Nach-dem-Kurs-direkt-loslegen.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Massage & bodywork practitioners
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Massage & bodywork
+          practitioners in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Massage & bodywork practitioners
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Gift-voucher sales create seasonal peaks: December/Christmas is one gift season, alongside
+          Valentine''s Day, Mother''s Day, birthdays and anniversaries, per German spa-marketing guidance;
+          treatment demand itself is year-round.'
+        source_url: https://rewardly.me/de/blog/spa-marketing-ideen
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: German guidance emphasises a Google profile with treatment list/prices and reviews, gift cards
+          (including via local partners such as hotels, hairdressers and bridal shops), loyalty cards and
+          referrals to convert voucher guests into regulars.
+        source_url: https://rewardly.me/de/blog/spa-marketing-ideen
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'No standard term found; sales are typically single treatments, multi-session cards or a monthly
+          membership (example: one 60-minute treatment per month), rather than long contracts.'
+        source_url: https://settime.io/de/blog/massage-preise-kalkulieren
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Massage & bodywork practitioners
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Multi-session cards and gift vouchers are paid up front (e.g. a 5-session card priced as a bundle),
+          and memberships are charged monthly in example German price lists; single treatments are paid per
+          appointment.
+        source_url: https://massageschule-baumann.de/downloads/pdf/Nach-dem-Kurs-direkt-loslegen.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Massage & bodywork
+          practitioners in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 17531

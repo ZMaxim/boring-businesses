@@ -620,64 +620,66 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Example German moving-company business plan (Dortmund, 7.5t truck plus van): capital requirement
+          EUR 71,000, of which EUR 56,000 KfW StartGeld (anonymised example plan, Oct 2026).'
+        source_url: https://neu-unternehmensberatung.de/downloads/businessplan-beispiele/beispiel-businessplan-umzugsunternehmen.pdf
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for moving companies found'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Local move up to ~50 km: 2-room flat EUR 650-1,150 and 3-room flat EUR 950-1,700 as rough orientation
+          prices in Germany (Dec 2026 guide).'
+        source_url: https://www.now-umzugs-rechner.de/ratgeber/umzugsunternehmen-kosten/
+      purchase_frequency:
+        label: verified
+        text: More than 8 million people move in Germany each year, around 10% of the population (Deutsche
+          Post Adress analysis).
+        source_url: https://group.dhl.com/de/presse/pressemitteilungen/2024/deutsche-post-adress-analysiert-umzuege.html
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for German moving companies found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for German moving companies found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'unknown: no defensible Germany-specific sale multiple figure was found'
+        source_url: https://exit-monitor.com/en/selling-a-company/logistics-company
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: August is the strongest moving month with 20.16% of moves; January the weakest at 3.26% (2020
+          German moving study).
+        source_url: https://cache.pressmailing.net/content/7d8fe512-23e1-496c-98d1-2f667e5576cd/Studie_Umzug_2020_Homeweek%20(1).pdf
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Direct enquiry by phone/WhatsApp and online quote/booking forms with photo-based assessment
+          (operator example).
+        source_url: https://www.umzugsunion.de/blog/moebellift-mieten-kosten/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Single-move contract at hourly rate or fixed price; no ongoing term in the pricing guide.
+        source_url: https://www.now-umzugs-rechner.de/ratgeber/umzugsunternehmen-kosten/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for moving-company customers found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Operator terms example: 50% of the agreed amount due at start of work on moving day, remainder
+          after completion; cash or transfer up to EUR 3,000 (Umzugsunion AGB).'
+        source_url: https://www.umzugsunion.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Half the price is collected at start of work in the operator terms example; no default rate
+          stated.
+        source_url: https://www.umzugsunion.de/agb/
   JP:
     operators:
       count: null

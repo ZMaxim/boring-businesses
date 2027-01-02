@@ -672,64 +672,67 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Used van for a mobile detailing set-up EUR 10,000-30,000 (selbststaendig.de guide values as
+          reported; equipment, tank/power fit-out extra).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Reserve of at least six months of running costs recommended for mobile detailers in Germany
+          (as reported).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
+      typical_ticket:
+        label: verified
+        text: 'Mobile operator example (Bisingen area): complete inside+outside Basic from EUR 129, Comfort
+          from EUR 219, Premium from EUR 339; interior Basic from EUR 79.'
+        source_url: https://dcmobilecare.de/
+      purchase_frequency:
+        label: unlabeled
+        text: Satisfied interior-cleaning customers return quarterly; families, dog owners and long-distance
+          commuters book interior cleans regularly (German guide).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for mobile car detailing found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for mobile car detailing found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for mobile car detailing found'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Mobile work depends on weather and many places restrict wet washing outdoors, making outdoor
+          mobile detailing weather-seasonal (German guide).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Google Business Profile/Maps with photos and booking link, Instagram booking link, QR code on
+          the van, and used-car dealers needing pre-sale preparation (German guide).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Per-appointment booking; a deposit is customary for long appointments such as a full day of
+          ceramic coating (German guide).
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/selbststaendig-machen
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for mobile car-detailing customers found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Mobile operator example: a EUR 50 deposit secures the reservation and is credited to the final
+          price (ACHTEND Berlin).'
+        source_url: https://achtend.de/en
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Deposit of EUR 50 taken at booking in the operator example; no default rate stated.
+        source_url: https://achtend.de/en
   JP:
     operators:
       count: null

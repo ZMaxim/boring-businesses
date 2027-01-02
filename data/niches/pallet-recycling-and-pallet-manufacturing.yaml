@@ -625,64 +625,79 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Pallet recycling & pallet
+          manufacturing (small yards) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Pallet recycling &
+          pallet manufacturing (small yards) in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'German dealer/marketplace prices summarised for 2026, net per EPAL Euro pallet: in truckloads
+          about 11-14 EUR new, 9-12 EUR used grade A, 7-10 EUR grade B and 5-8 EUR grade C, ex works or delivered
+          locally; small quantities cost 30-70% more and prices change weekly with timber prices.'
+        source_url: https://industrie-fachwissen.de/en/packaging/euro-pallet-prices-germany-epal-new-used-grades
+      purchase_frequency:
+        label: unlabeled
+        text: Pallet purchasing guidance for German buyers recommends an annual contract with a timber-price
+          escalation clause and partial deliveries/call-offs rather than spot buying, with stock built up
+          in January-February when empties are plentiful.
+        source_url: https://industrie-fachwissen.de/en/packaging/euro-pallet-prices-germany-epal-new-used-grades
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Pallet recycling & pallet
+          manufacturing (small yards) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Pallet recycling &
+          pallet manufacturing (small yards) in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Pallet recycling & pallet
+          manufacturing (small yards) in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'German pallet-trade empirical values: demand peaks in spring and before Christmas, with a surplus
+          of empties in January.'
+        source_url: https://industrie-fachwissen.de/en/packaging/euro-pallet-prices-germany-epal-new-used-grades
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Buyers are advised to request quotes from at least two regional suppliers within about a 100
+          km radius (transport over 300 km adds 1.50-2.50 EUR/pallet), separating ex-works and delivered prices
+          by volume tier; dealers and pallet marketplaces publish prices.
+        source_url: https://industrie-fachwissen.de/en/packaging/euro-pallet-prices-germany-epal-new-used-grades
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Annual contracts with a price-escalation clause tied to the timber price, with scheduled call-offs,
+          are the recommended structure for German pallet buyers versus spot purchases.
+        source_url: https://industrie-fachwissen.de/en/packaging/euro-pallet-prices-germany-epal-new-used-grades
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Pallet recycling & pallet manufacturing
+          (small yards) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Example German pallet manufacturer''s terms: purchase price due within 30 calendar days of
+          invoice date without deduction, or within 14 days with 2% discount on the goods value, including
+          for separately invoiced partial deliveries.'
+        source_url: https://www.feigl.de/en/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Example terms protect the seller on late payment: further deliveries only against prepayment,
+          all outstanding invoices immediately due, and cash payment or security may be demanded; no sector
+          default rate found.'
+        source_url: https://www.feigl.de/en/agb/
   JP:
     operators:
       count: null
