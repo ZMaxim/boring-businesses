@@ -658,64 +658,82 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Editorial cost estimate for opening a funeral home in Germany 2026: lean start (rented rooms,
+          used vehicle, outsourced cooling) 34,000-76,000 EUR; full funeral house with showroom and own cooling
+          cell 132,000-281,000 EUR, excluding working capital.'
+        source_url: https://lexpress-franchise.com/de/artikel/ein-bestattungsunternehmen-eroeffnen/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: Same guide adds working capital of three to six months of expenses on top of investment, noting
+          cemetery and crematorium fees are prepaid by the funeral home before the family pays its invoice;
+          no EUR amount stated.
+        source_url: https://lexpress-franchise.com/de/artikel/ein-bestattungsunternehmen-eroeffnen/
+      typical_ticket:
+        label: estimate
+        text: Guide advises calculating 5,000-10,000 EUR order volume per earth-burial case, with third-party
+          costs (cemetery fees, crematorium) passed through; it also reports average pre-need (Vorsorge) contract
+          sum of 5,477.15 EUR in 2025.
+        source_url: https://lexpress-franchise.com/de/artikel/ein-bestattungsunternehmen-eroeffnen/
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Funeral homes in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Funeral homes in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Secondary founder guide states average annual revenue of 50,000-100,000 EUR in the first years
+          after founding a German funeral home, with profit about 20-30% of revenue; unsourced guide figure,
+          not audited accounts.
+        source_url: https://selbststaendigkeit.de/geschaeftsideen/bestattungsunternehmen-gruenden/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Funeral homes in sources
+          checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Destatis: Q1 2026 about 270,000 deaths in Germany with typical winter respiratory-illness influence,
+          January +3% vs 2022-2025 monthly median, so case volume is moderately winter-weighted.'
+        source_url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_142_126.html
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Guide for Germany: funerals are searched locally and at short notice; 96% of firms have a website
+          and 48% use social networks, with local visibility (Google profile, local pages, transparent price
+          examples, reachable emergency number) plus a referral network of care homes, hospices, clinics,
+          doctors, parishes and stonemasons.'
+        source_url: https://lexpress-franchise.com/de/artikel/ein-bestattungsunternehmen-eroeffnen/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Operator Bestattung Himmelblau: a pre-need funeral contract (Bestattungsvorsorgevertrag) binds
+          the funeral home to perform the agreed funeral at the fixed total price whenever death occurs, funded
+          via trust account lump sum or funeral insurance premiums, with withdrawal/cancellation rights.'
+        source_url: https://www.bestattung-himmelblau.de/vorsorge/bestattungsvorsorgevertrag/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Funeral homes in sources checked;
+          not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Operator Rasokat terms: 50% of the quoted sum payable within 5 working days of accepting the
+          offer, work continues after the deposit, final invoice for the remaining 50%/actual costs after
+          burial; 100% prepayment earns a 100 EUR discount (excl. third-party costs), anonymous/transfer-only
+          cases require full prepayment.'
+        source_url: https://rasokat.info/wp-content/uploads/2026/02/Zahlungsziele.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Rasokat reserves a credit check before accepting a funeral order and may withdraw on negative
+          credit information; clients confirm they are not insolvent and have given no sworn statement of
+          assets in the last five years, mitigating collection risk on a large one-off ticket.
+        source_url: https://rasokat.info/wp-content/uploads/2026/02/Zahlungsziele.pdf
   JP:
     operators:
       count: 8070

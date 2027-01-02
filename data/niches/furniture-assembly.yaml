@@ -526,64 +526,76 @@ regions:
     software_saturation: unknown
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Furniture assembly (flat-pack)
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Furniture assembly
+          (flat-pack) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Taskrabbit Germany states IKEA assembly tasks average about 229 EUR in Germany; prices are set
+          per item starting at 39 EUR, with a 39 EUR minimum booking value; city average invoices shown range
+          from 191 EUR (Cologne) to 256 EUR (Hannover).
+        source_url: https://www.taskrabbit.de/blog/wie-viel-kostet-eine-ikea-moebelmontage/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Furniture assembly
+          (flat-pack) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Furniture assembly (flat-pack)
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Furniture assembly
+          (flat-pack) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Furniture assembly (flat-pack)
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Furniture assembly (flat-pack)
+          in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: IKEA Germany offers assembly via its partner Taskrabbit, bookable during/after purchase; Taskrabbit
+          describes itself as IKEA's assembly partner in Germany, so demand is routed through the retailer/platform
+          checkout.
+        source_url: https://www.ikea.com/de/en/customer-service/knowledge/articles/8544a9f4-b6b3-4b5f-83b8-bca276496286.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped platform example: IKEA/Taskrabbit assembly is priced per item with a 39 EUR minimum
+          assembly value including VAT and travel, i.e. a single booking rather than an ongoing contract.'
+        source_url: https://www.ikea.com/de/en/customer-service/knowledge/articles/8544a9f4-b6b3-4b5f-83b8-bca276496286.html
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Furniture assembly (flat-pack)
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Taskrabbit''s German fee/payment terms: on confirmation that the task is complete, the customer
+          authorises Taskrabbit to charge the stored payment method for the task payment plus Taskrabbit fees;
+          tips pass to the Tasker without deduction.'
+        source_url: https://support.taskrabbit.com/hc/de/articles/46260514951579-Erg%C3%A4nzende-Bedingungen-zu-Geb%C3%BChren-Zahlungen-und-Stornierungen
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped platform example: payment is collected by Taskrabbit by charging the customer''s stored
+          payment method on task completion, rather than the assembler invoicing the customer directly; no
+          bad-debt rate is stated.'
+        source_url: https://support.taskrabbit.com/hc/de/articles/46260514951579-Erg%C3%A4nzende-Bedingungen-zu-Geb%C3%BChren-Zahlungen-und-Stornierungen
   JP:
     operators:
       count: null

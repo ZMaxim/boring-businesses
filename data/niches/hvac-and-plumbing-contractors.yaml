@@ -723,64 +723,77 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Scoped example only (HWK Mannheim model business plan for an SHK start-up, not a market average):
+          total capital requirement 135,000 EUR, of which 85,000 EUR fixed assets including 30,000 EUR vehicle,
+          20,000 EUR plant/machinery and 10,000 EUR tools.'
+        source_url: https://www.hwk-mannheim.de/downloads/geschaeftsplanmuster-65,325.pdf
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Scoped example only (same HWK Mannheim model plan): current assets/working capital are put
+          at 50,000 EUR within the 135,000 EUR total capital requirement.'
+        source_url: https://www.hwk-mannheim.de/downloads/geschaeftsplanmuster-65,325.pdf
+      typical_ticket:
+        label: estimate
+        text: 'Manufacturer guide values: annual maintenance of a gas condensing boiler is put at about 150-250
+          EUR/year and heat-pump maintenance at around 355 EUR/year on average; larger installation projects
+          are not covered by these service figures.'
+        source_url: https://www.wolf.eu/de-de/ratgeber/heizungswartung
+      purchase_frequency:
+        label: unlabeled
+        text: Manufacturers recommend annual maintenance for gas condensing boilers and heat pumps, ideally
+          in summer before the heating season, per Wolf's German guide.
+        source_url: https://www.wolf.eu/de-de/ratgeber/heizungswartung
+      gross_margin:
+        label: estimate
+        text: 'BMF tax benchmark rates (Richtsätze 2024 onwards) for heating/gas/water installation, plumbing,
+          ventilation and climate technology: Rohgewinn II mid-values of 53% of economic turnover up to 200,000
+          EUR, 45% at 200,000-600,000 EUR and 36% above 600,000 EUR (ranges 35-75%, 31-61% and 25-49%).'
+        source_url: https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/Betriebspruefung/Richtsatzsammlung_Pauschbetraege/richtsatzsammlung-pauschbetraege-fuer-unentgeltliche-wertabgaben-anlage065.html
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for HVAC & plumbing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'SHK sale guide citing DUB KMU-Multiples Q3/2026: EBITDA multiples for construction/finishing
+          trades of 3.7x-5.0x for revenue under 5m EUR and 4.4x-5.8x at 5m-50m EUR, described as market orientation,
+          not a valuation of any individual SHK firm.'
+        source_url: https://www.vc-investments.de/insights/shk-betrieb-verkaufen
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        level: moderate
+        note: Initiative Waerme+ notes many SHK firms have free capacity in summer, while demand rises sharply
+          in October/November at the start of the heating season.
+        source_url: https://www.waerme-plus.de/aktuelles/sommermonate-nutzen-fuer-die-heizungswartung
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: ZVSHK and its regional associations run the Serviceportal SHK, a joint portal for digital customer
+          enquiries that only guild SHK firms can use for digital order handling.
+        source_url: https://www.zvshk.de/themen/serviceportal-shk
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped example: Vattenfall heat-pump maintenance contract has a 24-month minimum term at 360
+          EUR/year, then continues indefinitely unless terminated in writing one month before the minimum
+          term ends.'
+        source_url: https://www.vattenfall.de/waerme/waermepumpe-wartung
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for HVAC & plumbing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped example: thermondo maintenance flat rate is due pro-rata for the current calendar year
+          and then at the start of each year, payable by bank transfer; payment in instalments is not possible.'
+        source_url: https://www.thermondo.de/leistungen/einzelleistungen/wartung/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for HVAC & plumbing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 90483

@@ -87,64 +87,68 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Inclined/furniture lifts cost EUR 5,000-20,000 to buy (secondary guide; vehicle/trailer and
+          operator setup not included).
+        source_url: https://www.elifto.de/schraegaufzuege/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for furniture-hoist services
+          found'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Operator example (Umzugsunion, Dec 2026): furniture lift with operator EUR 297.50 for up to
+          3 hours or EUR 476 for a full day, plus EUR 117.81 no-parking zone per address, incl. VAT.'
+        source_url: https://www.umzugsunion.de/blog/moebellift-mieten-kosten/
+      purchase_frequency:
+        label: verified
+        text: Booked per job, typically 1-2 hours for a single item/sofa or a half/full day for a flat move;
+          repeat cadence not stated.
+        source_url: https://www.umzugsunion.de/blog/moebellift-mieten-kosten/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for furniture-hoist services found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for furniture-hoist services
+          found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for furniture-hoist services found'
         source_url: null
+      seasonality:
+        level: strong
+        note: Moves peak in August (20.16% of moves in the 2020 German moving study), driving lift demand
+          with the moving season.
+        source_url: https://cache.pressmailing.net/content/7d8fe512-23e1-496c-98d1-2f667e5576cd/Studie_Umzug_2020_Homeweek%20(1).pdf
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Direct enquiry by phone/WhatsApp with photos of facade, window and set-up area; quote usually
+          within a day (operator example).
+        source_url: https://www.umzugsunion.de/blog/moebellift-mieten-kosten/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Single-job booking (hours to one day), no ongoing contract in the operator example.
+        source_url: https://www.umzugsunion.de/blog/moebellift-mieten-kosten/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for furniture-hoist customers found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Moving-operator terms example: 50% due at start of work on moving day, remainder after completion
+          (Umzugsunion AGB).'
+        source_url: https://www.umzugsunion.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Half the agreed amount is due at start of work in the operator terms example; no default rate
+          stated.
+        source_url: https://www.umzugsunion.de/agb/
   GB:
     note: Software and pain evidence for this niche was recorded without a country. It is stored at the
       top level and is not confirmed for the UK.

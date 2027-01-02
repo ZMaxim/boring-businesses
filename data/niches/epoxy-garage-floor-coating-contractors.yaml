@@ -666,64 +666,76 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Epoxy garage floor coating
+          contractors in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Epoxy garage floor
+          coating contractors in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'German guide values (Richtwerte): specialist firms charge roughly 40-80 EUR/m2 depending on
+          system; for an 18 m2 single garage, rolled epoxy by a specialist is put at about 700-1,500 EUR and
+          a self-levelling coating at about 1,300-2,500 EUR.'
+        source_url: https://www.xn--huserbauen-q5a.net/garagenboden-beschichten/
+      purchase_frequency:
+        label: estimate
+        text: Guide values put durability of a 2K rolled epoxy coating in a normal car garage at about 8-15
+          years and self-levelling systems at 15 years or more, implying a long, project-based repeat cycle
+          rather than recurring purchase.
+        source_url: https://www.xn--huserbauen-q5a.net/garagenboden-beschichten/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Epoxy garage floor coating
+          contractors in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Epoxy garage floor
+          coating contractors in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Sector multiple, not epoxy-specific: DUB KMU-Multiples Q3/2026 for German main/finishing construction
+          trades are 3.7x-5.0x EBITDA for revenue under 5m EUR (4.4x-5.8x at 5m-50m EUR), as reported.'
+        source_url: https://exit-monitor.com/en/selling-a-company/trades-business
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Epoxy garage floor coating
+          contractors in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped example: Concept Bau (Mainz/Rhine-Main) offers a free, non-binding on-site analysis
+          followed by a fixed-price offer for garage/cellar/commercial floor coatings, with enquiries via
+          its website.'
+        source_url: https://concept-bau.info/bodenbeschichtung.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped example: Concept Bau quotes a fixed price for a defined scope after on-site analysis;
+          no ongoing term is stated, i.e. a single project engagement in this example.'
+        source_url: https://concept-bau.info/bodenbeschichtung.html
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Epoxy garage floor coating contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'General German works-contract position (not niche-specific): remuneration is generally due
+          on acceptance (section 641 BGB); many invoices state 14 days, but there is no general statutory
+          14-day term and, absent agreement, payment can be demanded once due.'
+        source_url: https://www.heimwerker.de/handwerkerrechnung-bezahlen/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Epoxy garage floor
+          coating contractors in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

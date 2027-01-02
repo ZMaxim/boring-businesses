@@ -667,64 +667,73 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Deutsche Bank: total cost to found or take over a pharmacy on average €300,000-€700,000, similar
+          for new founding vs takeover (conversion vs purchase price as largest item)'
+        source_url: https://www.deutsche-bank.de/gk/healthcare/db-healthcare-news/gruendung/apotheke-selbststaendig-machen.html
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Legally required c.1 week of medicines stock can tie up €130,000 or more; working-capital credit
+          line depends on payment terms with billing centre/wholesalers
+        source_url: https://www.deutsche-bank.de/gk/healthcare/db-healthcare-news/gruendung/apotheke-selbststaendig-machen.html
+      typical_ticket:
+        label: verified
+        text: 'Patient co-pay for prescription medicines: 10% of dispensing price, min. €7.50, max. €15 (AOK,
+          updated 30.12.2026); this is the patient ticket component, insurer pays the rest; average basket
+          not stated'
+        source_url: https://www.aok.de/pk/leistungen/medizinische-behandlung/arzneimittelleistungen/
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific per-customer purchase-frequency figure for German pharmacies
+          found in opened sources'
+        source_url: null
+      gross_margin:
+        label: verified
+        text: 'ABDA/Treuhand 2025 average pharmacy: net revenue €4.001m, cost of goods €3.231m (80%), gross
+          profit (Rohertrag) €770,000'
+        source_url: https://www.abda.de/fileadmin/user_upload/assets/ZDF/ZDF-2026/ZDF_2026_22_Betriebswirtschaftliches_Ergebnis_der_durchschnittlichen_Apotheke.pdf
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'ABDA/Treuhand 2025: average pre-tax operating result €168,000 per pharmacy, from which owners
+          pay tax, investment, pension and health insurance (2024: €162,000 on €3.695m net revenue)'
+        source_url: https://www.abda.de/fileadmin/user_upload/assets/ZDF/ZDF-2026/ZDF_2026_22_Betriebswirtschaftliches_Ergebnis_der_durchschnittlichen_Apotheke.pdf
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific reliable Germany-specific sale-multiple figure for
+          independent pharmacies found in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for independent pharmacies found
+          in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Location near a GP practice/medical centre (Ärztehaus) for patient flow; takeover inherits customer
+          base, team and existing prescription contracts (83% choose takeover)
+        source_url: https://www.deutsche-bank.de/gk/healthcare/db-healthcare-news/gruendung/apotheke-selbststaendig-machen.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific customer contract-length figure for pharmacies (walk-in/prescription
+          model) found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for independent pharmacies found in opened
+          sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Working-capital needs depend on agreed payment modalities with the billing centre (Abrechnungszentrum)
+          and pharmaceutical wholesalers; exact terms not stated
+        source_url: https://www.deutsche-bank.de/gk/healthcare/db-healthcare-news/gruendung/apotheke-selbststaendig-machen.html
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/bad-debt figure for German pharmacies
+          found in opened sources'
+        source_url: null
   JP:
     operators:
       count: 63203

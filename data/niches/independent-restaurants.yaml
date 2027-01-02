@@ -739,64 +739,72 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Germany start budget ranges: fast-casual 80m2 €108,500-€198,300; full-service 150m2 €204,500-€372,800
+          (incl. deposit, conversion, kitchen, furnishing, initial stock, IT and 3-month liquidity reserve)'
+        source_url: https://eleaty.com/de/blog/restaurant-eroeffnen-budget-businessplan/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Liquidity reserve for 3 months fixed costs: fast-casual €15,000-€25,000; full-service €25,000-€45,000;
+          plus initial food/drink stock €5,000-€9,000 / €10,000-€18,000 respectively'
+        source_url: https://eleaty.com/de/blog/restaurant-eroeffnen-budget-businessplan/
+      typical_ticket:
+        label: estimate
+        text: 'Worked example only: €15.50 average receipt for a fast-casual break-even example (55 guests/day);
+          not a measured German average ticket'
+        source_url: https://eleaty.com/de/blog/restaurant-eroeffnen-budget-businessplan/
+      purchase_frequency:
+        label: verified
+        text: 'YouGov Jan 2025 for METRO/DISH (2,000 participants): 53% of Germans eat out at least once a
+          month, 23% at least once a week; market frequency, not per-restaurant repeat rate'
+        source_url: https://newsroom.metroag.de/de/news/repraesentative-umfrage-digitale-gastronomie
+      gross_margin:
+        label: estimate
+        text: 'Worked example: food cost 28%, contribution margin 72%; a second example uses c.68% contribution
+          margin; example assumptions, not measured sector gross margin'
+        source_url: https://eleaty.com/de/blog/restaurant-eroeffnen-budget-businessplan/
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for independent restaurants found
+          in opened sources'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific Germany-specific sale-multiple figure for independent
+          restaurants found in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for independent restaurants found
+          in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'YouGov/METRO Jan 2025: 70% use digital platforms to search for restaurants, 51% online search
+          engines, 45% rate online reviews/recommendations important; word of mouth 78% for recommendations'
+        source_url: https://newsroom.metroag.de/de/news/repraesentative-umfrage-digitale-gastronomie
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for restaurant guests (walk-in/reservation
+          model) found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for independent restaurants found in opened
+          sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 55% of German restaurant visitors prefer contactless card/mobile/QR payment (72-73% under 45);
+          payment at visit, no trade terms stated
+        source_url: https://newsroom.metroag.de/de/news/repraesentative-umfrage-digitale-gastronomie
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: No-show reservations are cited as lost revenue that often cannot be re-sold; 52% of guests would
+          accept no-show fees, 35% would not book where charged
+        source_url: https://newsroom.metroag.de/de/news/repraesentative-umfrage-digitale-gastronomie
   JP:
     operators:
       count: 496064

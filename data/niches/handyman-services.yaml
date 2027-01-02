@@ -658,64 +658,78 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Scoped example only (model financial plan for a solo caretaker/small-repairs service, figures
+          freely chosen in the source): total capital requirement 10,000 EUR including 3,500 EUR tools/equipment
+          and 1,200 EUR laptop/software.'
+        source_url: https://bloomgeneration.de/finanzplan-gruendungszuschuss-muster/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: 'Scoped example only (same model plan): a 4,500 EUR reserve for running costs in the start-up
+          phase is included in the 10,000 EUR total.'
+        source_url: https://bloomgeneration.de/finanzplan-gruendungszuschuss-muster/
+      typical_ticket:
+        label: verified
+        text: 'Scoped example: Berlin handyman operator Little Big Project charges 85 EUR/hour plus a 70 EUR
+          call-out fee, minimum booking 155 EUR including VAT; a four-hour bundle of household tasks is shown
+          at 410 EUR including VAT.'
+        source_url: https://littlebigproject.de/pricing
+      purchase_frequency:
+        label: verified
+        text: 'Scoped caretaker example: Hausmeisterservice Hoehn service contracts are regularly concluded
+          for 12 months, i.e. recurring monthly service rather than one-off jobs in that model.'
+        source_url: https://www.hms-hoehn.de/AGB-s-allgemein/
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Handyman services in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Handyman services in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Sector multiple, not handyman-specific: DUB KMU-Multiples Q3/2026 for German main/finishing
+          construction trades are 3.7x-5.0x EBITDA for revenue under 5m EUR (4.4x-5.8x at 5m-50m EUR), as
+          reported.'
+        source_url: https://exit-monitor.com/en/selling-a-company/trades-business
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Handyman services in
+          sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'General German trades channel: MyHammer is a portal through which tradespeople/service providers
+          receive orders from private and commercial customers; registration is free and a fee is charged
+          per confirmed customer contact, even if the job is not won.'
+        source_url: https://wortfilter.de/marktplatzfinder/my-hammer-de/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Scoped caretaker example: Hausmeisterservice Hoehn contracts run regularly for 12 months, terminable
+          three months before term end; the first three months are a probationary period terminable with one
+          month''s notice.'
+        source_url: https://www.hms-hoehn.de/AGB-s-allgemein/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Handyman services in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'General German works-contract position (not niche-specific): remuneration is generally due
+          on acceptance (section 641 BGB); many invoices state 14 days, but there is no general statutory
+          14-day term and, absent agreement, payment can be demanded once due.'
+        source_url: https://www.heimwerker.de/handwerkerrechnung-bezahlen/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Handyman services
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

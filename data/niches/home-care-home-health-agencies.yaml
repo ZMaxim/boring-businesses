@@ -620,64 +620,72 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Ambulatory care service start capital: guides cite €50,000-€150,000, many calculations €70,000-€90,000
+          depending on region/size/equipment (source range)'
+        source_url: https://huskycare.de/was-kostet-es-einen-ambulanten-pflegedienst-zu-gruenden-startkapital-liquiditaet-und-die-ersten-12-monate/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: Liquidity buffer of 3-6 months' costs recommended; example running costs €15,000-€23,000/month,
+          so €30,000+ buffer for first 2-3 months on top of start capital
+        source_url: https://huskycare.de/was-kostet-es-einen-ambulanten-pflegedienst-zu-gruenden-startkapital-liquiditaet-und-die-ersten-12-monate/
+      typical_ticket:
+        label: unlabeled
+        text: '2026 monthly in-kind care budget (Pflegesachleistung) caps billed to care fund: grade 2 up
+          to €796, grade 3 €1,497, grade 4 €1,859, grade 5 €2,299 per client/month; excess paid privately'
+        source_url: https://pflegegradrechnen.de/en/home-care-services/
+      purchase_frequency:
+        label: unlabeled
+        text: Monthly recurring billing against the care-grade budget; visit frequency is set in the care
+          contract by type/content/extent of services, no standard visits/month stated
+        source_url: https://pflegegradrechnen.de/en/home-care-services/
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for German home-care agencies found
+          in opened sources'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for German home-care agencies
+          found in opened sources'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for German home-care agencies
+          found in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for home-care agencies found in
+          opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery-channel evidence for home-care agencies in
+          opened sources found in opened sources'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Care contract can be cancelled at any time without notice (§120(2) SGB XI as reported); the
+          cash-vs-services split binds for 6 months (§38 SGB XI)
+        source_url: https://pflegegradrechnen.de/en/home-care-services/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific client churn figure for German home-care agencies found
+          in opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Care funds often pay 4-8 weeks after service delivery; incomplete billing/returns delay payment
+          further, while payroll/fixed costs run from day 1
+        source_url: https://huskycare.de/was-kostet-es-einen-ambulanten-pflegedienst-zu-gruenden-startkapital-liquiditaet-und-die-ersten-12-monate/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Returns/deductions for incomplete billing delay receipts; amounts above the monthly cap are
+          billed privately to the client/family
+        source_url: https://huskycare.de/was-kostet-es-einen-ambulanten-pflegedienst-zu-gruenden-startkapital-liquiditaet-und-die-ersten-12-monate/
   JP:
     operators:
       count: 37264

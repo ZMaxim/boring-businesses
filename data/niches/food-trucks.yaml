@@ -663,64 +663,69 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Germany: used fitted food truck €20,000-€60,000; new with custom body €60,000-€120,000+; realistic
+          start with buffer €40,000-€70,000 (source range/example)'
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: Initial stock €1,000-€2,500 plus permits/approvals €500-€1,500 are listed as extra start costs;
+          no separate working-capital total stated
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
+      typical_ticket:
+        label: unlabeled
+        text: Average food-truck receipt in Germany €17.68 (SumUp 2024, as reported)
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific per-customer purchase-frequency figure for food trucks
+          found in opened sources'
+        source_url: null
+      gross_margin:
+        label: estimate
+        text: Example P&L uses food cost (Wareneinsatz) 28% of €96,000 annual revenue, i.e. the example's
+          cost-of-goods share, not a measured sector gross margin
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'unknown: no defensible Germany-specific owner earnings figure was found'
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for food trucks found in opened
+          sources'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'Source table: seasonality strong, 10-30% less in winter for food trucks vs a stationary snack
+          bar'
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Social-media dependence rated very high; corporate catering/events are a major channel in the
+          example (60% of revenue from company catering, 40% street)
+        source_url: https://gastroinsider.de/blog/food-truck-imbiss-gruenden
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for food-truck customers/events
+          found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for food trucks found in opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment-terms evidence for food trucks found in opened
+          sources'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk evidence for food trucks found in opened
+          sources'
+        source_url: null
   JP:
     operators:
       count: null
