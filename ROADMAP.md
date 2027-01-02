@@ -42,9 +42,9 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Done recently
 
-- Germany economics + customer-acquisition backfill: 583 of 1,428
-  fields filled across 119 niches (269 verified, 122 estimate,
-  192 unlabeled), EUR figures as published; churn (1/119), owner
+- Germany economics + customer-acquisition backfill: 574 of 1,428
+  fields filled across 119 niches (268 verified, 120 estimate,
+  186 unlabeled), EUR figures as published; churn (1/119), owner
   earnings and gross margin remain thin. Argentina's backfill is also
   done: 480 of 1,428 fields filled (264 verified, 54 estimate,
   162 unlabeled), ARS figures dated in text.

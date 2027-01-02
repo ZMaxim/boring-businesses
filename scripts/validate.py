@@ -268,6 +268,8 @@ def check_economics(path, econ, where):
                 err(path, f"{mw}.label is unknown but text does not start with 'unknown'")
         elif item.get("label") in LABELS and not item.get("source_url"):
             err(path, f"{mw} has a figure but no source_url")
+        if isinstance(item.get("text"), str) and item["text"].startswith("unknown") and item.get("label") != "unknown":
+            err(path, f"{mw}.text starts with 'unknown' but label is not unknown (source_url must be null)")
     season = econ.get("seasonality")
     sw = f"{where}.seasonality"
     if keys(path, season, ["level", "note", "source_url"], sw):
@@ -298,6 +300,8 @@ def check_customer_acquisition(path, acq, where):
                 err(path, f"{mw}.label is unknown but text does not start with 'unknown'")
         elif item.get("label") in LABELS and not item.get("source_url"):
             err(path, f"{mw} has a claim but no source_url")
+        if isinstance(item.get("text"), str) and item["text"].startswith("unknown") and item.get("label") != "unknown":
+            err(path, f"{mw}.text starts with 'unknown' but label is not unknown (source_url must be null)")
 
 
 def check_buyer(path, buyer, where):
@@ -324,6 +328,8 @@ def check_buyer(path, buyer, where):
             err(path, f"{where} has a buyer claim but no source_url")
         if buyer.get("role") == "unknown":
             err(path, f"{where}.label is not unknown but role is unknown")
+        if body.startswith("unknown"):
+            err(path, f"{where}.text starts with 'unknown' but label is not unknown (source_url must be null)")
 
 
 def check_pricing(path, pricing, where):
