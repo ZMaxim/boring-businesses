@@ -610,64 +610,72 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German franchise portal estimates investment costs of about 50,000-200,000 EUR for a laundromat,
+          with self-service concepts from about 25,000 EUR equity (franchise examples 25,000-60,000 EUR equity).
+        source_url: https://www.franchiseportal.de/ratgeber/waschsalon-eroeffnen-a-36599
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: A German franchise guide budgets operating capital of 3-6 months of expenses (rent, power, water,
+          marketing) for the ramp-up phase, on top of the fit-out investment.
+        source_url: https://lexpress-franchise.com/de/artikel/einen-waschsalon-eroeffnen/
+      typical_ticket:
+        label: verified
+        text: 'One German self-service laundromat''s price list: wash about 5 kg for 6.00 EUR, 7 kg for 7.00
+          EUR, 15 kg for 15.00 EUR and 30 kg for 28.00 EUR; dryer 2.50 EUR per 16 minutes (8 kg) or 5.00 EUR
+          (16 kg), detergent 0.50 EUR.'
+        source_url: https://www.906030-waschsalon.de/preise
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Coin laundromats
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure was found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German start-up guide estimates well-run laundromats earn 1,500-5,000 EUR profit per month
+          on 5,000-15,000 EUR monthly revenue, more at optimal utilisation or with add-on services.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/waschsalon-eroeffnen/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Coin laundromats in
+          sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: none
+        note: The franchise portal describes laundromat revenues as stable with moderate risk, driven by location
+          and utilisation rather than a seasonal peak.
+        source_url: https://www.franchiseportal.de/ratgeber/waschsalon-eroeffnen-a-36599
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: A German guide lists a Google Maps listing as mandatory, plus loyalty programmes and cooperations
+          with student residences and hotels to widen the catchment.
+        source_url: https://www.franchiseportal.de/ratgeber/waschsalon-eroeffnen-a-36599
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Walk-in self-service: customers pay per wash/dry cycle at the machine, with no membership contract
+          in the example price list.'
+        source_url: https://www.906030-waschsalon.de/preise
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Coin laundromats in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Prepaid at the machine by coins/cash (the example site has a coin changer accepting 0.10-2.00
+          EUR coins and notes to 50 EUR); modern concepts add contactless payment.
+        source_url: https://www.906030-waschsalon.de/preise
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Payment is taken before/at the cycle at the machine, so there is no invoiced receivable to collect
+          in the self-service model.
+        source_url: https://www.906030-waschsalon.de/preise
   JP:
     operators:
       count: 26000

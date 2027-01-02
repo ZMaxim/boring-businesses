@@ -598,64 +598,76 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Bundeskartellamt (2017, dated): direct customer fees for using another operator''s ATM in Germany
+          were mostly 3-5 EUR per withdrawal at bank ATMs, with specialised providers sometimes charging significantly
+          more depending on location; the operator sets the fee autonomously and fee amount is shown to user
+          before transaction.'
+        source_url: https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Fallberichte/Missbrauchsaufsicht/2017/B4-13-10,%20B4-117-15.pdf?__blob=publicationFile&v=2
+      purchase_frequency:
+        label: unlabeled
+        text: Bundesbank consumer research cited an average of 27 cash withdrawals per person per year in
+          Germany (2024 study); this is all ATMs, not independent deployers specifically.
+        source_url: https://www.bundesbank.de/resource/blob/820852/e1512d7e9107cfd7d30c3b345b9f6480/472B63F073F071307366337C94F8C870/kosten-von-bargeld-kartenzahlungen-verbrauchersicht-2024-data.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for ATM operators (independent
+          deployers) in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Independent deployers in Germany typically place machines outside bank networks at high-footfall
+          sites such as stations, petrol stations, convenience stores and tourist locations, and generally
+          belong to none of the four bank ATM networks (Sparkassen, cooperative banks, Cash Group, CashPool).
+        source_url: https://liveingermany.de/atm-in-germany/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for ATM operators (independent deployers)
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: The fee is a direct customer charge set autonomously by the ATM operator, disclosed to the user
+          before the transaction so the user can cancel; within bank networks, member-bank customers pay no
+          or very low fees (Bundeskartellamt, 2017).
+        source_url: https://www.bundeskartellamt.de/SharedDocs/Entscheidung/DE/Fallberichte/Missbrauchsaufsicht/2017/B4-13-10,%20B4-117-15.pdf?__blob=publicationFile&v=2
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for ATM operators (independent
+          deployers) in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

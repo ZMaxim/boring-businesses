@@ -728,64 +728,74 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'German operator in Muenster lists starting prices: crown pruning from 150 EUR (small tree)
+          / 300 EUR (large), felling from 300 EUR (small) / 800 EUR (large), storm-damage clearance from 200
+          EUR and root removal from 100 EUR.'
+        source_url: https://www.immobi-dienstleistungen.de/baumpflege-muenster-ratgeber.html
+      purchase_frequency:
+        label: verified
+        text: Operator states crown pruning every 3-5 years for healthy growth/safety and form pruning of
+          hedges/ornamental shrubs 1-2 times per year, plus regular visual tree inspection.
+        source_url: https://www.immobi-dienstleistungen.de/baumpflege-muenster-ratgeber.html
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'City of Nuremberg environmental office: under section 39(5) BNatSchG cutting/removing trees
+          and shrubs outside forest/gardened land is prohibited 1 March-30 September (gentle care cuts and
+          other exceptions aside), so such work should be done October-February.'
+        source_url: https://www.nuernberg.de/internet/umweltamt/gehoelzschnitt.html
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Tree service /
+          arborists in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Tree service / arborists in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Tree service / arborists
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

@@ -584,64 +584,80 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Illustrative German CNC costing examples (explicitly example values, not a market survey) use
+          acquisition prices of 150,000 EUR for a 3-axis vertical machining centre and 500,000 EUR for a 5-axis
+          centre, before premises, tooling beyond first equipment and working capital.
+        source_url: https://costifier.com/de/blog/maschinenstundensatz-cnc-fraesmaschine-drehmaschine/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Machine shops / job
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Illustrative machine-hour rates in a German CNC costing guide (example values, not market statistics):
+          45-80 EUR/h for a 3-axis milling centre, with a worked example of 60 EUR/h for 3-axis and 110 EUR/h
+          for 5-axis including operator and overhead allocation; part prices add material, set-up spread over
+          batch size, tooling and margin.'
+        source_url: https://costifier.com/de/blog/maschinenstundensatz-cnc-fraesmaschine-drehmaschine/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Machine shops /
+          job shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Machine shops / job shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Machine shops / job
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Machine shops / job
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Machine shops / job
+          shops in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: German contract-machining firms sell B2B to machinery, food-industry and special-machinery customers,
+          quoting from customer drawings/3D models, in one case via an online quoting tool; no channel-share
+          data found.
+        source_url: https://www.ism-zerspanung.de/en/terms
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Example German machining terms apply as a framework agreement to future contracts of the same
+          type with the same customer; another firm's call-off orders must be taken within three months after
+          the contract term unless otherwise agreed.
+        source_url: https://www.ism-zerspanung.de/en/terms
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Machine shops / job shops in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Example German CNC contract-manufacturing terms: invoice on shipment, due in 30 days from invoice
+          date if no other term is agreed (one firm offers 2% discount for payment within 7 days, otherwise
+          30 days net); advance payment or a deposit may be required from new customers or where creditworthiness
+          is insufficient.'
+        source_url: https://www.ism-zerspanung.de/en/terms
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Credit risk is managed up front in example terms: the machinist checks customer creditworthiness
+          before accepting an order and can require advance payment/deposit for new or insufficiently creditworthy
+          customers; no Germany-wide default rate found.'
+        source_url: https://www.ism-zerspanung.de/en/terms
   JP:
     operators:
       count: null

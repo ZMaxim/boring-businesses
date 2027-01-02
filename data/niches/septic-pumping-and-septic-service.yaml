@@ -617,64 +617,75 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'City of Bottrop fee statute effective 1 Jan 2027: 121.00 EUR per cubic metre of sludge removed
+          from small sewage treatment plants (Kleinkläranlagen), and 80.00 EUR per wasted trip of the collection
+          vehicle; municipal tariff, not a national private-market price.'
+        source_url: https://www.bottrop.de/rathaus/bekanntmachungen/artikel-ab-2026/artikel-12-2026/2026-086.php
+      purchase_frequency:
+        label: verified
+        text: 'Ennepetal statute (amended §6): contents of small sewage plants must be disposed of when needed
+          and at least every 4 years (need arises when the sludge store is at least 50% full, evidenced by
+          an annual maintenance protocol with sludge-level measurement).'
+        source_url: https://sessionnet.owl-it.de/ennepetal/bi/getfile.asp?id=2089564&type=do
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Septic pumping & septic
+          service in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Under the Ennepetal statute the property owner must request emptying in good time, orally or
+          in writing, from the contractor commissioned by the city; no marketing channel mix or acquisition
+          cost is stated.
+        source_url: https://sessionnet.owl-it.de/ennepetal/bi/getfile.asp?id=2089564&type=do
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Septic pumping & septic service
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Septic pumping & septic
+          service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 5291

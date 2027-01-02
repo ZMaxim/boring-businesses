@@ -750,64 +750,78 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'German estimates: a small 150 m2 studio costs about 100,000 EUR to start if conversion is needed
+          (equipment/flooring about 60,000 EUR, conversion 21,000 EUR in the worked example, excl. VAT and
+          staff).'
+        source_url: https://cursio.pro/blog/fitnessstudio-eroeffnen
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: The same worked example for a 150 m2 studio includes an 18,000 EUR reserve (four months' reserve
+          in its assumptions) plus a 5,000 EUR rent deposit within the about 104,000 EUR start total.
+        source_url: https://cursio.pro/blog/fitnessstudio-eroeffnen
+      typical_ticket:
+        label: unlabeled
+        text: 'DSSV/Deloitte/DHfPG industry figures for 2025, as reported: average membership fee 48.55 EUR/month
+          gross across German facilities, 40.54 EUR at chains, 59.24 EUR at independent studios and 80.02
+          EUR at special-interest studios (12.36m members in 9,647 facilities).'
+        source_url: https://www.chikara-club-erfurt.de/blog/fitnessstudio-kosten-vertrag
+      purchase_frequency:
+        label: unlabeled
+        text: Revenue is a fixed monthly membership fee debited month by month regardless of how often the
+          member trains, rather than per-visit charging.
+        source_url: https://terraworldnews.com/de/nachrichten/2026/12/27/fitnessstudios-januar-geschaeftsmodell-2026-12-27
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Gyms & fitness studios
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Gyms & fitness studios
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Gyms & fitness studios
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'Sign-ups peak in January: a DSSV survey found membership at polled German facilities grew by
+          almost 5% in January 2023 alone (6.1% at chains), with 60% more new members than in January 2022;
+          monthly fees then smooth revenue over the year.'
+        source_url: https://terraworldnews.com/de/nachrichten/2026/12/27/fitnessstudios-januar-geschaeftsmodell-2026-12-27
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Alongside direct sign-up and trial training, aggregator/corporate-fitness networks are a major
+          channel: DSSV reports 76.1% of German facilities are linked to at least one such network, bringing
+          about 1.47m additional users.'
+        source_url: https://terraworldnews.com/de/nachrichten/2026/12/27/fitnessstudios-januar-geschaeftsmodell-2026-12-27
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: German law caps the initial term in standard terms at two years (section 309 no. 9 BGB); contracts
+          from 1 March 2022 may then only extend indefinitely, cancellable at any time with at most one month's
+          notice.
+        source_url: https://www.chikara-club-erfurt.de/blog/fitnessstudio-kosten-vertrag
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Gyms & fitness studios in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Monthly fees are debited by direct debit each month irrespective of attendance; one-off start/activation
+          fees and half-yearly or annual service charges are common on top, and fixed fees must be included
+          in the advertised monthly price (LG Bamberg, 21 Feb 2025).
+        source_url: https://www.chikara-club-erfurt.de/blog/fitnessstudio-kosten-vertrag
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Gyms & fitness studios
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 12543

@@ -7,20 +7,14 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Germany economics + customer-acquisition backfill.**
-  Germany shipped before our rule that a new region must include
-  per-niche economics (in local currency) and customer acquisition, so
-  those fields are still mostly unknown there. Argentina's backfill is
-  done: 480 of 1,428 economics/acquisition fields filled across 119
-  niches (264 verified, 54 estimate, 162 unlabeled), ARS figures dated
-  in text; churn, owner earnings and gross margin remain thin.
-
-## Next
-
 - **Skills, in one task and one pull request.** Add-region (document the
   region-scanning workflow so adding a region is repeatable by
   contributors), beginner profile-interview and market-entry starter
   skills, gated by the security check below.
+
+## Next
+
+- **Distribution-channels layer** (see Later for scope).
 
 ## Later
 
@@ -47,6 +41,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   entry barriers.
 
 ## Done recently
+
+- Germany economics + customer-acquisition backfill: 574 of 1,428
+  fields filled across 119 niches (268 verified, 120 estimate,
+  186 unlabeled), EUR figures as published; churn (1/119), owner
+  earnings and gross margin remain thin. Argentina's backfill is also
+  done: 480 of 1,428 fields filled (264 verified, 54 estimate,
+  162 unlabeled), ARS figures dated in text.
 
 - Operator pain signals for all regions (Canada, Brazil, Germany,
   Argentina, Japan and the US): real, sourced operator complaints, not

@@ -683,64 +683,69 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Opening cost items in Germany include vehicle inventory from EUR 100,000, premises deposit/first
+          months EUR 5,000-20,000, fit-out/signage/office EUR 10,000-50,000 and IT/website/dealer software
+          EUR 3,000-10,000 (2026 guide).
+        source_url: https://lexpress-franchise.com/de/artikel/ein-autohaus-eroeffnen/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Vehicle inventory alone EUR 50,000-200,000 depending on dealer size and vehicle types (Finom
+          guide).
+        source_url: https://finom.co/de-de/blog/autohandel-eroeffnen/
+      typical_ticket:
+        label: unlabeled
+        text: Private buyers in Germany paid on average EUR 18,310 for a used car in 2025 (DAT Report 2026,
+          as reported; all sales channels, not independents only).
+        source_url: https://www.autoscout24.de/informieren/ratgeber/vor-dem-kauf/neuwagen-oder-gebrauchtwagen/
+      purchase_frequency:
+        label: unlabeled
+        text: Car owners in Germany have owned their car for six years on average (DAT, as reported).
+        source_url: https://www.autoscout24.de/informieren/ratgeber/vor-dem-kauf/neuwagen-oder-gebrauchtwagen/
+      gross_margin:
+        label: estimate
+        text: Used-car dealer gross margin typically 5-15% of selling price; net margin averages 3-8% after
+          all costs (AutoPult).
+        source_url: https://autopult.de/en/profit-margins-car-trade/
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure was found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for independent used-car dealers
+          found'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality figure for independent used-car dealers
+          found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Online listings on mobile.de/AutoScout24 and own website; marketing allocated at EUR 50-150
+          per vehicle (AutoPult).
+        source_url: https://autopult.de/en/profit-margins-car-trade/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for used-car buyers found'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for independent used-car dealer customers
+          found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 49% of used-car buyers in Germany used finance in 2025 (DAT, as reported).
+        source_url: https://vehilo.de/en/insights/german-used-car-market-2026-statistics
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/default figure for independent used-car
+          dealers found'
+        source_url: null
   JP:
     operators:
       count: 11168

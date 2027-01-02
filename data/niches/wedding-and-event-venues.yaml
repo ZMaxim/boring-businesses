@@ -690,64 +690,78 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Fictitious worked example only (Firmenkompass Hochzeitslocation guide, Dec 2026): €40,000 for
+          furniture, lighting and technology plus €11,250 for three months'' rent/basic energy gives €51,250
+          start capital, explicitly excluding conversion work and deposit; property purchase/lease terms dominate
+          real cases'
+        source_url: https://firmenkompass.de/selbststaendig-als/hochzeitslocation-eroeffnen/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: Same fictitious example carries three months of rent and basic energy (€11,250, a quarter of
+          €45,000 annual rent) as reserve for months with rent due but no celebration billed yet (Firmenkompass
+          guide)
+        source_url: https://firmenkompass.de/selbststaendig-als/hochzeitslocation-eroeffnen/
+      typical_ticket:
+        label: estimate
+        text: 'Rough orientation for Germany 2026 (bridal-pair guide): pure venue rent mostly about €1,500-€5,000,
+          and about €100-€150 per person including food and drink; surveys cited put average venue-plus-catering
+          spend around €8,500, of which pure room rent about €3,000'
+        source_url: https://bridal-pair.de/hochzeitslocation-kosten/
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no German per-customer booking frequency found; weddings are one-off per couple and
+          corporate repeat booking is not quantified'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no German gross-margin series found for wedding/event venues'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German owner-earnings figure found for wedding/event venues'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no German sale multiple found for wedding/event venues'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'Strong Saturday/summer concentration: for a Saturday between May and September couples should
+          start searching 12-18 months ahead, while November-March off-season dates are easier to get and
+          often cheaper (weddie/bridal-pair guides)'
+        source_url: https://www.weddie.app/de/blog/how-to-choose-a-wedding-venue
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Venue platforms/directories and search: Tagvenue, Peerspace, Hitched/The Knot and corporate
+          location finders bring comparing planners, alongside the venue''s own site with capacity, prices/packages
+          and free-Saturday availability (we.inc venue-bookings guide)'
+        source_url: https://we.inc/de/guides/how-event-venues-get-more-bookings-from-google-and-chatgpt
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Per-event booking contract signed long before the date, with a deposit securing the date and
+          a cancellation scale that rises as the date approaches; no specific German wedding-deposit statute,
+          the contract governs (weddie payment guide)
+        source_url: https://www.weddie.app/de/blog/wedding-payment-schedule
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German customer churn rate found; wedding clients are inherently one-off and not
+          reported as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example venue AGB (Parkschloss Leipzig, from 1 Apr 2026): 30% deposit on order, 70% by 14 days
+          before the event, full prepayment possible for bookings under 14 days; weddie''s guide puts typical
+          venue deposits at 10%-30% of order value at signing'
+        source_url: https://parkschlossleipzig.de/agb-privatkunden/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Cancellation exposure is contracted: Parkschloss Leipzig charges 90% of the calculated total
+          for cancellation less than 20 days before the event, with the deposit credited against the cancellation
+          charge; final guest count is binding 14 days before'
+        source_url: https://parkschlossleipzig.de/agb-privatkunden/
   JP:
     operators:
       count: 431

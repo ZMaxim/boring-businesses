@@ -735,64 +735,80 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Fictitious worked example only (Firmenkompass Kita guide, Dec 2026): €60,000 conversion/fit-out
+          plus €25,000 furniture/kitchen/play material for a small Kita, within a €172,000 liquidity need
+          to three months after opening; the guide states there are no official average cost-per-place figures
+          and costs depend on state, place and building'
+        source_url: https://firmenkompass.de/selbststaendig-als/kita-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: 'Same fictitious example: €30,000 staff induction, €12,000 rent to opening and a €45,000 reserve
+          for three months after opening, because set-up costs fall long before first funding payments (Firmenkompass
+          Kita guide)'
+        source_url: https://firmenkompass.de/selbststaendig-als/kita-gruenden/
+      typical_ticket:
+        label: verified
+        text: 'Parent fees are only part of the ticket because places are publicly subsidised: Viernheim (Hesse)
+          put the full 2024 cost at €847.05/month per Kita place and €1,934.63 per crèche place, with the
+          city bearing 51.6% and the state 33.8% of costs across all care offers; proposed parent fees from
+          Feb 2027 are €54-€144/month for >6-10h Kita care and €354/€424 for crèche places'
+        source_url: https://www.viernheim.de/artikel/detail/News/amt-fuer-soziales-und-standesamt-stadt-schlaegt-schrittweise-erhoehung-der-kita-beitraege-vor.html
+      purchase_frequency:
+        label: verified
+        text: 'Monthly recurring purchase: in the City of Dietfurt''s Kita contract the parent contribution
+          is charged for September to August (12 months) by SEPA direct debit, scaled by booked weekly hours'
+        source_url: https://www.dietfurt.de/pdf/aufnahmevertrag-kita-und-krippe/aaa-aufnahmevertrag-kita-gesamtdokument-2025-09_1.pdf
+      gross_margin:
         label: unknown
+        text: 'unknown: no gross-margin figure applies/found: German Kita funding is cost-based public subsidy
+          plus parent fees by state law, and no operator gross margin is reported'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no owner-earnings figure found; most German Kitas are municipal, church or non-profit
+          Träger and no private owner-earnings series was found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no German sale multiple found for child-care centres; places/licences are allocated
+          under state Kita law and no DUB sector multiple for childcare was found'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Intake is concentrated on the Kita year starting 1 August (Märkischer Kreis Kita-Portal; 1 September
+          in Bavaria), with registration by 31 December for January feedback, while fees/funding run year-round
+        source_url: https://www.maerkischer-kreis.de/kinder-jugend-und-familie/kinderbetreuung/kita-portal
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Parents pre-register through the municipal Kita-Portal listing all Kitas in the youth-welfare
+          office area, join the chosen Kita's electronic waiting list, and are contacted personally for a
+          meeting; the contract is signed only at the Kita (Märkischer Kreis Kita-Portal)
+        source_url: https://www.maerkischer-kreis.de/kinder-jugend-und-familie/kinderbetreuung/kita-portal
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example municipal contract (Dietfurt): indefinite term, parents may cancel in writing with
+          one month''s notice to month-end (not to 31 July), ending without notice when the child starts school
+          after the Kita year (1 Sep-31 Aug)'
+        source_url: https://www.dietfurt.de/pdf/aufnahmevertrag-kita-und-krippe/aaa-aufnahmevertrag-kita-gesamtdokument-2025-09_1.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German Kita parent churn/attrition rate found; leaving for school is structural,
+          not reported as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Parent contribution in 12 monthly instalments by SEPA direct debit (Dietfurt contract, Sep-Aug;
+          Varel contract likewise 12 equal monthly rates plus meal flat rates by direct debit)
+        source_url: https://www.dietfurt.de/pdf/aufnahmevertrag-kita-und-krippe/aaa-aufnahmevertrag-kita-gesamtdokument-2025-09_1.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Arrears remedy in the City of Varel''s Kita contract: the Träger may terminate for important
+          reason, including parents being at least two months behind on the parent contribution, with four
+          weeks'' notice to month-end'
+        source_url: https://www.varel.de/downloads/datei/YWFmODczMjI4NzFkNjllNUVBTXFZUXRYcitRZFVydGtNSTd4NDkreklGcmU2alBkSVZHNnZOWVBqK01QQnBmRFVCTHd3ZndOb3lWbjVCRU1CTmVmQU9RTnU1YWtvUG5mSHJUaDh4bUI3NXV2Z2xmMjhneE9pNmwrVXRGWUtEZHB5Y29UQTFlb0UvdUVELzh2VEFvcjlQYy9rbjhWRlQwMW1taGc5bUIzMjdvNnlSNmpYb3M1aENiYUxmYz0
   JP:
     operators:
       count: 39805

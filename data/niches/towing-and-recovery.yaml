@@ -603,64 +603,73 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German source found stating total start-up capex for a towing/recovery operator;
+          vehicle, yard and insurance costs are described qualitatively only'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German working-capital reserve figure found for towing operators'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Association survey (VBA Preis- und Strukturumfrage 2026, data Jan-Mar 2026): tow truck (AW/AWU
+          up to 3.5t) charge-out rates median 220.00 EUR/hour net, mean 223.83 EUR, range 184.97-260.00 EUR.'
+        source_url: https://www.vba-ev.de:443/media/nywfobvx/vba_pus2026.pdf
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no German per-customer tow frequency found; demand is breakdown/accident/parking-enforcement
+          driven and not reported as a cadence'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no German gross-margin series found for towing/recovery operators'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific source was found for this niche.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure was found'
         source_url: null
+      seasonality:
+        level: none
+        note: Demand described as stable to slightly rising and little affected by the economic cycle, around
+          the clock in all weather; ADAC roadside assistance handled about 3.69 million call-outs per year
+          (selbststaendig.de guide citing ADAC 2025 balance)
+        source_url: https://www.selbststaendig.de/geschaeftsideen/abschleppdienst
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Work comes via cooperation contracts rather than consumer marketing alone: automobile clubs,
+          insurers and workshops, police/municipal towing lists (state approval rules), and private-land contracts
+          with supermarkets, petrol stations, housing managers and office complexes for unauthorised parking
+          (selbststaendig.de guide)'
+        source_url: https://www.selbststaendig.de/geschaeftsideen/abschleppdienst
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Private-parking contracts with property operators are described as the economic backbone of
+          many towing firms, more stable than pure breakdown work, with negotiated conditions; contract duration
+          is not stated (selbststaendig.de guide)
+        source_url: https://www.selbststaendig.de/geschaeftsideen/abschleppdienst
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German customer/contract churn rate found for towing operators'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Private customers can pay the towing firm directly in cash or often on invoice; club/insurance
+          work is settled through the club or insurer instead (Kroschke guide)
+        source_url: https://www.kroschke.de/magazin/post/auto-tipps/elektroauto-abschleppen
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: On private-land tows the keeper owes only locally customary, reasonable costs; parking-monitoring,
+          processing and debt-collection flat fees are generally not recoverable, and claims should be assigned
+          cleanly or the operator is left disputing with the wrongly parked driver (selbststaendig.de guide
+          on BGH case law)
+        source_url: https://www.selbststaendig.de/geschaeftsideen/abschleppdienst
   JP:
     operators:
       count: 2151

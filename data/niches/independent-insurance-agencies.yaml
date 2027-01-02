@@ -814,64 +814,79 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Independent insurance
+          agencies in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Independent insurance
+          agencies in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Insurer INTER courtage schedule for brokers (from 04.04.2025): accident and non-technical property/liability
+          lines pay 25% courtage on premium (initial and ongoing from year 2), e.g. D&O 20%, photovoltaic/electronics
+          17.5% and other technical lines 12.5%; ticket to the agency is this percentage of client premium,
+          no EUR premium average stated.'
+        source_url: https://portal.vfm.de/fileadmin/redaktion/portal_vfm_de/RechtVertragswesen/Courtagezusagen/Mustercourtagezusage_-_INTER_2025-04.pdf
+      purchase_frequency:
+        label: verified
+        text: Ongoing (renewal) courtage from property/liability/commercial lines recurs every year as long
+          as the policies run and the broker mandate stands, unlike one-off initial commissions on new business.
+        source_url: https://exit-monitor.com/en/selling-a-company/insurance-brokerage
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Independent insurance
+          agencies in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Independent insurance
+          agencies in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'DUB KMU-Multiples Q3/2026 for financial services & insurance brokers (combined category, market
+          assessments by M&A advisers/banks): EBITDA multiple 4.7-5.9x for revenue under 5m EUR, 6.0-7.2x
+          for 5-50m EUR, 8.4-10.0x above 50m EUR; does not apply to a bare book without a company.'
+        source_url: https://exit-monitor.com/en/selling-a-company/insurance-brokerage
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Independent insurance
+          agencies in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Independent insurance
+          agencies in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Broker Kompass mandate terms: the broker contract runs for an indefinite period and can be
+          terminated by either side at any time (broker not at an inopportune time absent good cause); courtage
+          is paid by insurers while the mandate is unterminated.'
+        source_url: https://kompass-versicherung.de/geschaeftsbesorgungsvereinbarung
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Independent insurance agencies
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Münchener Verein courtage terms for brokers (from 01.10.2025): servicing courtage is settled
+          monthly in arrears to the broker''s courtage account and transferred to the broker''s bank account;
+          entitlement requires premiums to have been paid and the client mandate to stand.'
+        source_url: https://portal.vfm.de/fileadmin/redaktion/portal_vfm_de/RechtVertragswesen/Courtagezusagen/Mustercourtagezusage_-_M%C3%BCnchener_Verein_2025-10.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Courtage is credited to a current account and debited back on cancellation (Storno) under Münchener
+          Verein terms, and buyers check how much commission from recent contracts may still be repayable;
+          life/health initial commission is only partly retainable if the client cancels within five years
+          (§49 VAG).
+        source_url: https://portal.vfm.de/fileadmin/redaktion/portal_vfm_de/RechtVertragswesen/Courtagezusagen/Mustercourtagezusage_-_M%C3%BCnchener_Verein_2025-10.pdf
   JP:
     operators:
       count: null

@@ -696,64 +696,68 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Start-up costs for a car workshop in Germany can reach up to EUR 130,000 (Qonto guide).
+        source_url: https://qonto.com/de/blog/unternehmensgruendung/geschaeftsideen/kfz-werkstatt-eroeffnen
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for independent auto repair
+          found'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'DAT Report 2026 (as reported): maintenance work EUR 542 and repairs EUR 604 per job in Germany
+          in 2025.'
+        source_url: https://www.czympojade.com/en/blog/germany-2026-car-market-in-numbers-tco
+      purchase_frequency:
+        label: unlabeled
+        text: 'DAT frequencies as reported: 0.97 maintenance jobs and 0.35 repair jobs per car per year.'
+        source_url: https://www.czympojade.com/en/blog/germany-2026-car-market-in-numbers-tco
+      gross_margin:
+        label: unlabeled
+        text: 'BMF Richtsatz gross profit after material and production wages (as reported): mean 55% at revenue
+          up to EUR 300,000 and 46% above EUR 300,000 for car workshops.'
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/kfz-werkstatt-gewinn
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Average annual workshop profit EUR 30,000-70,000 depending on location, specialisation and customer
+          base (Qonto guide; profit, not owner take-home).
+        source_url: https://qonto.com/de/blog/unternehmensgruendung/geschaeftsideen/kfz-werkstatt-eroeffnen
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure was found'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Tyre-change peaks in spring (around Easter) and autumn (October) make workshops busier in those
+          seasons.
+        source_url: https://www.atu.de/pages/meisterwerkstatt/wartung-service/reifenwechsel.html
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Online booking platforms/partner networks (e.g. HUK Autoservice partner workshops bookable online)
+          alongside direct local demand.
+        source_url: https://www.huk-autoservice.de/service/oelwechsel
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for independent auto-repair
+          customers found'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for independent auto-repair customers
+          found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment-terms figure for independent auto repair found'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/default figure for independent auto
+          repair found'
+        source_url: null
   JP:
     operators:
       count: 72174

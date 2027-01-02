@@ -677,64 +677,75 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Fence installation &
+          repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Fence installation
+          & repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'German guide values for 2026 (Richtwerte): a double-rod mesh fence installed costs about 65-140
+          EUR per metre; installation/foundations alone are put at about 15-80 EUR per metre depending on
+          fence type.'
+        source_url: https://www.kostenlupe.de/artikel/zaun-kosten
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Fence installation
+          & repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Fence installation &
+          repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Fence installation
+          & repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Sector multiple, not fence-specific: DUB KMU-Multiples Q3/2026 for German main/finishing construction
+          trades are 3.7x-5.0x EBITDA for revenue under 5m EUR (4.4x-5.8x at 5m-50m EUR), as reported.'
+        source_url: https://exit-monitor.com/en/selling-a-company/trades-business
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: 'German fence retailer guide: demand for fence elements, posts, foundations and installation
+          services rises strongly in spring, while autumn/winter are usually quieter with shorter waits.'
+        source_url: https://gartenholz.org/blogs/anleitung/wann-am-besten-zaun-aufstellen
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'German start-up guide: an SEO-optimised website (or online shop where installation can be booked
+          directly) is described as essential, with cooperations with DIY stores or construction companies
+          as an additional route to utilisation.'
+        source_url: https://www.selbststaendig.de/geschaeftsideen/zaunbau
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Fence installation
+          & repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Fence installation & repair
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'General German works-contract position (not niche-specific): remuneration is generally due
+          on acceptance (section 641 BGB); many invoices state 14 days, but there is no general statutory
+          14-day term and, absent agreement, payment can be demanded once due.'
+        source_url: https://www.heimwerker.de/handwerkerrechnung-bezahlen/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Fence installation
+          & repair in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

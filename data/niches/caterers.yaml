@@ -688,64 +688,74 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Setting up a German catering service can quickly exceed €50,000 depending on concept (professional
+          kitchen equipment, possibly refrigerated transport vehicle, crockery/cutlery/linen, registration/licences,
+          launch marketing, first goods purchases), per nextsure financing guide
+        source_url: https://www.nextsure.de/en/blog/kredit-fur-die-grundung-eines-catering-services-beantragen
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Same guide budgets ongoing operating supplies and personnel costs for at least three months,
+          plus a buffer of at least 15% for unforeseen expenses, in the capital requirement (nextsure)
+        source_url: https://www.nextsure.de/en/blog/kredit-fur-die-grundung-eines-catering-services-beantragen
+      typical_ticket:
+        label: unlabeled
+        text: 'Platform dataset (Univents Catering-Benchmark 2026, over 1,300 anonymised catering/event offers
+          Jan-Jun 2026 in the German-speaking region, net EUR): median €55 per guest, middle half (P25-P75)
+          €26-€107 per guest, highest median at 61-100 guests (€67)'
+        source_url: https://univents.app/lead-magnets/catering-benchmark-2026.pdf
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no German per-customer order cadence found; corporate repeat ordering is described
+          qualitatively but not quantified as a frequency'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific source was found for this niche.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German owner-earnings/SDE figure found for caterers'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'General food-service multiple, not caterer-specific: Deal One''s Germany guide puts food service
+          & retail at 1x-3x EBITDA (or 0.3x-1.0x annual revenue) as a typical guide range'
+        source_url: https://www.deal-one.de/en/buy-a-business/
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: 'Event-calendar peaks drive demand: orders are decided months ahead, with wedding season and
+          company Christmas parties as named peaks that must be marketed well before October (GastroInsider
+          catering-marketing guide)'
+        source_url: https://gastroinsider.de/blog/catering-marketing
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Online search by occasion: GastroInsider states 75% of catering orders in Germany are placed
+          online and advises occasion landing pages (company party, wedding, birthday, summer party); venue/planner
+          recommendation lists and wedding directories are a further channel (we.inc caterer-bookings guide)'
+        source_url: https://gastroinsider.de/blog/catering-marketing
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Per-event agreement: booking terms state the deposit, final guest-count deadline and cancellation
+          conditions, with tastings for weddings'
+        source_url: https://we.inc/de/guides/how-caterers-get-more-bookings-from-google-and-chatgpt
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German caterer customer churn/retention rate found; wedding/private events are
+          largely one-off and corporate repeat is not reported as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Median invoice payment term is 7 days in the Univents 2026 benchmark of over 1,300 German-speaking
+          catering/event offers, shorter than the 14-30 days described as usual in B2B
+        source_url: https://univents.app/lead-magnets/catering-benchmark-2026.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German bad-debt/collection-loss rate found for caterers; deposit practice is described
+          qualitatively without a collection-risk measure'
+        source_url: null
   JP:
     operators:
       count: 7016

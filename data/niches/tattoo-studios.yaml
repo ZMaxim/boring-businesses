@@ -655,64 +655,76 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: German founder platform (gruenderplattform.de) states opening costs for a tattoo studio can
+          amount to 30,000-40,000 EUR, with fit-out/equipment and liquidity buffer driving the range; secondary
+          guide figure, not observed transactions.
+        source_url: https://gruenderplattform.de/geschaeftsideen/tattoostudio-eroeffnen?i=6
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Tattoo studios in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Operator BUGGKAT (Berlin-Kreuzberg) lists small tattoos from 120 EUR, medium work (approx. 2-3
+          hours) from 300 EUR and a day session from 500 EUR, design/consultation included; exact price by
+          size, placement and detail.
+        source_url: https://buggkat.de/faq
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Tattoo studios
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Tattoo studios in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Tattoo studios in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Tattoo studios in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Tattoo studios in sources
+          checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: BUGGKAT takes enquiries via website contact form (motif, placement, size, references), e-mail
+          and Instagram, assigns a suitable artist by style/portfolio, and accepts walk-ins Tue-Sat subject
+          to capacity.
+        source_url: https://buggkat.de/faq
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Tattoo studios in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Tattoo studios in sources checked;
+          not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: BUGGKAT requires a 50 EUR deposit to reserve the appointment, credited against the final price;
+          balance payable in cash, by card or PayPal, including PayPal instalments.
+        source_url: https://buggkat.de/faq
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'BUGGKAT deposit terms: rescheduling with at least 24 hours'' notice keeps the 50 EUR deposit
+          for the new date; late cancellation or no-show forfeits it with no refund, covering reserved chair/design
+          time.'
+        source_url: https://buggkat.de/faq
   JP:
     operators:
       count: null

@@ -711,64 +711,73 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup-capex figure for German optometry/optician
+          practices in opened sources found in opened sources'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for German optometry practices
+          found in opened sources'
+        source_url: null
+      typical_ticket:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific typical ticket/average glasses price for German optometry
+          practices in opened sources (ZVA gives frame price-category shares only) found in opened sources'
+        source_url: null
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific per-customer purchase-frequency figure for German optometry
+          practices found in opened sources'
+        source_url: null
+      gross_margin:
+        label: verified
+        text: 'ZVA Betriebsvergleich 2024 (participating optometry firms, average): material costs 33.5% of
+          total output (2023: 33.1%); personnel incl. imputed owner wage 40.5%, other overheads 26.8%; material
+          share is the cost-of-goods component, not a stated gross margin'
+        source_url: https://www.zva.de/wp-content/uploads/ZVA-Branchenbericht-2025.pdf
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for German optometry practices.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for German optometry practices
+          found in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for optometry practices found
+          in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Stationary stores remain the backbone: 2025 stationary/multichannel revenue €6.599bn, 10,700
+          stores, 11.5m glasses sold stationary; online glasses revenue c.€26m (2.3% share); 88% of glasses
+          initiated by optician vs 12% physician-prescribed in ZVA Erfa sample'
+        source_url: https://www.zva.de/wp-content/uploads/ZVA-Branchenbericht-2025.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific customer contract-length figure for optometry practices
+          found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for German optometry practices found in
+          opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment-terms evidence for German optometry practices
+          found in opened sources'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk evidence for German optometry practices
+          found in opened sources'
+        source_url: null
   JP:
     operators:
       count: null

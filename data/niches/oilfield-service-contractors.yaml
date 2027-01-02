@@ -654,64 +654,67 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German start-up capex figure found for oilfield/well-service contractors; German
+          activity is concentrated in a few operated fields and service work is largely by international contractors'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German working-capital figure found for oilfield service contractors'
+        source_url: null
+      typical_ticket:
+        label: unknown
+        text: 'unknown: no German day-rate/job ticket found for well services; published German figures found
+          were for geological-survey services and petroleum-engineering quotations, not well-service contracting,
+          so they are not used'
+        source_url: null
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no German purchase-frequency figure found; work follows operators'' drilling/workover
+          campaigns, with no sourced cadence'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no German gross-margin figure found for oilfield service contractors'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German owner-earnings figure found for oilfield service contractors'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German sale multiple found for oilfield service contractors'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no German source found quantifying seasonality of well-service work'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Operator-led prequalification/bidding: Harbour Energy, one of Germany''s largest oil/gas producers
+          (Mittelplate, Emlichheim and Langwedel-Holtebüttel/Völkersen hubs, 28 kboepd in 2025), subjects
+          all new contractors to an initial risk-based HSES assessment by prequalification, bidding or negotiation,
+          plus supply-chain due diligence on material contracts (Harbour Energy ESG appendix)'
+        source_url: https://www.harbourenergy.com/media/2eykq4yf/harbour-energy-environmental-social-governance-esg-appendix.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German well-service contract length found; published Harbour Germany general conditions
+          found cover temporary agency personnel, not well services, so they are not used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German customer churn/retention rate found for oilfield service contractors'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German payment-terms figure found for well-service contracts'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German collection-risk/bad-debt figure found for oilfield service contractors'
+        source_url: null
   JP:
     operators:
       count: null

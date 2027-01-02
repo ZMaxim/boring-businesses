@@ -598,64 +598,68 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific total startup-capex figure for limo/chauffeur operators
+          found'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: verified
+        text: 'Regulatory equity proof for a German Mietwagen licence: at least EUR 2,250 for the first vehicle
+          and EUR 1,250 for each additional vehicle (City of Munich).'
+        source_url: https://stadt.muenchen.de/service/info/gewerbeamt/1063717/
+      typical_ticket:
+        label: verified
+        text: 'Operator example (Stuttgart): airport city transfer from EUR 155, hourly hire from EUR 94/hour,
+          half day from EUR 470, full day from EUR 752, incl. 19% VAT.'
+        source_url: https://www.stuttgart-chauffeur.de/en
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific purchase-frequency figure for limo/chauffeur customers
+          found'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for limo/chauffeur operators found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for limo/chauffeur operators
+          found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for limo/chauffeur operators found'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality figure for limo/chauffeur operators found'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Direct booking (phone/WhatsApp/web) plus B2B channels: travel agencies, DMCs and concierge
+          desks at net B2B rates (operator example).'
+        source_url: https://www.stuttgart-chauffeur.de/en
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Per-ride fixed-price booking for private clients; B2B agency work on monthly invoicing (term
+          not stated).
+        source_url: https://www.stuttgart-chauffeur.de/en
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for limo/chauffeur customers found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: B2B partners receive monthly invoicing in EUR or USD; private rides are quoted as binding fixed
+          prices incl. VAT (operator example).
+        source_url: https://www.stuttgart-chauffeur.de/en
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/default figure for limo/chauffeur operators
+          found'
+        source_url: null
   JP:
     operators:
       count: null

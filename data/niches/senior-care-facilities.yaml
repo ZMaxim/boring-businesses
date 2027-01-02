@@ -651,64 +651,83 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German care-sector consultancy estimates opening costs in the multi-million EUR range for
+          a new build and six- to seven-figure EUR for fit-out/start-up costs in a leased property (November
+          2026 orientation, varies by size/location).
+        source_url: https://amberger-consulting.de/pflegedienst-gruenden/pflegeheim-eroeffnen/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'WIdO/AOK analysis: total cost of a residential care place averaged 5,033 EUR/month at end-2025;
+          after care-insurance subsidies residents bore on average 2,605 EUR/month (1,044 care co-payment
+          + 1,044 accommodation/food + 517 investment costs).'
+        source_url: https://www.aok.de/pp/bv/wido-pm/eigenanteile-pflege-januar-2026
+      purchase_frequency:
+        label: verified
+        text: 'Residential care is charged per month: WIdO/AOK reports average total place costs and resident
+          burden per month at end-2025.'
+        source_url: https://www.aok.de/pp/bv/wido-pm/eigenanteile-pflege-januar-2026
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Secondary summary of the WBVG: residential care contracts are generally concluded for an indefinite
+          period; residents may terminate in writing by the third working day of a calendar month effective
+          at that month''s end, with a two-week no-notice right after signing.'
+        source_url: https://web.frankfurtrentals.de/en/glossary/word/6487/altenheimvertrag-vertragsdauer-kuendigung
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Senior care facilities (assisted
+          living, residential care & board-and-care homes) in sources checked; not estimated from other countries
+          or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Payment is split monthly between care insurance and resident: of 5,033 EUR/month total at end-2025,
+          the Pflegekasse paid on average 1,539 EUR plus 890 EUR duration-based subsidy, leaving 2,605 EUR/month
+          resident burden (WIdO/AOK).'
+        source_url: https://www.aok.de/pp/bv/wido-pm/eigenanteile-pflege-januar-2026
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Senior care facilities
+          (assisted living, residential care & board-and-care homes) in sources checked; not estimated from
+          other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 8548

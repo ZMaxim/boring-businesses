@@ -678,64 +678,78 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Secondary German consultancy guide gives example founding costs of 20,000-50,000 EUR for a roofing
+          business, depending on equipment and vehicle.
+        source_url: https://www.capeconsult.info/wp-content/uploads/go-x/u/31fb6aa7-e2e4-4e86-b496-28c5b0a7bb10/Dachdeckerei_1.pdf
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Secondary German guide derived from BBSR cost functions indexed with Destatis construction
+          prices to Q3 2026 (+/-20%): complete re-roofing 230-340 EUR/m2 of roof area incl. VAT, re-roofing
+          with external insulation 320-480 EUR/m2, excluding scaffolding (about 2,000-3,500 EUR for a detached
+          house); 150 m2 roof example 48,000-72,000 EUR with insulation.'
+        source_url: https://rundum-haus.de/dachsanierung-kosten/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Roofing contractors in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'German roofing operator notes winter limits: flat-roof bitumen/plastic sealing below +5 C needs
+          special measures or rescheduling, large re-roofing is weather-planned, and roofing has a statutory
+          bad-weather period 1 December-31 March with seasonal short-time allowance; repairs/steep-roof work
+          continue in winter.'
+        source_url: https://www.engels-bedachungen.de/blog/dacharbeiten-im-winter
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Secondary German consultancy guide lists website with portfolio/references, Google Business
+          profile, cooperation with architects/developers/construction firms, and local advertising, trade
+          fairs and building-supply cooperation.
+        source_url: https://www.capeconsult.info/wp-content/uploads/go-x/u/31fb6aa7-e2e4-4e86-b496-28c5b0a7bb10/Dachdeckerei_1.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Roofing contractors in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example German roofing firm''s terms: final invoice due by the payment date on the invoice
+          and at latest after 14 working days; if insolvency is apparent or invoices are not paid on time
+          it may stop work and invoice work done.'
+        source_url: https://dachdecker-moeller.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Roofing contractors
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 56807

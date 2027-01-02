@@ -718,64 +718,83 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German start-up guide estimates start capital of at least 50,000-150,000 EUR for a temporary-staffing
+          agency, including about 5,000 EUR office equipment/software, 2,000-5,000 EUR marketing/website,
+          1,000-2,500 EUR for the Arbeitnehmerueberlassung licence and proof of capital of 10,000 EUR plus
+          2,000 EUR per planned temp worker.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: The same guide recommends a liquidity reserve of at least 50,000 EUR, mainly to pre-finance
+          wages for the first one to two months until client invoices are paid, since the agency remains employer
+          and must pay temps even between assignments.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
+      typical_ticket:
+        label: estimate
+        text: 'Worked example (explicitly not a market price) using DGB/GVP tariff wages from 01.09.2026 and
+          a 1.87 costing factor: charge-out rates of 28.67 EUR/hour net at pay grade EG1 (15.33 EUR wage),
+          31.99 EUR at EG3 and 37.91 EUR at EG5, plus 19% VAT; at 160 hours that is about 4,587-6,066 EUR
+          net per temp per month.'
+        source_url: https://www.softlare.de/de/blog/was-kostet-ein-leiharbeiter
+      purchase_frequency:
+        label: unlabeled
+        text: 'Continuous while an assignment runs: the client pays an hourly charge-out rate for hours actually
+          worked at the client, invoiced over the assignment rather than as a one-off placement fee.'
+        source_url: https://www.softlare.de/de/blog/was-kostet-ein-leiharbeiter
+      gross_margin:
+        label: estimate
+        text: A German guide puts the profit span (Gewinnspanne) per temp at 8-15% of the hourly charge-out
+          rate, plus possible takeover/placement fees; this is stated as Gewinnspanne, not a gross margin
+          on revenue.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: The guide states a managing director can reckon on an average annual salary of 50,000 EUR in
+          the first year, and many owners reach an annual salary of 80,000 EUR or more after a successful
+          first year with a stable client base.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Small staffing agencies
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Small staffing agencies
+          in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: A German guide describes winning business clients via trade fairs and regional business meetings,
+          Unternehmerverband membership, own specialist events and analysing job ads of companies that hire
+          frequently.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Assignments are time-limited and the statutory maximum assignment duration at one client is
+          18 months (AUEG), which the guide lists as a required term of the client contract; framework terms
+          vary.
+        source_url: https://sevdesk.de/ratgeber/gruenden/selbststaendig-machen/zeitarbeitsfirma-gruenden/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Small staffing agencies in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: An industry payment-security institute notes client invoices in German staffing are often paid
+          only after 30, 60, 90 or even 120 days, while wages and social contributions must be paid on time;
+          factoring is used to bridge the gap.
+        source_url: https://www.linkedin.com/posts/izs-institut-fuer-zahlungssicherheit_staffingpro2026-zeitarbeit-personaldienstleister-activity-7511321819430158336-DbOo
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Collection risk is structural: wages are paid before client receipts arrive, and factors commonly
+          retain 10-40% as security for subsidiary-liability risk until clearance certificates are present,
+          so the margin portion is received late.'
+        source_url: https://www.linkedin.com/posts/izs-institut-fuer-zahlungssicherheit_staffingpro2026-zeitarbeit-personaldienstleister-activity-7511321819430158336-DbOo
   JP:
     operators:
       count: 44690

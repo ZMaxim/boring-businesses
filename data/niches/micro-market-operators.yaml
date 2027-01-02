@@ -573,64 +573,74 @@ regions:
     software_saturation: unknown
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific operator startup-capex figure for unattended workplace
+          micro-markets (Foodji model charges employers a service fee, no operator capex disclosed) found
+          in opened sources'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: verified
+        text: Foodji (Germany) assumes inventory risk itself and restocks 2-3x/week; the employer provides
+          the square metres; operator working-capital amount not disclosed.
+        source_url: https://www.foodji.com/en/pricing
+      typical_ticket:
+        label: verified
+        text: Employer price from €22/employee/month (50-100 staff), from €18 (100-200), from €13 (200-500),
+          incl. monthly service fee and tax-free meal subsidy; employees pay subsidised meal price cashlessly,
+          meal price itself not stated
+        source_url: https://www.foodji.com/en/pricing
+      purchase_frequency:
+        label: verified
+        text: Restocked 2-3 times per week, available 24/7; suited to locations with 40+ employees present
+          daily; per-employee purchase frequency not stated
+        source_url: https://www.foodji.com/en/pricing
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for micro-market operators found
+          in opened sources'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for micro-market operators found
+          in opened sources'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for micro-market operators found
+          in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for micro-market operators found
+          in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Direct B2B sale to employers: request/demo, free sample meal, 3-month trial with no service
+          fee; target workplaces from c.40-50 employees'
+        source_url: https://www.foodji.com/en/pricing
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 3-month trial with no service fee before a longer contract; exact contract term is tailored
+          by team size/location and not published
+        source_url: https://www.foodji.com/en/pricing
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for micro-market workplace contracts found
+          in opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Monthly service fee per unit plus meal subsidies billed automatically; employees pay reduced
+          balance cashlessly at the machine (card/Apple Pay/Google Pay)
+        source_url: https://www.foodji.com/en/pricing
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk evidence for micro-market operators
+          found in opened sources'
+        source_url: null
   JP:
     operators:
       count: null

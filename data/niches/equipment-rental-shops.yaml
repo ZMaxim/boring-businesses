@@ -675,64 +675,77 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'A German guide''s worked example (explicitly fictional) puts a starter fleet at 50,000 EUR:
+          a 40,000 EUR mini-excavator, a 4,000 EUR used trailer and 6,000 EUR of small equipment such as plate
+          compactors; no market-average start-up figure found.'
+        source_url: https://firmenkompass.de/selbststaendig-als/maschinenverleih/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Equipment rental shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'One German rental firm''s 2025 price list (net/day, insurance included): 1.0 t mini-excavator
+          89 EUR first day, 1.6-1.9 t 105 EUR, 2.8 t 142 EUR, 8.4 t 205 EUR and 23 t crawler excavator 340
+          EUR, with lower rates from day 2 and day 5.'
+        source_url: https://mf-baumaschinen.de/wp-content/uploads/2025/08/MF-Mietpreisliste_2025-08_Web.pdf
+      purchase_frequency:
+        label: unlabeled
+        text: 'Utilisation example for Hamburg: a mini-excavator rented 60-80 days/year at a mid day rate
+          of 130 EUR yields 7,800-10,400 EUR annual revenue per machine before maintenance, insurance and
+          wear.'
+        source_url: https://miet24.de/blog/minibagger-vermieten-hamburg
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Equipment rental shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Equipment rental shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Equipment rental shops
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Construction and landscaping rental demand concentrates in spring and summer, with booking peaks
+          from March to September.
+        source_url: https://miet24.de/blog/minibagger-vermieten-hamburg
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: First renters are typically local trades and construction firms needing a machine for a few
+          days, plus private customers with a project; rental platforms such as miet24 also list fleet availability
+          nationwide.
+        source_url: https://firmenkompass.de/selbststaendig-als/maschinenverleih/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example German rental terms: one rental day is 24 consecutive hours with at most 8 operating
+          hours, extra hours at one-eighth of the day rate; cancellation is free to 48 hours before start,
+          then 75% of the rent (100% for no-show).'
+        source_url: https://ranner-baumaschinen.de/agb-allgemeine-mietbedingungen/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Equipment rental shops in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example terms: deposit at pick-up scaled to the day rate (50 EUR up to 30 EUR/day, 100 EUR
+          to under 90 EUR, 250 EUR from 90 EUR), rent due on return, payment generally in cash.'
+        source_url: https://ranner-baumaschinen.de/agb-allgemeine-mietbedingungen/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Risk is contained by ID check at contract signing and a cash deposit that is refunded after
+          inspection, with justified claims offset against it.
+        source_url: https://ranner-baumaschinen.de/agb-allgemeine-mietbedingungen/
   JP:
     operators:
       count: null

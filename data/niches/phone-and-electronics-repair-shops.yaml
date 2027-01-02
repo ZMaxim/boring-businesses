@@ -625,64 +625,76 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Guide values (Richtwerte) for a small German phone-repair start are €800-€2,500 for tools and
+          spare parts, excluding living costs and premises (Existenzgründungswerkstatt, citing guide/provider
+          figures)
+        source_url: https://www.existenzgruendungswerkstatt.de/blog/geschaeftsideen-wenig-startkapital-2027
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German source found stating a working-capital reserve for phone/electronics repair
+          shops; parts inventory for common models is a cost item, not a stated reserve'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: One German repair shop's July 2026 price list (Handyreparatur Mülheim-Kärlich) charges e.g.
+          €109.99 gross for iPhone 8/11 display repair, €149.99 for iPhone 12/12 Pro and €259.99 for iPhone
+          14, with B-stock display prices of €99.99, €119.99 and €159.99 respectively for those models; single-operator
+          list, not a market average
+        source_url: http://www.handyreparatur-muelheim-kaerlich.de/app/download/5779166971/Reparaturpreise+01_2026.pdf
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no German per-customer repair cadence found; repairs are breakage-driven and no sourced
+          repeat interval was found'
+        source_url: null
+      gross_margin:
+        label: estimate
+        text: A display change yields €40-€100 Rohertrag (revenue minus material) for 30-60 minutes' work,
+          per the Neustart series cited by Existenzgründungswerkstatt; this is gross profit per job in euros,
+          not a gross-margin percentage
+        source_url: https://www.existenzgruendungswerkstatt.de/blog/geschaeftsideen-wenig-startkapital-2027
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German owner-earnings figure found for phone/electronics repair shops; European
+          start-up guides were not used as German evidence'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure was found'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no German source found quantifying seasonal variation in phone/electronics repair
+          demand'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Single-operator profile (Phone Repair Store Düsseldorf): walk-in storefront traffic plus location
+          landing pages/local SEO, Google Business Profile reviews and WhatsApp quote requests, with nationwide
+          mail-in repairs (Akta company profile)'
+        source_url: https://akta.pro/company-profiles/000v6y3/phone-repair
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Per-repair transaction, no ongoing contract: revenue is one-time repair fees by device/part
+          quality tier (Akta profile of a Düsseldorf repair shop)'
+        source_url: https://akta.pro/company-profiles/000v6y3/phone-repair
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German customer churn/retention rate found; repeat repair is episodic and not reported
+          as churn'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Payment is collected on repair completion in the profiled Düsseldorf shop's transaction model
+          (Akta company profile); no invoice terms are described
+        source_url: https://akta.pro/company-profiles/000v6y3/phone-repair
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German bad-debt/collection-loss rate found for repair shops; pay-on-completion
+          is described for one shop but no collection-risk measure is reported'
+        source_url: null
   JP:
     operators:
       count: null

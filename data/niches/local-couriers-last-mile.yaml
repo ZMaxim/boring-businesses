@@ -611,64 +611,72 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: At least EUR 15,000-50,000 to start a transport company in Germany (sevdesk range covering courier
+          services among other models).
+        source_url: https://Sevdesk.de/ratgeber/gruenden/selbststaendig-machen/transportunternehmen-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Plan a reserve of two to three months of running costs when founding a courier service in Germany
+          (Mileon guide).
+        source_url: https://getmileon.de/ratgeber/kurierdienst-gruenden/
+      typical_ticket:
+        label: verified
+        text: 'Berlin city-courier example (CROW, from 1 Jul 2026): EUR 10 base per tour plus EUR 1.70-3.30/km
+          by size, net plus VAT; sample 4 km rush job EUR 23.80 net.'
+        source_url: https://www.crowberlin.de/pricing.html
+      purchase_frequency:
+        label: verified
+        text: Registered business customers order repeatedly under account/portal, with cooperation agreements
+          for regular delivery and last-mile work (operator example).
+        source_url: https://www.crowberlin.de/pricing.html
+      gross_margin:
         label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for local couriers/last-mile operators
+          found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for local couriers/last-mile
+          operators found'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'DUB KMU multiples for transport, logistics and freight forwarding: 3.7-5.0x EBITDA for revenue
+          under EUR 5m (Q3/2026, as reported; broader sector).'
+        source_url: https://exit-monitor.com/en/selling-a-company/logistics-company
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        level: strong
+        note: Q4 Christmas business lifts courier/express/parcel volumes by 30-50% versus normal months in
+          Germany.
+        source_url: https://www.lagerflaeche.de/en/guide/peak-season-in-logistics/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Own channels, courier centres/dispatch platforms and subcontracting for larger carriers (German
+          founding guide).
+        source_url: https://www.selbststaendig.de/geschaeftsideen/kurierdienst
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Long-term cooperation agreements with individual special terms/flat rates for regular tours
+          and last-mile delivery; length not stated (operator example).
+        source_url: https://www.crowberlin.de/pricing.html
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for local courier/last-mile customers
+          found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Monthly invoice; SEPA mandate gives a 2% discount on the monthly net invoice amount (operator
+          example).
+        source_url: https://www.crowberlin.de/pricing.html
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: SEPA direct-debit mandate is offered to registered customers for monthly billing; no default
+          rate stated (operator example).
+        source_url: https://www.crowberlin.de/pricing.html
   JP:
     operators:
       count: 250391

@@ -753,64 +753,74 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Entry route shown is a Lohnsteuerhilfeverein advice office: VLH branch heads can start part-time,
+          including from a home office, and new branch heads receive a starter package with access to the
+          VLH platform and tax software of choice.'
+        source_url: https://www.vlh.de/karriere/beratungsstelle-leiten/beratungsstelle-eroeffnen.html
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Small tax preparation
+          firms in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Members pay an annual income-based fee, not per return: Aktuell Lohnsteuerhilfeverein charges
+          52 EUR/year up to 10,000 EUR assessment basis rising to 375 EUR above 150,000 EUR, incl. VAT, covering
+          advice and the income-tax return.'
+        source_url: https://www.aktuell-verein.de/lohnsteuerhilfeverein/help-for-your-tax-return-in-germany/
+      purchase_frequency:
+        label: verified
+        text: 'Annual membership: the fee covers all advice matters for the whole year and the return is prepared
+          once per tax year.'
+        source_url: https://www.finanztip.de/lohnsteuerhilfeverein/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure was found'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Small tax preparation
+          firms in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Small tax preparation
+          firms in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: strong
+        note: 'Work concentrates on the annual income-tax return: the statutory deadline is 31 July of the
+          following year, extended by about seven months when a Lohnsteuerhilfeverein prepares it, so demand
+          peaks in the filing season.'
+        source_url: https://www.finanztip.de/lohnsteuerhilfeverein/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: VLH supports branch heads in winning new members with advertising materials and campaigns, a
+          homepage and the established association brand.
+        source_url: https://www.vlh.de/karriere/beratungsstelle-leiten/beratungsstelle-eroeffnen.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Membership runs by calendar year; Aktuell requires written cancellation by 30 September of the
+          year of termination.
+        source_url: https://www.aktuell-verein.de/lohnsteuerhilfeverein/help-for-your-tax-return-in-germany/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Small tax preparation firms
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example association terms: the annual contribution is due in advance on 15 January for the
+          calendar year, plus a one-off admission fee (19 EUR in this example).'
+        source_url: https://www.lohnsteuerhilfe-aischgrund.de/index.php?cat=Willkommen&file=Mitgliedsbeitraege_ab_2025.pdf
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Small tax preparation
+          firms in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 29438
