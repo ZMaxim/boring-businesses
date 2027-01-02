@@ -11,8 +11,8 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   Germany shipped before our rule that a new region must include
   per-niche economics (in local currency) and customer acquisition, so
   those fields are still mostly unknown there. Argentina's backfill is
-  done: 481 of 1,428 economics/acquisition fields filled across 119
-  niches (266 verified, 54 estimate, 161 unlabeled), ARS figures dated
+  done: 480 of 1,428 economics/acquisition fields filled across 119
+  niches (264 verified, 54 estimate, 162 unlabeled), ARS figures dated
   in text; churn, owner earnings and gross margin remain thin.
 
 ## Next
