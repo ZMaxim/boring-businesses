@@ -216,7 +216,7 @@ regions:
     - product: Expert Check
       plan: One plan, per finalized report
       price: 4.99
-      price_high: 49.99
+      price_high: null
       currency: CAD
       period: per-job
       unit: per finalized report, capped per month
@@ -225,8 +225,8 @@ regions:
       checked: '2027-01-01'
       billing_note: Free until 2027-01-31, then first 3 reports free, CA$4.99/finalized report, never more
         than CA$49.99/mo; plus tax; no contract
-      note: 'Vendor pricing page: CAD pricing as above; price recorded is per-report rate with monthly cap
-        as price_high.'
+      note: 'Vendor pricing page: CAD pricing as above; price recorded is the per-report rate; the monthly
+        cap is in the billing note, not price_high.'
     pain_signals:
     - flags:
       - paraphrase
