@@ -657,64 +657,72 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'fasson textile-care franchise in Germany: total investment €85,000 (€14,250 equity + €70,750
+          debt capital stated)'
+        source_url: https://www.franchiseportal.de/franchise-unternehmen/fasson-textilpflege-m-12636
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working-capital figure for dry cleaners found in opened
+          sources'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Example German price list (valid from 01.07.2025, incl. 19% VAT): 2-piece suit/costume €18.70
+          per item, jacket/blazer €10.80, trousers €7.90, shirt/blouse wash-and-iron €3.30; per-item prices,
+          not an average basket'
+        source_url: https://www.reinigung-weber.de/download_file/view/ccd571f6-bb4a-438d-8314-60ebc3db43d7/273
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase-frequency figure for dry cleaners found in
+          opened sources'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for dry cleaners found in opened
+          sources'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner-earnings figure for dry cleaners found in opened
+          sources'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for dry cleaners found in opened
+          sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for dry cleaners found in opened
+          sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: fasson cites its own app, electronic marketing channels and a customer-loyalty system; existing
+          shops/locations are offered to franchise partners
+        source_url: https://www.franchiseportal.de/franchise-unternehmen/fasson-textilpflege-m-12636
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract-length figure for dry-cleaner customers found
+          in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for dry cleaners found in opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment-terms evidence for dry cleaners found in opened
+          sources'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk evidence for dry cleaners found in
+          opened sources'
+        source_url: null
   JP:
     operators:
       count: 64305

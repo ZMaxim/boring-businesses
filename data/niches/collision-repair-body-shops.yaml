@@ -632,64 +632,73 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Collision repair / body
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Collision repair /
+          body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'GDV figure reported by Verisk: a motor liability claim in Germany cost on average around 4,250
+          EUR in 2024; this is average insurer claim cost, not a body-shop invoice average.'
+        source_url: https://www.verisk.com/de-de/blog/kfz-schadenkosten-senken/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Collision repair
+          / body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: estimate
+        text: 'German tax-administration benchmark rates (Richtsatzsammlung) as summarised for Kfz workshops:
+          gross profit (Rohgewinn, after materials and production wages) 31-60% of turnover, mean 46%, for
+          turnover over 300,000 EUR; general workshop benchmark, not collision/body-shop-specific.'
+        source_url: https://slotora.io/de/autoaufbereitung-software/ratgeber/kfz-werkstatt-gewinn
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Collision repair /
+          body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Collision repair / body
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Collision repair / body
+          shops in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Collision repair
+          / body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Collision repair /
+          body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Collision repair / body shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for Collision repair / body
+          shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Collision repair /
+          body shops in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

@@ -684,64 +684,73 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'German car-wash broker Viaductus gives approximate starting investment levels: self-service
+          from approx. 150,000 EUR for 4 wash bays, portal wash from approx. 250,000 EUR, conveyor wash from
+          approx. 500,000 EUR; land/property treatment is not specified in those figures.'
+        source_url: https://www.viaductus.de/en-US/car-wash-system-purchase
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Car washes in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: Porsche Newsroom profile of Mr. Wash (2023) states washing started at 10 EUR including rim cleaning
+          at its German sites; a single chain's entry price, not a market average ticket.
+        source_url: https://newsroom.porsche.com/pdf/86e48300-399a-43a2-bac0-d1016557cff3
+      purchase_frequency:
+        label: unlabeled
+        text: Forecourt Trader reporting Verdict research (2012 market) stated the average German washed the
+          car nine times a year; dated figure, not a current frequency.
+        source_url: https://forecourttrader.co.uk/news/german-motorists-visit-the-car-wash-three-times-more-often-than-british-motorists/633877.article
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Car washes in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Car washes in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Car washes in sources
+          checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Viaductus describes German car-wash demand as a year-round basic need with seasonal peaks.
+        source_url: https://www.viaductus.de/en-US/car-wash-system-purchase
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Viaductus location criteria for German car washes: at least 10,000 vehicles/day nearby, 5-10
+          km catchment, visibility and easy access; i.e. drive-by/location-led discovery rather than contracted
+          sales.'
+        source_url: https://www.viaductus.de/en-US/car-wash-system-purchase
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Car washes in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Car washes in sources checked;
+          not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Viaductus characterises German car washes as immediate cash payments without receivables or
+          complex debtor management.
+        source_url: https://www.viaductus.de/en-US/car-wash-system-purchase
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Same source characterises the model as immediate payment with no receivables; no bad-debt rate
+          is stated.
+        source_url: https://www.viaductus.de/en-US/car-wash-system-purchase
   JP:
     operators:
       count: null

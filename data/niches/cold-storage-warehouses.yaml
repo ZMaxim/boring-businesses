@@ -653,64 +653,74 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A German logistics guide estimates cold-store build cost at about 500-900 EUR per pallet space
+          (vs 150-250 EUR ambient), with energy at 25-40% of operating costs; figures are labelled 2026 estimates,
+          and no small-operator total capex is published.
+        source_url: https://www.lagerflaeche.de/lager-blog/kuehllager-logistik-immobilientyp-zukunft-schwer-bauen-ist/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Cold storage warehouses
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: Average basic rents for food warehouses in Germany are put at 8.00-11.50 EUR/m2/month for chilled
+          storage (2-8 C) and 10.50-14.00 EUR/m2/month for deep-freeze (below -18 C), vs 5.50-7.50 EUR ambient;
+          handling per pallet is charged on top.
+        source_url: https://www.lagerflaeche.de/en/contract-logistics/food-logistics/
+      purchase_frequency:
+        label: unlabeled
+        text: Billed continuously per pallet space per day/week or per m2 per month, plus inbound/outbound
+          handling per pallet; pay-per-pallet models charge only for pallets actually stored.
+        source_url: https://www.lagerflaeche.de/en/warehouse-blog/new-logic-warehouse-contracts-fixed-rent-flex-model-pay-per-pallet/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Cold storage warehouses
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Cold storage warehouses
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Cold storage warehouses
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Pay-per-pallet pricing is used in the food trade precisely to flex with seasonal stock fluctuations,
+          while fixed-rent contracts run 3-5 years to secure scarce space.
+        source_url: https://www.lagerflaeche.de/en/contract-logistics/food-logistics/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Cold storage warehouses
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Under the German Cold Store Association's standard conditions (ABK), storage and room-rental
+          contracts without a fixed term can be terminated in writing with one month's notice.
+        source_url: https://frigo.de/en/cold-store-conditions/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Cold storage warehouses in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'ABK terms: storage charges and rent are payable in advance; payment default occurs at the latest
+          14 days after receipt of invoice without a reminder.'
+        source_url: https://frigo.de/en/cold-store-conditions/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: ABK gives the cold store a lien and right of retention over stored goods for amounts due, and
+          immediate termination if the customer is more than two months in arrears.
+        source_url: https://frigo.de/en/cold-store-conditions/
   JP:
     operators:
       count: 1264

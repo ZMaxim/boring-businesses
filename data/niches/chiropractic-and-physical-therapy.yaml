@@ -667,64 +667,76 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Small rented physiotherapy practice example: €31,500 tied up at start (€12,000 conversion,
+          €10,500 couches/equipment/furniture, €3,000 IT, €1,500 advice/opening, €4,500 rent deposit); freely
+          chosen planning values'
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: 'Example reserve for 3 months with no receipts: €19,800 (3 x €6,600 incl. private costs); total
+          capital need in scenario €51,300'
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
+      typical_ticket:
+        label: unlabeled
+        text: 'GKV price from 01.01.2027: €30.47 per general physiotherapy (Krankengymnastik) single treatment,
+          15-25 min (2026: €29.63); patient co-pay 10% plus €15 per prescription from 2027 as reported'
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no defensible Germany-specific per-patient purchase/visit-frequency figure for chiropractic/physical
+          therapy found in opened sources'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross-margin figure for chiropractic/physical-therapy
+          practices found in opened sources'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Solo practice example 2027: 14 billed treatments/day x 220 days at €30.47 = €93,847.60 revenue,
+          minus €38,400 practice costs = €55,447.60/year profit (€4,620.63/month) before tax/insurance/pension;
+          12/day gives €42,040.80/year'
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for chiropractic/physical-therapy
+          practices found in opened sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for chiropractic/physical therapy
+          found in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Demand via physician prescriptions for GKV work (Kassenzulassung under §124 SGB V required);
+          source advises asking advice centres/care facilities about supply gaps and waiting lists, esp. home
+          visits
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific patient contract-length figure for chiropractic/physical
+          therapy found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure for chiropractic/physical-therapy practices
+          found in opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: GKV work billed to health insurers after approval/Institutionskennzeichen; private/self-pay
+          price, duration and payment terms to be agreed in advance; co-pay collected from patient and offset
+          with insurer
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Example plans 3 months without payment receipts; unfilled appointment each working day costs
+          €6,703.40 annual revenue in the example; no bad-debt rate stated
+        source_url: https://www.gruenderkueche.de/fachartikel/selbststaendig-machen-als/physiotherapie-praxis-eroeffnen-selbststaendig-machen-als-physiotherapeutin/
   JP:
     operators:
       count: null

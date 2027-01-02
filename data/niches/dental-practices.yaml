@@ -683,64 +683,75 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'InvestMonitor IDZ/apoBank as reported: new general dental single practice 2025 average €1,013,000,
+          median €968,000 incl. working capital; 2024 average €853,000 (conversion €208,000, medical tech
+          €348,000, furnishing/IT €112,000, other incl. start-up working capital €185,000); takeover 2025
+          total investment €518,000 average'
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: '2024 new practice: ''other investments incl. working capital for start-up period'' €185,000
+          average; takeover: other investments incl. working capital €82,000 average'
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
+      typical_ticket:
         label: unknown
+        text: 'unknown: no defensible Germany-specific typical per-visit ticket for German dental practices
+          found in opened sources'
+        source_url: null
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific per-patient visit-frequency figure for German dental
+          practices in opened sources found in opened sources'
+        source_url: null
+      gross_margin:
+        label: unlabeled
+        text: 'Established practice cost ratio 68.3% of €807,000 revenue in 2023 (KZBV as reported): personnel
+          29.5%, external lab 16.1%, materials 5.6%, premises 4.1%, other incl. depreciation/interest 13.1%;
+          this is operating-cost share, not gross margin'
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 2023 average revenue surplus c.€255,500 per practice; per owner average €214,700, median €180,300,
+          before loan repayments, tax, pension and health insurance (KZBV as reported); 52.1% of revenue via
+          KZV, rest private/co-pay
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for German dental practices.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for dental practices found in
+          opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Takeover brings existing patients/team (86% of 2025 start-ups were takeovers); new practice
+          marketing via website, Google business profile and marketing 3 months before opening
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific patient contract-length figure for dental practices
+          found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Risk stated qualitatively: some patients and staff leave on owner change, especially those
+          who came for the previous owner; no churn rate stated'
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Revenue split 52.1% via KZV (statutory dental associations) and remainder private invoices/co-pays
+          (2023, as reported); payment timing not stated
+        source_url: https://www.dododentist.com/blog/de/zahnarztpraxis-gruenden/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection-risk/bad-debt figure for German dental practices
+          found in opened sources'
+        source_url: null
   JP:
     operators:
       count: 66378

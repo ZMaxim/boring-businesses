@@ -660,64 +660,74 @@ regions:
     software_saturation: few
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Music-school guide (Bookicorn): a small school with two teaching rooms needs €13,000-€41,000
+          one-off (deposit/renovation €3,000-€8,000, instruments €3,000-€15,000, furniture/soundproofing €3,000-€8,000,
+          website/marketing €500-€3,000, reserve included below); starting without own rooms is put at €2,000-€5,000'
+        source_url: https://www.bookicorn.net/de/blog/musikschule-gruenden
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Same guide includes a reserve cushion (Reservepolster) of €3,000-€6,000 for three months in
+          the small music-school start-up budget (Bookicorn)
+        source_url: https://www.bookicorn.net/de/blog/musikschule-gruenden
+      typical_ticket:
+        label: verified
+        text: 'Municipal price example (City of Cologne music school): group lessons for children/youth €31-€84/month
+          by group size and lesson length (45-90 min/week), individual lessons for children/youth (30-60 min/week)
+          €78-€156/month, dance classes (60 min/week) €47.50/month.'
+        source_url: https://www.stadt-koeln.de/artikel/04577/index.html
+      purchase_frequency:
+        label: verified
+        text: 'Weekly lessons billed monthly: Musik- und Tanzschule Riverboat (Leipzig) guarantees at least
+          34 teaching units per contract year for weekly tuition, with the annual/half-year fee collected
+          in 12 or 6 equal monthly instalments'
+        source_url: https://www.riverboat-musikschule.de/agb/
+      gross_margin:
         label: unknown
+        text: 'unknown: no German gross-margin series found for dance/martial-arts/music studios'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific source was found for this niche.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no German sale multiple found for dance/martial-arts/music studios'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Summer break: dance-school planning must allow for the summer pause when many courses rest,
+          while monthly contributions smooth income across holidays (Firmenkompass Tanzschule guide)'
+        source_url: https://firmenkompass.de/selbststaendig-als/tanzschule-gruenden/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Trial lessons (Schnupperstunden), visible local performances/practice evenings, school and club
+          cooperation (e.g. prom courses, all-day schools) and referrals from satisfied couples/parents, described
+          as bringing most new customers (Firmenkompass Tanzschule guide)
+        source_url: https://firmenkompass.de/selbststaendig-als/tanzschule-gruenden/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Example studio terms (Riverboat Leipzig): minimum term 12 or 6 months (3 months for early-years
+          music/children''s dance up to age 8), then indefinite unless cancelled in text form one month before
+          term end; trial period to the fourth lesson'
+        source_url: https://www.riverboat-musikschule.de/agb/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German studio member/student churn rate found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Monthly fees by SEPA direct debit on the 16th of the month at Riverboat Leipzig, plus a one-off
+          €8 processing fee in the first month; martial-arts/dance examples likewise collect monthly in advance
+          by SEPA
+        source_url: https://www.riverboat-musikschule.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Returned direct debits are charged back: Riverboat Leipzig levies a €3.00 processing fee plus
+          bank costs per return debit; no bad-debt rate is published'
+        source_url: https://www.riverboat-musikschule.de/agb/
   JP:
     operators:
       count: null
