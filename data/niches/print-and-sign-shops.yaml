@@ -617,64 +617,79 @@ regions:
     software_saturation: unknown
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A sign/digital-print franchise offered in Germany states a total investment of 110,000 EUR,
+          structured as 45,000 EUR equity plus 65,000 EUR borrowed capital, for a full-service sign centre;
+          independent shop start-up costs vary and no Germany-wide figure was found.
+        source_url: https://www.franchiseportal.de/franchise-unternehmen/signarama-m-15773
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Print & sign shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Tickets span small digital print to installed signage: one Leipzig print/sign shop''s price
+          list sets minimum order values of 5.00 EUR (colour) and 2.50 EUR (black-and-white) excl. VAT, while
+          German sign firms'' terms use 1,000-2,000 EUR net order thresholds for deposit requirements, indicating
+          larger sign jobs.'
+        source_url: https://www.repromedia-leipzig.de/upload/preisliste.pdf
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific purchase frequency figure found for Print & sign shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      gross_margin:
+        label: unlabeled
+        text: 'Single-firm disclosure, not a small-shop benchmark: a German print/media company (about 123
+          employees) estimated its gross margin (Rohertragsmarge) at about 58.5% for 2025 in its 2024 annual
+          statements summary.'
+        source_url: https://fusionbase.com/en/data/organization/a6ce427fc0e825fde64fab008592e6b7/odd+GmbH+%26+Co.+KG+Print+%2B+Medien
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Print & sign shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Print & sign shops in
+          sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Print & sign shops in
+          sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific discovery channels figure found for Print & sign shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific contract length figure found for Print & sign shops
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Print & sign shops in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Example German sign-shop terms: invoices payable within 14 days of invoice date without deduction,
+          with a deposit possible on orders over 1,000 EUR net; another firm requires 50% on order and 50%
+          on invoicing for new customers and jobs from 1,000 EUR net, and for all customers from 2,000 EUR
+          net.'
+        source_url: https://walter-werbetechnik.codlab.de/agb/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Example terms retain title in delivered goods until full payment and allow the firm to demand
+          advance payment/security or immediate payment of all open invoices if the customer's creditworthiness
+          deteriorates; no sector default rate found.
+        source_url: https://blickfang-werbetechnik.de/agb/
   JP:
     operators:
       count: null

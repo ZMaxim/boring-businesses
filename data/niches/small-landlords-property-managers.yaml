@@ -684,64 +684,78 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Small landlords / property
+          managers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Small landlords /
+          property managers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Verwalterentgeltstudie 2026 (CRES for BVI/IVD), as reported by Nahaus: average base fees for
+          new contracts in Germany of 29.75-47.60 EUR gross per unit per month for WEG (owners'' association)
+          management and 29.75-41.65 EUR for rental management, by building size, plus separately charged
+          special services.'
+        source_url: https://nahaus.de/ratgeber/hausverwaltung-kosten/
+      purchase_frequency:
+        label: unlabeled
+        text: 'Monthly base fee per unit: the 2026 fee study figures are quoted per unit per month, with special
+          services (major works, extra meetings, re-letting) charged separately.'
+        source_url: https://nahaus.de/ratgeber/hausverwaltung-kosten/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Small landlords / property
+          managers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Small landlords / property
+          managers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Small landlords / property
+          managers in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: none
+        note: Management base fees are monthly year-round; Ravenica notes most WEG associations switch manager
+          on 1 January (financial-year break), so new-contract starts concentrate at year-end rather than
+          fee income being seasonal.
+        source_url: https://www.ravenica.de/en/guides/management-contract-term-renewal
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Ravenica describes owners obtaining competing quotes (typically March-May), resolving appointment/fees
+          at the owners' meeting (May-July) for a 1 January start; no channel mix or acquisition cost is given.
+        source_url: https://www.ravenica.de/en/guides/management-contract-term-renewal
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: WEG manager appointment is legally capped at five years (three years for the first manager after
+          the association is created) under section 26(2) WEG, with no silent renewal; owners can dismiss
+          at any time and the contract then ends no later than six months afterwards (section 26(3)). Ravenica
+          says 2-3 years has proven itself for a new manager.
+        source_url: https://www.ravenica.de/en/guides/management-contract-term-renewal
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Small landlords / property managers
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Nahaus/CRES summary: WEG management is paid by the owners'' association through the Hausgeld
+          and rental management by the building owner; the monthly base fee covers ongoing administration,
+          with special services billed extra by hour, flat rate or percentage.'
+        source_url: https://nahaus.de/ratgeber/hausverwaltung-kosten/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Small landlords /
+          property managers in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 9987

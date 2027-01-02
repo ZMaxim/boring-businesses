@@ -656,64 +656,73 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Germany professional single-machine start approx. €7,000-€13,000 total start-up capital (new
+          snack/drinks combo €3,140-€8,000, payment system €500-€1,000, initial stock/float €500-€1,000, transport/installation
+          €300-€1,000, reserve €1,000-€2,000)
+        source_url: https://vendy1.com/academy/start-a-vending-machine-business/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Initial stock + change float €500-€1,000 and repair reserve €1,000-€2,000 per first machine
+          (source ranges)
+        source_url: https://vendy1.com/academy/start-a-vending-machine-business/
+      typical_ticket:
+        label: estimate
+        text: Example average price €2.10 net (c.€2.40 gross) per snack/drinks sale; 20 sales/day = €1,260/month
+          revenue in the example
+        source_url: https://vendy1.de/academy/blog/lohnt-sich-ein-verkaufsautomat/
+      purchase_frequency:
+        label: estimate
+        text: 'Example volumes: 10 sales/day quiet site, 20/day solid site (50-100 staff/fitness studio),
+          40/day very good site; per-customer frequency not stated'
+        source_url: https://vendy1.de/academy/blog/lohnt-sich-ein-verkaufsautomat/
+      gross_margin:
+        label: estimate
+        text: 'Example: goods often c.50% of net revenue for snacks/drinks; worked example €1,260 revenue
+          - €630 goods (50%)'
+        source_url: https://vendy1.de/academy/blog/lohnt-sich-ein-verkaufsautomat/
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Example per machine: c.403 EUR/month profit at 20 sales/day after goods, power, card fees,
+          10% site share and maintenance, before own labour/tax; c.114 EUR/month at 8 sales/day on same basis.'
+        source_url: https://vendy1.de/academy/blog/lohnt-sich-ein-verkaufsautomat/
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale-multiple figure for vending routes found in opened
+          sources'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence for vending operators found in
+          opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Secure location first by approaching manufacturing/shift-work firms, gyms, hotels, offices,
+          workshops, student residences and 24/7 sites, or via a location portal; written permission agreement
+        source_url: https://vendy1.com/academy/start-a-vending-machine-business/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific typical location-contract length for vending operators
+          (term is agreed in the permission agreement, no standard term stated) found in opened sources'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn/site-loss figure for vending routes found in
+          opened sources'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Site rent/commission typically €50-€150/month flat or revenue share; German guide states usual
+          site share 5-20% of revenue; consumers pay cash/card at machine
+        source_url: https://vendy1.de/academy/blog/lohnt-sich-ein-verkaufsautomat/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Shrinkage/spoilage/theft are cost lines to plan for (example maintenance & shrinkage €150/month
+          on €3,000 revenue); no bad-debt rate stated
+        source_url: https://vendy1.com/academy/start-a-vending-machine-business/
   JP:
     operators:
       count: null

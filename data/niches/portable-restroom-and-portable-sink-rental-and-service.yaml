@@ -646,64 +646,79 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for Portable restroom &
+          portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Portable restroom
+          & portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Operator W&W (Berlin/Brandenburg): standard toilet cabin from 29.50 EUR/week net on long-term
+          rental, i.e. 118.00 EUR for four weeks including delivery, collection and weekly service clean;
+          hand-wash basin add-on 10.00 EUR/week net and free-standing hand-wash station duo from 120.00 EUR
+          net short-term.'
+        source_url: https://winter-wc.de/en/industries/pipeline-construction
+      purchase_frequency:
+        label: verified
+        text: Long-term rental is billed weekly with a weekly service clean included; framework agreements
+          are offered for ongoing demand.
+        source_url: https://winter-wc.de/en/industries/pipeline-construction
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Portable restroom & portable
+          sink rental and service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Portable restroom &
+          portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Portable restroom &
+          portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Portable restroom &
+          portable sink rental and service in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator takes online orders (postcode check in rental basket), phone orders/callback requests,
+          and framework-agreement enquiries; no channel mix or acquisition cost is stated.
+        source_url: https://winter-wc.de/en/industries/pipeline-construction
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: W&W long-term rental has a minimum rental period of four weeks per cabin.
+        source_url: https://winter-wc.de/en/industries/pipeline-construction
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Portable restroom & portable
+          sink rental and service in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for Portable restroom &
+          portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Portable restroom
+          & portable sink rental and service in sources checked; not estimated from other countries or adjacent
+          trades.'
+        source_url: null
   JP:
     operators:
       count: null

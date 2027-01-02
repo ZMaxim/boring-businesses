@@ -658,64 +658,74 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Deutsches Aerzteblatt (psychotherapy practice finance series) puts average set-up/founding costs
+          of a psychotherapeutic practice at 5,000-50,000 EUR depending on style/location/clientele, excluding
+          takeover costs for a statutory-insurance seat (Kassensitz).
+        source_url: https://www.aerzteblatt.de/archiv/psychotherapiepraxis-als-unternehmen-2-die-saeulen-der-finanzierung-a32c0bf8-f18a-4aa4-ab72-cb564e7e5618
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for Therapy & counselling
+          practices in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Hamburg private practice Psychotherapie Giering lists 100.55 EUR per 50-minute individual session
+          and 134.06 EUR for the initial consultation, billed under GOP/GOAE.
+        source_url: https://www.psychotherapie-giering.de/ablauf-und-kosten/
+      purchase_frequency:
+        label: verified
+        text: Operator states sessions are 50 minutes, usually weekly at the start, with intervals later adjusted
+          to need/progress.
+        source_url: https://www.psychotherapie-giering.de/ablauf-und-kosten/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for Therapy & counselling
+          practices in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for Therapy & counselling
+          practices in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for Therapy & counselling
+          practices in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no defensible Germany-specific seasonality evidence found for Therapy & counselling
+          practices in sources checked.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator takes enquiries via website contact form or email; no referral or prior diagnosis is
+          required for first contact.
+        source_url: https://www.psychotherapie-giering.de/ablauf-und-kosten/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator plans treatment initially in a manageable frame, often short-term therapy of up to
+          24 sessions, reviewed regularly; exact duration cannot be reliably predicted at the start.
+        source_url: https://www.psychotherapie-giering.de/ablauf-und-kosten/
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for Therapy & counselling practices
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator invoices regularly for submission to private insurer/Beihilfe; payment is due within
+          the period stated on the invoice and is owed regardless of reimbursement; late cancellation under
+          48 hours may incur a cancellation fee if the slot cannot be refilled.
+        source_url: https://www.psychotherapie-giering.de/ablauf-und-kosten/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for Therapy & counselling
+          practices in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: null

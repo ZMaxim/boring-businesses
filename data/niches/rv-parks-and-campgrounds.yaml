@@ -589,64 +589,75 @@ regions:
     software_saturation: crowded
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific startup capex figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific working capital figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Camping Clausensee (Waldfischbach-Burgalben, 2026 list incl. VAT): motorhome pitch from 28
+          EUR/night in high season, 26 EUR low season and 24 EUR winter season including 2 people and 1 dog;
+          comfort pitches from 17/16/13 EUR/night by season before person/extras where applicable.'
+        source_url: https://www.campingclausensee.de/wp-content/uploads/2026/02/Preisliste-2026.pdf
+      purchase_frequency:
+        label: verified
+        text: Per-night purchase at Camping Clausensee, with minimum stays of 2 nights at weekends and up
+          to 4 nights on holiday weekends in high season; comfort-pitch price falls 10% on bookings of 7+
+          nights.
+        source_url: https://www.campingclausensee.de/wp-content/uploads/2026/02/Preisliste-2026.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Germany-specific gross margin figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific owner earnings figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        text: 'unknown: no defensible Germany-specific sale multiple figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
         source_url: null
+      seasonality:
+        level: strong
+        note: Camping Clausensee prices three seasons (high/low/winter) with motorhome pitches from 28 EUR/night
+          in high season versus 24 EUR in winter, and minimum stays lengthening on high-season holiday weekends.
+        source_url: https://www.campingclausensee.de/wp-content/uploads/2026/02/Preisliste-2026.pdf
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operator publishes its own 2026 price list online with phone/email booking contact and a Facebook
+          presence; no channel mix or acquisition cost is stated.
+        source_url: https://www.campingclausensee.de/wp-content/uploads/2026/02/Preisliste-2026.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Short-stay bookings at Camping Clausensee: minimum 2 nights at weekends and up to 4 nights
+          on high-season holiday weekends for pitches; rental mobile homes/huts have a 3-night minimum (7
+          nights Sat-Sat in Rhineland-Palatinate/Baden-Wuerttemberg summer holidays).'
+        source_url: https://www.campingclausensee.de/wp-content/uploads/2026/02/Preisliste-2026.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific churn figure found for RV parks & campgrounds in sources
+          checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific payment terms figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Germany-specific collection risk figure found for RV parks & campgrounds
+          in sources checked; not estimated from other countries or adjacent trades.'
+        source_url: null
   JP:
     operators:
       count: 769

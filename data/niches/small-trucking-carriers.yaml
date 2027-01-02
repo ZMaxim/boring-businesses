@@ -812,64 +812,76 @@ regions:
     software_saturation: some
     economics:
       currency: EUR
-      typical_ticket:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'sevdesk guide: budget at least €15,000-€50,000 to start a transport company, with trucks at
+          €20,000-€150,000 per vehicle depending on model, plus €500-€1,000 registration/permits and €2,000-€5,000
+          office/software; leasing shifts vehicle cost to monthly rates'
+        source_url: https://Sevdesk.de/ratgeber/gruenden/selbststaendig-machen/transportunternehmen-gruenden/
       working_capital:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: Working capital must bridge industry payment terms of 30-60 days on freight-exchange work while
+          fuel, tolls, leasing and driver wages are paid upfront; the default/liquidity risk sits with the
+          carrier (MUVN subcontractor guide)
+        source_url: https://muvn.de/en/blog/wie-kommt-ein-subunternehmer-im-transport-an-auftraege-sechs-wege-im-realitaetscheck
+      typical_ticket:
+        label: verified
+        text: 'German operator Logisticoo''s indicative net prices incl. tolls/fuel (2026): van €380 + €0.90/km,
+          7.5t truck €420 + €1.20/km, 12t truck €480 + €1.30/km, articulated FTL €520 + €1.70/km; e.g. Berlin-Munich
+          FTL €1,425-€1,845'
+        source_url: https://www.logisticoo.com/en/preise
+      purchase_frequency:
         label: unknown
+        text: 'unknown: no German per-shipper order cadence found; spot freight-exchange loads and recurring
+          framework runs coexist and neither is reported as a purchase frequency'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: gross margin not reported for small German carriers; nearest figures are sector Umsatzrendite.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German owner-earnings/SDE figure found for small trucking carriers'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'DUB KMU-Multiples Q3/2026 for transport, logistics & freight forwarding: 3.7x-5.0x EBITDA for
+          revenue under €5m and 4.5x-5.7x at €5m-€50m, per M&A adviser panel summarised by Posteritas'
+        source_url: https://posteritas.co/en/insights/ebitda-multiples/
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for DE; figures from other regions are not copied across'
+        note: 'unknown: no German source found quantifying seasonal variation for small road-freight carriers
+          specifically'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Channels ranked in a German subcontractor guide: freight exchanges (TIMOCOM, Trans.eu, Teleroute,
+          monthly fee), fixed routes for courier/parcel networks, direct acquisition from regional shippers
+          (best margin, slowest), open job exchanges and matching platforms (MUVN guide)'
+        source_url: https://muvn.de/en/blog/wie-kommt-ein-subunternehmer-im-transport-an-auftraege-sechs-wege-im-realitaetscheck
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Two contract forms: single spot runs bid on freight exchanges with no volume commitment, versus
+          direct-client framework agreements (Rahmenverträge) with recurring runs built over months of acquisition
+          (Maxmove courier-order guide)'
+        source_url: https://maxmove.com/et/blog/more-orders-courier-business
       churn:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no German carrier customer churn/retention rate found'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Payment on invoice with negotiated terms of 30-60 days is common on freight exchanges; a payment
+          guarantee usually requires paid factoring (at TIMOCOM 2.49%-4.49% of invoice value depending on
+          term, per Maxmove guide)
+        source_url: https://maxmove.com/et/blog/more-orders-courier-business
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for DE; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Default risk lies with the carrier on exchange work, rated medium-to-high payment risk versus
+          low on fixed courier routes; guides advise checking commercial register/VAT ID/reviews and partial
+          prepayment from new clients on open exchanges (MUVN guide)
+        source_url: https://muvn.de/en/blog/wie-kommt-ein-subunternehmer-im-transport-an-auftraege-sechs-wege-im-realitaetscheck
   JP:
     operators:
       count: 62383
