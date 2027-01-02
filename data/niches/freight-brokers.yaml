@@ -481,64 +481,76 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Platform/broker service fee (not the freight price itself), from 1 Dec 2026: one percentage
+          on the whole ex-IVA quote: 12% up to ARS 500,000, 10% up to ARS 2,000,000 and 8% above ARS 2,000,000,
+          no cap plus 21% IVA, added to the carrier quote and paid by the client within the total, charged
+          only on accepted and delivered trips (CargasXL terms).'
+        source_url: https://cargasxl.com/ar/terminos/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin figure found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality evidence found in Spanish or English
+          sources searched.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Digital freight-matching platform connecting shippers with independent Argentine carriers; carriers
+          quote per trip (CargasXL, terms current Dec 2026).
+        source_url: https://cargasxl.com/ar/terminos/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Per-trip, non-exclusive platform relationship: terms state no exclusivity and carriers may
+          use other platforms (CargasXL, Dec 2026).'
+        source_url: https://cargasxl.com/ar/terminos/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn evidence found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Platform service fee is invoiced to the carrier on the 1st and 15th for the prior fortnight's
+          delivered trips, due 5 days after issue, payable by Mercado Pago or transfer (CargasXL, Dec 2026);
+          the fee is added to the carrier quote and paid by the client within the total, and shipper-to-carrier
+          terms are separate.
+        source_url: https://cargasxl.com/ar/terminos/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Late fee payment: platform warns the carrier and may suspend the account (no quoting, no new-load
+          alerts, profile hidden) if still unpaid 5 days after that warning (CargasXL, Dec 2026).'
+        source_url: https://cargasxl.com/ar/terminos/
   DE:
     operators:
       count: null

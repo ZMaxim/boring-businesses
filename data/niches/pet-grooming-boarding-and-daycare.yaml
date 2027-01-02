@@ -627,64 +627,76 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Dog-grooming salon with premises estimated at ARS 1.65-3.65 million in one GuauAgenda estimate
+          (Jun 2026) and ARS 3-8 million in another from the same source (Jul 2026); Franquisia's own new-equipment
+          sum was ARS 6.5 million excluding fit-out and rent at Dec 2026 prices. Boarding/daycare fit-out
+          not separately sourced.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-veterinaria-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Caballito (CABA) sitter on WooF!, current Dec 2026: boarding ARS 34,800/night small dog, ARS
+          40,600 medium, ARS 46,400 large; daycare ARS 4,640-6,960/hour by size; hygiene bath during stay
+          ARS 17,400-34,800. Final prices per pet, taxes included.'
+        source_url: https://woofapp.com.ar/cuidadores/ana-b-6b19d2c7603dc2697e346630
+      purchase_frequency:
+        label: unlabeled
+        text: 'Grooming guide for Argentina (2025): long/continuously growing coats every 4-6 weeks, short
+          or double coats every 6-10 weeks (GuauAgenda). Boarding/daycare frequency not sourced.'
+        source_url: https://www.guauagenda.com/blog/lista-de-servicios-de-una-estetica-canina-que-ofrecer-cuanto-dura-cada-uno-y-como-ponerle-precio
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Marketplace profile with reviews, Q&A, availability calendar and in-platform booking/payment;
+          meet-and-greet in person or by video call before boarding (WooF! Caballito profile, current Dec
+          2026).
+        source_url: https://woofapp.com.ar/cuidadores/ana-b-6b19d2c7603dc2697e346630
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Per night for boarding (5% off 7+ nights, 10% off 14+, 15% off 30+) or per hour for daycare;
+          no fixed term stated (WooF!, current Dec 2026).
+        source_url: https://woofapp.com.ar/cuidadores/ana-b-6b19d2c7603dc2697e346630
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Request is free until the sitter accepts, then paid by card, Mercado Pago or transfer; platform
+          holds the payment and releases it when the stay ends, with 100% refund if the sitter cancels (WooF!,
+          current Dec 2026).
+        source_url: https://woofapp.com.ar/cuidadores/ana-b-6b19d2c7603dc2697e346630
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Platform escrow: client pays on acceptance and the sitter is paid only after the stay ends,
+          so the operator does not chase the client directly on this channel (WooF!, current Dec 2026).'
+        source_url: https://woofapp.com.ar/cuidadores/ana-b-6b19d2c7603dc2697e346630
   DE:
     operators:
       count: null

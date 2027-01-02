@@ -545,64 +545,73 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Dec 2026 Zona Norte reference ranges: pruning ARS 30,000-80,000 (small tree), ARS 60,000-130,000
+          (medium 4-7 m), ARS 120,000-250,000 (large 8-12 m, harness arborist), branch removal +ARS 33,000-125,000
+          (Todo Resuelto).'
+        source_url: https://todoresuelto.com/cuanto-cuesta/poda-arboles/zona-norte
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency source was found for this niche
+          in Spanish or English sources searched; no proxy used'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Most trees are pruned in dormancy (autumn-winter); the source advises pruning then when arborists
+          have lower demand and prices are 15-20% lower, avoiding spring except emergencies (Dec 2026).
+        source_url: https://todoresuelto.com/cuanto-cuesta/poda-arboles/zona-norte
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Price-guide/platform quotes - source advises requesting 2-3 quotes as prices for the same job
+          vary widely; street trees in CABA go via the free 147 municipal channel (Dec 2026).
+        source_url: https://todoresuelto.com/cuanto-cuesta/poda-arboles/zona-norte
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Per-tree/per-job quote depending on height, species, access, permit and whether branch removal/root
+          grinding is included (Dec 2026).
+        source_url: https://todoresuelto.com/cuanto-cuesta/poda-arboles/zona-norte
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

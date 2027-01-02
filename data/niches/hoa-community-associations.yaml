@@ -593,64 +593,68 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: Average residential building expensas in Argentina were ARS 279,899 per unit in June 2026 (Octopus
+          Proptech, 150,000+ homes, reported 8 July 2026), of which administration was ARS 16,950; salaries/social
+          charges ARS 65,815 were the largest component. Consorcios are cost-recovery associations, so this
+          is the member charge, not operator profit.
+        source_url: https://tn.com.ar/economia/2026/07/08/uno-de-cada-cinco-propietarios-no-pago-las-expensas-en-2026/
+      purchase_frequency:
+        label: unlabeled
+        text: 'Monthly billing: expensas are reported as a monthly amount per unit (June 2026 average ARS
+          279,899).'
+        source_url: https://tn.com.ar/economia/2026/07/08/uno-de-cada-cinco-propietarios-no-pago-las-expensas-en-2026/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Winter cost pressure in buildings with central heating: June 2026 reporting cites a 40-unit
+          building with a ARS 6,000,000 monthly budget where the winter gas bill can reach ARS 2,000,000,
+          about 30% of the consorcio budget.'
+        source_url: https://www.clarin.com/propiedades/expensas-suben-inflacion-invierno-morosidad-ponen-prueba-cuentas_0_3iQ7Z0nsqW.html
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific discovery channels source was found for this niche'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Members pay monthly expensas to the consorcio; June 2026 national average ARS 279,899 per unit
+          including ARS 16,950 administration component.
+        source_url: https://tn.com.ar/economia/2026/07/08/uno-de-cada-cinco-propietarios-no-pago-las-expensas-en-2026/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Material arrears risk: ConsorcioAbierto reported 17% of functional units with some level of
+          expensas debt in CABA and Buenos Aires province, while Octopus Proptech reported average collectability
+          above 91% with debt concentrated in few units accumulating long arrears (reported June 2026).'
+        source_url: https://www.clarin.com/propiedades/expensas-suben-inflacion-invierno-morosidad-ponen-prueba-cuentas_0_3iQ7Z0nsqW.html
   DE:
     operators:
       count: null

@@ -563,64 +563,71 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: About ARS 1.15 million to equip one chair from scratch (hydraulic chair, clipper, dryer, portable
+          washbasin; Megatone/Mercado Libre prices Nov-Dec 2026), excluding premises and fit-out.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-barberia-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Median ARS 20,000 for a 40-minute haircut (half charge ARS 16,000-28,000), ARS 50,000 full colour,
+          ARS 80,000 highlights/balayage among Argentine salons using Ágora, prices at 2 Dec 2026.
+        source_url: https://agora.red/precios-de-referencia/peluquerias
+      purchase_frequency:
+        label: verified
+        text: 'Operator guide (Palermo barbershop, updated 16 Dec 2026): men typically cut every 3-5 weeks,
+          fades every 2-3 weeks, longer cuts every 6-8 weeks.'
+        source_url: https://www.elgranpatron.com/guias/cada-cuanto-cortarse-el-pelo/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Online booking link with service, duration and stylist choice, deposit taken at booking via
+          Mercado Pago (Ágora booking system, Dec 2026).
+        source_url: https://agora.red/precios-de-referencia/peluquerias
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Sold per single appointment; no term or membership is stated in the Ágora price/deposit data
+          (2 Dec 2026).
+        source_url: https://agora.red/precios-de-referencia/peluquerias
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Deposit at booking is common: 46% of salons require one for a cut (median ARS 10,000, 50% of
+          price), 75% for full colour and 81% for straightening (Ágora sample, 2 Dec 2026).'
+        source_url: https://agora.red/precios-de-referencia/peluquerias
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: No-show risk is managed with booking deposits (see payment terms); no Argentina-specific bad-debt
+          rate was published in the sources searched (Ágora, 2 Dec 2026).
+        source_url: https://agora.red/precios-de-referencia/peluquerias
   DE:
     operators:
       count: 80118

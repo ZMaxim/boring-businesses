@@ -545,64 +545,67 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: ARS 110,000-150,000 per month average rent for a parking space in Buenos Aires city, plus ARS
+          30,000-35,000 building charges; Palermo/Belgrano/Recoleta ARS 130,000-180,000 and Nunez fixed covered
+          spaces ARS 200,000-250,000 (Ambito, 21 October 2025, operator-sourced; hourly garage tariffs not
+          covered).
+        source_url: https://www.ambito.com/real-estate/autos-y-rentabilidad-cuanto-vale-comprar-o-alquilar-una-cochera-buenos-aires-y-que-zonas-lideran-la-demanda-n6204432
+      purchase_frequency:
+        label: unlabeled
+        text: Monthly rent for a fixed space (October 2025).
+        source_url: https://www.ambito.com/real-estate/autos-y-rentabilidad-cuanto-vale-comprar-o-alquilar-una-cochera-buenos-aires-y-que-zonas-lideran-la-demanda-n6204432
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: A real-estate operator cited an 'ideal' gross rental yield of 7-8% per year for a Buenos Aires
+          parking space in October 2025 (e.g. about ARS 170,000/month); this is a target yield before building
+          charges, vacancy and management, not audited owner earnings, and no ARS earnings amount was published.
+        source_url: https://www.ambito.com/real-estate/autos-y-rentabilidad-cuanto-vale-comprar-o-alquilar-una-cochera-buenos-aires-y-que-zonas-lideran-la-demanda-n6204432
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Spaces are marketed through real-estate operators and property portals; September 2025 Zonaprop
+          listings in CABA were reported at ARS 60,000-180,000/month, over ARS 200,000 in premium areas.
+        source_url: https://www.remax-buro2.com.ar/sector-inmobiliario/barrio-por-barrio-cual-es-el-precio-de-una-cochera-para-alquilar-en-caba-en-septiembre-2025/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Parking-space leases are generally signed for 12 months with quarterly inflation adjustments
+          or as agreed (Ambito, October 2025).
+        source_url: https://www.ambito.com/real-estate/autos-y-rentabilidad-cuanto-vale-comprar-o-alquilar-una-cochera-buenos-aires-y-que-zonas-lideran-la-demanda-n6204432
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Monthly rent plus building charges, with quarterly adjustments in typical 12-month contracts
+          (October 2025).
+        source_url: https://www.ambito.com/real-estate/autos-y-rentabilidad-cuanto-vale-comprar-o-alquilar-una-cochera-buenos-aires-y-que-zonas-lideran-la-demanda-n6204432
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

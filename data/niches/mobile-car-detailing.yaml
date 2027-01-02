@@ -516,64 +516,74 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Partial equipment only (not total startup): Dec 2026 price lists cited for at-home/detailing
+          format put a 220V pressure washer from ARS 650,000 and a vacuum from ARS 405,000, excluding vehicle
+          and products.'
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-un-lavadero-de-autos-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: Premium wash (detailing entry service, workshop or at-home) listed at ARS 40,000 for a car,
+          ARS 45,000 SUV and ARS 50,000 pickup, 3 hours, by an El Palomar (Buenos Aires) detailing operator,
+          checked Dec 2026; deeper interior/treatment work listed far higher.
+        source_url: https://gpdetailing.rjstudio.site/
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin figure found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple figure found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality evidence found in Spanish or English
+          sources searched.'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: WhatsApp contact/booking is the stated channel for agreeing service and payment at a Mar del
+          Plata detailing centre (checked Dec 2026).
+        source_url: https://alezza.com.ar/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn evidence found in Spanish or English sources
+          searched; no numeric proxy used.'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 50% deposit to confirm the appointment (e.g. ARS 20,000 deposit on the ARS 40,000 car premium
+          wash), bookable up to 1 day ahead (GP Detailing, checked Dec 2026).
+        source_url: https://gpdetailing.rjstudio.site/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk evidence found in Spanish or English
+          sources searched; no numeric proxy used.'
+        source_url: null
   DE:
     operators:
       count: null

@@ -529,64 +529,74 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Cemetery-park operator price list, current Dec 2026: plot ARS 219,400 down payment plus 10
+          instalments of ARS 130,500; temporary niche or temporary plot ARS 137,200 down plus 10 instalments
+          of ARS 81,700 (Parque del Buen Retiro). Maintenance amount itself is not published on the page.'
+        source_url: https://www.parquedelbuenretiro.com.ar/servicios/
+      purchase_frequency:
+        label: verified
+        text: Pre-need purchase has no maintenance charge until the first burial, then maintenance is paid
+          monthly, half-yearly or annually; at-need purchase includes the first 6 months of maintenance free
+          (Parque del Buen Retiro, current Dec 2026).
+        source_url: https://www.parquedelbuenretiro.com.ar/servicios/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 24-hour sales and urgency office by phone/WhatsApp, plus in-person administration offices for
+          maintenance and perpetuity quotes (Parque del Buen Retiro, current Dec 2026).
+        source_url: https://www.parquedelbuenretiro.com.ar/servicios/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Ongoing maintenance obligation (monthly, half-yearly or annual) after first burial, with an
+          option to buy perpetuity of maintenance for a one-off payment quoted by the office; term of temporary
+          niches/plots is not stated on the page (current Dec 2026).
+        source_url: https://www.parquedelbuenretiro.com.ar/servicios/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Down payment plus 10 instalments as listed; better conditions for direct-debit enrolment (Parque
+          del Buen Retiro, current Dec 2026).
+        source_url: https://www.parquedelbuenretiro.com.ar/servicios/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

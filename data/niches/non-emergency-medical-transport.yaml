@@ -497,64 +497,69 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://www.rionegro.com.ar/politica/contratacion-de-ambulancias-privadas-para-traslados-de-hospitales-en-neuquen-la-explicacion-oficial-del-gobierno-4215930/
+        text: Monthly retainer plus per-transfer billing in the Neuquen public contract reported July 2025
+          (ARS 718,000/month plus ARS 232,000 per scheduled transfer).
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unlabeled
+        source_url: https://coloniaelia.gob.ar/2025/10/31/la-municipalidad-adquirio-una-ambulancia-por-casi-100-millones-de-pesos/
+        text: ARS 99,600,000 for one new Mercedes Sprinter 314 ambulance bought by Colonia Elia municipality
+          via public tender (31 October 2025); municipal emergency-vehicle purchase used as a vehicle-cost
+          proxy only, not a non-emergency transport operator's startup cost.
+      typical_ticket:
+        label: unlabeled
+        source_url: https://www.rionegro.com.ar/politica/contratacion-de-ambulancias-privadas-para-traslados-de-hospitales-en-neuquen-la-explicacion-oficial-del-gobierno-4215930/
+        text: ARS 232,000 per scheduled (programmed) transfer plus an ARS 718,000 monthly retainer in Neuquen
+          province's July 2025 contract with ECCO Emergencias for hospital transfers; emergencies were ARS
+          298,000 each.
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
+        label: unlabeled
+        source_url: https://3parrafos.com/nota/146228/
+        text: 'High payer-arrears risk in adjacent disability-transport provision in Salta (December 2026):
+          transporters reported obras sociales/prepagas 2-3 months behind, PAMI 4-5 months and Incluir Salud
+          over 6 months, financing the service with loans and credit cards.'
+      contract_length:
+        label: unlabeled
+        source_url: https://www.rionegro.com.ar/politica/contratacion-de-ambulancias-privadas-para-traslados-de-hospitales-en-neuquen-la-explicacion-oficial-del-gobierno-4215930/
+        text: Three months for the transitional Neuquen provincial contract with ECCO Emergencias reported
+          July 2025.
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.rionegro.com.ar/politica/contratacion-de-ambulancias-privadas-para-traslados-de-hospitales-en-neuquen-la-explicacion-oficial-del-gobierno-4215930/
+        text: 'Institutional channel in the Neuquen case (July 2025): the provincial health ministry contracted
+          the provider and transfers were activated exclusively through the Subsecretaria de Salud, with scheduled
+          ''code green'' trips programmed rather than sold to walk-in patients.'
+      payment_terms:
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
   DE:
     operators:
       count: null

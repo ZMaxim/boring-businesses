@@ -550,64 +550,66 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Source-labelled reference estimate for CABA/GBA, Dec 2026: one standard tubular scaffold body
+          about ARS 25,000 per 3 days, ARS 30,000 per 7 days and ARS 40,000 per 15 days; a simple 4 m tower
+          for a week about ARS 170,000-195,000 including delivery/collection freight of ARS 30,000-55,000.
+          Scaffold example, not all equipment.'
+        source_url: https://servidos.ar/blog/cuanto-cuesta-alquilar-andamios-buenos-aires
+      purchase_frequency:
+        label: estimate
+        text: 'Rentals are sold in blocks rather than single days in the Dec 2026 CABA/GBA reference estimate:
+          3, 7 or 15-day blocks per scaffold body/accessory, with almost no firm renting for a single day.'
+        source_url: https://servidos.ar/blog/cuanto-cuesta-alquilar-andamios-buenos-aires
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: moderate
+        note: A Dec 2026 Argentine equipment-rental price guide states construction accelerates in the Dec-Feb
+          summer, raising demand for formwork, scaffolding and concrete mixers.
+        source_url: https://blablaprice.com/ar/renta-de-equipo
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific discovery channels source was found for this niche'
+        source_url: null
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: One Buenos Aires province tool/equipment rental operator's published terms (live Dec 2026, undated)
+          require the rental price plus a guarantee amount to be paid in advance, with the guarantee refunded
+          if equipment returns in the same condition; companies must supply documentation.
+        source_url: https://alquilamaquinasyherramientas.com/politicasalquilher/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

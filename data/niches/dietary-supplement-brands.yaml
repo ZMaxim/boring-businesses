@@ -472,64 +472,65 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Retail list checked December 2026: Star Nutrition whey protein 2 lb ARS 100,160, or ARS 80,128
+          cash/transfer; creatine 300 g ARS 37,875, or ARS 30,300 cash/transfer.'
+        source_url: https://maccasuplementos1.mitiendanube.com/marcas/star-nutrition/
+      purchase_frequency:
+        label: verified
+        text: A 908 g whey tub contains 30 servings, described as almost a full month of supplementation,
+          implying roughly monthly repurchase for a daily user (retailer page, checked December 2026).
+        source_url: https://nutrishop.com.ar/platinum-whey-protein/platinum-whey-protein-concentrada-sabor-frutilla-star-nutrition-908-g-en-pote/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Supplements are sold in pharmacies, gyms, supermarkets, e-commerce platforms and social media;
+          a UBA nutrition-school study found trainers/coaches, media/influencers, acquaintances and self-recommendation
+          together account for over 30% of supplement consumption decisions in metropolitan Buenos Aires (reported
+          2026).
+        source_url: https://infodeportes.com.ar/boom-de-suplementos-deportivos-el-negocio-fitness-que-crece-con-influencers-mucho-marketing-y-pocas-regulaciones/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Retail payment in 3 interest-free instalments or discounted cash/transfer price (retailer list,
+          checked December 2026).
+        source_url: https://maccasuplementos1.mitiendanube.com/marcas/star-nutrition/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

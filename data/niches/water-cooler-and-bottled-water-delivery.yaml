@@ -505,64 +505,73 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex in ARS was found; published figures
+          were in USD only and are not converted'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 20L bottle delivered ARS 6,000-9,000 and 12L ARS 4,500-6,200 across four delivery firms checked
+          24 Dec 2026; dispenser bundles e.g. ARS 33,000/month with 2 bottles (Córdoba) and ARS 45,000 with
+          4 bottles (La Plata).
+        source_url: https://rodarel.com.ar/blog/precio-bidon-de-agua.html
+      purchase_frequency:
+        label: verified
+        text: 'Monthly consumption plans: IVESS hot/cold dispenser free conditional on 3x20L or 4x12L bottles
+          per month.'
+        source_url: https://www.aguaparatuvida.com.ar/blog/hidratacion/agua-a-domicilio-directo-a-tu-casa
+      gross_margin:
+        label: estimate
+        text: 'Source-labelled illustrative example only (24 Dec 2026): delivery stop cost ARS 3,606 (40 stops/day)
+          equals 49% of a single ARS 7,300 bottle, 25% at 2 bottles and 12% at 4, excluding water, container
+          and taxes — not a measured gross margin.'
+        source_url: https://rodarel.com.ar/blog/precio-bidon-de-agua.html
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: WhatsApp ordering and neighbourhood delivery routes; operators publish monthly plans online
+          and check coverage by locality (Aqualic Neuquén; IVESS 0800 line).
+        source_url: https://aqualic.com.ar/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Monthly subscription (abono) model with dispenser on loan/comodato; if minimum monthly bottle
+          consumption is not met, dispenser rental equals the value of unconsumed bottles (IVESS).
+        source_url: https://www.aguaparatuvida.com.ar/blog/hidratacion/agua-a-domicilio-directo-a-tu-casa
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: IVESS accepts Mercado Pago, cash, debit card and bank transfer; delivery and natural dispenser
+          on comodato at no charge.
+        source_url: https://www.aguaparatuvida.com.ar/blog/hidratacion/agua-a-domicilio-directo-a-tu-casa
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Risks flagged 24 Dec 2026 are failed deliveries (wasted stop cost) and returnable bottles not
+          coming back, requiring per-delivery container balance tracking; no bad-debt rate published.
+        source_url: https://rodarel.com.ar/blog/precio-bidon-de-agua.html
   DE:
     operators:
       count: null

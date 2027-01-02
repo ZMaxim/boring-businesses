@@ -479,64 +479,74 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'In Olavarría, pickup is free to the food business: the municipality states no cost to the shop,
+          collector supplies drums/containers and leaves a manifest; a percentage per litre collected is paid
+          to the partner social institution, amount not published.'
+        source_url: https://www.olavarria.gov.ar/ambiente-el-municipio-firmo-un-convenio-con-la-nueva-empresa-encargada-de-la-recoleccion-de-aceite-vegetal-usado/
+      purchase_frequency:
+        label: verified
+        text: Scheduled weekly/fortnightly collection route for enrolled shops in Olavarría; Rafaela large
+          generators are on a weekly pre-set truck route (Dec 2026 reporting).
+        source_url: https://www.olavarria.gov.ar/ambiente-el-municipio-firmo-un-convenio-con-la-nueva-empresa-encargada-de-la-recoleccion-de-aceite-vegetal-usado/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Shops enrol via municipality/registry (Olavarría Ordenanza 4330/18 register, email enrolment)
+          or request service from the municipal institute in Rafaela; only licensed collectors may take the
+          oil.
+        source_url: https://www.olavarria.gov.ar/ambiente-el-municipio-firmo-un-convenio-con-la-nueva-empresa-encargada-de-la-recoleccion-de-aceite-vegetal-usado/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Service terms example: free removal, any consideration (payment per litre, cleaning products
+          or promotion) agreed beforehand and settled on litres actually removed and recorded; no fixed term
+          published.'
+        source_url: https://sistema.lanuevafortaleza.com.ar/legales/terminos
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: No charge to the generator in municipal schemes; value flows from biodiesel valorisation, with
+          a per-litre percentage to the collection partner institution (Olavarría).
+        source_url: https://www.olavarria.gov.ar/ambiente-el-municipio-firmo-un-convenio-con-la-nueva-empresa-encargada-de-la-recoleccion-de-aceite-vegetal-usado/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

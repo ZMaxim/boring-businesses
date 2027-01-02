@@ -564,64 +564,68 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'One Argentine fulfillment operator''s 1 September 2026 tariff, +IVA: pick & pack ARS 1,425
+          for the first small unit (ARS 648 per additional unit; ARS 2,850 large), storage ARS 28,482 per
+          m3 per month (2 m3 minimum); its worked example of 300 orders/month was ARS 6,723 per order for
+          pick/pack plus CABA Flex shipping, storage billed separately.'
+        source_url: https://www.simplificafulfillment.com.ar/cuanto-cuesta-el-fulfillment-en-argentina/
+      purchase_frequency:
+        label: verified
+        text: Per-order pick & pack plus monthly storage per m3 occupied, whether or not stock sells (September
+          2026 tariff).
+        source_url: https://www.simplificafulfillment.com.ar/cuanto-cuesta-el-fulfillment-en-argentina/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Operators publish tariffs and online calculators and integrate with Mercado Libre, Tiendanube,
+          Shopify, WooCommerce and VTEX; onboarding is quoted as 24-48 hours from contract signature (September-December
+          2026 pages).
+        source_url: https://www.simplificafulfillment.com.ar/cuanto-cuesta-el-fulfillment-en-argentina/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: No minimum order volume and no lock-in at one operator, with 30 days' notice to leave; only
+          Professional-plan storage has a billable minimum (page updated 25 December 2026).
+        source_url: https://www.unifull.ar/costos-fulfillment
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Tariffs are +IVA with quarterly index adjustments agreed in the contract at one operator (September
+          2026 tariff); another operator's examples are for new clients with shipping billed separately (December
+          2026).
+        source_url: https://www.simplificafulfillment.com.ar/cuanto-cuesta-el-fulfillment-en-argentina/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

@@ -710,64 +710,65 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'Volkswagen dealer suggested service prices valid to 9 October 2026, IVA included: e.g. Polo/Tera/Virtus/T-Cross/Nivus
+          first service ARS 492,760, up! ARS 354,910, Amarok 2.0 (no DPF) ARS 421,480; some models/registrations
+          had bonified (free) early services.'
+        source_url: https://haimovichvw.com.ar/_red/haimovich/userfiles/files/GraficaPreciosSugeridos3Q26.pdf
+      purchase_frequency:
+        label: verified
+        text: Scheduled service every 15,000 km or 1 year for petrol models and every 10,000 km or 1 year
+          for Amarok/diesel, whichever comes first (2026 price list).
+        source_url: https://haimovichvw.com.ar/_red/haimovich/userfiles/files/GraficaPreciosSugeridos3Q26.pdf
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: none
+        note: Demand is driven by kilometre/time service intervals (10,000-15,000 km or 1 year) rather than
+          a calendar season (2026 price list).
+        source_url: https://haimovichvw.com.ar/_red/haimovich/userfiles/files/GraficaPreciosSugeridos3Q26.pdf
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Through the official dealer service network, with manufacturer/dealer published suggested price
+          lists by model and service number (2026).
+        source_url: https://haimovichvw.com.ar/_red/haimovich/userfiles/files/GraficaPreciosSugeridos3Q26.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Some models carried bonified services bundled with purchase (e.g. first service, or first three
+          services for certain models invoiced to June 2025) on the 2026 list.
+        source_url: https://haimovichvw.com.ar/_red/haimovich/userfiles/files/GraficaPreciosSugeridos3Q26.pdf
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific payment terms source was found for this niche'
+        source_url: null
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 14050

@@ -500,64 +500,79 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy startup capex in ARS (no official/published
+          opening cost found; franchise figures found were in USD or for chains) found in opened sources (ARS-dated
+          where a figure is required); no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: unlabeled
+        text: 'Working-capital strain is structural: pharmacies pay wholesalers (''droguerías'') in 7, 14
+          or 21 days while obra-social settlements arrive at a minimum of 60 and often up to 90 days (Rosario
+          college, 21 Dec 2026), limiting wholesaler credit and daily restocking; no ARS working-capital amount
+          published'
+        source_url: https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html
+      typical_ticket:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy typical ticket in ARS found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy per-customer purchase-frequency
+          figure found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      gross_margin:
+        label: unlabeled
+        text: 'Opinion analysis (Apr 2025): of every ARS 100 of a medicine''s public price, ARS 31 stays with
+          the pharmacy (65 industry, 4 wholesaler) before PAMI/obra-social discounts the pharmacy subsidises;
+          Dec 2026 sector reports likewise say agreement bonuses sensibly reduce pharmacy margin. Not an audited
+          gross margin'
+        source_url: https://www.infobae.com/opinion/2025/04/07/como-bajar-el-precio-de-los-medicamentos/
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy owner-earnings figure found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy sale multiple found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific independent-pharmacy seasonality evidence found in
+          opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Coverage-agreement-led: demand follows which obras sociales/prepagas and PAMI the pharmacy
+          has agreements with — in many Rosario outlets PAMI alone is over half of total sales (Dec 2026);
+          walk-in/location shares not quantified'
+        source_url: https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific pharmacy insurer-agreement contract length found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific independent-pharmacy customer churn figure found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Insurer settlements at a minimum of 60 days and many up to 90 days, versus 7–21 days to pay
+          wholesalers (21 Dec 2026); PAMI still owed second-half-of-October 2026 services at that date
+        source_url: https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'High timing/collection risk: national pharmacy federations (COFA, FACAF, FEFARA, AFMSRA) jointly
+          demanded regularisation and a predictable payment schedule in Dec 2026, warning numerous pharmacies
+          were at the limit or at imminent closure risk'
+        source_url: https://www.rosario3.com/informaciongeneral/alerta-en-farmacias-de-rosario-por-demoras-de-hasta-tres-meses-en-los-pagos-de-las-obras-sociales-la-situacion-es-bastante-critica-20261221-0069.html
   DE:
     operators:
       count: 16601

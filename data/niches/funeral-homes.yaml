@@ -471,64 +471,75 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Basic funeral with a short wake about ARS 2,000,000 in Argentina; Buenos Aires funeral-home
+          list prices at 31 Dec 2026: direct cremation from ARS 1,100,000 + IVA, basic wake (2-4 h) plus direct
+          cremation from ARS 1,650,000 + IVA (Descansé en Paz guide citing Cía. Miguel Costa lists and Perfil,
+          30 Nov 2026).'
+        source_url: https://descanseenpaz.com/cuanto-sale-un-sepelio-en-argentina/
+      purchase_frequency:
+        label: verified
+        text: At-need purchase is one-off per death; pre-need affiliation is sold as a monthly quota, e.g.
+          family plans ARS 15,000-40,000/month by age band and plan at a Salta/Formosa operator (De La Cruz
+          Sepelios, current Dec 2026).
+        source_url: https://sites.google.com/view/de-la-cruz-sepelios
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Direct contact with the funeral home by phone/WhatsApp and a consultation form, with own branches
+          plus partner-provider coverage agreements by locality (De La Cruz Sepelios, current Dec 2026).
+        source_url: https://sites.google.com/view/de-la-cruz-sepelios
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Prepaid funeral services are contracted in advance with financing over 6, 12, 24, 36 or 48 instalments;
+          affiliation plans run on monthly quotas (De La Cruz Sepelios, current Dec 2026).
+        source_url: https://sites.google.com/view/de-la-cruz-sepelios
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Prepaid services ARS 1,800,000 / 2,800,000 / 7,000,000 by tier, financeable in 6-48 instalments,
+          transfers excluded; at-need payment terms were not published in the sources searched (De La Cruz
+          Sepelios, current Dec 2026).
+        source_url: https://sites.google.com/view/de-la-cruz-sepelios
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: 3300

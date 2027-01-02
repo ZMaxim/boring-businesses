@@ -578,64 +578,66 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://www.elterritorio.com.ar/noticias/2025/10/29/867597-con-tarifas-aun-por-definirse-jardines-maternales-registran-alta-demanda
+        text: Monthly fee (cuota) plus annual enrolment fee, per Posadas centres reported October 2025.
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        level: none
+        note: Buenos Aires province jardines maternales run 2 February to 30 December 2026 with no winter
+          recess, unlike jardines de infantes (2 March-22 December 2026), per the official 2026 school calendar.
+        source_url: https://media.0221.com.ar/adjuntos/357/documentos/100/262/0100262244.pdf
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+      typical_ticket:
+        label: estimate
+        source_url: https://www.elterritorio.com.ar/noticias/2025/10/29/867597-con-tarifas-aun-por-definirse-jardines-maternales-registran-alta-demanda
+        text: Posadas private jardines maternales charged ARS 100,000-180,000 per month for 3-4 hours daily
+          in October 2025, with one centre at ARS 270,000 for 4 hours rising to ARS 435,000 for 8 hours; enrolment
+          (matricula) examples ARS 200,000-300,000.
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+      contract_length:
+        label: unlabeled
+        source_url: https://www.elterritorio.com.ar/noticias/2025/10/29/867597-con-tarifas-aun-por-definirse-jardines-maternales-registran-alta-demanda
+        text: 'Annual enrolment cycle: Posadas centres opened enrolment in October 2025 for the following
+          year, filling places by classroom, with a signed service contract and institutional rules at one
+          centre.'
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.elterritorio.com.ar/noticias/2025/10/29/867597-con-tarifas-aun-por-definirse-jardines-maternales-registran-alta-demanda
+        text: 'Referrals and direct contact: one Posadas centre said most families arrive by recommendation
+          after an admissions interview, others publish Instagram handles and phone numbers (October 2025).'
+      payment_terms:
+        label: unlabeled
+        source_url: https://www.elterritorio.com.ar/noticias/2025/10/29/867597-con-tarifas-aun-por-definirse-jardines-maternales-registran-alta-demanda
+        text: Enrolment fee payable in two instalments at Posadas centres reported October 2025 (e.g. ARS
+          300,000 matricula in two payments; another ARS 200,000 with cash discount).
   DE:
     operators:
       count: 60951

@@ -510,64 +510,75 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy startup capex in ARS
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy working-capital figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Physical-therapy (kinesiology) college reference fees reviewed 12 Dec 2026: in-clinic session
+          ARS 21,000 (Santiago del Estero, Apr 2026) to ARS 25,000 (Entre Ríos, Aug 2026), Córdoba ARS 23,500
+          and Santa Fe 2nd circ. ARS 24,500 from 1 Dec 2026; home visits ARS 31,000–45,000. No single national
+          price; chiropractic-specific dated ticket not established'
+        source_url: https://reservaly.app/blog/cuanto-cobrar-sesion-kinesiologia-particular-2026
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy per-patient visit-frequency
+          figure.'
+        source_url: null
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy gross-margin figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy owner-earnings figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy sale multiple found
+          in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy seasonality evidence
+          found in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Marketplace/listing discovery is documented: Buenos Aires kinesiology businesses listed individual
+          sessions and 10-session packs on AgendaPro as observed 12 Dec 2026; referral/insurer-directory shares
+          were not quantified in opened sources'
+        source_url: https://reservaly.app/blog/cuanto-cobrar-sesion-kinesiologia-particular-2026
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: No term contract evidenced; the documented commitment format is a prepaid pack — two Buenos
+          Aires examples on 12 Dec 2026 were 10 sessions for ARS 200,000 and ARS 220,000
+        source_url: https://reservaly.app/blog/cuanto-cobrar-sesion-kinesiologia-particular-2026
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy patient churn figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Private-pay reference fees are per session (see typical ticket); exact insurer ('obra social')
+          settlement days are not established for this niche
+        source_url: https://reservaly.app/blog/cuanto-cobrar-sesion-kinesiologia-particular-2026
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific chiropractic/physical-therapy collection-risk/bad-debt
+          figure found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
   DE:
     operators:
       count: 50888

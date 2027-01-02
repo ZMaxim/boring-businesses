@@ -543,64 +543,70 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: verified
+        source_url: https://baileatp.com/sede-belgrano/
+        text: Monthly calendar-month membership (1st-30th) at a fixed day/time for the one- and two-classes-per-week
+          plans, per the operator's December 2026 price page; the unlimited pass is not tied to a fixed slot.
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        level: moderate
+        note: 'Summer break and restart: the Belgrano studio closes 4-17 January, opens enrolment to new students
+          18 January and resumes classes 1 February, with flexible attendance 1-16 December (page current
+          December 2026).'
+        source_url: https://baileatp.com/sede-belgrano/
+      startup_capex:
+        label: unknown
         source_url: null
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+      typical_ticket:
+        label: verified
+        source_url: https://baileatp.com/sede-belgrano/
+        text: ARS 60,000 per month for one dance class per week, ARS 80,000 for two per week and ARS 100,000
+          for the regular monthly unlimited pass at a Belgrano (CABA) dance studio for women aged 50+ (fixed
+          days/times for weekly plans), single class ARS 20,000 (prices current December 2026; ARS 5,000 cash
+          discount on the monthly plans only, to ARS 55,000/75,000/95,000; a separate 1-16 December unlimited
+          pass was ARS 30,000).
+      working_capital:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+      contract_length:
+        label: verified
+        source_url: https://baileatp.com/sede-belgrano/
+        text: Monthly fee with no half-month fees; the monthly fee reserves the student's place regardless
+          of attendance (December 2026 terms).
+      discovery_channels:
+        label: verified
+        source_url: https://baileatp.com/sede-belgrano/
+        text: Instagram content, WhatsApp contact and an online enrolment form, plus a trial class; the studio
+          states classes are private with no walk-in spectators (December 2026).
+      payment_terms:
+        label: verified
+        source_url: https://baileatp.com/sede-belgrano/
+        text: Pay between the 1st and 10th of each month by bank transfer or cash arranged by WhatsApp; enrolment
+          is via the online form, with proof of payment and fitness certificate sent by WhatsApp (December
+          2026).
   DE:
     operators:
       count: null

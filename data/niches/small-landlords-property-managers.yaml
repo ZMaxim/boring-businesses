@@ -520,64 +520,70 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: Property-management fee commonly 8-10% of monthly rent in Argentina (La Nacion, July 2025, summarised
+          November 2026), 10% typical for full management, calculated on rent only and plus 21% IVA if the
+          manager is VAT-registered; on the source's ARS 800,000/month example that is ARS 64,000-80,000/month
+          before IVA. Provincial scales range from 3-10% in Buenos Aires province to 10% in Cordoba/Santa
+          Fe.
+        source_url: https://www.publiqueinmuebles.com.ar/guias/cuanto-cobra-la-inmobiliaria-por-administrar-un-alquiler
+      purchase_frequency:
+        label: unlabeled
+        text: Management fee charged every month for the duration of the tenancy, separate from the one-off
+          letting commission at signing (2025-2026).
+        source_url: https://www.publiqueinmuebles.com.ar/guias/cuanto-cobra-la-inmobiliaria-por-administrar-un-alquiler
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Real-estate agencies mediated 45% of AMBA rentals in the 2025 tenant survey, and owners also
+          list through property portals (survey reported December 2025).
+        source_url: https://www.cels.org.ar/web/wp-content/uploads/2025/12/Encuesta-inquilina-2025-4.pdf
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Management runs while the lease lasts; in AMBA in 2025 two-year leases were the most common
+          duration (47% of tenant households), with 17% at one year or less (Encuesta Inquilina 2025).
+        source_url: https://www.elobservador.com/argentina/economia/encuesta-inquilinalos-miedos-y-problemas-quienes-alquilaron-2025-n6029660/amp
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: The owner pays the management fee, normally deducted from rent collected before remitting the
+          balance; charging it to a residential tenant is prohibited in CABA and Salta (2026 summary of provincial
+          law).
+        source_url: https://www.publiqueinmuebles.com.ar/guias/cuanto-cobra-la-inmobiliaria-por-administrar-un-alquiler
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 93% of AMBA tenant households were up to date with rent in 2025 despite 57% spending over half
+          their income on rent, with borrowing to pay rent rising; some managers sell guaranteed-rent cover
+          for a higher fee (10% management vs 13.5% with guarantee in one February 2026 example).
+        source_url: https://www.elobservador.com/argentina/economia/encuesta-inquilinalos-miedos-y-problemas-quienes-alquilaron-2025-n6029660/amp
   DE:
     operators:
       count: 5500000

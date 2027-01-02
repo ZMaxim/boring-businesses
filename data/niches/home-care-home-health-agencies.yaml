@@ -456,64 +456,74 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency startup capex in ARS found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency working-capital figure found in
+          opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'GERPLUS (Córdoba) reference prices on its site: caregivers by the hour from ARS 8,500/hour,
+          hospital accompaniment from ARS 9,000/hour, hygiene/comfort visit from ARS 18,000, home medical
+          visit from ARS 35,000; exact quote by WhatsApp depending on days/hours. Page carries no publication
+          date, so treat as current list, not a dated market average'
+        source_url: https://gerplus.com.ar/
+      purchase_frequency:
+        label: verified
+        text: 'Service-specific cadence at GERPLUS: hygiene/comfort and outings/accompaniment are sold at
+          1-2 times per week; hourly caregiving is bought by the hour as needed, with 24/7 cover available.'
+        source_url: https://gerplus.com.ar/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency gross-margin figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency owner-earnings figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency sale multiple found in opened sources
+          (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific home-care seasonality evidence found in opened sources'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Direct-to-family digital discovery at GERPLUS: WhatsApp-first contact, Google rating shown
+          on site (4.5 from 47 reviews), plus institutional outsourcing of care/nursing staff to residences
+          and clinics'
+        source_url: https://gerplus.com.ar/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'No long commitments: GERPLUS sells ''only what you need, without rigid packages or long commitments'',
+          including single hours or one-off visits; private-pay, not through PAMI/obras sociales'
+        source_url: https://gerplus.com.ar/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency client churn figure found in opened
+          sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Private service paid in cash or by bank transfer (GERPLUS); timing (advance vs arrears) not
+          stated on the page
+        source_url: https://gerplus.com.ar/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific home-care agency collection-risk/bad-debt figure
+          found in opened sources (ARS-dated where a figure is required); no proxy used'
+        source_url: null
   DE:
     operators:
       count: 15906

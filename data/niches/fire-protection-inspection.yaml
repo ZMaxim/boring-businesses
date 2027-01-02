@@ -536,64 +536,68 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: ARS 14,900 per 5 kg ABC extinguisher for recharge and maintenance, the accepted/adjudicated
+          unit price in a March 2026 Universidad Nacional de Rosario procurement in Rosario (IRAM 3517/2,
+          manometer, seals and current label included).
+        source_url: https://compras.unr.edu.ar/aplicacion.php?ah=st69af092a5010a5.14980744&ai=diaguita%7C%7C110000003&v=17751
+      purchase_frequency:
+        label: verified
+        text: 'Annual: in CABA extinguishers must be recharged and fully reviewed every year by a city-authorised
+          firm, with maintenance registered with the Agencia Gubernamental de Control (Buenos Aires city government
+          guidance, current January 2027).'
+        source_url: https://vivienda.buenosaires.gob.ar/noticia-manual-participacion-consorcial
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Direct sale to building administrations/consorcios: a CABA operator markets extinguisher recharge,
+          quarterly controls on request, fixed-system maintenance, signage and training to consorcios, with
+          expiry-date tracking (operator page current January 2027).'
+        source_url: https://www.matafuegosroberts.com/servicios.html
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Annual maintenance subscription (abono anual) for fixed fire installations with monthly billing
+          and annual, half-yearly or quarterly visits depending on system level; extinguisher work is quoted
+          per job (operator page current January 2027).
+        source_url: https://www.matafuegosroberts.com/servicios.html
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Fixed-system maintenance is billed monthly under the annual subscription; repairs and spare
+          parts are quoted separately (operator page current January 2027).
+        source_url: https://www.matafuegosroberts.com/servicios.html
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

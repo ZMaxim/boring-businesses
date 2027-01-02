@@ -482,64 +482,64 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: verified
+        text: 'ARS 180,000 per month for a direct-from-farm vegetable box subscription from January 2027:
+          2 boxes per month of 12-18 kg seasonal vegetables (BioPueblo, Alto Valle de Rio Negro).'
+        source_url: https://www.biopueblo.com/cosecha/
+      purchase_frequency:
+        label: verified
+        text: One box every 15 days, 2 boxes per month (subscription from January 2027).
+        source_url: https://www.biopueblo.com/cosecha/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: moderate
+        note: Box contents are seasonal vegetables varying with harvest and crop mix, while the subscription
+          itself runs on a fixed fortnightly cadence (2027 offer).
+        source_url: https://www.biopueblo.com/cosecha/
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Online/WhatsApp sign-up with pickup points (including associated schools in CABA, Vicente Lopez
+          and San Isidro and Alto Valle points) or home delivery for an extra fee (2027 offer).
+        source_url: https://www.biopueblo.com/cosecha/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'No minimum permanence: pause or cancel at any time by WhatsApp or from Mercado Pago (2027 offer).'
+        source_url: https://www.biopueblo.com/cosecha/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: ARS 180,000/month by automatic Mercado Pago debit (credit card, debit card or account balance),
+          starting January 2027 with the first boxes.
+        source_url: https://www.biopueblo.com/cosecha/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Collection is by pre-authorised automatic monthly debit via Mercado Pago rather than invoicing
+          after delivery (2027 offer).
+        source_url: https://www.biopueblo.com/cosecha/
   DE:
     operators:
       count: 35456

@@ -518,64 +518,73 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: One new collection-truck chassis (body already owned by the municipality) had an official budget
+          of ARS 158,900,000 incl. VAT and freight in San Antonio Oeste Public Tender 16/2026, opening 17
+          Nov 2026; a complete compactor route costs more.
+        source_url: https://sanantoniooeste.gob.ar/licitacion-publica-para-la-compra-de-un-nuevo-camion-destinado-a-la-recoleccion-de-residuos/
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Commercial recyclables pickup (Reaquila estimate from 21 quotes Jun-Dec 2026): ARS 150,000-300,000
+          +VAT/month for 1 pickup/month, ARS 400,000-800,000 for 2, ARS 600,000-1,550,000 for 3-4 per site.'
+        source_url: https://www.reaquila.com/reaquila/empresas/calculadora-retiro/
+      purchase_frequency:
+        label: verified
+        text: 'Commercial service is sold by scheduled frequency: 1, 2, 3-4 or 8-12 pickups per month per
+          site in Reaquila''s Dec 2026 reference prices.'
+        source_url: https://www.reaquila.com/reaquila/empresas/calculadora-retiro/
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Commercial clients request a quote by volume, frequency and location via form/WhatsApp (Reaquila,
+          Dec 2026).
+        source_url: https://www.reaquila.com/reaquila/empresas/calculadora-retiro/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Commercial minimum contract 3-6 months from first pickup, then renewable, with quarterly INDEC
+          CPI adjustment (Reaquila Dec 2026).'
+        source_url: https://www.reaquila.com/reaquila/empresas/calculadora-retiro/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Commercial price is a monthly subscription (+VAT) plus one-off implementation ARS 100,000-800,000
+          +VAT per site; where material has market value, subscription plus 15-20% commission on material
+          sale is offered (Reaquila Dec 2026).
+        source_url: https://www.reaquila.com/reaquila/empresas/calculadora-retiro/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
   DE:
     operators:
       count: null

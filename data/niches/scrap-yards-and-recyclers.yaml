@@ -524,64 +524,74 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital in ARS was found; published figures
+          were in USD only and are not converted'
+        source_url: null
+      typical_ticket:
+        label: unlabeled
+        text: 'Ferrous scrap delivered to a recycling plant: ARS 100-250/kg (June 2026 reference via Conexión
+          Reciclado/Reaquila, cited Dec 2026); street collectors are usually paid less, and no published street/factory
+          buying price was found.'
+        source_url: https://despegueargentina.com/santa-fe/vender-chatarra-trabajar-acerias-villa-constitucion
+      purchase_frequency:
+        label: unlabeled
+        text: Steel mills buy scrap continuously while furnaces run; a yard moving 500-1,500 t/month is the
+          scale example given for factory-container supply (Dec 2026).
+        source_url: https://despegueargentina.com/santa-fe/vender-chatarra-trabajar-acerias-villa-constitucion
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche in
+          Spanish or English sources searched; no proxy used'
         source_url: null
+      seasonality:
+        level: none
+        note: Scrap is sold all year while the mill furnace operates (Despegue Argentina, reviewed 29 Dec
+          2026).
+        source_url: https://despegueargentina.com/santa-fe/chatarra-servicios-acerias-villa-constitucion
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: 'Entry route described Dec 2026: place containers in factories/workshops, remove full, issue
+          disposal certificate; first customer can be a processor already supplying a mill, direct mill sale
+          later.'
+        source_url: https://despegueargentina.com/santa-fe/vender-chatarra-trabajar-acerias-villa-constitucion
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche in
+          Spanish or English sources searched; no proxy used'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche in Spanish
+          or English sources searched; no proxy used'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: 'Source-labelled estimate: operator pays suppliers (ideally cash/start with what can be paid
+          contado) before being paid by processor/mill; mill payment terms are not published.'
+        source_url: https://despegueargentina.com/santa-fe/vender-chatarra-trabajar-acerias-villa-constitucion
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Main risk flagged is paying for scrap/wages before collection and single-buyer dependence; two
+          Villa Constitución suppliers entered concurso/quiebra in 2026 (Despegue Argentina, Dec 2026).
+        source_url: https://despegueargentina.com/santa-fe/vender-chatarra-trabajar-acerias-villa-constitucion
   DE:
     operators:
       count: null
@@ -758,9 +768,9 @@ regions:
       - paraphrase
     buyer:
       role: manager
-      text: "Company management decides: Hamaya (founded as a metal-scrap collector; base-metal recycling among its three pillars) managing director 橋本俊弘 explains introducing SMILE sales/payroll so branch input aggregates on the head-office server, and later FileMaker inspection/settlement. Note: nationwide-branch recycling operator, not a small scrap yard."
+      text: "Company management decides: Hamaya (founded as a metal-scrap collector; base-metal recycling among its three pillars) managing director 橋本俊弘 explains introducing SMILE sales/payroll in the early 2000s so branch input aggregates on the head-office server, and later FileMaker inspection/settlement. Note: nationwide-branch recycling operator, not a small scrap yard."
       source_url: https://www.otsuka-shokai.co.jp/products/case/hamaya-group-dx.html
-      label: verified
+      label: estimate
     regulation:
       level: moderate
       note: Scrap dealing engages the Secondhand Articles Dealer Act (古物営業法) permit for buying used goods,

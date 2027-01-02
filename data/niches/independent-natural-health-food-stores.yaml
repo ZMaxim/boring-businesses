@@ -552,64 +552,66 @@ regions:
     software_saturation: crowded
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: About ARS 3.6 million floor for a small independent dietetica (display fridge, scale, six shelves
+          and a first 285 kg bulk order) and about ARS 5.4 million better equipped, at November-December 2026
+          prices; excludes premises, fit-out, dispensers and packaged goods.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-dietetica-argentina
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
+        label: estimate
+        text: First bulk-goods order in the basic setup was ARS 1,694,175 for 285 kg at December 2026 wholesale
+          list prices excl. VAT..
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-dietetica-argentina
+      typical_ticket:
         label: unknown
+        text: 'unknown: no defensible Argentina-specific typical ticket source was found for this niche'
+        source_url: null
+      purchase_frequency:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific purchase frequency source was found for this niche'
+        source_url: null
+      gross_margin:
+        label: unlabeled
+        text: Eneldo chain's franchise sheet put merchandise cost at 55% of sales, leaving 45% gross margin
+          (December 2026); an independent store may pay more for merchandise than the 60-store chain.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-dietetica-argentina
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: El Cronista estimated profits of ARS 4-6 million per month for a dietetica (20 February 2026);
+          the report did not state how the figure was calculated.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-dietetica-argentina
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Neighbourhood physical stores, with larger healthy-food chains using an omnichannel physical-plus-digital
+          model (June 2026 reporting).
+        source_url: https://www.ambito.com/negocios/para-inversores-cuanto-hay-que-desembolsar-instalar-una-franquicia-dietetica-n6292281
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+        source_url: null
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: unlabeled
+        text: Eneldo's franchise sheet budgeted card commissions of 1.2% of sales and waste of 1.6% (December
+          2026), indicating card payment is a normal channel.
+        source_url: https://franquisia.com/blog/cuanto-cuesta-poner-una-dietetica-argentina
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: 1895

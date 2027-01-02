@@ -525,64 +525,68 @@ regions:
     software_saturation: some
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
         source_url: null
-        label: unknown
-      working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+      purchase_frequency:
+        label: unlabeled
+        source_url: https://www.letrap.com.ar/letrae/energia-mineria/vaca-muerta-las-petroleras-crean-sus-empresas-servicios-y-disputan-costos-lideres-globales-n5426690
+        text: 'Continuous activity at scale in Vaca Muerta: YPF with Halliburton was performing 350 fracturing
+          stages per month in September 2026, up from 250 per 30 days less than a year earlier.'
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
+      startup_capex:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+      typical_ticket:
+        label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific typical ticket source was found for this niche'
+      working_capital:
+        label: unlabeled
+        source_url: https://pen.com.ar/contenido/1289/150-pymes-neuquinas-amplian-negocios-con-ypf-en-rondas-certificadas
+        text: Working capital is a binding constraint for small Neuquen suppliers because YPF's supplier payment
+          cycle runs 60-90 days, pressuring small-company treasuries (reported December 2026); no ARS amount
+          was published.
     customer_acquisition:
-      discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
-      contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
-      payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
         source_url: null
-        label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
+        label: unlabeled
+        source_url: https://vacamuerta.ar/ypf-convoca-a-pymes-neuquinas-para-sumar-en-vaca-muerta/
+        text: 'Price-cut and delay risk reported in 2026: Halliburton asked its providers for a 23% cut on
+          current prices retroactive August-December 2026 with seven days to respond, and a Neuquen supplier
+          chamber denounced unilateral contract cuts and payment delays on 24 November 2026.'
+      contract_length:
         label: unknown
+        source_url: null
+        text: 'unknown: no defensible Argentina-specific contract length source was found for this niche'
+      discovery_channels:
+        label: unlabeled
+        source_url: https://www.letrap.com.ar/letrae/energia-mineria/vaca-muerta-las-petroleras-crean-sus-empresas-servicios-y-disputan-costos-lideres-globales-n5426690
+        text: 'Operator tenders in contract packages: Vaca Muerta operators tender drilling/completion services
+          by ''paquetes de contratos'', and national operators have also created in-house service companies
+          competing for that work (September 2026).'
+      payment_terms:
+        label: unlabeled
+        source_url: https://vacamuerta.ar/ypf-convoca-a-pymes-neuquinas-para-sumar-en-vaca-muerta/
+        text: YPF pays at 30 days but work certification can add another 30, so collection can take up to
+          60 days; a November 2026 pilot lets selected suppliers advance up to 50% of the contract against
+          the purchase order and collect the rest on certification.
   DE:
     operators:
       count: null

@@ -480,64 +480,67 @@ regions:
     software_saturation: unknown
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: ARS 40,000-60,000 per window-cleaning job in Argentina, approximately, from prices companies
+          publish on their websites (December 2026); some services advertised from ARS 10,000, final price
+          depends on size and height, facades quoted per m2.
+        source_url: https://blablaprice.com/ar/lavado-de-ventanas-y-fachadas
+      purchase_frequency:
+        label: verified
+        text: Operator offers daily, weekly, fortnightly, monthly, bimonthly, quarterly or annual frequencies
+          and recommends monthly subscriptions (abonos) for high-rise surfaces (operator page, checked December
+          2026).
+        source_url: https://www.loftysud.com.ar/preguntas_frecuentes.html
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
-      seasonality:
-        level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
         source_url: null
+      seasonality:
+        level: moderate
+        note: 'Facade work is weather-sensitive: winter rain and wind can move the date because crews cannot
+          go up in bad weather, and December bookings are advised before January heat (3 December 2026).'
+        source_url: https://blablaprice.com/ar/lavado-de-ventanas-y-fachadas
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Direct quote requests by web/WhatsApp to operators serving offices, shops and consorcios, with
+          a free written quote and periodic plan agreed in writing (operator page, checked December 2026).
+        source_url: https://www.smartkleaning.com.ar/limpieza-de-vidrios/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Recurring plans are set per client in the written quote, including monthly subscriptions; no
+          fixed term stated by the operator (checked December 2026).
+        source_url: https://www.smartkleaning.com.ar/limpieza-de-vidrios/
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Cash, transfer or Mercado Pago with factura A; no advance payment requested, payment conditions
+          written into the quote (operator page, checked December 2026).
+        source_url: https://www.smartkleaning.com.ar/limpieza-de-vidrios/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null

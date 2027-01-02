@@ -514,64 +514,66 @@ regions:
     software_saturation: few
     economics:
       currency: ARS
-      typical_ticket:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      purchase_frequency:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
-      gross_margin:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
-        label: unknown
       startup_capex:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific startup capex source was found for this niche'
+        source_url: null
       working_capital:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific working capital source was found for this niche'
+        source_url: null
+      typical_ticket:
+        label: estimate
+        text: 'Zona Norte GBA reference prices, December 2026: ARS 45,000-100,000 for a two-hour visit covering
+          up to three simple tasks, ARS 160,000-205,000 for a half day, ARS 280,000-410,000 for a full day,
+          or ARS 40,000-51,000/hour with a two-hour minimum.'
+        source_url: https://todoresuelto.com/cuanto-cuesta/mantenimiento-general/zona-norte
+      purchase_frequency:
+        label: estimate
+        text: As-needed visits sold in two-hour, half-day and full-day blocks for bundled small repairs rather
+          than a published recurring plan (December 2026 reference guide).
+        source_url: https://todoresuelto.com/cuanto-cuesta/mantenimiento-general/zona-norte
+      gross_margin:
+        label: unknown
+        text: 'unknown: no defensible Argentina-specific gross margin source was found for this niche'
+        source_url: null
       owner_earnings:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific owner earnings source was found for this niche'
+        source_url: null
       sale_multiple:
-        text: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific sale multiple source was found for this niche'
+        source_url: null
       seasonality:
         level: unknown
-        note: 'unknown: economics not yet researched for AR; figures from other regions are not copied across'
+        note: 'unknown: no defensible Argentina-specific seasonality source was found for this niche'
         source_url: null
     customer_acquisition:
       discovery_channels:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: 'Own website plus WhatsApp photo/video quoting: a CABA handyman offers a free estimate from
+          WhatsApp photos/videos or a site visit for homes, offices and shops (operator page current January
+          2027).'
+        source_url: https://warm.com.ar/dudas/
       contract_length:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: estimate
+        text: Per-visit engagement in two-hour, half-day or full-day blocks; no term contract in the December
+          2026 reference pricing.
+        source_url: https://todoresuelto.com/cuanto-cuesta/mantenimiento-general/zona-norte
       churn:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific churn source was found for this niche'
+        source_url: null
       payment_terms:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
-        label: unknown
+        label: verified
+        text: Bank transfer, Mercado Pago or cash accepted by a CABA operator; quotes have a stated validity
+          because material prices move (operator page current January 2027).
+        source_url: https://warm.com.ar/dudas/
       collection_risk:
-        text: 'unknown: customer acquisition not yet researched for AR; evidence from other regions is not
-          copied across'
-        source_url: null
         label: unknown
+        text: 'unknown: no defensible Argentina-specific collection risk source was found for this niche'
+        source_url: null
   DE:
     operators:
       count: null
