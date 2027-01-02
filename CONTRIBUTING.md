@@ -10,12 +10,12 @@ Contributions are welcome: new niches, better sources, corrections, extra region
 5. Check: `python3 scripts/validate.py` and `python3 scripts/build_index.py --check`.
 6. Open a pull request and fill in the template.
 
-To add a niche, follow `skills/add-business/SKILL.md`. Agents can use it directly. Other skills, if added later, live in `skills/<skill-name>/SKILL.md`.
+To add a niche, follow `skills/add-business/SKILL.md`; to add a region, follow `skills/add-region/SKILL.md` (complete-schema, one pull request). Agents can use them directly. Reader-facing skills (`profile-interview`, `market-entry`) live alongside them in `skills/<skill-name>/SKILL.md`; their privacy gating is in `SECURITY.md` — profiles stay with the user and no personal data goes into catalog rows.
 
 ## Regions
 Put facts that vary by country under `regions`. Use an ISO 3166-1 alpha-2 code (`US`, `CA`, `BR`, `GB`, `DE`, `IL`) or a named region (`North America`) when the source itself covers that named area. Keep facts that are true of the niche everywhere at the top level. Do not copy a count, software list, pain signal, economics figure or customer-acquisition evidence from one region into another.
 
-**Adding a region means researching the whole region row.** A new region is not done until its per-niche `economics` (in the region's currency), `customer_acquisition` and `incumbent_pricing` fields are researched with the same evidence rules as every other field. Do not ship a region whose economics, customer-acquisition or pricing blocks are all `unknown`/absent; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy economics or acquisition figures from another region.
+**Adding a region means researching the whole region row** (`skills/add-region/SKILL.md`). A new region ships complete in one pull request: every block the schema carries — operators, incumbent software and pricing, pain signals, buyer, regulation, recurring revenue, software saturation, per-niche `economics` (in the region's currency), `customer_acquisition`, plus any layer added since (distribution channels, entry barriers) — researched with the same evidence rules as every other field. Do not ship a region with a whole block `unknown`/absent; individual fields may stay `unknown` only where no defensible source exists for that niche. Never copy figures, prices or currencies from another region.
 
 ## Evidence rules
 - Every number needs a source link in the same file.

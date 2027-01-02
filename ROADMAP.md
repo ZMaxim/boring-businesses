@@ -7,14 +7,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
 
 ## Now
 
-- **Skills, in one task and one pull request.** Add-region (document the
-  region-scanning workflow so adding a region is repeatable by
-  contributors), beginner profile-interview and market-entry starter
-  skills, gated by the security check below.
+- **Distribution-channels layer** (see Later for scope). Schema first, so
+  the United Kingdom and Australia scans ship with it included.
 
 ## Next
 
-- **Distribution-channels layer** (see Later for scope).
+- **Entry barriers as structured data** (see Later for scope), likewise
+  before the next region scan.
 
 ## Later
 
@@ -28,11 +27,6 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   mechanism, and status/ego aversion (a competition proxy: businesses
   people are embarrassed to run attract fewer entrants), so
   "why is nobody doing this?" becomes answerable from the data.
-- **Security check.** Verify the catalog and its skills never fetch or
-  store anything personal from users. This gates the skills below.
-- **Profile-interview and market-entry skills** are part of the combined
-  skills task above (profile stays with the user; market entry reads
-  only catalog data).
 - **New region: United Kingdom (UK / GB).** Full scan of every niche,
   shipping complete — per-niche economics (local currency), customer
   acquisition, distribution channels and entry barriers included.
@@ -41,6 +35,13 @@ promised dates. Something missing? [Open an issue](../../issues/new/choose)
   entry barriers.
 
 ## Done recently
+
+- Skills, in one pull request: `add-region` (complete-schema region scan),
+  `profile-interview` (profile stays with the user) and `market-entry`
+  (brief from catalog data only), gated by the security check — the site
+  collects nothing personal (no analytics, forms, cookies or storage; it
+  fetches only the catalog index) and the gating rules are published in
+  `SECURITY.md`.
 
 - Germany economics + customer-acquisition backfill: 574 of 1,428
   fields filled across 119 niches (268 verified, 120 estimate,
